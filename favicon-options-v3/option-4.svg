@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
+  <!-- Option 4: Hex Mark — flat-top hexagon outline (ink), the upper-right
+       edge in tangerine, compact SB monogram inside. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- hexagon: ink segments -->
+    <path d="M27.5 90 L5 51 L27.5 12 L72.5 12" stroke="#171512" stroke-width="7"/>
+    <path d="M95 51 L72.5 90 L27.5 90" stroke="#171512" stroke-width="7"/>
+    <!-- hexagon: tangerine edge -->
+    <path d="M72.5 12 L95 51" stroke="#F04E12" stroke-width="7"/>
+    <!-- inner SB monogram (ink) — S narrowed, B stem shifted right for a clean gap -->
+    <g stroke="#171512" stroke-width="8.5" transform="translate(1,1)">
+      <path d="M40 38.5 C37.5 33.5 30.5 32.5 28 36 C25 40.5 33.5 43 37.5 46.5 C42 50 41 57.5 36 60.5 C31.5 63 26.5 61.5 25 57.5"/>
+      <path d="M50 34 V66"/>
+      <path d="M50 34 H57 C63.5 34 66 38 66 42.5 C66 47 62.5 50 57 50.5 H50"/>
+      <path d="M50 50.5 H58.5 C65.5 50.5 68 54.5 68 59 C68 63.5 64 66 58 66 H50"/>
+    </g>
+  </g>
+</svg>

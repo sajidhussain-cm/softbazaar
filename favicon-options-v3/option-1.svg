@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 100" width="512" height="512">
+  <!-- Option 1: SB Ligature — interlocked S and B sharing one rhythm.
+       S is split into three strokes; the middle crossing is tangerine. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
+    <!-- S, top arc (ink) -->
+    <path d="M45 26 C41 16.5 31 13.5 24 17.5 C16.5 22 16 32 22 38.5" stroke="#171512"/>
+    <!-- S, middle crossing (tangerine accent) -->
+    <path d="M22 38.5 C30 44.5 41 45.5 46 51.5" stroke="#F04E12"/>
+    <!-- S, bottom arc (ink) -->
+    <path d="M46 51.5 C51 61 44.5 75 34 78.5 C25 81 15.5 77 13.5 68" stroke="#171512"/>
+    <!-- B, stem (ink) -->
+    <path d="M57 15 V85" stroke="#171512"/>
+    <!-- B, upper bowl (ink) -->
+    <path d="M57 15 H71 C83 15 88.5 23 88.5 31.5 C88.5 40.5 82 47.5 71 48 H57" stroke="#171512"/>
+    <!-- B, lower bowl (ink) -->
+    <path d="M57 48 H74 C86 48 90 56.5 90 65.5 C90 76 83.5 85 72 85 H57" stroke="#171512"/>
+  </g>
+</svg>

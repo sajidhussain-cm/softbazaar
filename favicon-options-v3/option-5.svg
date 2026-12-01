@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
+  <!-- Option 5: Lowercase sb — heavy stroke-drawn lowercase letters.
+       The s top terminal is a butt-cut angled stroke; the b counter
+       carries a tangerine dot. -->
+  <g fill="none" stroke="#171512" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <!-- s body -->
+    <path d="M43 33 C39 27 29 26.5 23.5 31.5 C16.5 37 20 45.5 28 48.5 C36.5 51.5 46 53 46.5 60.5 C47 68.5 37.5 74.5 28.5 72.5 C21.5 71 16.5 67 15.5 61"/>
+    <!-- b stem -->
+    <path d="M63 20 V78"/>
+    <!-- b bowl -->
+    <path d="M63 51 C66 42.5 77 38.5 84 43.5 C91.5 49 90.5 63 83.5 69.5 C76 76 66 73.5 63 66"/>
+  </g>
+  <!-- s top terminal: angled butt cut (tangerine-free, ink) -->
+  <path d="M42.5 34 L49 28.5" fill="none" stroke="#171512" stroke-width="15" stroke-linecap="butt"/>
+  <!-- b counter accent (tangerine) -->
+  <circle cx="77.5" cy="57" r="5.5" fill="#F04E12"/>
+</svg>
