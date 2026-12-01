@@ -1,1100 +1,1106 @@
 {
-  "brave-browser": {
-    "url": "https://brave.com/download/",
-    "status": 200,
-    "finalUrl": "https://brave.com/download/",
-    "pass": true
-  },
-  "chromium": {
-    "url": "https://www.chromium.org/getting-involved/download-chromium/",
-    "status": 200,
-    "finalUrl": "https://www.chromium.org/getting-involved/download-chromium/",
-    "pass": true
-  },
-  "floorp": {
-    "url": "https://floorp.app/en/download",
-    "status": 200,
-    "finalUrl": "https://floorp.app/en/download",
-    "pass": true
-  },
-  "google-chrome": {
-    "url": "https://www.google.com/chrome/",
-    "status": 200,
-    "finalUrl": "https://www.google.com/chrome/",
-    "pass": true
-  },
-  "librewolf": {
-    "url": "https://librewolf.net/installation/",
-    "status": 200,
-    "finalUrl": "https://librewolf.net/installation/",
-    "pass": true
-  },
-  "microsoft-edge": {
-    "url": "https://www.microsoft.com/en-us/edge/download",
-    "status": 200,
-    "finalUrl": "https://explore.microsoft.com/en-us/edge/download?form=MA13FJ",
-    "pass": true
-  },
-  "mozilla-firefox": {
-    "url": "https://www.mozilla.org/en-US/firefox/download/thanks/",
-    "status": 200,
-    "finalUrl": "https://www.mozilla.org/en-US/firefox/download/thanks/",
-    "pass": true
-  },
-  "opera": {
-    "url": "https://www.opera.com/download",
-    "status": 206,
-    "finalUrl": "https://www.opera.com/download",
-    "pass": true
-  },
-  "tor-browser": {
-    "url": "https://www.torproject.org/download/",
-    "status": 200,
-    "finalUrl": "https://download.torproject.org/",
-    "pass": true
-  },
-  "vivaldi": {
-    "url": "https://vivaldi.com/download/",
-    "status": 200,
-    "finalUrl": "https://vivaldi.com/download/",
-    "pass": true
-  },
-  "waterfox": {
-    "url": "https://www.waterfox.net/download/",
-    "status": 200,
-    "finalUrl": "https://www.waterfox.com/download/",
-    "pass": true
-  },
-  "zen-browser": {
-    "url": "https://zen-browser.app/download",
-    "status": 200,
-    "finalUrl": "https://zen-browser.app/download/",
-    "pass": true
-  },
-  "aimp": {
-    "url": "https://www.aimp.ru/?do=download&os=windows",
-    "status": 200,
-    "finalUrl": "https://aimp.ru/?do=download&os=windows",
-    "pass": true
-  },
-  "foobar2000": {
-    "url": "https://www.foobar2000.org/download",
-    "status": 200,
-    "finalUrl": "https://www.foobar2000.org/windows",
-    "pass": true
-  },
-  "kmplayer": {
-    "url": "https://www.kmplayer.com/",
-    "status": 200,
-    "finalUrl": "https://www.kmplayer.com/",
-    "pass": true
-  },
-  "kodi": {
-    "url": "https://mirrors.kodi.tv/releases/windows/win64/",
-    "status": 200,
-    "finalUrl": "https://mirrors.kodi.tv/releases/windows/win64/",
-    "pass": true,
-    "fixed": true
-  },
-  "mpc-be": {
-    "url": "https://github.com/Aleksoid1978/MPC-BE/releases",
-    "status": 200,
-    "finalUrl": "https://github.com/Aleksoid1978/MPC-BE/releases",
-    "pass": true
-  },
-  "mpc-hc": {
-    "url": "https://github.com/clsid2/mpc-hc/releases",
-    "status": 200,
-    "finalUrl": "https://github.com/clsid2/mpc-hc/releases",
-    "pass": true
-  },
-  "mpv": {
-    "url": "https://mpv.io/installation/",
-    "status": 200,
-    "finalUrl": "https://mpv.io/installation/",
-    "pass": true
-  },
-  "musicbee": {
-    "url": "https://getmusicbee.com/downloads/",
-    "status": 200,
-    "finalUrl": "https://getmusicbee.com/downloads/",
-    "pass": true
-  },
-  "plex": {
-    "url": "https://www.plex.tv/media-server-downloads/",
-    "status": 200,
-    "finalUrl": "https://www.plex.tv/media-server-downloads/",
-    "pass": true
-  },
-  "qmplay2": {
-    "url": "https://github.com/zaps166/QMPlay2/releases",
-    "status": 200,
-    "finalUrl": "https://github.com/zaps166/QMPlay2/releases",
-    "pass": true
-  },
-  "smplayer": {
-    "url": "https://www.smplayer.info/en/downloads",
-    "status": 200,
-    "finalUrl": "https://www.smplayer.info/en/downloads",
-    "pass": true,
-    "fixed": true
-  },
-  "winamp": {
-    "url": "https://www.winamp.com/downloads/",
-    "status": 200,
-    "finalUrl": "https://download.winamp.com/winamp/winamp_latest_full.exe",
-    "pass": true
-  },
-  "capcut-desktop": {
-    "url": "https://www.capcut.com/tools/desktop-video-editor",
-    "status": 200,
-    "finalUrl": "https://www.capcut.com/tools/desktop-video-editor",
-    "pass": true
-  },
-  "clipchamp": {
-    "url": "https://clipchamp.com/en/video-editor/",
-    "status": 200,
-    "finalUrl": "https://clipchamp.com/en/video-editor/",
-    "pass": true
-  },
-  "davinci-resolve": {
-    "url": "https://www.blackmagicdesign.com/products/davinciresolve",
-    "status": 200,
-    "finalUrl": "https://www.blackmagicdesign.com/products/davinciresolve",
-    "pass": true
-  },
-  "kdenlive": {
-    "url": "https://kdenlive.org/en/download/",
-    "status": 200,
-    "finalUrl": "https://kdenlive.org/en/download/",
-    "pass": true
-  },
-  "lightworks": {
-    "url": "https://lwks.com/",
-    "status": 200,
-    "finalUrl": "https://lwks.com/",
-    "pass": true,
-    "fixed": true
-  },
-  "losslesscut": {
-    "url": "https://github.com/mifi/lossless-cut/releases",
-    "status": 200,
-    "finalUrl": "https://github.com/mifi/lossless-cut/releases",
-    "pass": true
-  },
-  "olive-video-editor": {
-    "url": "https://olivevideoeditor.org/download.php",
-    "status": 200,
-    "finalUrl": "https://olivevideoeditor.org/download",
-    "pass": true
-  },
-  "openshot-video-editor": {
-    "url": "https://www.openshot.org/download/",
-    "status": 200,
-    "finalUrl": "https://www.openshot.org/download/",
-    "pass": true
-  },
-  "shotcut": {
-    "url": "https://shotcut.org/download/",
-    "status": 200,
-    "finalUrl": "https://shotcut.org/download/",
-    "pass": true
-  },
-  "vidcutter": {
-    "url": "https://github.com/ozmartian/vidcutter/releases",
-    "status": 200,
-    "finalUrl": "https://github.com/ozmartian/vidcutter/releases",
-    "pass": true
-  },
-  "vsdc-free-video-editor": {
-    "url": "https://www.videosoftdev.com/free-video-editor/download",
-    "status": 200,
-    "finalUrl": "https://www.videosoftdev.com/free-video-editor/download",
-    "pass": true
-  },
-  "canva": {
-    "url": "https://www.canva.com/download/",
-    "status": 200,
-    "finalUrl": "https://www.canva.com/download/windows/",
-    "pass": true
-  },
-  "darktable": {
-    "url": "https://www.darktable.org/install/",
-    "status": 200,
-    "finalUrl": "https://www.darktable.org/install/",
-    "pass": true
-  },
-  "figma": {
-    "url": "https://www.figma.com/downloads/",
-    "status": 200,
-    "finalUrl": "https://www.figma.com/downloads/",
-    "pass": true
-  },
-  "gimp": {
-    "url": "https://www.gimp.org/downloads/",
-    "status": 200,
-    "finalUrl": "https://www.gimp.org/downloads/",
-    "pass": true
-  },
-  "inkscape": {
-    "url": "https://inkscape.org/release/",
-    "status": 200,
-    "finalUrl": "https://inkscape.org/release/inkscape-1.4.4/",
-    "pass": true
-  },
-  "irfanview": {
-    "url": "https://www.irfanview.com/main_download_engl.htm",
-    "status": 200,
-    "finalUrl": "https://www.irfanview.com/main_download_engl.htm",
-    "pass": true
-  },
-  "krita": {
-    "url": "https://krita.org/en/download/",
-    "status": 200,
-    "finalUrl": "https://krita.org/en/download/",
-    "pass": true
-  },
-  "mypaint": {
-    "url": "https://github.com/mypaint/mypaint/releases",
-    "status": 200,
-    "finalUrl": "https://github.com/mypaint/mypaint/releases",
-    "pass": true
-  },
-  "paint-net": {
-    "url": "https://www.getpaint.net/download.html",
-    "status": 200,
-    "finalUrl": "https://paint.net/download.html",
-    "pass": true
-  },
-  "pinta": {
-    "url": "https://www.pinta-project.com/releases/",
-    "status": 200,
-    "finalUrl": "https://www.pinta-project.com/releases/",
-    "pass": true
-  },
-  "rawtherapee": {
-    "url": "https://rawtherapee.com/downloads/",
-    "status": 200,
-    "finalUrl": "https://rawtherapee.com/downloads/",
-    "pass": true
-  },
-  "scribus": {
-    "url": "https://www.scribus.net/downloads/stable-branch/",
-    "status": 200,
-    "finalUrl": "https://www.scribus.net/downloads/stable-branch/",
-    "pass": true
-  },
-  "anytype": {
-    "url": "https://download.anytype.io/",
-    "status": 200,
-    "finalUrl": "https://download.anytype.io/",
-    "pass": true,
-    "fixed": true
-  },
-  "apache-openoffice": {
-    "url": "https://www.openoffice.org/download/",
-    "status": 200,
-    "finalUrl": "https://www.openoffice.org/download/",
-    "pass": true
-  },
-  "calligra-suite": {
-    "url": "https://calligra.org/download/",
-    "status": 200,
-    "finalUrl": "https://calligra.org/download/",
-    "pass": true
-  },
-  "evernote": {
-    "url": "https://evernote.com/download",
-    "status": 200,
-    "finalUrl": "https://evernote.com/download",
-    "pass": true
-  },
-  "focuswriter": {
-    "url": "https://gottcode.org/focuswriter/",
-    "status": 200,
-    "finalUrl": "https://gottcode.org/focuswriter/",
-    "pass": true
-  },
-  "freeoffice": {
-    "url": "https://www.freeoffice.com/en/download",
-    "status": 200,
-    "finalUrl": "https://www.freeoffice.com/en/download",
-    "pass": true
-  },
-  "libreoffice": {
-    "url": "https://www.libreoffice.org/download/",
-    "status": 200,
-    "finalUrl": "https://www.libreoffice.org/download/",
-    "pass": true
-  },
-  "logseq": {
-    "url": "https://logseq.com/",
-    "status": 200,
-    "finalUrl": "https://logseq.com/",
-    "pass": true
-  },
-  "microsoft-onenote": {
-    "url": "https://www.onenote.com/download",
-    "status": 200,
-    "finalUrl": "https://onenote.cloud.microsoft/en-us/",
-    "pass": true
-  },
-  "notepad-plus-plus": {
-    "url": "https://notepad-plus-plus.org/downloads/",
-    "status": 200,
-    "finalUrl": "https://notepad-plus-plus.org/downloads/",
-    "pass": true
-  },
-  "obsidian": {
-    "url": "https://obsidian.md/download",
-    "status": 200,
-    "finalUrl": "https://obsidian.md/download",
-    "pass": true
-  },
-  "onlyoffice": {
-    "url": "https://www.onlyoffice.com/download-desktop.aspx",
-    "status": 200,
-    "finalUrl": "https://www.onlyoffice.com/download-desktop",
-    "pass": true
-  },
-  "standard-notes": {
-    "url": "https://standardnotes.com/download",
-    "status": 200,
-    "finalUrl": "https://standardnotes.com/download",
-    "pass": true
-  },
-  "wps-office": {
-    "url": "https://www.wps.com/download/",
-    "status": 200,
-    "finalUrl": "https://www.wps.com/download/",
-    "pass": true
-  },
-  "adobe-acrobat-reader": {
-    "url": "https://get.adobe.com/reader/",
-    "status": 200,
-    "finalUrl": "https://get.adobe.com/reader/",
-    "pass": true
-  },
-  "evince": {
-    "url": "https://wiki.gnome.org/Apps/Evince/Downloads",
-    "status": 200,
-    "finalUrl": "https://wiki.gnome.org/Apps/Evince/Downloads",
-    "pass": true
-  },
-  "foxit-pdf-reader": {
-    "url": "https://www.foxit.com/pdf-reader/",
-    "status": 200,
-    "finalUrl": "https://www.foxit.com/pdf-reader/",
-    "pass": true
-  },
-  "okular": {
-    "url": "https://okular.kde.org/download/",
-    "status": 200,
-    "finalUrl": "https://okular.kde.org/download/",
-    "pass": true
-  },
-  "pdf-xchange-editor": {
-    "url": "https://www.pdf-xchange.com/product/pdf-xchange-editor/download",
-    "status": 200,
-    "finalUrl": "https://www.pdf-xchange.com/product/downloads",
-    "pass": true
-  },
-  "pdf24-creator": {
-    "url": "https://tools.pdf24.org/en/creator",
-    "status": 200,
-    "finalUrl": "https://tools.pdf24.org/en/creator",
-    "pass": true
-  },
-  "pdfgear": {
-    "url": "https://www.pdfgear.com/download/",
-    "status": 200,
-    "finalUrl": "https://www.pdfgear.com/download/",
-    "pass": true
-  },
-  "pdfsam-basic": {
-    "url": "https://pdfsam.org/download-pdfsam-basic/",
-    "status": 200,
-    "finalUrl": "https://pdfsam.org/download-pdfsam-basic/",
-    "pass": true
-  },
-  "sejda-pdf-desktop": {
-    "url": "https://www.sejda.com/desktop",
-    "status": 200,
-    "finalUrl": "https://www.sejda.com/desktop",
-    "pass": true
-  },
-  "stirling-pdf": {
-    "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases",
-    "status": 200,
-    "finalUrl": "https://github.com/Stirling-Tools/Stirling-PDF/releases",
-    "pass": true
-  },
-  "sumatrapdf": {
-    "url": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
-    "status": 200,
-    "finalUrl": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
-    "pass": true
-  },
-  "xodo": {
-    "url": "https://xodo.com/",
-    "status": 200,
-    "finalUrl": "https://xodo.com/",
-    "pass": true
-  },
-  "audacity": {
-    "url": "https://www.audacityteam.org/download/",
-    "status": 200,
-    "finalUrl": "https://www.audacityteam.org/download/",
-    "pass": true
-  },
-  "cakewalk-by-bandlab": {
-    "url": "https://www.bandlab.com/products/cakewalk",
-    "status": 200,
-    "finalUrl": "https://www.bandlab.com/products/cakewalk",
-    "pass": true
-  },
-  "itunes": {
-    "url": "https://www.apple.com/itunes/",
-    "status": 200,
-    "finalUrl": "https://www.apple.com/itunes/",
-    "pass": true
-  },
-  "lmms": {
-    "url": "https://lmms.io/download",
-    "status": 200,
-    "finalUrl": "https://lmms.io/download",
-    "pass": true
-  },
-  "mediamonkey": {
-    "url": "https://www.mediamonkey.com/download",
-    "status": 200,
-    "finalUrl": "https://www.mediamonkey.com/download",
-    "pass": true
-  },
-  "mixxx": {
-    "url": "https://mixxx.org/download/",
-    "status": 200,
-    "finalUrl": "https://mixxx.org/download/",
-    "pass": true
-  },
-  "musescore": {
-    "url": "https://musescore.org/en/download",
-    "status": 200,
-    "finalUrl": "https://musescore.org/en/download",
-    "pass": true
-  },
-  "ocenaudio": {
-    "url": "https://www.ocenaudio.com/download",
-    "status": 200,
-    "finalUrl": "https://www.ocenaudio.com/download",
-    "pass": true
-  },
-  "spotify": {
-    "url": "https://www.spotify.com/download",
-    "status": 200,
-    "finalUrl": "https://www.spotify.com/us/download/windows/",
-    "pass": true
-  },
-  "tenacity": {
-    "url": "https://tenacityaudio.org/",
-    "status": 200,
-    "finalUrl": "https://tenacityaudio.org/",
-    "pass": true
-  },
-  "adwcleaner": {
-    "url": "https://www.malwarebytes.com/adwcleaner",
-    "status": 200,
-    "finalUrl": "https://www.malwarebytes.com/adwcleaner",
-    "pass": true
-  },
-  "avast-free-antivirus": {
-    "url": "https://www.avast.com/free-antivirus-download",
-    "status": 200,
-    "finalUrl": "https://www.avast.com/free-antivirus-download",
-    "pass": true
-  },
-  "avg-antivirus-free": {
-    "url": "https://www.avg.com/en-us/free-antivirus-download",
-    "status": 200,
-    "finalUrl": "https://www.avg.com/en-us/free-antivirus-download",
-    "pass": true
-  },
-  "bitdefender-antivirus-free": {
-    "url": "https://www.bitdefender.com/solutions/free.html",
-    "status": 200,
-    "finalUrl": "https://www.bitdefender.com/en-us/consumer/free-antivirus",
-    "pass": true
-  },
-  "bitwarden": {
-    "url": "https://bitwarden.com/download/",
-    "status": 200,
-    "finalUrl": "https://bitwarden.com/download/",
-    "pass": true
-  },
-  "clamwin": {
-    "url": "https://clamwin.com/content/view/18/46/",
-    "status": 200,
-    "finalUrl": "https://clamwin.com/content/view/18/46/",
-    "pass": true
-  },
-  "keepass": {
-    "url": "https://keepass.info/download.html",
-    "status": 200,
-    "finalUrl": "https://keepass.info/download.html",
-    "pass": true
-  },
-  "keepassxc": {
-    "url": "https://keepassxc.org/download/",
-    "status": 200,
-    "finalUrl": "https://keepassxc.org/download/",
-    "pass": true
-  },
-  "malwarebytes-free": {
-    "url": "https://www.malwarebytes.com/mwb-download",
-    "status": 200,
-    "finalUrl": "https://www.malwarebytes.com/mwb-download",
-    "pass": true
-  },
-  "proton-pass": {
-    "url": "https://proton.me/pass/download",
-    "status": 200,
-    "finalUrl": "https://proton.me/pass/download",
-    "pass": true
-  },
-  "superantispyware-free": {
-    "url": "https://www.superantispyware.com/download.html",
-    "status": 200,
-    "finalUrl": "https://www.superantispyware.com/antispyware-download-options",
-    "pass": true
-  },
-  "veracrypt": {
-    "url": "https://www.veracrypt.io/en/Downloads.html",
-    "status": 200,
-    "finalUrl": "https://veracrypt.io//en/Downloads.html",
-    "pass": true
-  },
-  "7-zip": {
-    "url": "https://www.7-zip.org/download.html",
-    "status": 200,
-    "finalUrl": "https://www.7-zip.org/download.html",
-    "pass": true
-  },
-  "balena-etcher": {
-    "url": "https://etcher.balena.io/",
-    "status": 200,
-    "finalUrl": "https://etcher.balena.io/",
-    "pass": true
-  },
-  "bleachbit": {
-    "url": "https://www.bleachbit.org/download",
-    "status": 200,
-    "finalUrl": "https://www.bleachbit.org/download",
-    "pass": true
-  },
-  "ccleaner-free": {
-    "url": "https://www.ccleaner.com/ccleaner/download",
-    "status": 200,
-    "finalUrl": "https://www.ccleaner.com/ccleaner/download",
-    "pass": true
-  },
-  "cpu-z": {
-    "url": "https://www.cpuid.com/softwares/cpu-z.html",
-    "status": 200,
-    "finalUrl": "https://www.cpuid.com/softwares/cpu-z.html",
-    "pass": true
-  },
-  "everything-voidtools": {
-    "url": "https://www.voidtools.com/downloads/",
-    "status": 200,
-    "finalUrl": "https://www.voidtools.com/downloads/",
-    "pass": true
-  },
-  "hwmonitor": {
-    "url": "https://www.cpuid.com/softwares/hwmonitor.html",
-    "status": 200,
-    "finalUrl": "https://www.cpuid.com/softwares/hwmonitor.html",
-    "pass": true
-  },
-  "microsoft-powertoys": {
-    "url": "https://github.com/microsoft/PowerToys/releases",
-    "status": 200,
-    "finalUrl": "https://github.com/microsoft/PowerToys/releases",
-    "pass": true
-  },
-  "peazip": {
-    "url": "https://peazip.github.io/",
-    "status": 200,
-    "finalUrl": "https://peazip.github.io/",
-    "pass": true
-  },
-  "recuva": {
-    "url": "https://www.ccleaner.com/recuva",
-    "status": 200,
-    "finalUrl": "https://www.ccleaner.com/recuva",
-    "pass": true
-  },
-  "revo-uninstaller-free": {
-    "url": "https://www.revouninstaller.com/products/revo-uninstaller-free/",
-    "status": 200,
-    "finalUrl": "https://www.revouninstaller.com/products/revo-uninstaller-free/",
-    "pass": true
-  },
-  "rufus": {
-    "url": "https://rufus.ie/",
-    "status": 200,
-    "finalUrl": "https://rufus.ie/",
-    "pass": true
-  },
-  "treesize-free": {
-    "url": "https://www.jam-software.com/treesize_free",
-    "status": 200,
-    "finalUrl": "https://www.jam-software.com/treesize",
-    "pass": true
-  },
-  "ventoy": {
-    "url": "https://www.ventoy.net/en/download.html",
-    "status": 200,
-    "finalUrl": "https://www.ventoy.net/en/download.html",
-    "pass": true
-  },
-  "windirstat": {
-    "url": "https://windirstat.net/download.html",
-    "status": 200,
-    "finalUrl": "https://windirstat.net/download.html",
-    "pass": true
-  },
-  "advanced-ip-scanner": {
-    "url": "https://www.advanced-ip-scanner.com/download",
-    "status": 200,
-    "finalUrl": "https://www.advanced-ip-scanner.com/download/",
-    "pass": true
-  },
-  "deluge": {
-    "url": "https://deluge-torrent.org/downloads",
-    "status": 200,
-    "finalUrl": "https://deluge-torrent.org/downloads",
-    "pass": true
-  },
-  "filezilla-client": {
-    "url": "https://filezilla-project.org/download.php?type=client",
-    "status": 200,
-    "finalUrl": "https://filezilla-project.org/download.php?type=client",
-    "pass": true
-  },
-  "free-download-manager": {
-    "url": "https://www.freedownloadmanager.org/download.htm",
-    "status": 200,
-    "finalUrl": "https://www.freedownloadmanager.org/download.htm",
-    "pass": true
-  },
-  "jdownloader-2": {
-    "url": "https://jdownloader.org/download/index",
-    "status": 200,
-    "finalUrl": "https://jdownloader.org/download/index",
-    "pass": true
-  },
-  "motrix": {
-    "url": "https://motrix.app/download",
-    "status": 200,
-    "finalUrl": "https://motrix.app/download/",
-    "pass": true
-  },
-  "putty": {
-    "url": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
-    "status": 200,
-    "finalUrl": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
-    "pass": true
-  },
-  "qbittorrent": {
-    "url": "https://www.qbittorrent.org/download",
-    "status": 200,
-    "finalUrl": "https://www.qbittorrent.org/download",
-    "pass": true
-  },
-  "transmission": {
-    "url": "https://transmissionbt.com/download",
-    "status": 200,
-    "finalUrl": "https://transmissionbt.com/download",
-    "pass": true
-  },
-  "winscp": {
-    "url": "https://winscp.net/eng/download.php",
-    "status": 200,
-    "finalUrl": "https://winscp.net/eng/download.php",
-    "pass": true
-  },
-  "wireshark": {
-    "url": "https://www.wireshark.org/download.html",
-    "status": 200,
-    "finalUrl": "https://www.wireshark.org/download.html",
-    "pass": true
-  },
-  "xtreme-download-manager": {
-    "url": "https://xtremedownloadmanager.com/",
-    "status": 200,
-    "finalUrl": "https://xtremedownloadmanager.com/",
-    "pass": true
-  },
-  "discord": {
-    "url": "https://discord.com/download",
-    "status": 200,
-    "finalUrl": "https://discord.com/download",
-    "pass": true
-  },
-  "element": {
-    "url": "https://element.io/download",
-    "status": 200,
-    "finalUrl": "https://element.io/download",
-    "pass": true
-  },
-  "em-client": {
-    "url": "https://www.emclient.com/download",
-    "status": 200,
-    "finalUrl": "https://www.emclient.com/download",
-    "pass": true
-  },
-  "ferdium": {
-    "url": "https://ferdium.org/download",
-    "status": 200,
-    "finalUrl": "https://ferdium.org/download",
-    "pass": true
-  },
-  "mailspring": {
-    "url": "https://getmailspring.com/download",
-    "status": 200,
-    "finalUrl": "https://www.getmailspring.com/download",
-    "pass": true
-  },
-  "microsoft-teams": {
-    "url": "https://www.microsoft.com/en-us/microsoft-teams/download-app",
-    "status": 200,
-    "finalUrl": "https://www.microsoft.com/en-us/microsoft-teams/download-app",
-    "pass": true
-  },
-  "mozilla-thunderbird": {
-    "url": "https://www.thunderbird.net/en-US/download/",
-    "status": 200,
-    "finalUrl": "https://www.thunderbird.net/en-US/download/",
-    "pass": true
-  },
-  "pidgin": {
-    "url": "https://pidgin.im/install/",
-    "status": 200,
-    "finalUrl": "https://pidgin.im/install/",
-    "pass": true
-  },
-  "signal-desktop": {
-    "url": "https://signal.org/download/",
-    "status": 200,
-    "finalUrl": "https://signal.org/download/",
-    "pass": true
-  },
-  "slack": {
-    "url": "https://slack.com/downloads",
-    "status": 200,
-    "finalUrl": "https://slack.com/downloads/windows",
-    "pass": true
-  },
-  "telegram-desktop": {
-    "url": "https://desktop.telegram.org/",
-    "status": 200,
-    "finalUrl": "https://desktop.telegram.org/",
-    "pass": true
-  },
-  "zoom": {
-    "url": "https://zoom.us/download",
-    "status": 200,
-    "finalUrl": "https://zoom.us/download",
-    "pass": true
-  },
-  "battle-net": {
-    "url": "https://www.battle.net/download",
-    "status": 200,
-    "finalUrl": "https://download.battle.net/en-us/desktop",
-    "pass": true
-  },
-  "ea-app": {
-    "url": "https://www.ea.com/ea-app",
-    "status": 200,
-    "finalUrl": "https://www.ea.com/ea-app",
-    "pass": true
-  },
-  "epic-games-launcher": {
-    "url": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi",
-    "status": 200,
-    "finalUrl": "https://epicgames-download1.akamaized.net/Builds/UnrealEngineLauncher/Installers/Windows/EpicInstaller-20.3.3.msi?launcherfilename=EpicInstaller-20.3.3.msi",
-    "pass": true,
-    "fixed": true
-  },
-  "gog-galaxy": {
-    "url": "https://www.gog.com/galaxy",
-    "status": 200,
-    "finalUrl": "https://www.gog.com/galaxy",
-    "pass": true
-  },
-  "mame": {
-    "url": "https://www.mamedev.org/release.html",
-    "status": 200,
-    "finalUrl": "https://www.mamedev.org/release.html",
-    "pass": true
-  },
-  "pcsx2": {
-    "url": "https://pcsx2.net/downloads/",
-    "status": 200,
-    "finalUrl": "https://pcsx2.net/downloads/",
-    "pass": true
-  },
-  "playnite": {
-    "url": "https://playnite.link/",
-    "status": 200,
-    "finalUrl": "https://playnite.link/",
-    "pass": true
-  },
-  "ppsspp": {
-    "url": "https://www.ppsspp.org/download/",
-    "status": 200,
-    "finalUrl": "https://www.ppsspp.org/download/",
-    "pass": true
-  },
-  "retroarch": {
-    "url": "https://www.retroarch.com/?page=platforms",
-    "status": 200,
-    "finalUrl": "https://www.retroarch.com/platforms.html",
-    "pass": true
-  },
-  "steam": {
-    "url": "https://store.steampowered.com/about/",
-    "status": 200,
-    "finalUrl": "https://store.steampowered.com/about/",
-    "pass": true
-  },
-  "ubisoft-connect": {
-    "url": "https://www.ubisoft.com/en-us/ubisoft-connect/download",
-    "status": 200,
-    "finalUrl": "https://www.ubisoft.com/en-us/ubisoft-connect/download",
-    "pass": true
-  },
-  "android-studio": {
-    "url": "https://developer.android.com/studio",
-    "status": 200,
-    "finalUrl": "https://developer.android.com/studio?auto_signin=false",
-    "pass": true
-  },
-  "apache-netbeans": {
-    "url": "https://netbeans.apache.org/download/index.html",
-    "status": 200,
-    "finalUrl": "https://netbeans.apache.org/front/main/download/index.html",
-    "pass": true
-  },
-  "code-blocks": {
-    "url": "https://www.codeblocks.org/downloads/",
-    "status": 200,
-    "finalUrl": "https://www.codeblocks.org/downloads/",
-    "pass": true
-  },
-  "dbeaver-community": {
-    "url": "https://dbeaver.io/download/",
-    "status": 200,
-    "finalUrl": "https://dbeaver.io/download/",
-    "pass": true
-  },
-  "eclipse-ide": {
-    "url": "https://www.eclipse.org/downloads/",
-    "status": 200,
-    "finalUrl": "https://www.eclipse.org/downloads/",
-    "pass": true
-  },
-  "git": {
-    "url": "https://git-scm.com/downloads",
-    "status": 200,
-    "finalUrl": "https://git-scm.com/downloads/",
-    "pass": true
-  },
-  "intellij-idea-community": {
-    "url": "https://www.jetbrains.com/idea/download/",
-    "status": 200,
-    "finalUrl": "https://www.jetbrains.com/idea/download/",
-    "pass": true
-  },
-  "nodejs": {
-    "url": "https://nodejs.org/en/download",
-    "status": 200,
-    "finalUrl": "https://nodejs.org/en/download",
-    "pass": true
-  },
-  "postman": {
-    "url": "https://www.postman.com/downloads/",
-    "status": 200,
-    "finalUrl": "https://www.postman.com/downloads/",
-    "pass": true
-  },
-  "python": {
-    "url": "https://www.python.org/downloads/",
-    "status": 200,
-    "finalUrl": "https://www.python.org/downloads/",
-    "pass": true
-  },
-  "visual-studio-code": {
-    "url": "https://code.visualstudio.com/Download",
-    "status": 200,
-    "finalUrl": "https://code.visualstudio.com/Download",
-    "pass": true
-  },
-  "visual-studio-community": {
-    "url": "https://visualstudio.microsoft.com/downloads/",
-    "status": 200,
-    "finalUrl": "https://visualstudio.microsoft.com/downloads/",
-    "pass": true
-  },
-  "vscodium": {
-    "url": "https://vscodium.com/",
-    "status": 200,
-    "finalUrl": "https://vscodium.com/",
-    "pass": true
-  },
-  "winmerge": {
-    "url": "https://winmerge.org/downloads/",
-    "status": 200,
-    "finalUrl": "https://winmerge.org/downloads/",
-    "pass": true
-  },
-  "xampp": {
-    "url": "https://www.apachefriends.org/download.html",
-    "status": 200,
-    "finalUrl": "https://www.apachefriends.org/download.html",
-    "pass": true
-  },
-  "bandicam": {
-    "url": "https://www.bandicam.com/downloads/",
-    "status": 200,
-    "finalUrl": "https://www.bandicam.com/downloads/",
-    "pass": true
-  },
-  "camstudio": {
-    "url": "https://camstudio.org/",
-    "status": 200,
-    "finalUrl": "https://camstudio.org/",
-    "pass": true
-  },
-  "debut-video-capture": {
-    "url": "https://www.nchsoftware.com/capture/index.html",
-    "status": 200,
-    "finalUrl": "https://www.nchsoftware.com/capture/index.html",
-    "pass": true
-  },
-  "flashback-express": {
-    "url": "https://www.flashbackrecorder.com/express/",
-    "status": 200,
-    "finalUrl": "https://www.flashbackrecorder.com/express",
-    "pass": true
-  },
-  "icecream-screen-recorder": {
-    "url": "https://icecreamapps.com/Screen-Recorder/",
-    "status": 200,
-    "finalUrl": "https://icecreamapps.com/Screen-Recorder/",
-    "pass": true
-  },
-  "ispring-free-cam": {
-    "url": "https://www.ispringsolutions.com/free-cam",
-    "status": 200,
-    "finalUrl": "https://www.freescreenrecording.com/",
-    "pass": true
-  },
-  "loom": {
-    "url": "https://www.loom.com/download",
-    "status": 200,
-    "finalUrl": "https://www.loom.com/download",
-    "pass": true
-  },
-  "obs-studio": {
-    "url": "https://obsproject.com/download",
-    "status": 200,
-    "finalUrl": "https://obsproject.com/download",
-    "pass": true
-  },
-  "screenpal": {
-    "url": "https://screenpal.com/download",
-    "status": 200,
-    "finalUrl": "https://screenpal.com/download",
-    "pass": true
-  },
-  "sharex": {
-    "url": "https://getsharex.com/downloads",
-    "status": 200,
-    "finalUrl": "https://getsharex.com/downloads",
-    "pass": true
-  },
-  "streamlabs-desktop": {
-    "url": "https://streamlabs.com/streamlabs-live-streaming-software",
-    "status": 200,
-    "finalUrl": "https://streamlabs.com/desktop-app",
-    "pass": true
-  },
-  "aomei-backupper-standard": {
-    "url": "https://www.ubackup.com/download.html",
-    "status": 200,
-    "finalUrl": "https://www.ubackup.com/download.html",
-    "pass": true
-  },
-  "cobian-reflector": {
-    "url": "https://www.cobiansoft.com/",
-    "status": 200,
-    "finalUrl": "https://www.cobiansoft.com/",
-    "pass": true,
-    "fixed": true
-  },
-  "dropbox": {
-    "url": "https://www.dropbox.com/downloading",
-    "status": 200,
-    "finalUrl": "https://www.dropbox.com/install?auto_show_streamline_sign_in_modal=true",
-    "pass": true
-  },
-  "duplicati": {
-    "url": "https://duplicati.com/download",
-    "status": 200,
-    "finalUrl": "https://duplicati.com/download",
-    "pass": true
-  },
-  "freefilesync": {
-    "url": "https://freefilesync.org/download.php",
-    "status": 200,
-    "finalUrl": "https://freefilesync.org/download.php",
-    "pass": true
-  },
-  "google-drive-for-desktop": {
-    "url": "https://www.google.com/drive/download/",
-    "status": 200,
-    "finalUrl": "https://workspace.google.com/products/drive/#download",
-    "pass": true
-  },
-  "mega-desktop-app": {
-    "url": "https://mega.nz/desktop",
-    "status": 200,
-    "finalUrl": "https://mega.io/desktop",
-    "pass": true
-  },
-  "microsoft-onedrive": {
-    "url": "https://www.microsoft.com/en-us/microsoft-365/onedrive/download",
-    "status": 200,
-    "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/onedrive/download",
-    "pass": true
-  },
-  "pcloud-drive": {
-    "url": "https://www.pcloud.com/download-free-online-cloud-file-storage.html",
-    "status": 200,
-    "finalUrl": "https://www.pcloud.com/download-free-online-cloud-file-storage.html",
-    "pass": true
-  },
-  "resilio-sync": {
-    "url": "https://www.resilio.com/platforms/desktop/",
-    "status": 200,
-    "finalUrl": "https://www.resilio.com/platforms/desktop/",
-    "pass": true
-  },
-  "syncthing": {
-    "url": "https://syncthing.net/downloads/",
-    "status": 200,
-    "finalUrl": "https://syncthing.net/downloads/",
-    "pass": true
-  }
+ "brave-browser": {
+  "url": "https://brave.com/download/",
+  "status": 200,
+  "finalUrl": "https://brave.com/download/",
+  "pass": true
+ },
+ "chromium": {
+  "url": "https://www.chromium.org/getting-involved/download-chromium/",
+  "status": 200,
+  "finalUrl": "https://www.chromium.org/getting-involved/download-chromium/",
+  "pass": true
+ },
+ "floorp": {
+  "url": "https://floorp.app/en/download",
+  "status": 200,
+  "finalUrl": "https://floorp.app/en/download",
+  "pass": true
+ },
+ "google-chrome": {
+  "url": "https://www.google.com/chrome/",
+  "status": 200,
+  "finalUrl": "https://www.google.com/chrome/",
+  "pass": true
+ },
+ "librewolf": {
+  "url": "https://librewolf.net/installation/",
+  "status": 200,
+  "finalUrl": "https://librewolf.net/installation/",
+  "pass": true
+ },
+ "microsoft-edge": {
+  "url": "https://www.microsoft.com/en-us/edge/download",
+  "status": 200,
+  "finalUrl": "https://explore.microsoft.com/en-us/edge/download?form=MA13FJ",
+  "pass": true
+ },
+ "mozilla-firefox": {
+  "url": "https://www.mozilla.org/en-US/firefox/download/thanks/",
+  "status": 200,
+  "finalUrl": "https://www.mozilla.org/en-US/firefox/download/thanks/",
+  "pass": true
+ },
+ "opera": {
+  "url": "https://www.opera.com/download",
+  "status": 206,
+  "finalUrl": "https://www.opera.com/download",
+  "pass": true
+ },
+ "tor-browser": {
+  "url": "https://www.torproject.org/download/",
+  "status": 200,
+  "finalUrl": "https://download.torproject.org/",
+  "pass": true
+ },
+ "vivaldi": {
+  "url": "https://vivaldi.com/download/",
+  "status": 200,
+  "finalUrl": "https://vivaldi.com/download/",
+  "pass": true
+ },
+ "waterfox": {
+  "url": "https://www.waterfox.net/download/",
+  "status": 200,
+  "finalUrl": "https://www.waterfox.com/download/",
+  "pass": true
+ },
+ "zen-browser": {
+  "url": "https://zen-browser.app/download",
+  "status": 200,
+  "finalUrl": "https://zen-browser.app/download/",
+  "pass": true
+ },
+ "aimp": {
+  "url": "https://www.aimp.ru/?do=download&os=windows",
+  "status": 200,
+  "finalUrl": "https://aimp.ru/?do=download&os=windows",
+  "pass": true
+ },
+ "foobar2000": {
+  "url": "https://www.foobar2000.org/download",
+  "status": 200,
+  "finalUrl": "https://www.foobar2000.org/windows",
+  "pass": true
+ },
+ "kmplayer": {
+  "url": "https://www.kmplayer.com/",
+  "status": 200,
+  "finalUrl": "https://www.kmplayer.com/",
+  "pass": true
+ },
+ "kodi": {
+  "url": "https://mirrors.kodi.tv/releases/windows/win64/",
+  "status": 200,
+  "finalUrl": "https://mirrors.kodi.tv/releases/windows/win64/",
+  "pass": true,
+  "fixed": true
+ },
+ "mpc-be": {
+  "url": "https://github.com/Aleksoid1978/MPC-BE/releases",
+  "status": 200,
+  "finalUrl": "https://github.com/Aleksoid1978/MPC-BE/releases",
+  "pass": true
+ },
+ "mpc-hc": {
+  "url": "https://github.com/clsid2/mpc-hc/releases",
+  "status": 200,
+  "finalUrl": "https://github.com/clsid2/mpc-hc/releases",
+  "pass": true
+ },
+ "mpv": {
+  "url": "https://mpv.io/installation/",
+  "status": 200,
+  "finalUrl": "https://mpv.io/installation/",
+  "pass": true
+ },
+ "musicbee": {
+  "url": "https://getmusicbee.com/downloads/",
+  "status": 200,
+  "finalUrl": "https://getmusicbee.com/downloads/",
+  "pass": true
+ },
+ "plex": {
+  "url": "https://www.plex.tv/media-server-downloads/",
+  "status": 200,
+  "finalUrl": "https://www.plex.tv/media-server-downloads/",
+  "pass": true
+ },
+ "qmplay2": {
+  "url": "https://github.com/zaps166/QMPlay2/releases",
+  "status": 200,
+  "finalUrl": "https://github.com/zaps166/QMPlay2/releases",
+  "pass": true
+ },
+ "smplayer": {
+  "url": "https://www.smplayer.info/en/downloads",
+  "status": 200,
+  "finalUrl": "https://www.smplayer.info/en/downloads",
+  "pass": true,
+  "fixed": true
+ },
+ "winamp": {
+  "url": "https://www.winamp.com/downloads/",
+  "status": 200,
+  "finalUrl": "https://download.winamp.com/winamp/winamp_latest_full.exe",
+  "pass": true
+ },
+ "capcut-desktop": {
+  "url": "https://www.capcut.com/tools/desktop-video-editor",
+  "status": 200,
+  "finalUrl": "https://www.capcut.com/tools/desktop-video-editor",
+  "pass": true
+ },
+ "clipchamp": {
+  "url": "https://clipchamp.com/en/video-editor/",
+  "status": 200,
+  "finalUrl": "https://clipchamp.com/en/video-editor/",
+  "pass": true
+ },
+ "davinci-resolve": {
+  "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+  "status": 200,
+  "finalUrl": "https://www.blackmagicdesign.com/products/davinciresolve",
+  "pass": true
+ },
+ "kdenlive": {
+  "url": "https://kdenlive.org/en/download/",
+  "status": 200,
+  "finalUrl": "https://kdenlive.org/en/download/",
+  "pass": true
+ },
+ "lightworks": {
+  "url": "https://lwks.com/",
+  "status": 200,
+  "finalUrl": "https://lwks.com/",
+  "pass": true,
+  "fixed": true
+ },
+ "losslesscut": {
+  "url": "https://github.com/mifi/lossless-cut/releases",
+  "status": 200,
+  "finalUrl": "https://github.com/mifi/lossless-cut/releases",
+  "pass": true
+ },
+ "olive-video-editor": {
+  "url": "https://olivevideoeditor.org/download.php",
+  "status": 200,
+  "finalUrl": "https://olivevideoeditor.org/download",
+  "pass": true
+ },
+ "openshot-video-editor": {
+  "url": "https://www.openshot.org/download/",
+  "status": 200,
+  "finalUrl": "https://www.openshot.org/download/",
+  "pass": true
+ },
+ "shotcut": {
+  "url": "https://shotcut.org/download/",
+  "status": 200,
+  "finalUrl": "https://shotcut.org/download/",
+  "pass": true
+ },
+ "vidcutter": {
+  "url": "https://github.com/ozmartian/vidcutter/releases",
+  "status": 200,
+  "finalUrl": "https://github.com/ozmartian/vidcutter/releases",
+  "pass": true
+ },
+ "vsdc-free-video-editor": {
+  "url": "https://www.videosoftdev.com/free-video-editor/download",
+  "status": 200,
+  "finalUrl": "https://www.videosoftdev.com/free-video-editor/download",
+  "pass": true
+ },
+ "canva": {
+  "url": "https://www.canva.com/download/",
+  "status": 200,
+  "finalUrl": "https://www.canva.com/download/windows/",
+  "pass": true
+ },
+ "darktable": {
+  "url": "https://www.darktable.org/install/",
+  "status": 200,
+  "finalUrl": "https://www.darktable.org/install/",
+  "pass": true
+ },
+ "figma": {
+  "url": "https://www.figma.com/downloads/",
+  "status": 200,
+  "finalUrl": "https://www.figma.com/downloads/",
+  "pass": true
+ },
+ "gimp": {
+  "url": "https://www.gimp.org/downloads/",
+  "status": 200,
+  "finalUrl": "https://www.gimp.org/downloads/",
+  "pass": true
+ },
+ "inkscape": {
+  "url": "https://inkscape.org/release/",
+  "status": 200,
+  "finalUrl": "https://inkscape.org/release/inkscape-1.4.4/",
+  "pass": true
+ },
+ "irfanview": {
+  "url": "https://www.irfanview.com/main_download_engl.htm",
+  "status": 200,
+  "finalUrl": "https://www.irfanview.com/main_download_engl.htm",
+  "pass": true
+ },
+ "krita": {
+  "url": "https://krita.org/en/download/",
+  "status": 200,
+  "finalUrl": "https://krita.org/en/download/",
+  "pass": true
+ },
+ "mypaint": {
+  "url": "https://github.com/mypaint/mypaint/releases",
+  "status": 200,
+  "finalUrl": "https://github.com/mypaint/mypaint/releases",
+  "pass": true
+ },
+ "paint-net": {
+  "url": "https://www.getpaint.net/download.html",
+  "status": 200,
+  "finalUrl": "https://paint.net/download.html",
+  "pass": true
+ },
+ "pinta": {
+  "url": "https://www.pinta-project.com/releases/",
+  "status": 200,
+  "finalUrl": "https://www.pinta-project.com/releases/",
+  "pass": true
+ },
+ "rawtherapee": {
+  "url": "https://rawtherapee.com/downloads/",
+  "status": 200,
+  "finalUrl": "https://rawtherapee.com/downloads/",
+  "pass": true
+ },
+ "scribus": {
+  "url": "https://www.scribus.net/downloads/stable-branch/",
+  "status": 200,
+  "finalUrl": "https://www.scribus.net/downloads/stable-branch/",
+  "pass": true
+ },
+ "anytype": {
+  "url": "https://download.anytype.io/",
+  "status": 200,
+  "finalUrl": "https://download.anytype.io/",
+  "pass": true,
+  "fixed": true
+ },
+ "apache-openoffice": {
+  "url": "https://www.openoffice.org/download/",
+  "status": 200,
+  "finalUrl": "https://www.openoffice.org/download/",
+  "pass": true
+ },
+ "calligra-suite": {
+  "url": "https://calligra.org/download/",
+  "status": 200,
+  "finalUrl": "https://calligra.org/download/",
+  "pass": true
+ },
+ "evernote": {
+  "url": "https://evernote.com/download",
+  "status": 200,
+  "finalUrl": "https://evernote.com/download",
+  "pass": true
+ },
+ "focuswriter": {
+  "url": "https://gottcode.org/focuswriter/",
+  "status": 200,
+  "finalUrl": "https://gottcode.org/focuswriter/",
+  "pass": true
+ },
+ "freeoffice": {
+  "url": "https://www.freeoffice.com/en/download",
+  "status": 200,
+  "finalUrl": "https://www.freeoffice.com/en/download",
+  "pass": true
+ },
+ "libreoffice": {
+  "url": "https://www.libreoffice.org/download/",
+  "status": 200,
+  "finalUrl": "https://www.libreoffice.org/download/",
+  "pass": true
+ },
+ "logseq": {
+  "url": "https://logseq.com/",
+  "status": 200,
+  "finalUrl": "https://logseq.com/",
+  "pass": true
+ },
+ "microsoft-onenote": {
+  "url": "https://www.onenote.com/download",
+  "status": 200,
+  "finalUrl": "https://onenote.cloud.microsoft/en-us/",
+  "pass": true
+ },
+ "notepad-plus-plus": {
+  "url": "https://notepad-plus-plus.org/downloads/",
+  "status": 200,
+  "finalUrl": "https://notepad-plus-plus.org/downloads/",
+  "pass": true
+ },
+ "obsidian": {
+  "url": "https://obsidian.md/download",
+  "status": 200,
+  "finalUrl": "https://obsidian.md/download",
+  "pass": true
+ },
+ "onlyoffice": {
+  "url": "https://www.onlyoffice.com/download-desktop.aspx",
+  "status": 200,
+  "finalUrl": "https://www.onlyoffice.com/download-desktop",
+  "pass": true
+ },
+ "standard-notes": {
+  "url": "https://standardnotes.com/download",
+  "status": 200,
+  "finalUrl": "https://standardnotes.com/download",
+  "pass": true
+ },
+ "wps-office": {
+  "url": "https://www.wps.com/download/",
+  "status": 200,
+  "finalUrl": "https://www.wps.com/download/",
+  "pass": true
+ },
+ "adobe-acrobat-reader": {
+  "url": "https://get.adobe.com/reader/",
+  "status": 200,
+  "finalUrl": "https://get.adobe.com/reader/",
+  "pass": true
+ },
+ "evince": {
+  "url": "https://wiki.gnome.org/Apps/Evince/Downloads",
+  "status": 200,
+  "finalUrl": "https://wiki.gnome.org/Apps/Evince/Downloads",
+  "pass": true
+ },
+ "foxit-pdf-reader": {
+  "url": "https://www.foxit.com/pdf-reader/",
+  "status": 200,
+  "finalUrl": "https://www.foxit.com/pdf-reader/",
+  "pass": true
+ },
+ "okular": {
+  "url": "https://okular.kde.org/download/",
+  "status": 200,
+  "finalUrl": "https://okular.kde.org/download/",
+  "pass": true
+ },
+ "pdf-xchange-editor": {
+  "url": "https://www.pdf-xchange.com/product/pdf-xchange-editor/download",
+  "status": 200,
+  "finalUrl": "https://www.pdf-xchange.com/product/downloads",
+  "pass": true
+ },
+ "pdf24-creator": {
+  "url": "https://tools.pdf24.org/en/creator",
+  "status": 200,
+  "finalUrl": "https://tools.pdf24.org/en/creator",
+  "pass": true
+ },
+ "pdfgear": {
+  "url": "https://www.pdfgear.com/download/",
+  "status": 200,
+  "finalUrl": "https://www.pdfgear.com/download/",
+  "pass": true
+ },
+ "pdfsam-basic": {
+  "url": "https://pdfsam.org/download-pdfsam-basic/",
+  "status": 200,
+  "finalUrl": "https://pdfsam.org/download-pdfsam-basic/",
+  "pass": true
+ },
+ "sejda-pdf-desktop": {
+  "url": "https://www.sejda.com/desktop",
+  "status": 200,
+  "finalUrl": "https://www.sejda.com/desktop",
+  "pass": true
+ },
+ "stirling-pdf": {
+  "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases",
+  "status": 200,
+  "finalUrl": "https://github.com/Stirling-Tools/Stirling-PDF/releases",
+  "pass": true
+ },
+ "sumatrapdf": {
+  "url": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
+  "status": 200,
+  "finalUrl": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
+  "pass": true
+ },
+ "xodo": {
+  "url": "https://xodo.com/",
+  "status": 200,
+  "finalUrl": "https://xodo.com/",
+  "pass": true
+ },
+ "audacity": {
+  "url": "https://www.audacityteam.org/download/",
+  "status": 200,
+  "finalUrl": "https://www.audacityteam.org/download/",
+  "pass": true
+ },
+ "cakewalk-by-bandlab": {
+  "url": "https://www.bandlab.com/products/cakewalk",
+  "status": 200,
+  "finalUrl": "https://www.bandlab.com/products/cakewalk",
+  "pass": true
+ },
+ "itunes": {
+  "url": "https://www.apple.com/itunes/",
+  "status": 200,
+  "finalUrl": "https://www.apple.com/itunes/",
+  "pass": true
+ },
+ "lmms": {
+  "url": "https://lmms.io/download",
+  "status": 200,
+  "finalUrl": "https://lmms.io/download",
+  "pass": true
+ },
+ "mediamonkey": {
+  "url": "https://www.mediamonkey.com/download",
+  "status": 200,
+  "finalUrl": "https://www.mediamonkey.com/download",
+  "pass": true
+ },
+ "mixxx": {
+  "url": "https://mixxx.org/download/",
+  "status": 200,
+  "finalUrl": "https://mixxx.org/download/",
+  "pass": true
+ },
+ "musescore": {
+  "url": "https://musescore.org/en/download",
+  "status": 200,
+  "finalUrl": "https://musescore.org/en/download",
+  "pass": true
+ },
+ "ocenaudio": {
+  "url": "https://www.ocenaudio.com/download",
+  "status": 200,
+  "finalUrl": "https://www.ocenaudio.com/download",
+  "pass": true
+ },
+ "spotify": {
+  "url": "https://www.spotify.com/download",
+  "status": 200,
+  "finalUrl": "https://www.spotify.com/us/download/windows/",
+  "pass": true
+ },
+ "tenacity": {
+  "url": "https://tenacityaudio.org/",
+  "status": 200,
+  "finalUrl": "https://tenacityaudio.org/",
+  "pass": true
+ },
+ "adwcleaner": {
+  "url": "https://www.malwarebytes.com/adwcleaner",
+  "status": 200,
+  "finalUrl": "https://www.malwarebytes.com/adwcleaner",
+  "pass": true
+ },
+ "avast-free-antivirus": {
+  "url": "https://www.avast.com/free-antivirus-download",
+  "status": 200,
+  "finalUrl": "https://www.avast.com/free-antivirus-download",
+  "pass": true
+ },
+ "avg-antivirus-free": {
+  "url": "https://www.avg.com/en-us/free-antivirus-download",
+  "status": 200,
+  "finalUrl": "https://www.avg.com/en-us/free-antivirus-download",
+  "pass": true
+ },
+ "bitdefender-antivirus-free": {
+  "url": "https://www.bitdefender.com/solutions/free.html",
+  "status": 200,
+  "finalUrl": "https://www.bitdefender.com/en-us/consumer/free-antivirus",
+  "pass": true
+ },
+ "bitwarden": {
+  "url": "https://bitwarden.com/download/",
+  "status": 200,
+  "finalUrl": "https://bitwarden.com/download/",
+  "pass": true
+ },
+ "clamwin": {
+  "url": "https://clamwin.com/content/view/18/46/",
+  "status": 200,
+  "finalUrl": "https://clamwin.com/content/view/18/46/",
+  "pass": true
+ },
+ "keepass": {
+  "url": "https://keepass.info/download.html",
+  "status": 200,
+  "finalUrl": "https://keepass.info/download.html",
+  "pass": true
+ },
+ "keepassxc": {
+  "url": "https://keepassxc.org/download/",
+  "status": 200,
+  "finalUrl": "https://keepassxc.org/download/",
+  "pass": true
+ },
+ "malwarebytes-free": {
+  "url": "https://www.malwarebytes.com/mwb-download",
+  "status": 200,
+  "finalUrl": "https://www.malwarebytes.com/mwb-download",
+  "pass": true
+ },
+ "proton-pass": {
+  "url": "https://proton.me/pass/download",
+  "status": 200,
+  "finalUrl": "https://proton.me/pass/download",
+  "pass": true
+ },
+ "superantispyware-free": {
+  "url": "https://www.superantispyware.com/download.html",
+  "status": 200,
+  "finalUrl": "https://www.superantispyware.com/antispyware-download-options",
+  "pass": true
+ },
+ "veracrypt": {
+  "url": "https://www.veracrypt.io/en/Downloads.html",
+  "status": 200,
+  "finalUrl": "https://veracrypt.io//en/Downloads.html",
+  "pass": true
+ },
+ "7-zip": {
+  "url": "https://www.7-zip.org/download.html",
+  "status": 200,
+  "finalUrl": "https://www.7-zip.org/download.html",
+  "pass": true
+ },
+ "balena-etcher": {
+  "url": "https://etcher.balena.io/",
+  "status": 200,
+  "finalUrl": "https://etcher.balena.io/",
+  "pass": true
+ },
+ "bleachbit": {
+  "url": "https://www.bleachbit.org/download",
+  "status": 200,
+  "finalUrl": "https://www.bleachbit.org/download",
+  "pass": true
+ },
+ "ccleaner-free": {
+  "url": "https://www.ccleaner.com/ccleaner/download",
+  "status": 200,
+  "finalUrl": "https://www.ccleaner.com/ccleaner/download",
+  "pass": true
+ },
+ "cpu-z": {
+  "url": "https://www.cpuid.com/softwares/cpu-z.html",
+  "status": 200,
+  "finalUrl": "https://www.cpuid.com/softwares/cpu-z.html",
+  "pass": true
+ },
+ "everything-voidtools": {
+  "url": "https://www.voidtools.com/downloads/",
+  "status": 200,
+  "finalUrl": "https://www.voidtools.com/downloads/",
+  "pass": true
+ },
+ "hwmonitor": {
+  "url": "https://www.cpuid.com/softwares/hwmonitor.html",
+  "status": 200,
+  "finalUrl": "https://www.cpuid.com/softwares/hwmonitor.html",
+  "pass": true
+ },
+ "microsoft-powertoys": {
+  "url": "https://github.com/microsoft/PowerToys/releases",
+  "status": 200,
+  "finalUrl": "https://github.com/microsoft/PowerToys/releases",
+  "pass": true
+ },
+ "peazip": {
+  "url": "https://peazip.github.io/",
+  "status": 200,
+  "finalUrl": "https://peazip.github.io/",
+  "pass": true
+ },
+ "recuva": {
+  "url": "https://www.ccleaner.com/recuva",
+  "status": 200,
+  "finalUrl": "https://www.ccleaner.com/recuva",
+  "pass": true
+ },
+ "revo-uninstaller-free": {
+  "url": "https://www.revouninstaller.com/products/revo-uninstaller-free/",
+  "status": 200,
+  "finalUrl": "https://www.revouninstaller.com/products/revo-uninstaller-free/",
+  "pass": true
+ },
+ "rufus": {
+  "url": "https://rufus.ie/",
+  "status": 200,
+  "finalUrl": "https://rufus.ie/",
+  "pass": true
+ },
+ "treesize-free": {
+  "url": "https://www.jam-software.com/treesize_free",
+  "status": 200,
+  "finalUrl": "https://www.jam-software.com/treesize",
+  "pass": true
+ },
+ "ventoy": {
+  "url": "https://www.ventoy.net/en/download.html",
+  "status": 200,
+  "finalUrl": "https://www.ventoy.net/en/download.html",
+  "pass": true
+ },
+ "windirstat": {
+  "url": "https://windirstat.net/download.html",
+  "status": 200,
+  "finalUrl": "https://windirstat.net/download.html",
+  "pass": true
+ },
+ "advanced-ip-scanner": {
+  "url": "https://www.advanced-ip-scanner.com/download",
+  "status": 200,
+  "finalUrl": "https://www.advanced-ip-scanner.com/download/",
+  "pass": true
+ },
+ "deluge": {
+  "url": "https://deluge-torrent.org/downloads",
+  "status": 200,
+  "finalUrl": "https://deluge-torrent.org/downloads",
+  "pass": true
+ },
+ "filezilla-client": {
+  "url": "https://filezilla-project.org/download.php?type=client",
+  "status": 200,
+  "finalUrl": "https://filezilla-project.org/download.php?type=client",
+  "pass": true
+ },
+ "free-download-manager": {
+  "url": "https://www.freedownloadmanager.org/download.htm",
+  "status": 200,
+  "finalUrl": "https://www.freedownloadmanager.org/download.htm",
+  "pass": true
+ },
+ "jdownloader-2": {
+  "url": "https://jdownloader.org/download/index",
+  "status": 200,
+  "finalUrl": "https://jdownloader.org/download/index",
+  "pass": true
+ },
+ "motrix": {
+  "url": "https://motrix.app/download",
+  "status": 200,
+  "finalUrl": "https://motrix.app/download/",
+  "pass": true
+ },
+ "putty": {
+  "url": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
+  "status": 200,
+  "finalUrl": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
+  "pass": true
+ },
+ "qbittorrent": {
+  "url": "https://www.qbittorrent.org/download",
+  "status": 200,
+  "finalUrl": "https://www.qbittorrent.org/download",
+  "pass": true
+ },
+ "transmission": {
+  "url": "https://transmissionbt.com/download",
+  "status": 200,
+  "finalUrl": "https://transmissionbt.com/download",
+  "pass": true
+ },
+ "winscp": {
+  "url": "https://winscp.net/eng/download.php",
+  "status": 200,
+  "finalUrl": "https://winscp.net/eng/download.php",
+  "pass": true
+ },
+ "wireshark": {
+  "url": "https://www.wireshark.org/download.html",
+  "status": 200,
+  "finalUrl": "https://www.wireshark.org/download.html",
+  "pass": true
+ },
+ "xtreme-download-manager": {
+  "url": "https://xtremedownloadmanager.com/",
+  "status": 200,
+  "finalUrl": "https://xtremedownloadmanager.com/",
+  "pass": true
+ },
+ "discord": {
+  "url": "https://discord.com/download",
+  "status": 200,
+  "finalUrl": "https://discord.com/download",
+  "pass": true
+ },
+ "element": {
+  "url": "https://element.io/download",
+  "status": 200,
+  "finalUrl": "https://element.io/download",
+  "pass": true
+ },
+ "em-client": {
+  "url": "https://www.emclient.com/download",
+  "status": 200,
+  "finalUrl": "https://www.emclient.com/download",
+  "pass": true
+ },
+ "ferdium": {
+  "url": "https://ferdium.org/download",
+  "status": 200,
+  "finalUrl": "https://ferdium.org/download",
+  "pass": true
+ },
+ "mailspring": {
+  "url": "https://getmailspring.com/download",
+  "status": 200,
+  "finalUrl": "https://www.getmailspring.com/download",
+  "pass": true
+ },
+ "microsoft-teams": {
+  "url": "https://www.microsoft.com/en-us/microsoft-teams/download-app",
+  "status": 200,
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-teams/download-app",
+  "pass": true
+ },
+ "mozilla-thunderbird": {
+  "url": "https://www.thunderbird.net/en-US/download/",
+  "status": 200,
+  "finalUrl": "https://www.thunderbird.net/en-US/download/",
+  "pass": true
+ },
+ "pidgin": {
+  "url": "https://pidgin.im/install/",
+  "status": 200,
+  "finalUrl": "https://pidgin.im/install/",
+  "pass": true
+ },
+ "signal-desktop": {
+  "url": "https://signal.org/download/",
+  "status": 200,
+  "finalUrl": "https://signal.org/download/",
+  "pass": true
+ },
+ "slack": {
+  "url": "https://slack.com/downloads",
+  "status": 200,
+  "finalUrl": "https://slack.com/downloads/windows",
+  "pass": true
+ },
+ "telegram-desktop": {
+  "url": "https://desktop.telegram.org/",
+  "status": 200,
+  "finalUrl": "https://desktop.telegram.org/",
+  "pass": true
+ },
+ "zoom": {
+  "url": "https://zoom.us/download",
+  "status": 200,
+  "finalUrl": "https://zoom.us/download",
+  "pass": true
+ },
+ "battle-net": {
+  "url": "https://www.battle.net/download",
+  "status": 200,
+  "finalUrl": "https://download.battle.net/en-us/desktop",
+  "pass": true
+ },
+ "ea-app": {
+  "url": "https://www.ea.com/ea-app",
+  "status": 200,
+  "finalUrl": "https://www.ea.com/ea-app",
+  "pass": true
+ },
+ "epic-games-launcher": {
+  "url": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi",
+  "status": 200,
+  "finalUrl": "https://epicgames-download1.akamaized.net/Builds/UnrealEngineLauncher/Installers/Windows/EpicInstaller-20.3.3.msi?launcherfilename=EpicInstaller-20.3.3.msi",
+  "pass": true,
+  "fixed": true
+ },
+ "gog-galaxy": {
+  "url": "https://www.gog.com/galaxy",
+  "status": 200,
+  "finalUrl": "https://www.gog.com/galaxy",
+  "pass": true
+ },
+ "mame": {
+  "url": "https://www.mamedev.org/release.html",
+  "status": 200,
+  "finalUrl": "https://www.mamedev.org/release.html",
+  "pass": true
+ },
+ "pcsx2": {
+  "url": "https://pcsx2.net/downloads/",
+  "status": 200,
+  "finalUrl": "https://pcsx2.net/downloads/",
+  "pass": true
+ },
+ "playnite": {
+  "url": "https://playnite.link/",
+  "status": 200,
+  "finalUrl": "https://playnite.link/",
+  "pass": true
+ },
+ "ppsspp": {
+  "url": "https://www.ppsspp.org/download/",
+  "status": 200,
+  "finalUrl": "https://www.ppsspp.org/download/",
+  "pass": true
+ },
+ "retroarch": {
+  "url": "https://www.retroarch.com/?page=platforms",
+  "status": 200,
+  "finalUrl": "https://www.retroarch.com/platforms.html",
+  "pass": true
+ },
+ "steam": {
+  "url": "https://store.steampowered.com/about/",
+  "status": 200,
+  "finalUrl": "https://store.steampowered.com/about/",
+  "pass": true
+ },
+ "ubisoft-connect": {
+  "url": "https://www.ubisoft.com/en-us/ubisoft-connect/download",
+  "status": 200,
+  "finalUrl": "https://www.ubisoft.com/en-us/ubisoft-connect/download",
+  "pass": true
+ },
+ "android-studio": {
+  "url": "https://developer.android.com/studio",
+  "status": 200,
+  "finalUrl": "https://developer.android.com/studio?auto_signin=false",
+  "pass": true
+ },
+ "apache-netbeans": {
+  "url": "https://netbeans.apache.org/download/index.html",
+  "status": 200,
+  "finalUrl": "https://netbeans.apache.org/front/main/download/index.html",
+  "pass": true
+ },
+ "code-blocks": {
+  "url": "https://www.codeblocks.org/downloads/",
+  "status": 200,
+  "finalUrl": "https://www.codeblocks.org/downloads/",
+  "pass": true
+ },
+ "dbeaver-community": {
+  "url": "https://dbeaver.io/download/",
+  "status": 200,
+  "finalUrl": "https://dbeaver.io/download/",
+  "pass": true
+ },
+ "eclipse-ide": {
+  "url": "https://www.eclipse.org/downloads/",
+  "status": 200,
+  "finalUrl": "https://www.eclipse.org/downloads/",
+  "pass": true
+ },
+ "git": {
+  "url": "https://git-scm.com/downloads",
+  "status": 200,
+  "finalUrl": "https://git-scm.com/downloads/",
+  "pass": true
+ },
+ "intellij-idea-community": {
+  "url": "https://www.jetbrains.com/idea/download/",
+  "status": 200,
+  "finalUrl": "https://www.jetbrains.com/idea/download/",
+  "pass": true
+ },
+ "nodejs": {
+  "url": "https://nodejs.org/en/download",
+  "status": 200,
+  "finalUrl": "https://nodejs.org/en/download",
+  "pass": true
+ },
+ "postman": {
+  "url": "https://www.postman.com/downloads/",
+  "status": 200,
+  "finalUrl": "https://www.postman.com/downloads/",
+  "pass": true
+ },
+ "python": {
+  "url": "https://www.python.org/downloads/",
+  "status": 200,
+  "finalUrl": "https://www.python.org/downloads/",
+  "pass": true
+ },
+ "visual-studio-code": {
+  "url": "https://code.visualstudio.com/Download",
+  "status": 200,
+  "finalUrl": "https://code.visualstudio.com/Download",
+  "pass": true
+ },
+ "visual-studio-community": {
+  "url": "https://visualstudio.microsoft.com/downloads/",
+  "status": 200,
+  "finalUrl": "https://visualstudio.microsoft.com/downloads/",
+  "pass": true
+ },
+ "vscodium": {
+  "url": "https://vscodium.com/",
+  "status": 200,
+  "finalUrl": "https://vscodium.com/",
+  "pass": true
+ },
+ "winmerge": {
+  "url": "https://winmerge.org/downloads/",
+  "status": 200,
+  "finalUrl": "https://winmerge.org/downloads/",
+  "pass": true
+ },
+ "xampp": {
+  "url": "https://www.apachefriends.org/download.html",
+  "status": 200,
+  "finalUrl": "https://www.apachefriends.org/download.html",
+  "pass": true
+ },
+ "bandicam": {
+  "url": "https://www.bandicam.com/downloads/",
+  "status": 200,
+  "finalUrl": "https://www.bandicam.com/downloads/",
+  "pass": true
+ },
+ "camstudio": {
+  "url": "https://camstudio.org/",
+  "status": 200,
+  "finalUrl": "https://camstudio.org/",
+  "pass": true
+ },
+ "debut-video-capture": {
+  "url": "https://www.nchsoftware.com/capture/index.html",
+  "status": 200,
+  "finalUrl": "https://www.nchsoftware.com/capture/index.html",
+  "pass": true
+ },
+ "flashback-express": {
+  "url": "https://www.flashbackrecorder.com/express/",
+  "status": 200,
+  "finalUrl": "https://www.flashbackrecorder.com/express",
+  "pass": true
+ },
+ "icecream-screen-recorder": {
+  "url": "https://icecreamapps.com/Screen-Recorder/",
+  "status": 200,
+  "finalUrl": "https://icecreamapps.com/Screen-Recorder/",
+  "pass": true
+ },
+ "ispring-free-cam": {
+  "url": "https://www.ispringsolutions.com/free-cam",
+  "status": 200,
+  "finalUrl": "https://www.freescreenrecording.com/",
+  "pass": true
+ },
+ "loom": {
+  "url": "https://www.loom.com/download",
+  "status": 200,
+  "finalUrl": "https://www.loom.com/download",
+  "pass": true
+ },
+ "obs-studio": {
+  "url": "https://obsproject.com/download",
+  "status": 200,
+  "finalUrl": "https://obsproject.com/download",
+  "pass": true
+ },
+ "screenpal": {
+  "url": "https://screenpal.com/download",
+  "status": 200,
+  "finalUrl": "https://screenpal.com/download",
+  "pass": true
+ },
+ "sharex": {
+  "url": "https://getsharex.com/downloads",
+  "status": 200,
+  "finalUrl": "https://getsharex.com/downloads",
+  "pass": true
+ },
+ "streamlabs-desktop": {
+  "url": "https://streamlabs.com/streamlabs-live-streaming-software",
+  "status": 200,
+  "finalUrl": "https://streamlabs.com/desktop-app",
+  "pass": true
+ },
+ "aomei-backupper-standard": {
+  "url": "https://www.ubackup.com/download.html",
+  "status": 200,
+  "finalUrl": "https://www.ubackup.com/download.html",
+  "pass": true
+ },
+ "cobian-reflector": {
+  "url": "https://www.cobiansoft.com/",
+  "status": 200,
+  "finalUrl": "https://www.cobiansoft.com/",
+  "pass": true,
+  "fixed": true
+ },
+ "dropbox": {
+  "url": "https://www.dropbox.com/downloading",
+  "status": 200,
+  "finalUrl": "https://www.dropbox.com/install?auto_show_streamline_sign_in_modal=true",
+  "pass": true
+ },
+ "duplicati": {
+  "url": "https://duplicati.com/download",
+  "status": 200,
+  "finalUrl": "https://duplicati.com/download",
+  "pass": true
+ },
+ "freefilesync": {
+  "url": "https://freefilesync.org/download.php",
+  "status": 200,
+  "finalUrl": "https://freefilesync.org/download.php",
+  "pass": true
+ },
+ "google-drive-for-desktop": {
+  "url": "https://www.google.com/drive/download/",
+  "status": 200,
+  "finalUrl": "https://workspace.google.com/products/drive/#download",
+  "pass": true
+ },
+ "mega-desktop-app": {
+  "url": "https://mega.nz/desktop",
+  "status": 200,
+  "finalUrl": "https://mega.io/desktop",
+  "pass": true
+ },
+ "microsoft-onedrive": {
+  "url": "https://www.microsoft.com/en-us/microsoft-365/onedrive/download",
+  "status": 200,
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/onedrive/download",
+  "pass": true
+ },
+ "pcloud-drive": {
+  "url": "https://www.pcloud.com/download-free-online-cloud-file-storage.html",
+  "status": 200,
+  "finalUrl": "https://www.pcloud.com/download-free-online-cloud-file-storage.html",
+  "pass": true
+ },
+ "resilio-sync": {
+  "url": "https://www.resilio.com/platforms/desktop/",
+  "status": 200,
+  "finalUrl": "https://www.resilio.com/platforms/desktop/",
+  "pass": true
+ },
+ "syncthing": {
+  "url": "https://syncthing.net/downloads/",
+  "status": 200,
+  "finalUrl": "https://syncthing.net/downloads/",
+  "pass": true
+ },
+ "vlc-media-player": {
+  "url": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
+  "status": 200,
+  "finalUrl": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
+  "pass": true
+ }
 }

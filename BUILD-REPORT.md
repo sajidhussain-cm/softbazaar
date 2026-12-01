@@ -120,3 +120,7 @@ footer note). Edits persist to `data/*.json` locally.
   (one line) and rebuild — canonicals, sitemap and OG tags follow.
 - Git: initialised locally, committed as Sajid Hussain
   <sajidhussaing25@gmail.com>; nothing pushed.
+
+## Addendum (post-build, before first deploy)
+
+- VLC Media Player re-added (catalog now 183 titles; Video Players & Media now 13). Its official page (videolan.org) confirms the current Windows release; the official 64-bit installer URL on get.videolan.org returned HTTP 200 on re-check and is recorded in the verification log.
