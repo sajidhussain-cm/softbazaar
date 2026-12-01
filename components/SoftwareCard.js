@@ -1,9 +1,9 @@
 import Link from "next/link";
 import AppTile from "./AppTile";
 
+// License pill — one outline style for every license (dir-08 badge).
 export function LicenseBadge({ license }) {
-  const cls = license === "Open Source" ? "badge oss" : license === "Free version" ? "badge freever" : "badge";
-  return <span className={cls}>{license}</span>;
+  return <span className="badge">{license}</span>;
 }
 
 export function DownloadArrow() {
@@ -20,20 +20,24 @@ export function DownloadArrow() {
   );
 }
 
+// Shelf card (dir-08 grammar): icon bed on top, name, tagline, then the
+// license pill and the Download action along the foot.
 export default function SoftwareCard({ entry }) {
   return (
     <article className="card">
-      <Link className="card-top" href={`/software/${entry.slug}`}>
+      <Link className="card-ic" href={`/software/${entry.slug}`} aria-label={entry.name}>
         <AppTile entry={entry} />
-        <span className="card-text">
-          <span className="card-name">{entry.name}</span>
-          <span className="card-tag">{entry.tagline}</span>
-        </span>
       </Link>
+      <div className="card-text">
+        <Link className="card-name" href={`/software/${entry.slug}`}>
+          {entry.name}
+        </Link>
+        <span className="card-tag">{entry.tagline}</span>
+      </div>
       <div className="card-bottom">
         <LicenseBadge license={entry.license} />
         <a
-          className="dl-btn"
+          className="dl-btn sm"
           href={entry.downloadUrl}
           target="_blank"
           rel="noopener"

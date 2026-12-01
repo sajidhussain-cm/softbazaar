@@ -16,6 +16,7 @@ export default async function StoreLayout({ children }) {
 
   return (
     <>
+      <div className="glow" aria-hidden="true" />
       {settings.announcement?.enabled && settings.announcement?.text ? (
         <div className="announce">{settings.announcement.text}</div>
       ) : null}

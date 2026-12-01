@@ -7,7 +7,7 @@ import { getSettings } from "../../lib/settings";
 
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
 
-// Console shell: ink left rail, white content. The login page renders bare.
+// Console shell: deep-slate rail, glass content. The login page renders bare.
 export default async function AdminLayout({ children }) {
   const pathname = headers().get("x-pathname") || "";
   if (pathname === "/admin/login") return children;
@@ -22,7 +22,9 @@ export default async function AdminLayout({ children }) {
     <div className="admin-shell">
       <aside className="admin-rail">
         <div className="rail-brand">
-          <img className="brand-mark" src="/brand-mark.png" alt="" width={38} height={38} />
+          <span className="brand-tile">
+            <img src="/brand-mark.png" alt="" width={27} height={27} />
+          </span>
           <span className="brand-name">{settings.siteName}</span>
         </div>
         <nav aria-label="Admin">

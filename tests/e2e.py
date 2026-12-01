@@ -35,9 +35,11 @@ with sync_playwright() as pw:
     check("home shows catalog count 183", "183" in page.content())
     page.screenshot(path=f"{SHOTS}/home-1440.png", full_page=False)
 
-    # Header search for a known title.
+    # Header search for a known title. (Slate Glass hides the header
+    # search button by design — dir-08 — so submit with Enter, as a
+    # keyboard user would.)
     page.fill("header .search-box input", "Firefox")
-    page.click("header .search-box button")
+    page.press("header .search-box input", "Enter")
     page.wait_until = None
     page.wait_for_load_state("networkidle")
     check("search 'Firefox' finds Mozilla Firefox", "Mozilla Firefox" in page.content())

@@ -97,6 +97,20 @@ for (const slug of Object.keys(iconManifest)) {
   check(`icon manifest has no orphan record: ${slug}`, catalog.some((e) => e.slug === slug));
 }
 
+// ── Brand recolor (v3 Slate Glass): the S + Download mark's accent is
+// the sky blue #7DD3FC everywhere it ships; no tangerine #F04E12 may
+// survive in the shipped mark or the design system.
+const iconSvg = readFileSync(path.join(root, "app/icon.svg"), "utf8");
+check("app/icon.svg uses the sky-blue accent", iconSvg.includes("#7DD3FC"));
+check("app/icon.svg has no tangerine left", !/#f04e12/i.test(iconSvg));
+check("app/icon.svg stays adaptive (dark scheme)", iconSvg.includes("prefers-color-scheme"));
+const brandPng = readFileSync(path.join(root, "public/brand-mark.png"));
+check("public/brand-mark.png is a real png", brandPng.length > 24 && brandPng[0] === 0x89 && brandPng[1] === 0x50);
+const globalsCss = readFileSync(path.join(root, "app/globals.css"), "utf8");
+check("globals.css accent is the slate sky blue", globalsCss.includes("--acc: #7dd3fc"));
+check("globals.css has no tangerine left", !/#f04e12/i.test(globalsCss));
+check("og image exists", existsSync(path.join(root, "public/og-image.png")));
+
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {
   console.log("\nFAILURES (first 40):");

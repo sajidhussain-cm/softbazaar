@@ -10,7 +10,9 @@ export default function Header({ siteName, active = null }) {
     <header className="site-header">
       <div className="wrap header-row">
         <Link className="brand" href="/" aria-label={`${siteName} home`}>
-          <img className="brand-mark" src="/brand-mark.png" alt="" width={42} height={42} />
+          <span className="brand-tile">
+            <img src="/brand-mark.png" alt="" width={30} height={30} />
+          </span>
           <span className="brand-name">
             {first}
             <em>{rest.join("")}</em>
