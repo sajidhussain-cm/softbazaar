@@ -1,0 +1,122 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import AppTile from "../../../../components/AppTile";
+import SoftwareCard, { LicenseBadge } from "../../../../components/SoftwareCard";
+import { categoryBySlug } from "../../../../lib/categories";
+import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
+
+export async function generateMetadata({ params }) {
+  const entry = await getSoftwareBySlug(params.slug);
+  if (!entry) return {};
+  return {
+    title: `${entry.name} — free download`,
+    description: `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
+    alternates: { canonical: `/software/${entry.slug}` },
+  };
+}
+
+export default async function SoftwarePage({ params }) {
+  const entry = await getSoftwareBySlug(params.slug);
+  if (!entry) notFound();
+  const cat = categoryBySlug(entry.category);
+  const all = await getActiveSoftware();
+  const similar = all
+    .filter((s) => s.category === entry.category && s.slug !== entry.slug)
+    .slice(0, 4);
+
+  return (
+    <div className="wrap">
+      <p className="crumb">
+        <Link href="/">Home</Link>
+        {cat ? (
+          <>
+            {" "}› <Link href={`/category/${cat.slug}`}>{cat.name}</Link>
+          </>
+        ) : null}
+        {" "}› {entry.name}
+      </p>
+
+      <div className="detail-head">
+        <AppTile entry={entry} size="lg" />
+        <div>
+          <h1>{entry.name}</h1>
+          <p className="detail-tag">{entry.tagline}</p>
+          <div className="badge-row">
+            <LicenseBadge license={entry.license} />
+            {entry.platforms.map((p) => (
+              <span className="badge" key={p}>{p}</span>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div className="dl-block">
+        <a className="dl-btn big" href={entry.downloadUrl} target="_blank" rel="noopener">
+          Download {entry.name}
+        </a>
+        <p className="honest">
+          Official download from the developer — always the latest safe version.
+        </p>
+      </div>
+
+      <div className="detail-cols">
+        <div>
+          <h2>About {entry.name}</h2>
+          <p>{entry.description}</p>
+          {entry.features?.length ? (
+            <>
+              <h2>What it does well</h2>
+              <ul className="feature-list">
+                {entry.features.map((f) => (
+                  <li key={f}>{f}</li>
+                ))}
+              </ul>
+            </>
+          ) : null}
+        </div>
+        <aside className="info-card" aria-label="Software information">
+          <dl>
+            <div>
+              <dt>Developer</dt>
+              <dd>{entry.developer}</dd>
+            </div>
+            <div>
+              <dt>License</dt>
+              <dd>{entry.license}</dd>
+            </div>
+            <div>
+              <dt>Platforms</dt>
+              <dd>{entry.platforms.join(", ")}</dd>
+            </div>
+            {cat ? (
+              <div>
+                <dt>Category</dt>
+                <dd>
+                  <Link href={`/category/${cat.slug}`}>{cat.name}</Link>
+                </dd>
+              </div>
+            ) : null}
+            <div>
+              <dt>Price</dt>
+              <dd>Free</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      {similar.length ? (
+        <section className="shelf">
+          <div className="shelf-head">
+            <h2>Similar software</h2>
+            {cat ? <Link href={`/category/${cat.slug}`}>See all {cat.name}</Link> : null}
+          </div>
+          <div className="grid">
+            {similar.map((e) => (
+              <SoftwareCard key={e.slug} entry={e} />
+            ))}
+          </div>
+        </section>
+      ) : null}
+    </div>
+  );
+}

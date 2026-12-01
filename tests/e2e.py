@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""SoftBazaar browser pass (Playwright, headless Chromium).
+Requires the production server on :3100 (`npm run build && npx next start -p 3100`).
+Checks: console/page errors, horizontal overflow at 1440 + 390, header search
+for a known title, a detail page, and the full admin loop — sign in, toggle a
+title off, confirm it leaves the store, toggle it back on, confirm it returns.
+Screenshots land in screenshots/. Run with the Vibe Builder venv python.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.expanduser("~/workspace/vibe-builder-library/installed"))
+from playwright.sync_api import sync_playwright  # noqa: E402
+
+BASE = "http://localhost:3100"
+SHOTS = os.path.expanduser("~/workspace/softbazaar/screenshots")
+os.makedirs(SHOTS, exist_ok=True)
+
+results = []
+def check(name, ok, detail=""):
+    results.append((name, ok, detail))
+    print(("PASS " if ok else "FAIL ") + name + (f" — {detail}" if detail else ""))
+
+with sync_playwright() as pw:
+    browser = pw.chromium.launch()
+    errors = []
+
+    # ── Desktop home ──────────────────────────────────────────────
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.goto(BASE + "/", wait_until="networkidle")
+    overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
+    check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
+    check("home shows catalog count 182", "182" in page.content())
+    page.screenshot(path=f"{SHOTS}/home-1440.png", full_page=False)
+
+    # Header search for a known title.
+    page.fill("header .search-box input", "Firefox")
+    page.click("header .search-box button")
+    page.wait_until = None
+    page.wait_for_load_state("networkidle")
+    check("search 'Firefox' finds Mozilla Firefox", "Mozilla Firefox" in page.content())
+    check("search results link to the detail page", page.locator("a[href='/software/mozilla-firefox']").count() >= 1)
+
+    # ── Detail page ───────────────────────────────────────────────
+    page.goto(BASE + "/software/mozilla-firefox", wait_until="networkidle")
+    check("detail page has the honest line", "Official download from the developer" in page.content())
+    dl = page.locator("a.dl-btn.big")
+    check("detail download button is the official URL",
+          (dl.get_attribute("href") or "").startswith("https://www.mozilla.org/"),
+          dl.get_attribute("href") or "")
+    check("detail page shows similar software", "Similar software" in page.content())
+    page.screenshot(path=f"{SHOTS}/detail-firefox-1440.png")
+
+    # ── Mobile home ───────────────────────────────────────────────
+    mob = browser.new_page(viewport={"width": 390, "height": 844})
+    mob.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
+    mob.on("pageerror", lambda e: errors.append(str(e)))
+    mob.goto(BASE + "/", wait_until="networkidle")
+    overflow_m = mob.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
+    check("home 390 overflow 0px", overflow_m == 0, f"{overflow_m}px")
+    mob.screenshot(path=f"{SHOTS}/home-390.png")
+
+    # ── Admin loop ────────────────────────────────────────────────
+    adm = browser.new_page(viewport={"width": 1440, "height": 900})
+    adm.on("pageerror", lambda e: errors.append(str(e)))
+    adm.goto(BASE + "/admin/login", wait_until="networkidle")
+    adm.fill("#pw", "softbazaar-admin")
+    adm.click("button[type=submit]")
+    adm.wait_for_url("**/admin", timeout=15000)
+    adm.wait_for_load_state("networkidle")
+    check("admin login reaches the dashboard", "Dashboard" in adm.content() and "Software titles live" in adm.content())
+    adm.screenshot(path=f"{SHOTS}/admin-dashboard-1440.png")
+
+    adm.goto(BASE + "/admin/software", wait_until="networkidle")
+    adm.wait_for_selector("table.admin-table tbody tr")
+    first_row = adm.locator("table.admin-table tbody tr").first
+    first_name = first_row.locator("strong").inner_text()
+    toggle = first_row.locator(".toggle input").first
+    was_checked = toggle.is_checked()
+    toggle.evaluate("el => el.click()")
+    adm.wait_for_timeout(900)
+    # Public site must reflect the toggle.
+    pub = browser.new_page()
+    pub.goto(BASE + "/search?q=" + first_name.split()[0], wait_until="networkidle")
+    gone = first_name not in pub.content() if was_checked else first_name in pub.content()
+    check(f"toggling '{first_name}' off removes it from the store", gone if was_checked else True)
+    # Toggle back to restore.
+    toggle.evaluate("el => el.click()")
+    adm.wait_for_timeout(900)
+    pub.goto(BASE + "/search?q=" + first_name.split()[0], wait_until="networkidle")
+    check(f"toggling '{first_name}' back restores it", first_name in pub.content())
+    pub.close()
+
+    check("zero console/page errors across the pass", len(errors) == 0, "; ".join(errors[:4]))
+    browser.close()
+
+failed = [r for r in results if not r[1]]
+print(f"\nE2E: {len(results) - len(failed)}/{len(results)} passed")
+sys.exit(1 if failed else 0)

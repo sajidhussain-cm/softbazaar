@@ -1,0 +1,4173 @@
+[
+  {
+    "accentColor": "#FB542B",
+    "category": "browsers",
+    "description": "Brave is an open-source Chromium-based browser that blocks ads, trackers and fingerprinting automatically, so pages often load noticeably faster. It adds extras such as a built-in private search option, Tor-powered private windows and a crypto wallet for those who want them.",
+    "developer": "Brave Software",
+    "downloadUrl": "https://brave.com/download/",
+    "features": [
+      "Ad and tracker blocking enabled by default",
+      "Private windows with Tor routing",
+      "Built-in Brave Search",
+      "Chromium extension compatibility",
+      "Optional built-in wallet"
+    ],
+    "license": "Open Source",
+    "name": "Brave Browser",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "brave-browser",
+    "tagline": "Chromium browsing with ads and trackers blocked by default.",
+    "featured": true
+  },
+  {
+    "accentColor": "#5B8DEF",
+    "category": "browsers",
+    "description": "Chromium is the open-source browser from which Chrome, Edge, Brave and many others are built. It offers the same fast engine and extension support without Google's added services and account integration, making it a clean choice for users who want the Chromium experience in its raw form.",
+    "developer": "The Chromium Project",
+    "downloadUrl": "https://www.chromium.org/getting-involved/download-chromium/",
+    "features": [
+      "Same Blink engine as Chrome",
+      "No Google account services built in",
+      "Chrome Web Store extension support",
+      "Frequent open-source development builds",
+      "Fully open-source codebase"
+    ],
+    "license": "Open Source",
+    "name": "Chromium",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "chromium",
+    "tagline": "The open-source browser project behind Chrome and Edge.",
+    "featured": false
+  },
+  {
+    "accentColor": "#503ED7",
+    "category": "browsers",
+    "description": "Floorp is a free, open-source Firefox derivative that adds workspaces, a dual sidebar, split views and web panels for organising busy browsing sessions. It keeps Firefox's Gecko engine and add-on support while giving heavy tab users far more layout control.",
+    "developer": "Ablaze",
+    "downloadUrl": "https://floorp.app/en/download",
+    "features": [
+      "Workspaces and split-view browsing",
+      "Dual sidebar with web panels",
+      "Firefox add-on compatibility",
+      "Strong customisation of toolbars and shortcuts",
+      "Open source with builds for all desktop platforms"
+    ],
+    "license": "Open Source",
+    "name": "Floorp",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "floorp",
+    "tagline": "A flexible Firefox-based browser from Japan's Ablaze team.",
+    "featured": false
+  },
+  {
+    "accentColor": "#4285F4",
+    "category": "browsers",
+    "description": "Chrome is the world's most widely used desktop browser, known for quick page loading and near-universal website compatibility. It integrates neatly with Google services and offers the largest extension store of any browser.",
+    "developer": "Google",
+    "downloadUrl": "https://www.google.com/chrome/",
+    "features": [
+      "Fast rendering and broad site compatibility",
+      "Chrome Web Store extensions",
+      "Sync across devices with a Google account",
+      "Built-in password manager and Safe Browsing",
+      "Automatic background updates"
+    ],
+    "license": "Free",
+    "name": "Google Chrome",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "google-chrome",
+    "tagline": "Google's fast, widely compatible everyday browser.",
+    "featured": true
+  },
+  {
+    "accentColor": "#00ACFF",
+    "category": "browsers",
+    "description": "LibreWolf takes the Firefox codebase and removes telemetry, data collection and sponsored content, while tightening privacy and security settings by default. It ships with an ad blocker included and suits users who like Firefox but want a more private setup from the first launch.",
+    "developer": "LibreWolf Community",
+    "downloadUrl": "https://librewolf.net/installation/",
+    "features": [
+      "No telemetry or data collection",
+      "Hardened privacy and security defaults",
+      "uBlock Origin included out of the box",
+      "Firefox-compatible add-ons support",
+      "Community-maintained open-source builds"
+    ],
+    "license": "Open Source",
+    "name": "LibreWolf",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "librewolf",
+    "tagline": "A hardened Firefox fork with telemetry stripped out.",
+    "featured": false
+  },
+  {
+    "accentColor": "#0C88A8",
+    "category": "browsers",
+    "description": "Edge is Microsoft's Chromium-based browser, preinstalled on Windows but also available for Mac and Linux. It focuses on performance and battery life, and adds handy tools such as collections, vertical tabs and a built-in shopping assistant for coupons and price comparisons.",
+    "developer": "Microsoft",
+    "downloadUrl": "https://www.microsoft.com/en-us/edge/download",
+    "features": [
+      "Vertical tabs and sleeping tabs for performance",
+      "Collections for saving and organising web content",
+      "Built-in shopping price comparison tools",
+      "Chromium extension compatibility",
+      "Strong integration with Windows and Microsoft accounts"
+    ],
+    "license": "Free",
+    "name": "Microsoft Edge",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "microsoft-edge",
+    "tagline": "Microsoft's Chromium browser, built into Windows and beyond.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FF7139",
+    "category": "browsers",
+    "description": "Firefox is a long-running open-source browser built by a non-profit that puts user privacy ahead of advertising interests. It offers strong tracking protection out of the box, a huge add-ons library, and regular security updates without tying you to a big tech account.",
+    "developer": "Mozilla",
+    "downloadUrl": "https://www.mozilla.org/en-US/firefox/download/thanks/",
+    "features": [
+      "Enhanced Tracking Protection blocks trackers by default",
+      "Large library of extensions and themes",
+      "Firefox Sync for bookmarks, passwords and tabs",
+      "Picture-in-picture video playback",
+      "Regular security and feature updates"
+    ],
+    "license": "Open Source",
+    "name": "Mozilla Firefox",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "mozilla-firefox",
+    "tagline": "The independent, privacy-respecting browser from Mozilla.",
+    "featured": true
+  },
+  {
+    "accentColor": "#FA1E4E",
+    "category": "browsers",
+    "description": "Opera packs tools into the browser that other browsers leave to extensions, including a free built-in VPN, a sidebar with popular messengers, and a battery saver for laptops. Its Flow feature makes it easy to pass links and files between your phone and PC.",
+    "developer": "Opera Software",
+    "downloadUrl": "https://www.opera.com/download",
+    "features": [
+      "Free built-in VPN",
+      "Messenger and social apps in the sidebar",
+      "Battery saver and video pop-out",
+      "My Flow sharing between phone and PC",
+      "Built-in ad blocker"
+    ],
+    "license": "Free",
+    "name": "Opera",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "opera",
+    "tagline": "A feature-packed browser with a built-in VPN and messengers.",
+    "featured": false
+  },
+  {
+    "accentColor": "#7D4698",
+    "category": "browsers",
+    "description": "Tor Browser routes your traffic through a worldwide volunteer relay network and resists fingerprinting, making it much harder for sites and network observers to track you. It is the standard tool for anonymous browsing and for reaching .onion services, though the extra routing makes it slower than a regular browser.",
+    "developer": "The Tor Project",
+    "downloadUrl": "https://www.torproject.org/download/",
+    "features": [
+      "Traffic routed through the Tor relay network",
+      "Anti-fingerprinting protections",
+      "Access to .onion services",
+      "Portable design you can run from a folder",
+      "Based on Firefox ESR with privacy patches"
+    ],
+    "license": "Open Source",
+    "name": "Tor Browser",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "tor-browser",
+    "tagline": "Anonymous browsing through the Tor network.",
+    "featured": false
+  },
+  {
+    "accentColor": "#EF3939",
+    "category": "browsers",
+    "description": "Vivaldi is built for people who like to arrange their browser exactly their way, with tab stacking, split-screen tiling and deeply customisable toolbars. It also bundles extras such as an email client, calendar, feed reader and notes, all without tracking its users.",
+    "developer": "Vivaldi Technologies",
+    "downloadUrl": "https://vivaldi.com/download/",
+    "features": [
+      "Tab stacks and split-screen tab tiling",
+      "Built-in mail, calendar and feed reader",
+      "Highly customisable interface and shortcuts",
+      "Tracker and ad blocking options",
+      "No user tracking or profiling"
+    ],
+    "license": "Free",
+    "name": "Vivaldi",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "vivaldi",
+    "tagline": "The most customisable Chromium browser for power users.",
+    "featured": false
+  },
+  {
+    "accentColor": "#00A7E0",
+    "category": "browsers",
+    "description": "Waterfox is an independent Firefox-based browser that removes telemetry and pocket-style integrations while keeping a familiar Firefox feel. It aims to balance privacy with compatibility, including support for a wide range of Firefox extensions.",
+    "developer": "Waterfox Ltd",
+    "downloadUrl": "https://www.waterfox.net/download/",
+    "features": [
+      "Telemetry and data collection removed",
+      "Firefox extension compatibility",
+      "Privacy-focused default settings",
+      "Familiar Firefox-style interface",
+      "Independent open-source development"
+    ],
+    "license": "Open Source",
+    "name": "Waterfox",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "waterfox",
+    "tagline": "A privacy-focused Firefox fork that keeps classic flexibility.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2E2E2E",
+    "category": "browsers",
+    "description": "Zen Browser is an open-source Firefox-based browser built around a tidy vertical-tab layout, workspaces and split views. It focuses on a calmer, more organised browsing experience while keeping Firefox's privacy stance and extension support.",
+    "developer": "Zen Browser Team",
+    "downloadUrl": "https://zen-browser.app/download",
+    "features": [
+      "Vertical tabs and workspaces",
+      "Split-view for side-by-side pages",
+      "Firefox-based with add-on support",
+      "Customisable themes and mods",
+      "Open source and community developed"
+    ],
+    "license": "Open Source",
+    "name": "Zen Browser",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "zen-browser",
+    "tagline": "A calm, design-led Firefox fork with workspaces.",
+    "featured": false
+  },
+  {
+    "accentColor": "#F5A800",
+    "category": "media-players",
+    "description": "AIMP is a free audio player for Windows focused on music, with an 18-band equaliser, smart playlists and support for internet radio and many audio formats. It can also convert audio files and edit tags, covering most everyday music tasks in one small program.",
+    "developer": "Artem Izmaylov",
+    "downloadUrl": "https://www.aimp.ru/?do=download&os=windows",
+    "features": [
+      "18-band equaliser and sound effects",
+      "Smart playlists and powerful library",
+      "Internet radio playback and recording",
+      "Audio converter and tag editor included",
+      "Many formats supported out of the box"
+    ],
+    "license": "Free",
+    "name": "AIMP",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "aimp",
+    "tagline": "A polished free music player with a strong playlist game.",
+    "featured": false
+  },
+  {
+    "accentColor": "#5A5A5A",
+    "category": "media-players",
+    "description": "foobar2000 is a legendary free audio player for Windows and Mac, valued for gapless playback, accurate format handling and a component system that lets you add almost any feature. Its plain default look hides serious power for organising and converting large music libraries.",
+    "developer": "Peter Pawlowski",
+    "downloadUrl": "https://www.foobar2000.org/download",
+    "features": [
+      "Gapless playback and ReplayGain support",
+      "Huge range of audio formats and components",
+      "Powerful library organisation and tagging",
+      "Built-in audio conversion tools",
+      "Very low memory and CPU usage"
+    ],
+    "license": "Free",
+    "name": "foobar2000",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "foobar2000",
+    "tagline": "The audiophile's lightweight, endlessly tweakable music player.",
+    "featured": false
+  },
+  {
+    "accentColor": "#00AEEF",
+    "category": "media-players",
+    "description": "KMPlayer is a well-established free media player that plays a wide variety of video and audio formats, including high-resolution content. It includes subtitle tools, playback speed control and screen capture, wrapped in a customisable interface.",
+    "developer": "KMPlayer Team",
+    "downloadUrl": "https://www.kmplayer.com/",
+    "features": [
+      "Broad video and audio format support",
+      "High-resolution and 4K playback",
+      "Subtitle editing and synchronisation tools",
+      "Screen capture features",
+      "Customisable skins and interface"
+    ],
+    "license": "Free",
+    "name": "KMPlayer",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "kmplayer",
+    "tagline": "A long-running free player with broad format support.",
+    "featured": false
+  },
+  {
+    "accentColor": "#17B2E7",
+    "category": "media-players",
+    "description": "Kodi turns a PC into a media centre, organising your movies, TV shows and music into a rich library with artwork and descriptions on a TV-friendly interface. A large add-on ecosystem extends it further, and it is designed to be driven comfortably from a remote or game controller.",
+    "developer": "Kodi Foundation",
+    "downloadUrl": "https://mirrors.kodi.tv/releases/windows/win64/",
+    "features": [
+      "Library organisation with artwork and metadata",
+      "TV-friendly 10-foot interface",
+      "Huge official add-on repository",
+      "Plays local, network and disc media",
+      "Remote and gamepad control support"
+    ],
+    "license": "Open Source",
+    "name": "Kodi",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "kodi",
+    "tagline": "A full home-theatre centre for your own media library.",
+    "featured": false
+  },
+  {
+    "accentColor": "#222222",
+    "category": "media-players",
+    "description": "MPC-BE is an open-source Windows player forked from Media Player Classic, with a refined black interface and its own set of built-in filters and splitters. It is a favourite for users who want a small, capable player with strong subtitle and audio handling.",
+    "developer": "MPC-BE Team",
+    "downloadUrl": "https://github.com/Aleksoid1978/MPC-BE/releases",
+    "features": [
+      "Built-in filters, splitters and decoders",
+      "Refined dark interface design",
+      "Strong subtitle and audio track handling",
+      "Streaming link playback options",
+      "Lightweight with low system usage"
+    ],
+    "license": "Open Source",
+    "name": "MPC-BE",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "mpc-be",
+    "tagline": "Media Player Classic - Black Edition, with extra polish.",
+    "featured": false
+  },
+  {
+    "accentColor": "#3A6EA5",
+    "category": "media-players",
+    "description": "Media Player Classic - Home Cinema is a compact Windows player loved for its speed and low resource use. The original project ended, but this actively maintained community fork keeps it updated with modern codec support, dark theme options and regular fixes.",
+    "developer": "MPC-HC Community (clsid2)",
+    "downloadUrl": "https://github.com/clsid2/mpc-hc/releases",
+    "features": [
+      "Extremely lightweight and fast startup",
+      "Wide format support via built-in codecs",
+      "Dark theme and modern toolbar options",
+      "Subtitle download and synchronisation",
+      "Actively maintained community fork"
+    ],
+    "license": "Open Source",
+    "name": "MPC-HC",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "mpc-hc",
+    "tagline": "A feather-light classic Windows video player, kept alive by the community.",
+    "featured": false
+  },
+  {
+    "accentColor": "#691F69",
+    "category": "media-players",
+    "description": "mpv is a free, open-source player built for quality and control rather than menus: it is driven by keyboard shortcuts, config files and scripts. It is prized for excellent video scaling, HDR and colour handling, and for playing network streams directly from links.",
+    "developer": "mpv Community",
+    "downloadUrl": "https://mpv.io/installation/",
+    "features": [
+      "High-quality video scaling and colour output",
+      "Keyboard-driven, minimal interface",
+      "Powerful scripting and configuration options",
+      "Plays streams and URLs directly",
+      "Hardware decoding support"
+    ],
+    "license": "Open Source",
+    "name": "mpv",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "mpv",
+    "tagline": "A minimalist, scriptable player for playback purists.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FFC107",
+    "category": "media-players",
+    "description": "MusicBee is a free Windows music player and manager built for people with real collections, offering fast library handling, smart tagging and auto-playlists. It adds podcasts, web radio, CD ripping and syncing to devices, making it one of the most complete free music organisers available.",
+    "developer": "Steven Mayall",
+    "downloadUrl": "https://getmusicbee.com/downloads/",
+    "features": [
+      "Fast library for very large music collections",
+      "Auto-tagging and artwork lookup tools",
+      "Podcasts, audiobooks and web radio support",
+      "CD ripping and device syncing",
+      "Customisable layouts, skins and plugins"
+    ],
+    "license": "Free",
+    "name": "MusicBee",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "musicbee",
+    "tagline": "A complete free music manager and player for Windows.",
+    "featured": false
+  },
+  {
+    "accentColor": "#E5A00D",
+    "category": "media-players",
+    "description": "The free Plex app plays media from a Plex Media Server on your own computer or NAS, presenting your movies, shows and music with rich artwork and resume points on every device. The free tier also includes a selection of ad-supported live TV channels and on-demand titles from Plex itself.",
+    "developer": "Plex Inc.",
+    "downloadUrl": "https://www.plex.tv/media-server-downloads/",
+    "features": [
+      "Streams your own library from a Plex server",
+      "Rich artwork, metadata and resume playback",
+      "Free ad-supported live channels and movies",
+      "Watchlist and cross-device sync",
+      "Apps for almost every screen you own"
+    ],
+    "license": "Free version",
+    "name": "Plex",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "plex",
+    "tagline": "Stream your personal media library anywhere, beautifully organised.",
+    "featured": false
+  },
+  {
+    "accentColor": "#4C9A2A",
+    "category": "media-players",
+    "description": "QMPlay2 is a free, open-source video and audio player built on FFmpeg and Qt, with modules for online content including a YouTube search and playback feature. It supports hardware decoding, subtitles and audio visualisation while staying reasonably light.",
+    "developer": "QMPlay2 Project (zaps166)",
+    "downloadUrl": "https://github.com/zaps166/QMPlay2/releases",
+    "features": [
+      "Built-in YouTube search and playback",
+      "FFmpeg-based wide format support",
+      "Hardware video decoding options",
+      "Subtitle and audio track controls",
+      "Audio visualisation and equaliser"
+    ],
+    "license": "Open Source",
+    "name": "QMPlay2",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "qmplay2",
+    "tagline": "An open-source player with a built-in YouTube browser.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2A7FFF",
+    "category": "media-players",
+    "description": "SMPlayer wraps powerful playback engines in an easy interface and remembers the position and settings of every file you play, so you can resume exactly where you left off. It can also search for subtitles automatically and play online videos through optional companion tools.",
+    "developer": "Ricardo Villalba",
+    "downloadUrl": "https://www.smplayer.info/en/downloads",
+    "features": [
+      "Remembers position and settings per file",
+      "Automatic subtitle search and download",
+      "Built-in online video options",
+      "Audio and subtitle delay adjustment",
+      "Skinnable interface with icon themes"
+    ],
+    "license": "Open Source",
+    "name": "SMPlayer",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "slug": "smplayer",
+    "tagline": "A friendly player front-end that remembers your settings.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FF6B35",
+    "category": "media-players",
+    "description": "Winamp is the iconic music player that defined MP3 listening for a generation, and the classic desktop player remains free to download from its official site. It plays local audio and video files, supports its famous skins and visualisations, and keeps the simple playlist-first workflow long-time users remember.",
+    "developer": "Winamp Group",
+    "downloadUrl": "https://www.winamp.com/downloads/",
+    "features": [
+      "Classic playlist-first music playback",
+      "Famous skins and visualisation plug-ins",
+      "Wide audio format support",
+      "Media library and podcast support",
+      "Lightweight and quick to launch"
+    ],
+    "license": "Free",
+    "name": "Winamp",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "winamp",
+    "tagline": "The classic music player, still kicking for Windows.",
+    "featured": false
+  },
+  {
+    "accentColor": "#111111",
+    "category": "video-editing",
+    "description": "CapCut Desktop brings the popular mobile editor to Windows and Mac, with auto captions, background removal, trendy effects and a large library of templates and music for short-form video. Its free version covers most creator needs, while some premium effects and cloud features sit behind the optional paid tier.",
+    "developer": "CapCut (ByteDance)",
+    "downloadUrl": "https://www.capcut.com/tools/desktop-video-editor",
+    "features": [
+      "Automatic captions and background removal",
+      "Huge template, effect and music library",
+      "Text-to-speech and voice effects",
+      "Fast exports optimised for TikTok and Reels",
+      "Simple timeline suited to short-form creators"
+    ],
+    "license": "Free version",
+    "name": "CapCut Desktop",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "capcut-desktop",
+    "tagline": "The social-video favourite, as a free desktop editor.",
+    "featured": false
+  },
+  {
+    "accentColor": "#6C3CE9",
+    "category": "video-editing",
+    "description": "Clipchamp is Microsoft's beginner-friendly video editor, included with Windows and also usable in the browser. Its free tier offers timeline editing, templates, stock content and text-to-speech, aimed at quick family, school and social videos rather than professional post-production.",
+    "developer": "Microsoft",
+    "downloadUrl": "https://clipchamp.com/en/video-editor/",
+    "features": [
+      "Preinstalled on Windows 11 and available on Windows 10",
+      "Templates for social, school and family videos",
+      "Text-to-speech in many voices and languages",
+      "Stock video, music and stickers included",
+      "Simple timeline with drag-and-drop editing"
+    ],
+    "license": "Free version",
+    "name": "Clipchamp",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "clipchamp",
+    "tagline": "Microsoft's simple editor, built into Windows.",
+    "featured": false
+  },
+  {
+    "accentColor": "#E8762D",
+    "category": "video-editing",
+    "description": "DaVinci Resolve's free version combines professional editing, colour grading, visual effects and audio post in one application, and it is the same tool used on real film and TV productions. The free edition is remarkably complete, with only some advanced effects, resolutions and collaboration features reserved for the paid Studio version.",
+    "developer": "Blackmagic Design",
+    "downloadUrl": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "features": [
+      "Professional editing, colour, effects and audio pages",
+      "Industry-leading colour grading tools",
+      "Fusion visual effects and Fairlight audio built in",
+      "Free version exports up to 4K at 60fps",
+      "Used in professional film and TV workflows"
+    ],
+    "license": "Free version",
+    "name": "DaVinci Resolve",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "davinci-resolve",
+    "tagline": "Hollywood-grade editing and colour, free from Blackmagic.",
+    "featured": false
+  },
+  {
+    "accentColor": "#1D99F3",
+    "category": "video-editing",
+    "description": "Kdenlive is a mature open-source editor from the KDE community, offering multi-track editing, proxy clips for smooth work with heavy footage, and a deep set of effects and transitions. It suits creators who have outgrown simple editors but still want completely free software.",
+    "developer": "KDE Community",
+    "downloadUrl": "https://kdenlive.org/en/download/",
+    "features": [
+      "Multi-track editing with proxy clip support",
+      "Large built-in effects and transitions library",
+      "Keyframeable effects and audio mixing tools",
+      "Automatic subtitle generation tools",
+      "Customisable layouts for editing, audio and colour"
+    ],
+    "license": "Open Source",
+    "name": "Kdenlive",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "kdenlive",
+    "tagline": "KDE's serious open-source editor for multi-track projects.",
+    "featured": false
+  },
+  {
+    "accentColor": "#D22630",
+    "category": "video-editing",
+    "description": "Lightworks has been used to cut real feature films, and its free tier keeps the same fast, keyboard-friendly editing core with effects, colour tools and titles. Free exports are limited in resolution compared with the paid tiers, but for learning professional editing workflows it is an excellent start.",
+    "developer": "EditShare (LWKS)",
+    "downloadUrl": "https://lwks.com/",
+    "features": [
+      "Professional timeline editing used on feature films",
+      "Built-in effects, colour correction and titles",
+      "Fast keyboard-driven trimming workflow",
+      "Free tier with social-ready export presets",
+      "Project sharing foundations for collaboration"
+    ],
+    "license": "Free version",
+    "name": "Lightworks",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "lightworks",
+    "tagline": "A film-industry editor with a genuinely usable free tier.",
+    "featured": false
+  },
+  {
+    "accentColor": "#6A4C93",
+    "category": "video-editing",
+    "description": "LosslessCut does one job brilliantly: cutting, merging and extracting parts of video and audio files without re-encoding, so exports finish in seconds and quality is untouched. It is the tool to reach for when you just need the good five minutes out of a long recording.",
+    "developer": "Mikael Finstad",
+    "downloadUrl": "https://github.com/mifi/lossless-cut/releases",
+    "features": [
+      "Lossless cutting and merging, no re-encoding",
+      "Exports finish in seconds, not minutes",
+      "Extract audio, subtitles and still frames",
+      "Keyboard shortcuts for fast segment marking",
+      "Supports a huge range of formats via FFmpeg"
+    ],
+    "license": "Open Source",
+    "name": "LosslessCut",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "losslesscut",
+    "tagline": "Trim and merge video in seconds, with zero quality loss.",
+    "featured": false
+  },
+  {
+    "accentColor": "#808000",
+    "category": "video-editing",
+    "description": "Olive is a free, open-source non-linear editor aiming to bring node-based compositing, usually found in expensive tools, into an accessible timeline editor. It is still alpha software under active rewrite, so it suits curious users and testers more than deadline-critical projects.",
+    "developer": "Olive Team",
+    "downloadUrl": "https://olivevideoeditor.org/download.php",
+    "features": [
+      "Node-based compositing workflow",
+      "Multi-track timeline editing",
+      "OpenColorIO colour management",
+      "Completely free and open source",
+      "Cross-platform with portable builds"
+    ],
+    "license": "Open Source",
+    "name": "Olive Video Editor",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "olive-video-editor",
+    "tagline": "An ambitious open-source editor with node-based compositing.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2E7D32",
+    "category": "video-editing",
+    "description": "OpenShot is designed to be one of the easiest free editors to learn, with a simple timeline, drag-and-drop editing and a large set of built-in titles and effects. It is a good first editor for school projects, family videos and quick social clips.",
+    "developer": "OpenShot Studios",
+    "downloadUrl": "https://www.openshot.org/download/",
+    "features": [
+      "Simple drag-and-drop timeline editing",
+      "Animated titles and 3D title templates",
+      "Keyframe animation and time-mapping",
+      "Unlimited tracks and layers",
+      "Beginner-friendly interface and tutorials"
+    ],
+    "license": "Open Source",
+    "name": "OpenShot Video Editor",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "openshot-video-editor",
+    "tagline": "Friendly open-source editing for beginners and classrooms.",
+    "featured": false
+  },
+  {
+    "accentColor": "#3D85C6",
+    "category": "video-editing",
+    "description": "Shotcut is a free, open-source multi-track video editor with native support for a huge range of formats, so you rarely need to convert footage first. It offers a modular interface, plenty of audio and video filters, and 4K export, making it a solid step up from basic trimmers.",
+    "developer": "Meltytech",
+    "downloadUrl": "https://shotcut.org/download/",
+    "features": [
+      "Multi-track timeline with wide format support",
+      "Video and audio filters, transitions and scopes",
+      "4K resolution support and flexible export presets",
+      "No import needed: native timeline editing",
+      "Customisable, dockable interface panels"
+    ],
+    "license": "Open Source",
+    "name": "Shotcut",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "shotcut",
+    "tagline": "A capable open-source editor that stays out of your way.",
+    "featured": true
+  },
+  {
+    "accentColor": "#C0392B",
+    "category": "video-editing",
+    "description": "VidCutter is a small open-source app for the most common editing task of all: cutting out the parts you do not want and joining the rest into one file. Its SmartCut option gives frame-accurate cuts when you need them, while the interface stays refreshingly uncomplicated.",
+    "developer": "VidCutter Project (ozmartian)",
+    "downloadUrl": "https://github.com/ozmartian/vidcutter/releases",
+    "features": [
+      "Simple clip cutting and joining",
+      "SmartCut for frame-accurate edits",
+      "Thumbnail-based clip preview",
+      "No re-encoding for standard cuts",
+      "Lightweight and quick to learn"
+    ],
+    "license": "Open Source",
+    "name": "VidCutter",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "vidcutter",
+    "tagline": "Dead-simple open-source trimming and joining.",
+    "featured": false
+  },
+  {
+    "accentColor": "#005BAA",
+    "category": "video-editing",
+    "description": "VSDC's free edition packs in tools rarely given away, including chroma key, masking and a wide set of visual effects, and it runs well even on modest PCs. Some advanced features are reserved for the Pro version, but the free editor is generous for everyday projects.",
+    "developer": "Flash-Integro",
+    "downloadUrl": "https://www.videosoftdev.com/free-video-editor/download",
+    "features": [
+      "Chroma key and green-screen removal",
+      "Masking, blending and many visual effects",
+      "Runs well on low-spec Windows PCs",
+      "Screen recorder and voice-over tools included",
+      "Direct export presets for social platforms"
+    ],
+    "license": "Free version",
+    "name": "VSDC Free Video Editor",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "vsdc-free-video-editor",
+    "tagline": "A feature-dense free editor made just for Windows.",
+    "featured": false
+  },
+  {
+    "name": "Canva",
+    "slug": "canva",
+    "category": "photo-design",
+    "tagline": "Template-driven design for social posts, posters and presentations",
+    "description": "Canva's desktop app brings its drag-and-drop design platform to Windows and Mac, with thousands of free templates for social posts, resumes, posters and presentations. The free plan covers the core editor and a large library of elements, making polished designs achievable without design training.",
+    "features": [
+      "Thousands of free design templates",
+      "Drag-and-drop editor, no skills needed",
+      "Free photos, elements and fonts library",
+      "Designs for social, print and documents",
+      "Desktop app with cloud sync"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Canva Pty Ltd",
+    "downloadUrl": "https://www.canva.com/download/",
+    "accentColor": "#00C4CC",
+    "featured": false
+  },
+  {
+    "name": "darktable",
+    "slug": "darktable",
+    "category": "photo-design",
+    "tagline": "Non-destructive RAW photo workflow and development studio",
+    "description": "darktable is an open-source photography workflow application that manages your photo library and develops RAW files without altering the originals. Its colour-accurate processing modules are aimed at photographers who shoot in RAW and want full control over every edit.",
+    "features": [
+      "Non-destructive RAW development",
+      "Library cataloguing and tagging",
+      "Advanced colour and tone modules",
+      "Tethered shooting support",
+      "GPU-accelerated processing"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "darktable Project",
+    "downloadUrl": "https://www.darktable.org/install/",
+    "accentColor": "#C0392B",
+    "featured": false
+  },
+  {
+    "name": "Figma",
+    "slug": "figma",
+    "category": "photo-design",
+    "tagline": "Collaborative interface design tool with a generous free plan",
+    "description": "Figma is a design platform for user interfaces, prototypes and design systems, and its desktop app brings the full editor to your PC with offline caching. The free Starter plan is enough for personal projects, learning UI design and small-scale collaboration.",
+    "features": [
+      "Vector UI design and prototyping",
+      "Real-time multi-user collaboration",
+      "Components and design systems",
+      "Auto layout for responsive designs",
+      "Free Starter plan for personal use"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Figma, Inc.",
+    "downloadUrl": "https://www.figma.com/downloads/",
+    "accentColor": "#1E1E1E",
+    "featured": false
+  },
+  {
+    "name": "GIMP",
+    "slug": "gimp",
+    "category": "photo-design",
+    "tagline": "Full-featured free image editor for retouching and artwork",
+    "description": "GIMP is a mature open-source raster editor used for photo retouching, image composition and original artwork. It offers layers, masks, advanced selection tools and a large plug-in ecosystem, making it the closest free equivalent to a professional photo studio on the desktop.",
+    "features": [
+      "Layers, masks and blend modes",
+      "Photo retouching and healing tools",
+      "Custom brushes and filters",
+      "Extensible with plug-ins and scripts",
+      "Opens and exports PSD and many formats"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "The GIMP Team",
+    "downloadUrl": "https://www.gimp.org/downloads/",
+    "accentColor": "#5C5543",
+    "featured": true
+  },
+  {
+    "name": "Inkscape",
+    "slug": "inkscape",
+    "category": "photo-design",
+    "tagline": "Professional vector graphics editor for logos and illustrations",
+    "description": "Inkscape is an open-source vector editor for creating logos, icons, diagrams and illustrations that scale to any size without losing quality. It works natively with SVG and offers powerful path, text and object tools comparable to commercial vector software.",
+    "features": [
+      "Full SVG editing and export",
+      "Bezier paths, nodes and boolean operations",
+      "Text on path and typography tools",
+      "Trace bitmap images into vectors",
+      "Export to PNG, PDF, EPS and more"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Inkscape Project",
+    "downloadUrl": "https://inkscape.org/release/",
+    "accentColor": "#1A1A2E",
+    "featured": false
+  },
+  {
+    "name": "IrfanView",
+    "slug": "irfanview",
+    "category": "photo-design",
+    "tagline": "Blazing-fast image viewer with conversion and basic editing",
+    "description": "IrfanView is a legendary lightweight image viewer that opens almost any graphic format in an instant. Beyond viewing, it handles batch conversion, slideshows, scanning and simple corrections, and it remains one of the fastest ways to browse large photo folders on Windows.",
+    "features": [
+      "Opens almost every image format",
+      "Batch conversion and renaming",
+      "Slideshow and thumbnail browsing",
+      "Basic editing and colour correction",
+      "Tiny footprint, extremely fast"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Irfan Skiljan",
+    "downloadUrl": "https://www.irfanview.com/main_download_engl.htm",
+    "accentColor": "#B03A2E",
+    "featured": false
+  },
+  {
+    "name": "Krita",
+    "slug": "krita",
+    "category": "photo-design",
+    "tagline": "Digital painting studio built for illustrators and concept artists",
+    "description": "Krita is an open-source painting program designed from the ground up for illustration, comics and concept art. Its brush engine, stabilisers and animation tools make digital drawing feel natural, whether you use a mouse or a graphics tablet.",
+    "features": [
+      "Natural brush engine with stabilisers",
+      "Comic and storyboard templates",
+      "Frame-by-frame animation tools",
+      "Layer management and wrap-around mode",
+      "Tablet pressure support"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Krita Foundation",
+    "downloadUrl": "https://krita.org/en/download/",
+    "accentColor": "#3E8EDE",
+    "featured": false
+  },
+  {
+    "name": "MyPaint",
+    "slug": "mypaint",
+    "category": "photo-design",
+    "tagline": "Distraction-free painting with a realistic brush feel",
+    "description": "MyPaint is an open-source drawing program that gets out of your way so you can paint on an infinite canvas with brushes that mimic real media. It is a favourite for sketching and expressive artwork with a graphics tablet.",
+    "features": [
+      "Infinite canvas for free sketching",
+      "Brushes that mimic real media",
+      "Minimal, distraction-free interface",
+      "Full graphics tablet support",
+      "Layer support for organised work"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "developer": "MyPaint Contributors",
+    "downloadUrl": "https://github.com/mypaint/mypaint/releases",
+    "accentColor": "#D35400",
+    "featured": false
+  },
+  {
+    "name": "Paint.NET",
+    "slug": "paint-net",
+    "category": "photo-design",
+    "tagline": "Fast, friendly image editor for everyday photo work on Windows",
+    "description": "Paint.NET is a free Windows image editor that sits comfortably between a basic paint program and a full professional suite. It supports layers, unlimited undo and a wide range of effects, with an interface that beginners can learn in minutes.",
+    "features": [
+      "Layers with blend modes",
+      "Unlimited undo history",
+      "Built-in effects and adjustments",
+      "Active plug-in community",
+      "Fast and lightweight on Windows"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "dotPDN LLC",
+    "downloadUrl": "https://www.getpaint.net/download.html",
+    "accentColor": "#3B6EA5",
+    "featured": false
+  },
+  {
+    "name": "Pinta",
+    "slug": "pinta",
+    "category": "photo-design",
+    "tagline": "Simple drawing and photo editing for quick everyday tasks",
+    "description": "Pinta is an open-source image editor modelled on the classic Paint.NET experience, built for quick drawing, cropping and photo touch-ups. It includes layers, unlimited undo and a wide range of adjustments and effects in a clean, approachable interface.",
+    "features": [
+      "Layers and blend modes",
+      "Unlimited undo history",
+      "Dozens of adjustments and effects",
+      "Drawing tools for shapes and text",
+      "Lightweight and easy to learn"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Pinta Project",
+    "downloadUrl": "https://www.pinta-project.com/releases/",
+    "accentColor": "#16A085",
+    "featured": false
+  },
+  {
+    "name": "RawTherapee",
+    "slug": "rawtherapee",
+    "category": "photo-design",
+    "tagline": "Powerful RAW converter with precise colour and detail control",
+    "description": "RawTherapee is an open-source RAW image processor that extracts maximum detail and colour fidelity from camera sensor data. It suits photographers who want fine-grained control over demosaicing, sharpening and noise reduction before exporting finished images.",
+    "features": [
+      "High-quality RAW demosaicing",
+      "Detailed sharpening and noise reduction",
+      "Batch processing with profiles",
+      "Before/after comparison views",
+      "Supports most camera RAW formats"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "RawTherapee Project",
+    "downloadUrl": "https://rawtherapee.com/downloads/",
+    "accentColor": "#7D3C98",
+    "featured": false
+  },
+  {
+    "name": "Scribus",
+    "slug": "scribus",
+    "category": "photo-design",
+    "tagline": "Open-source desktop publishing for magazines, books and flyers",
+    "description": "Scribus is a professional page layout program for producing print-ready magazines, brochures, books and posters. It supports CMYK colour, ICC colour management and PDF/X output, the standards commercial printers expect.",
+    "features": [
+      "Print-ready CMYK and spot colour support",
+      "Professional text and frame layout",
+      "PDF/X export for commercial printing",
+      "ICC colour management",
+      "Master pages and styles"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Scribus Team",
+    "downloadUrl": "https://www.scribus.net/downloads/stable-branch/",
+    "accentColor": "#005A8B",
+    "featured": false
+  },
+  {
+    "name": "Anytype",
+    "slug": "anytype",
+    "category": "office-productivity",
+    "tagline": "Local-first workspace for notes, tasks and knowledge",
+    "description": "Anytype is a local-first productivity workspace that combines notes, tasks, bookmarks and databases in one encrypted app that works without an account or internet connection. Objects and relations let you structure information your way while keeping full ownership of your data.",
+    "features": [
+      "Works fully offline, local-first storage",
+      "Notes, tasks, sets and collections",
+      "End-to-end encryption and data ownership",
+      "Templates and relation-based organisation",
+      "Free plan with local vault"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Any Association",
+    "downloadUrl": "https://download.anytype.io/",
+    "accentColor": "#FF6A00",
+    "featured": false
+  },
+  {
+    "name": "Apache OpenOffice",
+    "slug": "apache-openoffice",
+    "category": "office-productivity",
+    "tagline": "Long-established open-source office suite for documents and data",
+    "description": "Apache OpenOffice is a veteran open-source office suite covering documents, spreadsheets, presentations, drawings and databases. Its familiar, no-frills interface suits users who want dependable office tools in the open OpenDocument format.",
+    "features": [
+      "Writer, Calc, Impress, Draw and Base",
+      "Native OpenDocument format support",
+      "Reads Microsoft Office files",
+      "Built-in PDF export",
+      "Large template repository"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Apache Software Foundation",
+    "downloadUrl": "https://www.openoffice.org/download/",
+    "accentColor": "#0E85CD",
+    "featured": false
+  },
+  {
+    "name": "Calligra Suite",
+    "slug": "calligra-suite",
+    "category": "office-productivity",
+    "tagline": "KDE's integrated office suite with creative extras",
+    "description": "Calligra is an open-source office suite from the KDE community that combines word processing, spreadsheets and presentations with flowchart, project planning and database tools. Its dockable interface adapts well to wide screens and varied workflows.",
+    "features": [
+      "Words, Sheets and Stage applications",
+      "Flowchart and project planning tools",
+      "Database creator included",
+      "OpenDocument native formats",
+      "Dockable, flexible interface"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "developer": "KDE Community",
+    "downloadUrl": "https://calligra.org/download/",
+    "accentColor": "#1D99F3",
+    "featured": false
+  },
+  {
+    "name": "Evernote",
+    "slug": "evernote",
+    "category": "office-productivity",
+    "tagline": "Capture notes, web clips and documents in one searchable place",
+    "description": "Evernote is a well-known note-taking service for capturing ideas, clipping web pages and scanning documents into one searchable library. Its free plan covers the core note-taking experience on a limited basis, which suits light personal use and trying the platform before upgrading.",
+    "features": [
+      "Notes, notebooks and powerful search",
+      "Web clipper for articles and pages",
+      "Document scanning from mobile",
+      "Tags and reminders",
+      "Free plan for core note-taking"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Evernote Corporation",
+    "downloadUrl": "https://evernote.com/download",
+    "accentColor": "#00A82D",
+    "featured": false
+  },
+  {
+    "name": "FocusWriter",
+    "slug": "focuswriter",
+    "category": "office-productivity",
+    "tagline": "Distraction-free writing environment that hides everything else",
+    "description": "FocusWriter is an open-source writing app that fills your screen with nothing but your text, revealing its controls only when you move the mouse to the edges. Daily goals, timers and typewriter sounds help writers build a steady habit without distractions.",
+    "features": [
+      "Full-screen distraction-free writing",
+      "Daily word-count goals and timers",
+      "Scenes and document tabs",
+      "Typewriter sound effects option",
+      "Portable mode for USB drives"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Graeme Gott",
+    "downloadUrl": "https://gottcode.org/focuswriter/",
+    "accentColor": "#607D8B",
+    "featured": false
+  },
+  {
+    "name": "FreeOffice",
+    "slug": "freeoffice",
+    "category": "office-productivity",
+    "tagline": "Fast, faithful Microsoft Office alternative from SoftMaker",
+    "description": "FreeOffice is SoftMaker's free office suite, prized for how accurately it renders and saves Microsoft Office documents. TextMaker, PlanMaker and Presentations cover writing, calculations and slides in a ribbon interface that Office users will recognise immediately.",
+    "features": [
+      "TextMaker, PlanMaker and Presentations",
+      "High-fidelity Office file compatibility",
+      "Touch and ribbon interface options",
+      "Export to PDF and EPUB",
+      "Fast performance on modest PCs"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "SoftMaker Software GmbH",
+    "downloadUrl": "https://www.freeoffice.com/en/download",
+    "accentColor": "#00579B",
+    "featured": false
+  },
+  {
+    "name": "LibreOffice",
+    "slug": "libreoffice",
+    "category": "office-productivity",
+    "tagline": "Complete free office suite compatible with Microsoft Office files",
+    "description": "LibreOffice is a full open-source office suite with a word processor, spreadsheet, presentation tool, drawing app and database. It opens and saves Microsoft Office formats reliably, which makes it the most complete free replacement for paid office software.",
+    "features": [
+      "Writer, Calc, Impress, Draw and Base",
+      "Opens and edits Word, Excel and PowerPoint files",
+      "Export documents directly to PDF",
+      "Templates and extensions library",
+      "No account or subscription needed"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "The Document Foundation",
+    "downloadUrl": "https://www.libreoffice.org/download/",
+    "accentColor": "#18A303",
+    "featured": true
+  },
+  {
+    "name": "Logseq",
+    "slug": "logseq",
+    "category": "office-productivity",
+    "tagline": "Open-source outliner for notes, journals and knowledge management",
+    "description": "Logseq is an open-source, local-first outliner built around daily journals, linked pages and blocks that you can connect into a personal knowledge base. Your files stay on your computer as plain Markdown, and the app works fully offline with no account required.",
+    "features": [
+      "Daily journal and outliner workflow",
+      "Linked pages and block references",
+      "Local Markdown files you own",
+      "PDF annotation built in",
+      "Works offline, no account needed"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Logseq Team",
+    "downloadUrl": "https://logseq.com/",
+    "accentColor": "#002B36",
+    "featured": false
+  },
+  {
+    "name": "Microsoft OneNote",
+    "slug": "microsoft-onenote",
+    "category": "office-productivity",
+    "tagline": "Free-form digital notebook from Microsoft, free to use",
+    "description": "OneNote is Microsoft's free-form notebook where you can type, write, draw and clip content anywhere on a page, organised into notebooks, sections and pages. The desktop app is free to use and syncs through a Microsoft account so your notes follow you across devices.",
+    "features": [
+      "Free-form pages: type, draw and clip anywhere",
+      "Notebooks, sections and page hierarchy",
+      "Ink and handwriting support",
+      "Web clipper and image text search",
+      "Syncs via free Microsoft account"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Microsoft Corporation",
+    "downloadUrl": "https://www.onenote.com/download",
+    "accentColor": "#7719AA",
+    "featured": false
+  },
+  {
+    "name": "Notepad++",
+    "slug": "notepad-plus-plus",
+    "category": "office-productivity",
+    "tagline": "Lightning-fast text and code editor loved by millions",
+    "description": "Notepad++ is a free Windows editor that replaces Notepad with tabbed editing, syntax highlighting for dozens of languages and powerful search across files. It is equally handy for quick notes, editing configuration files and light programming work.",
+    "features": [
+      "Tabbed editing for many files",
+      "Syntax highlighting for many languages",
+      "Find and replace across files",
+      "Macro recording and playback",
+      "Huge plug-in ecosystem"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Don Ho",
+    "downloadUrl": "https://notepad-plus-plus.org/downloads/",
+    "accentColor": "#4CAF50",
+    "featured": false
+  },
+  {
+    "name": "Obsidian",
+    "slug": "obsidian",
+    "category": "office-productivity",
+    "tagline": "Linked note-taking that turns your notes into a knowledge graph",
+    "description": "Obsidian stores your notes as plain Markdown files on your own computer and links them into a personal knowledge base you fully own. It is free for personal use, works completely offline and can be extended with hundreds of community plug-ins.",
+    "features": [
+      "Local Markdown notes you own",
+      "Backlinks and visual graph view",
+      "Canvas for visual thinking",
+      "Hundreds of community plug-ins",
+      "Free for personal use, fully offline"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Dynalist Inc.",
+    "downloadUrl": "https://obsidian.md/download",
+    "accentColor": "#7C3AED",
+    "featured": false
+  },
+  {
+    "name": "ONLYOFFICE Desktop Editors",
+    "slug": "onlyoffice",
+    "category": "office-productivity",
+    "tagline": "Office suite built around OOXML with collaboration options",
+    "description": "ONLYOFFICE Desktop Editors is a free office suite that treats Microsoft's OOXML formats as its native language, so Word, Excel and PowerPoint files keep their layout intact. Documents, spreadsheets and presentations can also connect to cloud services for collaborative editing.",
+    "features": [
+      "Documents, spreadsheets and presentations",
+      "Native DOCX, XLSX and PPTX editing",
+      "Connects to cloud for co-editing",
+      "Built-in PDF viewing and forms",
+      "Plugins for extended features"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Ascensio System SIA",
+    "downloadUrl": "https://www.onlyoffice.com/download-desktop.aspx",
+    "accentColor": "#FF6F3D",
+    "featured": false
+  },
+  {
+    "name": "Standard Notes",
+    "slug": "standard-notes",
+    "category": "office-productivity",
+    "tagline": "Encrypted notes app built for privacy and longevity",
+    "description": "Standard Notes is a note-taking app where every note is end-to-end encrypted before it leaves your device, so only you can read it. The free plan covers unlimited notes and devices with plain-text editing, making it a safe home for journals, lists and sensitive information.",
+    "features": [
+      "End-to-end encrypted by default",
+      "Unlimited notes and devices on free plan",
+      "Offline access on desktop",
+      "Plain text and checklist editors",
+      "Cross-platform sync"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Standard Notes",
+    "downloadUrl": "https://standardnotes.com/download",
+    "accentColor": "#086DA6",
+    "featured": false
+  },
+  {
+    "name": "WPS Office",
+    "slug": "wps-office",
+    "category": "office-productivity",
+    "tagline": "Lightweight office suite with strong Microsoft format compatibility",
+    "description": "WPS Office is a free office suite whose Writer, Spreadsheets and Presentation apps mirror the look and behaviour of Microsoft Office very closely. The free version handles everyday documents, school work and business files with excellent format compatibility and a built-in PDF reader.",
+    "features": [
+      "Writer, Spreadsheets and Presentation",
+      "Excellent DOCX, XLSX and PPTX compatibility",
+      "Built-in PDF viewing tools",
+      "Tabbed document interface",
+      "Cloud document storage option"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Kingsoft Office Software",
+    "downloadUrl": "https://www.wps.com/download/",
+    "accentColor": "#D81E06",
+    "featured": false
+  },
+  {
+    "name": "Adobe Acrobat Reader",
+    "slug": "adobe-acrobat-reader",
+    "category": "pdf-tools",
+    "tagline": "The standard free PDF reader from the creators of PDF",
+    "description": "Adobe Acrobat Reader is the free, official reader from the company that created the PDF format, ensuring documents display exactly as intended. It covers viewing, printing, commenting, form filling and signing, with optional cloud features through a free Adobe account.",
+    "features": [
+      "Reference-standard PDF rendering",
+      "Comment, highlight and add sticky notes",
+      "Fill forms and sign documents",
+      "Print and accessibility read-aloud",
+      "Optional free cloud storage and sharing"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Adobe Inc.",
+    "downloadUrl": "https://get.adobe.com/reader/",
+    "accentColor": "#EB1000",
+    "featured": false
+  },
+  {
+    "name": "Evince",
+    "slug": "evince",
+    "category": "pdf-tools",
+    "tagline": "Clean, simple GNOME document viewer for PDF and PostScript",
+    "description": "Evince is the GNOME desktop's document viewer, valued for its clean interface and dependable rendering of PDF, PostScript, DjVu and TIFF files. It offers search, thumbnails, annotations and printing in a lightweight package with no unnecessary extras.",
+    "features": [
+      "Clean, distraction-free reading view",
+      "Supports PDF, PostScript, DjVu and TIFF",
+      "Full-text search and page thumbnails",
+      "Annotations and form support",
+      "Lightweight and fast to open"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "developer": "GNOME Project",
+    "downloadUrl": "https://wiki.gnome.org/Apps/Evince/Downloads",
+    "accentColor": "#E66100",
+    "featured": false
+  },
+  {
+    "name": "Foxit PDF Reader",
+    "slug": "foxit-pdf-reader",
+    "category": "pdf-tools",
+    "tagline": "Fast, secure PDF reader with annotation and form tools",
+    "description": "Foxit PDF Reader is a popular free reader that opens PDFs quickly and adds solid annotation, form-filling and signing features on top. Its ribbon interface feels familiar to Office users, and connected features make sharing and reviewing documents straightforward.",
+    "features": [
+      "Fast viewing with tabbed documents",
+      "Annotate and comment on PDFs",
+      "Fill forms and add signatures",
+      "Connected review and sharing options",
+      "Accessibility and read-aloud support"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Foxit Software Inc.",
+    "downloadUrl": "https://www.foxit.com/pdf-reader/",
+    "accentColor": "#E31837",
+    "featured": false
+  },
+  {
+    "name": "Okular",
+    "slug": "okular",
+    "category": "pdf-tools",
+    "tagline": "Universal document viewer from KDE with annotation tools",
+    "description": "Okular is KDE's open-source universal document viewer for PDF, ePub, DjVu, images and even comic books. It includes annotation tools, form filling and digital signature verification, and it handles large documents smoothly across operating systems.",
+    "features": [
+      "Views PDF, ePub, DjVu and more formats",
+      "Annotations and review mark-up",
+      "Form filling and signature verification",
+      "Text selection and table extraction",
+      "Digital signing support"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "KDE Community",
+    "downloadUrl": "https://okular.kde.org/download/",
+    "accentColor": "#308BC5",
+    "featured": false
+  },
+  {
+    "name": "PDF-XChange Editor",
+    "slug": "pdf-xchange-editor",
+    "category": "pdf-tools",
+    "tagline": "Feature-rich PDF editor whose free version covers most tasks",
+    "description": "PDF-XChange Editor is a powerful Windows PDF editor whose free version already includes viewing, annotating, form filling and page manipulation. It is known for being fast with very large documents and for its deep set of commenting and measurement tools.",
+    "features": [
+      "Annotate, highlight and stamp PDFs",
+      "Fill and create PDF forms",
+      "Extract, rotate and reorder pages",
+      "OCR available for scanned pages",
+      "Fast with very large documents"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "PDF-XChange Co Ltd",
+    "downloadUrl": "https://www.pdf-xchange.com/product/pdf-xchange-editor/download",
+    "accentColor": "#005BAA",
+    "featured": false
+  },
+  {
+    "name": "PDF24 Creator",
+    "slug": "pdf24-creator",
+    "category": "pdf-tools",
+    "tagline": "Free all-in-one PDF toolbox and virtual printer for Windows",
+    "description": "PDF24 Creator installs a virtual printer and a toolbox of PDF utilities on Windows, all completely free. You can create PDFs from any printable application, then merge, split, compress, convert and protect files from one desktop launcher.",
+    "features": [
+      "Create PDF from any app via print",
+      "Merge, split and compress PDFs",
+      "Convert images and documents to PDF",
+      "Add passwords and signatures",
+      "Completely free, no watermarks"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "geek Software GmbH",
+    "downloadUrl": "https://tools.pdf24.org/en/creator",
+    "accentColor": "#1B7EC2",
+    "featured": false
+  },
+  {
+    "name": "PDFgear",
+    "slug": "pdfgear",
+    "category": "pdf-tools",
+    "tagline": "Completely free PDF editor with conversion and AI chat features",
+    "description": "PDFgear is a free PDF editor that charges nothing for its core tools, including editing text, converting between PDF and Office formats, merging, compressing and OCR. An AI assistant can summarise and answer questions about your documents.",
+    "features": [
+      "Edit PDF text and images for free",
+      "Convert PDF to and from Word, Excel and images",
+      "Merge, split and compress tools",
+      "OCR for scanned documents",
+      "AI chat to summarise documents"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "PDFgear",
+    "downloadUrl": "https://www.pdfgear.com/download/",
+    "accentColor": "#FF5A5F",
+    "featured": false
+  },
+  {
+    "name": "PDFsam Basic",
+    "slug": "pdfsam-basic",
+    "category": "pdf-tools",
+    "tagline": "Open-source tool to split, merge and rotate PDF files",
+    "description": "PDFsam Basic is a free open-source desktop app dedicated to manipulating PDF structure: merging files, splitting by page or size, extracting pages and rotating documents. It runs fully offline, so confidential documents never leave your computer.",
+    "features": [
+      "Merge multiple PDFs into one",
+      "Split by pages, bookmarks or size",
+      "Extract and rotate pages",
+      "Works fully offline for privacy",
+      "No watermarks or page limits"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Sober Lemur S.r.l.",
+    "downloadUrl": "https://pdfsam.org/download-pdfsam-basic/",
+    "accentColor": "#3D9970",
+    "featured": false
+  },
+  {
+    "name": "Sejda PDF Desktop",
+    "slug": "sejda-pdf-desktop",
+    "category": "pdf-tools",
+    "tagline": "Friendly PDF editor for everyday tasks, free for light use",
+    "description": "Sejda PDF Desktop brings Sejda's approachable PDF tools to your computer so files stay local while you edit text, merge, compress, convert and sign documents. The free version allows a few tasks per day, which covers occasional personal use well.",
+    "features": [
+      "Edit PDF text and add images",
+      "Merge, compress and convert PDFs",
+      "Fill forms and sign documents",
+      "Files processed locally on your PC",
+      "Free for a few tasks daily"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Sejda BV",
+    "downloadUrl": "https://www.sejda.com/desktop",
+    "accentColor": "#29ABE2",
+    "featured": false
+  },
+  {
+    "name": "Stirling-PDF",
+    "slug": "stirling-pdf",
+    "category": "pdf-tools",
+    "tagline": "Self-hosted PDF toolbox with dozens of tools, fully private",
+    "description": "Stirling-PDF is an open-source PDF toolbox you run on your own computer or server, offering dozens of tools for merging, splitting, converting, signing, redacting and OCR. Because everything runs locally, sensitive documents are never uploaded to a third-party website.",
+    "features": [
+      "Dozens of PDF tools in one app",
+      "Merge, split, convert, sign and redact",
+      "OCR for scanned documents",
+      "Runs locally or self-hosted with Docker",
+      "No uploads to external servers"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Stirling Tools",
+    "downloadUrl": "https://github.com/Stirling-Tools/Stirling-PDF/releases",
+    "accentColor": "#C0392B",
+    "featured": false
+  },
+  {
+    "name": "SumatraPDF",
+    "slug": "sumatrapdf",
+    "category": "pdf-tools",
+    "tagline": "Tiny, instant PDF reader that opens files in a blink",
+    "description": "SumatraPDF is a famously small and fast free reader for PDF, ePub, Mobi and comic book formats on Windows. It launches almost instantly, uses very little memory and keeps its interface clean, which makes it perfect for older PCs and quick reading.",
+    "features": [
+      "Extremely fast and lightweight",
+      "Reads PDF, ePub, Mobi, DjVu and comics",
+      "Portable version available",
+      "Keyboard-friendly navigation",
+      "No bloat, no ads, no sign-up"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Krzysztof Kowalczyk",
+    "downloadUrl": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
+    "accentColor": "#F5C518",
+    "featured": false
+  },
+  {
+    "name": "Xodo",
+    "slug": "xodo",
+    "category": "pdf-tools",
+    "tagline": "Free PDF reader and annotator with collaboration features",
+    "description": "Xodo is a free PDF reader and editor for Windows known for smooth reading, rich annotation tools and easy form filling and signing. It connects with popular cloud storage services so you can open, mark up and share documents from anywhere.",
+    "features": [
+      "Smooth reading with night mode",
+      "Annotate, highlight and draw on PDFs",
+      "Fill forms and sign documents",
+      "Connects to Drive, Dropbox and OneDrive",
+      "Real-time collaboration options"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Apryse (Xodo Technologies)",
+    "downloadUrl": "https://xodo.com/",
+    "accentColor": "#00A9CE",
+    "featured": false
+  },
+  {
+    "accentColor": "#0000CC",
+    "category": "audio-music",
+    "description": "Audacity is a long-running open-source audio editor for recording live sound, digitising old recordings and editing podcasts or music. It supports multi-track editing, a wide range of built-in effects and plug-ins, making it a practical first studio for beginners and experienced editors alike.",
+    "developer": "Muse Group",
+    "downloadUrl": "https://www.audacityteam.org/download/",
+    "features": [
+      "Multi-track recording and editing",
+      "Noise reduction, EQ and effects",
+      "Import and export many audio formats",
+      "Plug-in support including VST and Nyquist"
+    ],
+    "license": "Open Source",
+    "name": "Audacity",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "audacity",
+    "tagline": "Record and edit audio on multiple tracks",
+    "featured": true
+  },
+  {
+    "accentColor": "#F26722",
+    "category": "audio-music",
+    "description": "Cakewalk by BandLab is a full-featured digital audio workstation offered free, with unlimited audio and MIDI tracks, a mixing console and a suite of instruments and effects. It grew out of the long-running SONAR line and suits serious home-studio production.",
+    "developer": "BandLab Technologies",
+    "downloadUrl": "https://www.bandlab.com/products/cakewalk",
+    "features": [
+      "Unlimited audio and MIDI tracks",
+      "Mixing console and mastering tools",
+      "Built-in instruments and effects",
+      "VST plug-in support"
+    ],
+    "license": "Free",
+    "name": "Cakewalk by BandLab",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "cakewalk-by-bandlab",
+    "tagline": "A complete professional DAW, free from BandLab",
+    "featured": false
+  },
+  {
+    "accentColor": "#FA2C55",
+    "category": "audio-music",
+    "description": "iTunes for Windows organises music, films and podcasts in one library and handles syncing and backups for iPhone and iPad. It also provides access to the iTunes Store for purchasing and downloading media you own.",
+    "developer": "Apple Inc.",
+    "downloadUrl": "https://www.apple.com/itunes/",
+    "features": [
+      "Music, film and podcast library",
+      "Sync and back up iPhone and iPad",
+      "Access to the iTunes Store",
+      "CD import and playlist tools"
+    ],
+    "license": "Free",
+    "name": "iTunes",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "itunes",
+    "tagline": "Apple's media library and device sync for Windows",
+    "featured": false
+  },
+  {
+    "accentColor": "#10B146",
+    "category": "audio-music",
+    "description": "LMMS is an open-source digital audio workstation for composing melodies, mixing tracks and producing electronic music. It includes built-in instruments, a beat and bassline editor, and support for external plug-ins and MIDI keyboards.",
+    "developer": "LMMS Team",
+    "downloadUrl": "https://lmms.io/download",
+    "features": [
+      "Song editor and piano roll",
+      "Built-in synths and samples",
+      "Beat and bassline editor",
+      "VST and MIDI support"
+    ],
+    "license": "Open Source",
+    "name": "LMMS",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "lmms",
+    "tagline": "Make beats and full songs in a free studio",
+    "featured": false
+  },
+  {
+    "accentColor": "#E67E22",
+    "category": "audio-music",
+    "description": "The free version of MediaMonkey organises large media libraries, fixes tags and artwork, and syncs collections with phones and other devices. It is aimed at collectors who have outgrown a basic player and need stronger library tools.",
+    "developer": "Ventis Media Inc.",
+    "downloadUrl": "https://www.mediamonkey.com/download",
+    "features": [
+      "Library management for large collections",
+      "Auto-tagging from file names and online data",
+      "Sync with Android and iOS devices",
+      "CD ripping and format conversion"
+    ],
+    "license": "Free version",
+    "name": "MediaMonkey",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "mediamonkey",
+    "tagline": "Manage serious music and video collections",
+    "featured": false
+  },
+  {
+    "accentColor": "#1A6AC9",
+    "category": "audio-music",
+    "description": "Mixxx is open-source DJ software for mixing live sets on your computer, with support for popular DJ controllers and timecode vinyl. It includes beat detection, hot cues, looping and library management for preparing and performing sets.",
+    "developer": "Mixxx Team",
+    "downloadUrl": "https://mixxx.org/download/",
+    "features": [
+      "Four decks with hot cues and looping",
+      "Automatic BPM and key detection",
+      "Supports many DJ controllers",
+      "Live broadcasting and recording"
+    ],
+    "license": "Open Source",
+    "name": "Mixxx",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "mixxx",
+    "tagline": "Free DJ software with pro mixing features",
+    "featured": false
+  },
+  {
+    "accentColor": "#1F74BD",
+    "category": "audio-music",
+    "description": "MuseScore is an open-source notation program for creating professional-looking scores, from simple lead sheets to full orchestral parts. You can hear your work played back instantly, transpose it, and export it for printing or sharing.",
+    "developer": "Muse Group",
+    "downloadUrl": "https://musescore.org/en/download",
+    "features": [
+      "Full score notation editor",
+      "Instant playback with realistic sounds",
+      "Transpose and extract parts",
+      "Export to PDF, MusicXML and audio"
+    ],
+    "license": "Open Source",
+    "name": "MuseScore",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "musescore",
+    "tagline": "Write, play back and print sheet music",
+    "featured": false
+  },
+  {
+    "accentColor": "#2E7D6F",
+    "category": "audio-music",
+    "description": "Ocenaudio is a free audio editor designed to make everyday editing tasks quick and approachable. It offers real-time preview of effects, precise selection tools and a clear waveform view that stays responsive even with long files.",
+    "developer": "Ocenaudio Team",
+    "downloadUrl": "https://www.ocenaudio.com/download",
+    "features": [
+      "Real-time effect preview",
+      "Accurate waveform selection tools",
+      "Spectrogram view",
+      "Supports VST plug-ins"
+    ],
+    "license": "Free",
+    "name": "Ocenaudio",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "ocenaudio",
+    "tagline": "Fast, lightweight audio editing without the clutter",
+    "featured": false
+  },
+  {
+    "accentColor": "#1DB954",
+    "category": "audio-music",
+    "description": "The Spotify desktop app gives free, ad-supported access to a huge catalogue of songs, albums and podcasts. Free accounts can browse curated playlists, follow artists and listen on shuffle where applicable, with an optional paid upgrade available separately.",
+    "developer": "Spotify AB",
+    "downloadUrl": "https://www.spotify.com/download",
+    "features": [
+      "Streaming music and podcasts",
+      "Curated and personalised playlists",
+      "Follow artists and friends",
+      "Cross-device playback with Spotify Connect"
+    ],
+    "license": "Free version",
+    "name": "Spotify",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "spotify",
+    "tagline": "Stream music and podcasts on your desktop",
+    "featured": true
+  },
+  {
+    "accentColor": "#3B4A8C",
+    "category": "audio-music",
+    "description": "Tenacity is a community-maintained fork of Audacity focused on multi-track recording and editing without telemetry. It keeps the familiar workflow of its predecessor while being developed openly by volunteers.",
+    "developer": "Tenacity Team",
+    "downloadUrl": "https://tenacityaudio.org/",
+    "features": [
+      "Multi-track recording and editing",
+      "Built-in effects and analysis tools",
+      "Import and export common formats",
+      "No telemetry or tracking"
+    ],
+    "license": "Open Source",
+    "name": "Tenacity",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "tenacity",
+    "tagline": "Privacy-respecting fork of a classic audio editor",
+    "featured": false
+  },
+  {
+    "accentColor": "#00AEEF",
+    "category": "security-antivirus",
+    "description": "AdwCleaner, from Malwarebytes, is a small free tool focused on removing adware, browser hijackers, unwanted toolbars and potentially unwanted programs. It needs no installation and is often the quickest fix for a browser flooded with pop-ups.",
+    "developer": "Malwarebytes Inc.",
+    "downloadUrl": "https://www.malwarebytes.com/adwcleaner",
+    "features": [
+      "Removes adware and browser hijackers",
+      "Cleans unwanted toolbars and PUPs",
+      "No installation required",
+      "Fast, targeted scans"
+    ],
+    "license": "Free",
+    "name": "AdwCleaner",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "adwcleaner",
+    "tagline": "Clean adware, toolbars and browser hijackers",
+    "featured": false
+  },
+  {
+    "accentColor": "#FF7800",
+    "category": "security-antivirus",
+    "description": "Avast Free Antivirus provides real-time protection against viruses, malware and phishing, along with a Wi-Fi network inspector. It runs quietly in the background and updates its definitions automatically for everyday home use.",
+    "developer": "Avast Software (Gen Digital)",
+    "downloadUrl": "https://www.avast.com/free-antivirus-download",
+    "features": [
+      "Real-time antivirus protection",
+      "Wi-Fi network security scanning",
+      "Phishing and malicious site blocking",
+      "Automatic virus definition updates"
+    ],
+    "license": "Free version",
+    "name": "Avast Free Antivirus",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "avast-free-antivirus",
+    "tagline": "Free real-time antivirus protection for your PC",
+    "featured": false
+  },
+  {
+    "accentColor": "#00A651",
+    "category": "security-antivirus",
+    "description": "AVG AntiVirus Free protects against viruses, spyware and ransomware, and checks links and email attachments before they can cause harm. It also scans for performance issues and receives security updates automatically.",
+    "developer": "AVG Technologies (Gen Digital)",
+    "downloadUrl": "https://www.avg.com/en-us/free-antivirus-download",
+    "features": [
+      "Real-time virus and malware protection",
+      "Link and attachment checking",
+      "Ransomware protection features",
+      "Automatic security updates"
+    ],
+    "license": "Free version",
+    "name": "AVG AntiVirus Free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "avg-antivirus-free",
+    "tagline": "Essential free protection against viruses and malware",
+    "featured": false
+  },
+  {
+    "accentColor": "#ED1C24",
+    "category": "security-antivirus",
+    "description": "Bitdefender Antivirus Free is a stripped-back antivirus that focuses on core malware detection and removal with minimal user interaction. It scans automatically, blocks malicious websites and is designed to stay out of the way on a home PC.",
+    "developer": "Bitdefender",
+    "downloadUrl": "https://www.bitdefender.com/solutions/free.html",
+    "features": [
+      "Automatic malware scanning and removal",
+      "Anti-phishing protection",
+      "Advanced threat detection",
+      "Lightweight background operation"
+    ],
+    "license": "Free version",
+    "name": "Bitdefender Antivirus Free",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "bitdefender-antivirus-free",
+    "tagline": "Quiet, automatic free antivirus protection",
+    "featured": false
+  },
+  {
+    "accentColor": "#175DDC",
+    "category": "security-antivirus",
+    "description": "Bitwarden's desktop app gives you access to an encrypted vault for passwords, passkeys and secure notes, synced across your devices on the free plan. Its core software is open source and audited, and it works alongside Bitwarden's browser extensions and mobile apps.",
+    "developer": "Bitwarden Inc.",
+    "downloadUrl": "https://bitwarden.com/download/",
+    "features": [
+      "Encrypted vault for passwords and passkeys",
+      "Cross-device sync on free plan",
+      "Password generator",
+      "Two-factor authentication support"
+    ],
+    "license": "Open Source",
+    "name": "Bitwarden",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "bitwarden",
+    "tagline": "Open-source password manager for all your devices",
+    "featured": false
+  },
+  {
+    "accentColor": "#8B0000",
+    "category": "security-antivirus",
+    "description": "ClamWin is a free, open-source antivirus for Windows built on the ClamAV engine, offering scheduled scans and automatic definition updates. It is an on-demand scanner without a real-time resident shield, so many users run it as a second-opinion tool.",
+    "developer": "ClamWin Team",
+    "downloadUrl": "https://clamwin.com/content/view/18/46/",
+    "features": [
+      "Scheduled virus scanning",
+      "Automatic definition updates",
+      "Scan reports and quarantine",
+      "Outlook add-in for email scanning"
+    ],
+    "license": "Open Source",
+    "name": "ClamWin Free Antivirus",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "clamwin",
+    "tagline": "Open-source antivirus scanner for Windows",
+    "featured": false
+  },
+  {
+    "accentColor": "#4CAF50",
+    "category": "security-antivirus",
+    "description": "KeePass is an open-source password manager that stores your credentials in a single encrypted database file that you control locally. It includes a strong password generator and needs no account or subscription to use.",
+    "developer": "Dominik Reichl",
+    "downloadUrl": "https://keepass.info/download.html",
+    "features": [
+      "Local encrypted password database",
+      "Strong password generator",
+      "Auto-type for logins",
+      "No account or cloud required"
+    ],
+    "license": "Open Source",
+    "name": "KeePass Password Safe",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "keepass",
+    "tagline": "Store all your passwords in one encrypted vault",
+    "featured": true
+  },
+  {
+    "accentColor": "#69B946",
+    "category": "security-antivirus",
+    "description": "KeePassXC is an open-source, cross-platform fork of KeePassX that stores passwords in an encrypted local database compatible with KeePass format. It adds modern touches such as browser integration, a built-in TOTP feature and a password health check, with no cloud account needed.",
+    "developer": "KeePassXC Team",
+    "downloadUrl": "https://keepassxc.org/download/",
+    "features": [
+      "Encrypted local KeePass-format database",
+      "Browser integration",
+      "TOTP and password health reports",
+      "Password generator and auto-type"
+    ],
+    "license": "Open Source",
+    "name": "KeePassXC",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "keepassxc",
+    "tagline": "Cross-platform, community-driven password manager",
+    "featured": false
+  },
+  {
+    "accentColor": "#0D47A1",
+    "category": "security-antivirus",
+    "description": "Malwarebytes Free scans your PC for malware, adware and other threats that traditional antivirus tools sometimes miss, and removes what it finds. The free edition is an on-demand scanner and cleanup tool rather than a full real-time replacement for antivirus.",
+    "developer": "Malwarebytes Inc.",
+    "downloadUrl": "https://www.malwarebytes.com/mwb-download",
+    "features": [
+      "On-demand malware scanning",
+      "Removes adware and potentially unwanted programs",
+      "Threat detection using behavioural analysis",
+      "Simple, guided cleanup"
+    ],
+    "license": "Free version",
+    "name": "Malwarebytes Free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "malwarebytes-free",
+    "tagline": "On-demand scanning and malware removal",
+    "featured": false
+  },
+  {
+    "accentColor": "#6D4AFF",
+    "category": "security-antivirus",
+    "description": "Proton Pass is an encrypted password manager from the makers of Proton Mail, with a free plan that covers unlimited logins on unlimited devices. Its distinctive extra is hide-my-email aliases, which help keep your real address off sign-up forms.",
+    "developer": "Proton AG",
+    "downloadUrl": "https://proton.me/pass/download",
+    "features": [
+      "End-to-end encrypted vault",
+      "Unlimited logins on free plan",
+      "Hide-my-email aliases",
+      "Built-in two-factor authenticator on paid tiers"
+    ],
+    "license": "Free version",
+    "name": "Proton Pass",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "proton-pass",
+    "tagline": "Encrypted passwords with built-in email aliases",
+    "featured": false
+  },
+  {
+    "accentColor": "#005BAA",
+    "category": "security-antivirus",
+    "description": "The free edition of SUPERAntiSpyware scans for spyware, adware, trojans and other unwanted software and removes what it detects. It is commonly used as a supplementary scanner alongside a main antivirus program.",
+    "developer": "SUPERAntiSpyware",
+    "downloadUrl": "https://www.superantispyware.com/download.html",
+    "features": [
+      "Spyware and adware scanning",
+      "Quick, complete and custom scans",
+      "Quarantine and removal tools",
+      "Scan scheduling in free edition is limited"
+    ],
+    "license": "Free version",
+    "name": "SUPERAntiSpyware Free",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "superantispyware-free",
+    "tagline": "Dedicated spyware and adware removal",
+    "featured": false
+  },
+  {
+    "accentColor": "#2C3E50",
+    "category": "security-antivirus",
+    "description": "VeraCrypt is open-source encryption software that can create encrypted containers, encrypt whole partitions and protect an entire system drive. It is the successor to TrueCrypt and is widely used to keep sensitive data unreadable if a device is lost or stolen.",
+    "developer": "IDRIX",
+    "downloadUrl": "https://www.veracrypt.io/en/Downloads.html",
+    "features": [
+      "Encrypted file containers",
+      "Full partition and system encryption",
+      "On-the-fly encryption and decryption",
+      "Hidden volume support"
+    ],
+    "license": "Open Source",
+    "name": "VeraCrypt",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "veracrypt",
+    "tagline": "Strong disk encryption for files, drives and systems",
+    "featured": false
+  },
+  {
+    "accentColor": "#333333",
+    "category": "system-utilities",
+    "description": "7-Zip is a free, open-source file archiver that creates and extracts ZIP, 7z and many other formats with strong compression. It integrates into the Windows right-click menu and is a staple utility for handling downloads and backups.",
+    "developer": "Igor Pavlov",
+    "downloadUrl": "https://www.7-zip.org/download.html",
+    "features": [
+      "Creates and extracts 7z, ZIP, TAR and more",
+      "Strong AES-256 encryption for archives",
+      "Windows shell integration",
+      "Extracts RAR, ISO and many other formats"
+    ],
+    "license": "Open Source",
+    "name": "7-Zip",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "7-zip",
+    "tagline": "Free archiver with high compression",
+    "featured": true
+  },
+  {
+    "accentColor": "#FF6B35",
+    "category": "system-utilities",
+    "description": "balenaEtcher is a free, open-source tool for writing operating system images to SD cards and USB drives in three simple steps. It validates the write afterwards and protects against accidentally selecting a system drive, making it popular for Raspberry Pi and Linux installs.",
+    "developer": "Balena Ltd.",
+    "downloadUrl": "https://etcher.balena.io/",
+    "features": [
+      "Flash images in three steps",
+      "Validated flashing to catch failed writes",
+      "Protects against selecting system drives",
+      "Supports IMG, ISO and ZIP images"
+    ],
+    "license": "Open Source",
+    "name": "balenaEtcher",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "balena-etcher",
+    "tagline": "Flash OS images to SD cards and USB drives safely",
+    "featured": false
+  },
+  {
+    "accentColor": "#455A64",
+    "category": "system-utilities",
+    "description": "BleachBit is an open-source system cleaner that deletes caches, cookies, logs and temporary files from Windows, Linux and many applications. It can also shred files and wipe free space so deleted data is harder to recover.",
+    "developer": "BleachBit Team",
+    "downloadUrl": "https://www.bleachbit.org/download",
+    "features": [
+      "Cleans caches, cookies and logs",
+      "Supports many popular applications",
+      "File shredding and free-space wiping",
+      "Command-line and portable options"
+    ],
+    "license": "Open Source",
+    "name": "BleachBit",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "slug": "bleachbit",
+    "tagline": "Open-source cleaner that frees space and privacy",
+    "featured": false
+  },
+  {
+    "accentColor": "#C8202E",
+    "category": "system-utilities",
+    "description": "The free edition of CCleaner removes temporary files, browser traces and other clutter to free up space and reduce tracking. It also includes a registry cleaner, startup manager and an uninstaller for tidying a Windows PC.",
+    "developer": "Piriform (Gen Digital)",
+    "downloadUrl": "https://www.ccleaner.com/ccleaner/download",
+    "features": [
+      "Junk and temporary file cleaning",
+      "Browser history and cookie cleaning",
+      "Startup program manager",
+      "Built-in software uninstaller"
+    ],
+    "license": "Free version",
+    "name": "CCleaner Free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "ccleaner-free",
+    "tagline": "Clean junk files and protect your privacy",
+    "featured": false
+  },
+  {
+    "accentColor": "#6A1B9A",
+    "category": "system-utilities",
+    "description": "CPU-Z is a free system information tool that reports detailed details about your processor, motherboard, memory and graphics card. It is widely used to verify hardware, check memory timings and confirm that components are running as expected.",
+    "developer": "CPUID",
+    "downloadUrl": "https://www.cpuid.com/softwares/cpu-z.html",
+    "features": [
+      "Detailed CPU specification and clocks",
+      "Motherboard and chipset information",
+      "Memory type, size and timings",
+      "Basic benchmark and stress test"
+    ],
+    "license": "Free",
+    "name": "CPU-Z",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "cpu-z",
+    "tagline": "Detailed information about your processor and PC",
+    "featured": false
+  },
+  {
+    "accentColor": "#FF6600",
+    "category": "system-utilities",
+    "description": "Everything by voidtools indexes the file names on your NTFS drives so you can locate any file or folder almost instantly as you type. It uses very few resources, updates its index automatically and is far faster than Windows' built-in search for file names.",
+    "developer": "voidtools",
+    "downloadUrl": "https://www.voidtools.com/downloads/",
+    "features": [
+      "Instant file and folder search by name",
+      "Tiny, fast index with automatic updates",
+      "Filters and search operators",
+      "Portable version available"
+    ],
+    "license": "Free",
+    "name": "Everything",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "everything-voidtools",
+    "tagline": "Find any file on your PC instantly by name",
+    "featured": false
+  },
+  {
+    "accentColor": "#005A9C",
+    "category": "system-utilities",
+    "description": "HWMonitor reads your PC's main health sensors and displays temperatures, voltages, fan speeds and power use in one simple window. It is useful for checking whether a system is overheating or a fan has stopped working.",
+    "developer": "CPUID",
+    "downloadUrl": "https://www.cpuid.com/softwares/hwmonitor.html",
+    "features": [
+      "CPU and GPU temperature readings",
+      "Voltage, power and fan speed monitoring",
+      "Drive temperature via S.M.A.R.T.",
+      "Min and max value tracking"
+    ],
+    "license": "Free",
+    "name": "HWMonitor",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "hwmonitor",
+    "tagline": "Watch temperatures, voltages and fan speeds",
+    "featured": false
+  },
+  {
+    "accentColor": "#0078D4",
+    "category": "system-utilities",
+    "description": "PowerToys is Microsoft's open-source set of utilities for Windows power users, including a quick launcher, advanced window layouts, a bulk file renamer and text extraction from anywhere on screen. New tools are added regularly and each one can be switched on or off individually.",
+    "developer": "Microsoft",
+    "downloadUrl": "https://github.com/microsoft/PowerToys/releases",
+    "features": [
+      "PowerToys Run quick launcher",
+      "FancyZones window layouts",
+      "PowerRename bulk renaming",
+      "Text Extractor and Color Picker"
+    ],
+    "license": "Open Source",
+    "name": "Microsoft PowerToys",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "microsoft-powertoys",
+    "tagline": "Power-user utilities from Microsoft",
+    "featured": false
+  },
+  {
+    "accentColor": "#7CB342",
+    "category": "system-utilities",
+    "description": "PeaZip is a free, open-source archive manager that can open and create a very large number of compressed formats. Beyond basic zipping, it offers secure deletion, file splitting, archive conversion and password management tools.",
+    "developer": "PeaZip Team",
+    "downloadUrl": "https://peazip.github.io/",
+    "features": [
+      "Supports over 200 archive formats",
+      "Archive conversion and repair tools",
+      "Secure file deletion",
+      "Split and join large files"
+    ],
+    "license": "Open Source",
+    "name": "PeaZip",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "peazip",
+    "tagline": "Open-source archiver supporting 200+ formats",
+    "featured": false
+  },
+  {
+    "accentColor": "#0078B8",
+    "category": "system-utilities",
+    "description": "The free version of Recuva scans hard drives, memory cards and USB sticks for files you deleted by accident and attempts to restore them. A wizard guides you by file type and location, and a deep scan mode looks harder for damaged or long-deleted files.",
+    "developer": "Piriform (Gen Digital)",
+    "downloadUrl": "https://www.ccleaner.com/recuva",
+    "features": [
+      "Recovers deleted photos, documents and more",
+      "Works on drives, cards and USB sticks",
+      "Deep scan for hard-to-find files",
+      "Securely overwrite deleted files"
+    ],
+    "license": "Free version",
+    "name": "Recuva",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "recuva",
+    "tagline": "Recover deleted files from drives and cards",
+    "featured": false
+  },
+  {
+    "accentColor": "#1976D2",
+    "category": "system-utilities",
+    "description": "The free version of Revo Uninstaller removes programs and then scans for leftover files, folders and registry entries that normal uninstallers leave behind. It also includes extra cleaning tools for browsers, junk files and startup items.",
+    "developer": "VS Revo Group",
+    "downloadUrl": "https://www.revouninstaller.com/products/revo-uninstaller-free/",
+    "features": [
+      "Uninstall with leftover scanning",
+      "Removes files, folders and registry traces",
+      "Startup and browser cleaners",
+      "Junk files cleaner"
+    ],
+    "license": "Free version",
+    "name": "Revo Uninstaller Free",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "revo-uninstaller-free",
+    "tagline": "Uninstall programs and remove their leftovers",
+    "featured": false
+  },
+  {
+    "accentColor": "#000000",
+    "category": "system-utilities",
+    "description": "Rufus is a small, open-source utility that formats USB drives and makes them bootable from ISO images, such as Windows or Linux installers. It is portable, needs no installation and is known for its speed compared with similar tools.",
+    "developer": "Pete Batard",
+    "downloadUrl": "https://rufus.ie/",
+    "features": [
+      "Creates bootable USB from ISO files",
+      "Supports Windows and Linux installers",
+      "Portable, no installation needed",
+      "Checks drives for bad blocks"
+    ],
+    "license": "Open Source",
+    "name": "Rufus",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "rufus",
+    "tagline": "Create bootable USB drives from ISO files",
+    "featured": false
+  },
+  {
+    "accentColor": "#2E7CB6",
+    "category": "system-utilities",
+    "description": "TreeSize Free scans a drive or folder and shows, in a clear tree view, which folders are using the most space. It is the quickest way to find the large files and forgotten folders behind a full disk.",
+    "developer": "JAM Software",
+    "downloadUrl": "https://www.jam-software.com/treesize_free",
+    "features": [
+      "Folder size breakdown in tree view",
+      "Scans local drives and network shares",
+      "Details view with file counts and dates",
+      "Touch-friendly interface"
+    ],
+    "license": "Free version",
+    "name": "TreeSize Free",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "treesize-free",
+    "tagline": "See exactly what is filling up your drive",
+    "featured": false
+  },
+  {
+    "accentColor": "#1565C0",
+    "category": "system-utilities",
+    "description": "Ventoy is an open-source tool that turns a USB drive into a multi-boot device: install Ventoy once, then simply copy ISO files onto the stick and choose which one to boot from a menu. It removes the need to reformat the drive for every new installer.",
+    "developer": "Ventoy Team",
+    "downloadUrl": "https://www.ventoy.net/en/download.html",
+    "features": [
+      "Boot multiple ISOs from one USB drive",
+      "No reformatting when adding images",
+      "Supports Secure Boot",
+      "Works with ISO, WIM, IMG and other formats"
+    ],
+    "license": "Open Source",
+    "name": "Ventoy",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "slug": "ventoy",
+    "tagline": "One USB stick, many bootable ISO files",
+    "featured": false
+  },
+  {
+    "accentColor": "#00897B",
+    "category": "system-utilities",
+    "description": "WinDirStat is an open-source disk usage analyser that shows your files as a treemap of coloured rectangles, so the biggest space hogs stand out immediately. A directory list and file-type statistics help you decide what to delete or move.",
+    "developer": "WinDirStat Team",
+    "downloadUrl": "https://windirstat.net/download.html",
+    "features": [
+      "Treemap view of disk usage",
+      "Directory list sorted by size",
+      "File extension statistics",
+      "Built-in cleanup actions"
+    ],
+    "license": "Open Source",
+    "name": "WinDirStat",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "windirstat",
+    "tagline": "Visualise disk usage with a colourful treemap",
+    "featured": false
+  },
+  {
+    "accentColor": "#E67E22",
+    "category": "download-internet",
+    "description": "Advanced IP Scanner scans your local network in seconds and lists connected devices with their names, IP and MAC addresses, and manufacturers. It can also detect shared folders and remote services, and integrates with remote desktop tools for quick access.",
+    "developer": "Famatech",
+    "downloadUrl": "https://www.advanced-ip-scanner.com/download",
+    "features": [
+      "Fast scan of local network devices",
+      "Shows IP, MAC address and device name",
+      "Detects shared folders and HTTP/FTP services",
+      "Remote shutdown and Wake-on-LAN",
+      "No installation needed in portable mode"
+    ],
+    "license": "Free",
+    "name": "Advanced IP Scanner",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "advanced-ip-scanner",
+    "tagline": "Quickly find every device connected to your local network.",
+    "featured": false
+  },
+  {
+    "accentColor": "#1A5276",
+    "category": "download-internet",
+    "description": "Deluge is an open-source torrent client built around a core-and-plugins design, so you only add the features you actually need. It can run as a desktop app, a background daemon, or through a web interface, which makes it popular on home servers as well as PCs.",
+    "developer": "Deluge Team",
+    "downloadUrl": "https://deluge-torrent.org/downloads",
+    "features": [
+      "Plugin system for extra features",
+      "Desktop, daemon and web interfaces",
+      "Full encryption support",
+      "Bandwidth scheduler and speed limits",
+      "RSS and notifications via plugins"
+    ],
+    "license": "Open Source",
+    "name": "Deluge",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "deluge",
+    "tagline": "A modular torrent client you extend with plugins.",
+    "featured": false
+  },
+  {
+    "accentColor": "#BF0000",
+    "category": "download-internet",
+    "description": "FileZilla Client connects to FTP, FTPS and SFTP servers so you can upload and download files for websites and servers. Its side-by-side local and remote panes, transfer queue, and site manager make routine file work straightforward.",
+    "developer": "Tim Kosse",
+    "downloadUrl": "https://filezilla-project.org/download.php?type=client",
+    "features": [
+      "FTP, FTPS and SFTP support",
+      "Drag-and-drop transfers with a queue",
+      "Site manager for saved connections",
+      "Remote file editing and searching",
+      "Transfer speed limits"
+    ],
+    "license": "Open Source",
+    "name": "FileZilla Client",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "filezilla-client",
+    "tagline": "The long-standing free FTP client for moving files to servers.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2E7D32",
+    "category": "download-internet",
+    "description": "Free Download Manager splits files into segments and downloads them in parallel to make better use of your connection. It also handles torrents, resumes interrupted transfers, and lets you preview media files before a download finishes.",
+    "developer": "Free Download Manager Team",
+    "downloadUrl": "https://www.freedownloadmanager.org/download.htm",
+    "features": [
+      "Accelerated downloads with file segmentation",
+      "Built-in torrent downloading",
+      "Resume for broken or paused transfers",
+      "Remote control via mobile app",
+      "Traffic limits and download scheduling"
+    ],
+    "license": "Free",
+    "name": "Free Download Manager",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "free-download-manager",
+    "tagline": "A capable download accelerator and torrent client in one free package.",
+    "featured": false
+  },
+  {
+    "accentColor": "#1565C0",
+    "category": "download-internet",
+    "description": "JDownloader 2 watches your clipboard for links and queues downloads from a wide range of hosting services with minimal manual work. It can handle CAPTCHAs with prompts, extract archives automatically after downloading, and be managed remotely through a web interface.",
+    "developer": "AppWork GmbH",
+    "downloadUrl": "https://jdownloader.org/download/index",
+    "features": [
+      "Automatic link grabbing from clipboard",
+      "Support for many file hosting services",
+      "Automatic archive extraction",
+      "Remote management via MyJDownloader",
+      "Pause, resume and bandwidth controls"
+    ],
+    "license": "Open Source",
+    "name": "JDownloader 2",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "jdownloader-2",
+    "tagline": "Automates downloads from hundreds of file hosting sites.",
+    "featured": false
+  },
+  {
+    "accentColor": "#5E35B1",
+    "category": "download-internet",
+    "description": "Motrix is an open-source download manager with a tidy interface that handles regular downloads, BitTorrent files and magnet links in one place. It supports many simultaneous tasks, speed limits, and automatic tracker updates to help torrents connect faster.",
+    "developer": "Motrix Project",
+    "downloadUrl": "https://motrix.app/download",
+    "features": [
+      "HTTP, BitTorrent and magnet downloads",
+      "Up to 10 simultaneous tasks",
+      "Per-task and global speed limits",
+      "Automatic tracker list updates",
+      "Dark mode and system tray operation"
+    ],
+    "license": "Open Source",
+    "name": "Motrix",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "motrix",
+    "tagline": "A clean, modern download manager for HTTP, torrents and magnets.",
+    "featured": false
+  },
+  {
+    "accentColor": "#000000",
+    "category": "download-internet",
+    "description": "PuTTY lets you open secure SSH, Telnet and serial sessions to remote machines from a small, single-purpose program. It has been a standard tool for server administrators for years because it is reliable, portable, and needs no installation to be useful.",
+    "developer": "Simon Tatham",
+    "downloadUrl": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
+    "features": [
+      "SSH, Telnet and serial connections",
+      "Saved session profiles",
+      "Port forwarding and tunneling",
+      "Key generation companion tools included",
+      "No installation required for basic use"
+    ],
+    "license": "Open Source",
+    "name": "PuTTY",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "putty",
+    "tagline": "The classic free SSH and Telnet client for Windows.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2F67BA",
+    "category": "download-internet",
+    "description": "qBittorrent is an open-source torrent client designed as a clean alternative to older, cluttered clients. It includes an integrated search engine, RSS feed support, and a web interface for managing downloads from another device, all without advertising.",
+    "developer": "The qBittorrent Project",
+    "downloadUrl": "https://www.qbittorrent.org/download",
+    "features": [
+      "No ads or bundled extras",
+      "Integrated torrent search engine",
+      "RSS support with download rules",
+      "Web UI for remote control",
+      "Sequential downloading and bandwidth scheduling"
+    ],
+    "license": "Open Source",
+    "name": "qBittorrent",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "qbittorrent",
+    "tagline": "A lightweight, ad-free torrent client with a familiar interface.",
+    "featured": true
+  },
+  {
+    "accentColor": "#D32F2F",
+    "category": "download-internet",
+    "description": "Transmission is an open-source torrent client known for using very few system resources while still covering the essentials. It offers encryption, magnet link support, per-torrent speed limits, and a simple interface that suits both desktop use and always-on machines.",
+    "developer": "Transmission Project",
+    "downloadUrl": "https://transmissionbt.com/download",
+    "features": [
+      "Very low memory and CPU use",
+      "Magnet links and peer encryption",
+      "Per-torrent and global speed limits",
+      "Web interface and remote control",
+      "Blocklists for bad peers"
+    ],
+    "license": "Open Source",
+    "name": "Transmission",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "transmission",
+    "tagline": "A fast, minimal torrent client that stays out of your way.",
+    "featured": false
+  },
+  {
+    "accentColor": "#3D7A33",
+    "category": "download-internet",
+    "description": "WinSCP is a free Windows tool for transferring files over SFTP, SCP, FTP and WebDAV, with strong support for SSH security. Beyond transfers, it can synchronize folders, edit remote files, and automate repeat jobs with scripts.",
+    "developer": "Martin Přikryl",
+    "downloadUrl": "https://winscp.net/eng/download.php",
+    "features": [
+      "SFTP, SCP, FTP and WebDAV support",
+      "Folder synchronization",
+      "Built-in text editor for remote files",
+      "Scripting and automation support",
+      "Explorer or Commander interface styles"
+    ],
+    "license": "Open Source",
+    "name": "WinSCP",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "winscp",
+    "tagline": "Secure file transfer for Windows with a two-pane file manager.",
+    "featured": false
+  },
+  {
+    "accentColor": "#1679A7",
+    "category": "download-internet",
+    "description": "Wireshark captures network traffic and lets you inspect hundreds of protocols in detail, which makes it invaluable for troubleshooting and learning how networks work. Powerful display filters help you isolate a single conversation or problem from a large capture.",
+    "developer": "The Wireshark Team",
+    "downloadUrl": "https://www.wireshark.org/download.html",
+    "features": [
+      "Live capture and offline analysis",
+      "Deep inspection of hundreds of protocols",
+      "Powerful filtering and search",
+      "Conversation and flow statistics",
+      "Reads many capture file formats"
+    ],
+    "license": "Open Source",
+    "name": "Wireshark",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "wireshark",
+    "tagline": "See exactly what is happening on your network, packet by packet.",
+    "featured": false
+  },
+  {
+    "accentColor": "#00838F",
+    "category": "download-internet",
+    "description": "Xtreme Download Manager, or XDM, intercepts downloads from your browser and accelerates them by splitting files into segments. It can also save streaming videos from many sites, convert files after downloading, and resume transfers that were interrupted.",
+    "developer": "Subhra Das Gupta",
+    "downloadUrl": "https://xtremedownloadmanager.com/",
+    "features": [
+      "Browser integration for download capture",
+      "Streaming video downloading",
+      "Segmented acceleration and resume",
+      "Built-in file converter",
+      "Download scheduling and queue management"
+    ],
+    "license": "Open Source",
+    "name": "Xtreme Download Manager",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "xtreme-download-manager",
+    "tagline": "Grabs downloads and streaming video straight from your browser.",
+    "featured": false
+  },
+  {
+    "accentColor": "#5865F2",
+    "category": "communication",
+    "description": "Discord lets you create or join servers organized into text and voice channels for gaming groups, study circles, and communities of any kind. Voice chat, screen sharing and streaming are built in, so a group can talk and share without extra tools.",
+    "developer": "Discord Inc.",
+    "downloadUrl": "https://discord.com/download",
+    "features": [
+      "Text, voice and video channels",
+      "Screen sharing and live streaming",
+      "Servers for public or private communities",
+      "Direct messages and group chats",
+      "Roles and moderation tools"
+    ],
+    "license": "Free",
+    "name": "Discord",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "discord",
+    "tagline": "Voice, video and text hangouts for communities and friends.",
+    "featured": true
+  },
+  {
+    "accentColor": "#0DBD8B",
+    "category": "communication",
+    "description": "Element is an open-source messaging app based on the Matrix protocol, so you are not locked into a single company's servers. It offers end-to-end encrypted rooms, voice and video calls, and bridges that can connect conversations from other networks.",
+    "developer": "Element (New Vector Ltd)",
+    "downloadUrl": "https://element.io/download",
+    "features": [
+      "End-to-end encrypted rooms",
+      "Decentralized Matrix network",
+      "Voice and video calls",
+      "Self-hosting option for full control",
+      "Bridges to other chat networks"
+    ],
+    "license": "Open Source",
+    "name": "Element",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "element",
+    "tagline": "Decentralized, encrypted chat built on the Matrix network.",
+    "featured": false
+  },
+  {
+    "accentColor": "#0F7BD4",
+    "category": "communication",
+    "description": "eM Client combines email with calendar, contacts and tasks in a familiar Outlook-style layout. Its free license covers personal use with up to two accounts, and setup is quick thanks to automatic configuration for most major mail services.",
+    "developer": "eM Client s.r.o.",
+    "downloadUrl": "https://www.emclient.com/download",
+    "features": [
+      "Email, calendar, contacts and tasks",
+      "Automatic setup for major providers",
+      "Conversation view and quick search",
+      "Built-in translation for messages",
+      "PGP encryption support"
+    ],
+    "license": "Free version",
+    "name": "eM Client",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "em-client",
+    "tagline": "Email, calendar and contacts together, free for personal use.",
+    "featured": false
+  },
+  {
+    "accentColor": "#50508A",
+    "category": "communication",
+    "description": "Ferdium lets you add services like WhatsApp Web, Telegram, Slack and email web apps into a single window with separate workspaces. It helps cut tab clutter, supports notification controls per service, and is an open-source continuation of the Franz concept.",
+    "developer": "Ferdium Contributors",
+    "downloadUrl": "https://ferdium.org/download",
+    "features": [
+      "Combine many web services in one app",
+      "Workspaces for work and personal use",
+      "Per-service notifications and mute",
+      "No mandatory account or tracking",
+      "Supports custom services"
+    ],
+    "license": "Open Source",
+    "name": "Ferdium",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "ferdium",
+    "tagline": "All your chat and web services in one organized window.",
+    "featured": false
+  },
+  {
+    "accentColor": "#3B82F6",
+    "category": "communication",
+    "description": "Mailspring brings your email accounts together in a clean unified inbox with fast search and useful touches like read receipts and send-later in its feature set. The free version covers everyday email well and feels noticeably more modern than many older desktop clients.",
+    "developer": "Foundry 376, LLC",
+    "downloadUrl": "https://getmailspring.com/download",
+    "features": [
+      "Unified inbox for multiple accounts",
+      "Fast full-text search",
+      "Snooze and send later options",
+      "Themes and customizable layout",
+      "Touch and gesture support"
+    ],
+    "license": "Free version",
+    "name": "Mailspring",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "mailspring",
+    "tagline": "A polished email client with a unified inbox and smart search.",
+    "featured": false
+  },
+  {
+    "accentColor": "#6264A7",
+    "category": "communication",
+    "description": "The free version of Microsoft Teams combines chat, video meetings and file sharing in one app for work groups, classes and personal circles. It ties in with Microsoft account sign-in and makes it easy to schedule calls and collaborate on shared documents.",
+    "developer": "Microsoft Corporation",
+    "downloadUrl": "https://www.microsoft.com/en-us/microsoft-teams/download-app",
+    "features": [
+      "Group chat and channels",
+      "Video meetings and screen sharing",
+      "File sharing and collaboration",
+      "Calendar and meeting scheduling",
+      "Works with a free Microsoft account"
+    ],
+    "license": "Free version",
+    "name": "Microsoft Teams",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "microsoft-teams",
+    "tagline": "Chat, meet and share files with your team or family.",
+    "featured": false
+  },
+  {
+    "accentColor": "#0060DF",
+    "category": "communication",
+    "description": "Thunderbird manages multiple email accounts in one place with tabs, powerful search, and strong spam filtering. It also includes a calendar and address book, and can be extended with add-ons while keeping your mail under your own control on your PC.",
+    "developer": "MZLA Technologies Corporation",
+    "downloadUrl": "https://www.thunderbird.net/en-US/download/",
+    "features": [
+      "Multiple email accounts in one inbox view",
+      "Calendar and address book built in",
+      "Spam and phishing protection",
+      "Powerful search and message filters",
+      "Add-ons for extra features"
+    ],
+    "license": "Open Source",
+    "name": "Mozilla Thunderbird",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "mozilla-thunderbird",
+    "tagline": "A free, full-featured email client from the Mozilla community.",
+    "featured": false
+  },
+  {
+    "accentColor": "#7A4E8C",
+    "category": "communication",
+    "description": "Pidgin is a long-running open-source chat client that can connect to multiple messaging networks simultaneously through protocol plugins. Its plain, lightweight interface appeals to users who want several accounts open without running several separate apps.",
+    "developer": "Pidgin Developers",
+    "downloadUrl": "https://pidgin.im/install/",
+    "features": [
+      "Multiple accounts and networks in one window",
+      "Protocol support extended by plugins",
+      "Tabbed conversations",
+      "File transfers and chat logging",
+      "Lightweight and customizable"
+    ],
+    "license": "Open Source",
+    "name": "Pidgin",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "slug": "pidgin",
+    "tagline": "One simple client for many chat networks at once.",
+    "featured": false
+  },
+  {
+    "accentColor": "#3A76F0",
+    "category": "communication",
+    "description": "Signal Desktop is the companion app for the Signal private messenger, bringing encrypted chats, calls and group conversations to your computer. It links to your phone account and keeps the focus on privacy, with no ads or trackers.",
+    "developer": "Signal Messenger LLC",
+    "downloadUrl": "https://signal.org/download/",
+    "features": [
+      "End-to-end encrypted messages and calls",
+      "Group chats and media sharing",
+      "Disappearing messages",
+      "No ads or affiliate trackers",
+      "Links securely to your phone account"
+    ],
+    "license": "Open Source",
+    "name": "Signal Desktop",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "signal-desktop",
+    "tagline": "Private messaging with end-to-end encryption by default.",
+    "featured": false
+  },
+  {
+    "accentColor": "#611F69",
+    "category": "communication",
+    "description": "The free version of Slack organizes workplace communication into channels for projects and topics, alongside direct messages and quick voice huddles. Searchable history and a large library of app integrations help teams keep conversations and tools in one place.",
+    "developer": "Slack Technologies (Salesforce)",
+    "downloadUrl": "https://slack.com/downloads",
+    "features": [
+      "Channels for teams and projects",
+      "Direct messages and threads",
+      "Huddles for quick voice chats",
+      "Searchable message history",
+      "Integrations with popular work apps"
+    ],
+    "license": "Free version",
+    "name": "Slack",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "slack",
+    "tagline": "Channel-based messaging that keeps team work organized.",
+    "featured": false
+  },
+  {
+    "accentColor": "#229ED9",
+    "category": "communication",
+    "description": "Telegram Desktop gives you access to your Telegram chats on your computer, with messages stored in the cloud so everything stays in sync across devices. It supports very large groups and channels, fast file sharing, and stickers, GIFs and bots.",
+    "developer": "Telegram FZ-LLC",
+    "downloadUrl": "https://desktop.telegram.org/",
+    "features": [
+      "Cloud sync across all your devices",
+      "Large groups and broadcast channels",
+      "Send files of any type",
+      "Stickers, GIFs and inline bots",
+      "Multiple account support"
+    ],
+    "license": "Open Source",
+    "name": "Telegram Desktop",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "telegram-desktop",
+    "tagline": "Fast cloud messaging with huge groups and channels.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2D8CFF",
+    "category": "communication",
+    "description": "The free version of Zoom lets you host and join video meetings with screen sharing and in-meeting chat. It is widely used for classes, interviews and team calls because joining usually takes a single link, with no account needed for guests.",
+    "developer": "Zoom Communications, Inc.",
+    "downloadUrl": "https://zoom.us/download",
+    "features": [
+      "HD video and audio meetings",
+      "Screen and content sharing",
+      "Meeting chat and reactions",
+      "Virtual backgrounds",
+      "Join from a link without an account"
+    ],
+    "license": "Free version",
+    "name": "Zoom",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "zoom",
+    "tagline": "Video meetings that are simple to join and host.",
+    "featured": false
+  },
+  {
+    "accentColor": "#148EFF",
+    "category": "gaming",
+    "description": "The Battle.net desktop app installs, updates and launches Blizzard and Activision games such as World of Warcraft, Overwatch 2 and Call of Duty titles. It also provides friends, chat and voice communication across those games.",
+    "developer": "Blizzard Entertainment, Inc.",
+    "downloadUrl": "https://www.battle.net/download",
+    "features": [
+      "Install and update Blizzard/Activision games",
+      "Friends list and cross-game chat",
+      "Voice chat built in",
+      "News and patch notes per game",
+      "Single sign-in for all supported titles"
+    ],
+    "license": "Free",
+    "name": "Battle.net",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "battle-net",
+    "tagline": "Blizzard and Activision games in a single launcher.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FF4747",
+    "category": "gaming",
+    "description": "The EA app replaces Origin as Electronic Arts' PC platform for downloading and playing games like The Sims, EA Sports titles and Battlefield. It offers automatic updates, cloud saves on supported games, and a friends system that can connect with other platforms.",
+    "developer": "Electronic Arts Inc.",
+    "downloadUrl": "https://www.ea.com/ea-app",
+    "features": [
+      "Download and update EA games",
+      "Cloud saves on supported titles",
+      "Friends list with cross-platform links",
+      "EA Play subscription access",
+      "Background downloads and auto-updates"
+    ],
+    "license": "Free",
+    "name": "EA app",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "ea-app",
+    "tagline": "EA's current launcher for its PC games and EA Play.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2F2F2F",
+    "category": "gaming",
+    "description": "The Epic Games Launcher is the gateway to the Epic Games Store, where you can claim regularly offered free games and manage your library. It also installs and updates titles such as Fortnite and provides access to Unreal Engine tools.",
+    "developer": "Epic Games, Inc.",
+    "downloadUrl": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi",
+    "features": [
+      "Weekly free game giveaways",
+      "Store and library management",
+      "Automatic updates for installed games",
+      "Access to Fortnite and Unreal Engine",
+      "Friends and social features"
+    ],
+    "license": "Free",
+    "name": "Epic Games Launcher",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "epic-games-launcher",
+    "tagline": "Access the Epic Games Store and its weekly free games.",
+    "featured": false
+  },
+  {
+    "accentColor": "#86328A",
+    "category": "gaming",
+    "description": "GOG Galaxy manages games bought from GOG, a store known for DRM-free releases, and can also track games and friends from other platforms. It handles downloads, updates and rollback to earlier versions for supported titles.",
+    "developer": "GOG sp. z o.o.",
+    "downloadUrl": "https://www.gog.com/galaxy",
+    "features": [
+      "DRM-free game library management",
+      "Connect other platforms into one library",
+      "Automatic updates with version rollback",
+      "Cloud saves on supported games",
+      "Cross-platform friends list"
+    ],
+    "license": "Free",
+    "name": "GOG Galaxy",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "gog-galaxy",
+    "tagline": "One library for your GOG games and friends across platforms.",
+    "featured": false
+  },
+  {
+    "accentColor": "#B03A2E",
+    "category": "gaming",
+    "description": "MAME is a long-running open-source emulation project focused on documenting and preserving arcade machines and other classic systems. It is designed for legally obtained software for the systems it emulates, and is widely used by enthusiasts and historians alike.",
+    "developer": "MAMEdev Team",
+    "downloadUrl": "https://www.mamedev.org/release.html",
+    "features": [
+      "Emulates thousands of arcade systems",
+      "Strong focus on preservation accuracy",
+      "Configurable controls and video options",
+      "Regular open-source releases",
+      "Extensive built-in documentation"
+    ],
+    "license": "Open Source",
+    "name": "MAME",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "mame",
+    "tagline": "Preserving arcade and classic computer history through emulation.",
+    "featured": false
+  },
+  {
+    "accentColor": "#5B2EE5",
+    "category": "gaming",
+    "description": "PCSX2 is an open-source PlayStation 2 emulator for playing PS2 games you own on a computer, requiring your own console BIOS and game discs or images from them. It offers higher internal resolutions, save states, and wide controller support beyond the original hardware.",
+    "developer": "PCSX2 Team",
+    "downloadUrl": "https://pcsx2.net/downloads/",
+    "features": [
+      "Upscaled graphics beyond original hardware",
+      "Save states and memory card support",
+      "Wide controller compatibility",
+      "Per-game settings and patches",
+      "Active open-source development"
+    ],
+    "license": "Open Source",
+    "name": "PCSX2",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "pcsx2",
+    "tagline": "Play PlayStation 2 games you own on your PC.",
+    "featured": false
+  },
+  {
+    "accentColor": "#EF4118",
+    "category": "gaming",
+    "description": "Playnite imports your games from Steam, Epic, GOG and many other services into a single browsable library, so you do not have to remember which launcher owns which game. It tracks play time, supports themes and extensions, and can also include emulated games you own.",
+    "developer": "Josef Nemec",
+    "downloadUrl": "https://playnite.link/",
+    "features": [
+      "Unified library across many launchers",
+      "Play time and statistics tracking",
+      "Themes and extension support",
+      "Fullscreen controller-friendly mode",
+      "No account or tracking required"
+    ],
+    "license": "Open Source",
+    "name": "Playnite",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "playnite",
+    "tagline": "One open-source library for games from every launcher.",
+    "featured": false
+  },
+  {
+    "accentColor": "#F5A623",
+    "category": "gaming",
+    "description": "PPSSPP is an open-source PSP emulator that runs games you own at much higher resolutions than the original handheld, with texture upscaling and save states. It supports transferring saves from a real PSP and works with a wide range of controllers.",
+    "developer": "Henrik Rydgård",
+    "downloadUrl": "https://www.ppsspp.org/download/",
+    "features": [
+      "HD upscaling and texture filtering",
+      "Save states anywhere",
+      "Transfer saves from a real PSP",
+      "Controller and touchscreen support",
+      "Large game compatibility list"
+    ],
+    "license": "Open Source",
+    "name": "PPSSPP",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "ppsspp",
+    "tagline": "Play PSP games you own in crisp HD on PC.",
+    "featured": false
+  },
+  {
+    "accentColor": "#333333",
+    "category": "gaming",
+    "description": "RetroArch is an open-source frontend that runs emulation cores for many classic consoles and computers through one consistent interface. It is intended for playing games you own, and adds modern touches like shaders, save states, rewinding and netplay where cores support them.",
+    "developer": "Libretro Team",
+    "downloadUrl": "https://www.retroarch.com/?page=platforms",
+    "features": [
+      "Many emulation cores in one app",
+      "Save states and rewind support",
+      "Shaders and display filters",
+      "Netplay on supported cores",
+      "Controller auto-configuration"
+    ],
+    "license": "Open Source",
+    "name": "RetroArch",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "retroarch",
+    "tagline": "A single frontend for many classic-game emulation cores.",
+    "featured": false
+  },
+  {
+    "accentColor": "#1B78C4",
+    "category": "gaming",
+    "description": "Steam is Valve's platform for buying, downloading and playing PC games, with automatic updates and cloud saves for supported titles. It also adds friends, chat, achievements and a huge catalog of free-to-play games alongside paid releases.",
+    "developer": "Valve Corporation",
+    "downloadUrl": "https://store.steampowered.com/about/",
+    "features": [
+      "Huge store with regular sales",
+      "Automatic game updates",
+      "Cloud saves on supported games",
+      "Friends, chat and achievements",
+      "Many free-to-play titles"
+    ],
+    "license": "Free",
+    "name": "Steam",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "steam",
+    "tagline": "The biggest PC game store and library, all in one client.",
+    "featured": true
+  },
+  {
+    "accentColor": "#0070F3",
+    "category": "gaming",
+    "description": "Ubisoft Connect is the launcher for Ubisoft PC games such as Assassin's Creed, Far Cry and Rainbow Six Siege. It manages downloads and updates, and adds challenges, rewards and cross-progression features for supported titles.",
+    "developer": "Ubisoft Entertainment",
+    "downloadUrl": "https://www.ubisoft.com/en-us/ubisoft-connect/download",
+    "features": [
+      "Install and update Ubisoft games",
+      "Challenges and unlockable rewards",
+      "Cross-progression on supported games",
+      "Friends, chat and news feed",
+      "Cloud saves on supported titles"
+    ],
+    "license": "Free",
+    "name": "Ubisoft Connect",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "ubisoft-connect",
+    "tagline": "Ubisoft's hub for its games, rewards and challenges.",
+    "featured": false
+  },
+  {
+    "accentColor": "#3DDC84",
+    "category": "programming-development",
+    "description": "Android Studio is Google's official integrated development environment for building Android applications in Kotlin and Java. It includes a visual layout editor, a fast Android emulator, APK analysis tools and profiling features to build, test and optimise apps for phones, tablets and other devices.",
+    "developer": "Google",
+    "downloadUrl": "https://developer.android.com/studio",
+    "features": [
+      "Visual layout editor with preview",
+      "Fast built-in Android emulator",
+      "Support for Kotlin and Java",
+      "App profiling and APK analyser tools"
+    ],
+    "license": "Free",
+    "name": "Android Studio",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "android-studio",
+    "tagline": "The official IDE for Android app development.",
+    "featured": false
+  },
+  {
+    "accentColor": "#1B6AC9",
+    "category": "programming-development",
+    "description": "Apache NetBeans is an open-source development environment for Java, PHP, JavaScript and other languages, maintained by the Apache Software Foundation. It includes project templates, a GUI builder for Java desktop apps, debugging and profiling tools, and support for Maven and Gradle projects out of the box.",
+    "developer": "Apache Software Foundation",
+    "downloadUrl": "https://netbeans.apache.org/download/index.html",
+    "features": [
+      "Java, PHP and web language support",
+      "GUI builder for Java desktop apps",
+      "Maven and Gradle project support",
+      "Debugger and profiler included"
+    ],
+    "license": "Open Source",
+    "name": "Apache NetBeans",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "apache-netbeans",
+    "tagline": "A free IDE for Java, PHP and web development.",
+    "featured": false
+  },
+  {
+    "accentColor": "#3A7BD5",
+    "category": "programming-development",
+    "description": "Code::Blocks is a free, open-source integrated development environment designed for C, C++ and Fortran development. It supports multiple compilers including GCC and MSVC, offers syntax highlighting and code completion, and can be extended through a plugin framework to fit different workflows.",
+    "developer": "Code::Blocks Team",
+    "downloadUrl": "https://www.codeblocks.org/downloads/",
+    "features": [
+      "Built for C, C++ and Fortran",
+      "Supports GCC, MSVC and other compilers",
+      "Syntax highlighting and code completion",
+      "Plugin-based extensibility"
+    ],
+    "license": "Open Source",
+    "name": "Code::Blocks",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "code-blocks",
+    "tagline": "A free C and C++ IDE built around plugins.",
+    "featured": false
+  },
+  {
+    "accentColor": "#382116",
+    "category": "programming-development",
+    "description": "DBeaver Community is a free, open-source database management tool that connects to MySQL, PostgreSQL, SQLite, Oracle, SQL Server and many other databases through a single interface. It offers a SQL editor with completion, a visual data browser and editor, and diagram tools for exploring database structure.",
+    "developer": "DBeaver Corp",
+    "downloadUrl": "https://dbeaver.io/download/",
+    "features": [
+      "Connects to many popular databases",
+      "SQL editor with syntax highlighting",
+      "Browse and edit data in tables",
+      "ER diagrams for database structure"
+    ],
+    "license": "Open Source",
+    "name": "DBeaver Community",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "dbeaver-community",
+    "tagline": "One database tool for almost every database.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2C2255",
+    "category": "programming-development",
+    "description": "Eclipse is a widely used open-source integrated development environment, best known for Java development but extensible to many other languages through plugins. It offers a rich editor, incremental compilation, debugging and a marketplace of add-ons maintained by a large community and the Eclipse Foundation.",
+    "developer": "Eclipse Foundation",
+    "downloadUrl": "https://www.eclipse.org/downloads/",
+    "features": [
+      "Mature Java development tools",
+      "Extensible plugin ecosystem",
+      "Built-in debugger and refactoring",
+      "Marketplace for extra language support"
+    ],
+    "license": "Open Source",
+    "name": "Eclipse IDE",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "eclipse-ide",
+    "tagline": "A long-standing open-source IDE platform.",
+    "featured": false
+  },
+  {
+    "accentColor": "#F05033",
+    "category": "programming-development",
+    "description": "Git is a free and open source version control system designed to handle everything from small to very large projects with speed and efficiency. It lets developers branch, merge and track every change in their code, and it underpins collaboration on platforms like GitHub and GitLab.",
+    "developer": "Git Community",
+    "downloadUrl": "https://git-scm.com/downloads",
+    "features": [
+      "Distributed version control",
+      "Fast branching and merging",
+      "Full history tracking for every file",
+      "Command line tools plus Git Bash on Windows"
+    ],
+    "license": "Open Source",
+    "name": "Git",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "git",
+    "tagline": "The standard distributed version control system.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FE2857",
+    "category": "programming-development",
+    "description": "IntelliJ IDEA Community is the open-source edition of JetBrains' flagship IDE for JVM development, with strong support for Java and Kotlin. It provides intelligent code completion, refactoring tools, a built-in debugger and version control integration that help you write correct code faster.",
+    "developer": "JetBrains",
+    "downloadUrl": "https://www.jetbrains.com/idea/download/",
+    "features": [
+      "Smart completion for Java and Kotlin",
+      "Powerful refactoring tools",
+      "Built-in debugger and test runner",
+      "Integrated version control"
+    ],
+    "license": "Open Source",
+    "name": "IntelliJ IDEA Community",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "intellij-idea-community",
+    "tagline": "A smart Java and Kotlin IDE from JetBrains.",
+    "featured": false
+  },
+  {
+    "accentColor": "#339933",
+    "category": "programming-development",
+    "description": "Node.js is a JavaScript runtime built on Chrome's V8 engine that lets you build fast, scalable network applications and command-line tools with JavaScript. It ships with the npm package manager, giving access to a vast ecosystem of reusable libraries for web servers, APIs and automation.",
+    "developer": "OpenJS Foundation",
+    "downloadUrl": "https://nodejs.org/en/download",
+    "features": [
+      "JavaScript runtime based on V8",
+      "Includes the npm package manager",
+      "Event-driven, non-blocking I/O",
+      "Ideal for APIs, servers and tooling"
+    ],
+    "license": "Open Source",
+    "name": "Node.js",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "nodejs",
+    "tagline": "Run JavaScript on the server and desktop.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FF6C37",
+    "category": "programming-development",
+    "description": "Postman is a popular platform for building and using APIs, letting developers send requests, inspect responses and organise their work into collections. The free version covers API testing, automated checks, environment variables and team-friendly documentation for everyday development work.",
+    "developer": "Postman, Inc.",
+    "downloadUrl": "https://www.postman.com/downloads/",
+    "features": [
+      "Send and inspect API requests easily",
+      "Organise requests into collections",
+      "Environment variables for different setups",
+      "Automated API tests and monitors"
+    ],
+    "license": "Free version",
+    "name": "Postman",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "postman",
+    "tagline": "Design, test and document APIs in one place.",
+    "featured": false
+  },
+  {
+    "accentColor": "#3776AB",
+    "category": "programming-development",
+    "description": "Python is a high-level programming language known for clear, readable syntax that makes it a favourite for beginners and professionals alike. It is widely used for web development, automation, data analysis, artificial intelligence and scripting, backed by a huge standard library and community packages.",
+    "developer": "Python Software Foundation",
+    "downloadUrl": "https://www.python.org/downloads/",
+    "features": [
+      "Clear, beginner-friendly syntax",
+      "Huge standard library included",
+      "pip package manager for extra libraries",
+      "Used for web, data, AI and automation"
+    ],
+    "license": "Open Source",
+    "name": "Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "python",
+    "tagline": "A readable, versatile programming language for everyone.",
+    "featured": false
+  },
+  {
+    "accentColor": "#007ACC",
+    "category": "programming-development",
+    "description": "Visual Studio Code is a lightweight but powerful source code editor with built-in support for JavaScript, TypeScript and Node.js, plus a huge extension marketplace for other languages and tools. It includes IntelliSense code completion, an integrated debugger and terminal, and built-in Git support in a clean, fast interface.",
+    "developer": "Microsoft",
+    "downloadUrl": "https://code.visualstudio.com/Download",
+    "features": [
+      "IntelliSense smart code completion",
+      "Built-in debugger and integrated terminal",
+      "Thousands of extensions for languages and themes",
+      "Built-in Git and GitHub support"
+    ],
+    "license": "Free",
+    "name": "Visual Studio Code",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "visual-studio-code",
+    "tagline": "A fast, extensible code editor for almost any language.",
+    "featured": true
+  },
+  {
+    "accentColor": "#5C2D91",
+    "category": "programming-development",
+    "description": "Visual Studio Community is a complete integrated development environment for building Windows, web, cloud and mobile applications, especially with .NET and C++. It offers a powerful debugger, visual designers, code analysis and workload-based installation so you only install the tools you need.",
+    "developer": "Microsoft",
+    "downloadUrl": "https://visualstudio.microsoft.com/downloads/",
+    "features": [
+      "Full IDE for .NET, C++ and more",
+      "Advanced debugger and diagnostics",
+      "Visual designers for desktop and web apps",
+      "Workload-based custom installation"
+    ],
+    "license": "Free version",
+    "name": "Visual Studio Community",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "visual-studio-community",
+    "tagline": "Microsoft's full-featured IDE, free for individuals.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2F80ED",
+    "category": "programming-development",
+    "description": "VSCodium provides community-built binaries of Visual Studio Code compiled directly from Microsoft's open-source repository, without the tracking and telemetry added to the official build. It looks and works like VS Code and supports most of the same extensions, making it a popular choice for privacy-conscious developers.",
+    "developer": "VSCodium Community",
+    "downloadUrl": "https://vscodium.com/",
+    "features": [
+      "Built from the open-source VS Code codebase",
+      "No Microsoft telemetry or tracking",
+      "Familiar editor, debugger and terminal",
+      "Compatible with many VS Code extensions"
+    ],
+    "license": "Open Source",
+    "name": "VSCodium",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "vscodium",
+    "tagline": "VS Code built from open source, without telemetry.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FF6600",
+    "category": "programming-development",
+    "description": "WinMerge is an open-source differencing and merging tool for Windows that shows exactly what changed between versions of files and folders. It highlights differences inside text files, supports many file formats, and can generate reports, making it handy for code reviews and project comparisons.",
+    "developer": "WinMerge Team",
+    "downloadUrl": "https://winmerge.org/downloads/",
+    "features": [
+      "Visual file and folder comparison",
+      "Highlights differences within text files",
+      "Three-way merge support",
+      "Handles many document and archive formats"
+    ],
+    "license": "Open Source",
+    "name": "WinMerge",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "winmerge",
+    "tagline": "Visually compare and merge files and folders.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FB7A24",
+    "category": "programming-development",
+    "description": "XAMPP is a free local development environment that bundles the Apache web server, MariaDB database, and PHP and Perl interpreters into one easy installer. It lets developers run and test websites such as WordPress locally on their own computer before publishing them online.",
+    "developer": "Apache Friends",
+    "downloadUrl": "https://www.apachefriends.org/download.html",
+    "features": [
+      "Apache, MariaDB, PHP and Perl bundle",
+      "Simple control panel to start services",
+      "phpMyAdmin for database management",
+      "Ideal for local WordPress testing"
+    ],
+    "license": "Open Source",
+    "name": "XAMPP",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "xampp",
+    "tagline": "A local Apache, MySQL and PHP stack in one installer.",
+    "featured": false
+  },
+  {
+    "accentColor": "#F26522",
+    "category": "screen-recording-streaming",
+    "description": "Bandicam is a screen recorder known for capturing gameplay and desktop activity at high frame rates while keeping file sizes small. The free version records with a watermark and a per-clip time limit, but still gives a good taste of its game, screen and device recording modes for short clips.",
+    "developer": "Bandicam Company",
+    "downloadUrl": "https://www.bandicam.com/downloads/",
+    "features": [
+      "Game recording with high frame rates",
+      "Screen and webcam overlay recording",
+      "Real-time drawing while recording",
+      "Free version adds a watermark and time limit"
+    ],
+    "license": "Free version",
+    "name": "Bandicam",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "bandicam",
+    "tagline": "A lightweight recorder for games and desktop video.",
+    "featured": false
+  },
+  {
+    "accentColor": "#4A90D9",
+    "category": "screen-recording-streaming",
+    "description": "CamStudio is a free screen recording program that captures everything happening on your desktop along with audio, saving the result as video files or streaming Flash clips. It is a straightforward choice for creating software demonstrations and tutorials, with options to add captions and choose the recording region.",
+    "developer": "CamStudio Contributors",
+    "downloadUrl": "https://camstudio.org/",
+    "features": [
+      "Records screen activity with audio",
+      "Full screen, window or custom region capture",
+      "Add text captions to recordings",
+      "Built-in player for recorded clips"
+    ],
+    "license": "Open Source",
+    "name": "CamStudio",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "camstudio",
+    "tagline": "A simple open-source screen recorder for tutorials.",
+    "featured": false
+  },
+  {
+    "accentColor": "#2E7D32",
+    "category": "screen-recording-streaming",
+    "description": "Debut Video Capture from NCH Software records video from your screen, webcam, network cameras and other capture devices. A free version is available for home use, with options to adjust colours, add captions and time stamps, and schedule recordings in common video formats.",
+    "developer": "NCH Software",
+    "downloadUrl": "https://www.nchsoftware.com/capture/index.html",
+    "features": [
+      "Records screen, webcam and capture devices",
+      "Add captions, time stamps and effects",
+      "Scheduled and timed recordings",
+      "Saves in popular video formats"
+    ],
+    "license": "Free version",
+    "name": "Debut Video Capture",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "debut-video-capture",
+    "tagline": "Record from your screen, webcam or other devices.",
+    "featured": false
+  },
+  {
+    "accentColor": "#005BAA",
+    "category": "screen-recording-streaming",
+    "description": "FlashBack Express is the free edition of Blueberry Software's screen recorder for creating tutorials, presentations and gameplay clips. It records your screen, webcam and microphone together without watermarks or time limits, and lets you trim recordings and share them directly to YouTube.",
+    "developer": "Blueberry Software",
+    "downloadUrl": "https://www.flashbackrecorder.com/express/",
+    "features": [
+      "Records screen, webcam and microphone",
+      "No watermarks or recording time limits",
+      "Basic trimming of recordings",
+      "Direct sharing to YouTube"
+    ],
+    "license": "Free version",
+    "name": "FlashBack Express",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "flashback-express",
+    "tagline": "Easy screen recording with webcam and commentary.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FF6B9D",
+    "category": "screen-recording-streaming",
+    "description": "Icecream Screen Recorder is an easy-to-use program for recording video tutorials, webinars, calls and gameplay from your screen. The free version supports full-screen or selected-area recording with audio, webcam overlay and on-screen drawing, subject to a recording time limit.",
+    "developer": "Icecream Apps",
+    "downloadUrl": "https://icecreamapps.com/Screen-Recorder/",
+    "features": [
+      "Full screen or selected area recording",
+      "Webcam overlay and audio capture",
+      "Drawing and annotation while recording",
+      "Screenshot capture included"
+    ],
+    "license": "Free version",
+    "name": "Icecream Screen Recorder",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "icecream-screen-recorder",
+    "tagline": "A friendly recorder with drawing tools built in.",
+    "featured": false
+  },
+  {
+    "accentColor": "#FF8A00",
+    "category": "screen-recording-streaming",
+    "description": "iSpring Free Cam is a free screen recorder designed for creating video lessons and software tutorials on Windows. It records a selected area or application window with voice narration, includes a built-in editor for trimming and removing noise, and exports without watermarks.",
+    "developer": "iSpring Solutions",
+    "downloadUrl": "https://www.ispringsolutions.com/free-cam",
+    "features": [
+      "No watermarks on recordings",
+      "Record voice narration with your screen",
+      "Built-in editor to trim and clean audio",
+      "Direct upload to YouTube"
+    ],
+    "license": "Free",
+    "name": "iSpring Free Cam",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "ispring-free-cam",
+    "tagline": "A clean, no-watermark recorder for video lessons.",
+    "featured": false
+  },
+  {
+    "accentColor": "#625DF5",
+    "category": "screen-recording-streaming",
+    "description": "Loom lets you record quick videos of your screen, camera or both and share them instantly with a link, replacing long meetings and emails with short video messages. The free Starter plan includes a desktop app, instant sharing, and viewer reactions and comments on every video.",
+    "developer": "Loom, Inc.",
+    "downloadUrl": "https://www.loom.com/download",
+    "features": [
+      "Screen, camera or combined recording",
+      "Instant shareable video links",
+      "Viewer comments and reactions",
+      "Desktop app plus browser recording"
+    ],
+    "license": "Free version",
+    "name": "Loom",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "loom",
+    "tagline": "Record your screen and share a link instantly.",
+    "featured": false
+  },
+  {
+    "accentColor": "#302E31",
+    "category": "screen-recording-streaming",
+    "description": "OBS Studio is free and open source software for video recording and live streaming, used by creators on Twitch, YouTube and other platforms worldwide. It lets you combine screens, windows, webcams and images into scenes, mix audio from multiple sources, and stream or record in high quality without watermarks or time limits.",
+    "developer": "OBS Project",
+    "downloadUrl": "https://obsproject.com/download",
+    "features": [
+      "Unlimited scenes and sources",
+      "Live streaming to Twitch, YouTube and more",
+      "High-quality local recording",
+      "Audio mixer with filters and plugins"
+    ],
+    "license": "Open Source",
+    "name": "OBS Studio",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "obs-studio",
+    "tagline": "The free standard for recording and live streaming.",
+    "featured": true
+  },
+  {
+    "accentColor": "#00A9CE",
+    "category": "screen-recording-streaming",
+    "description": "ScreenPal, formerly Screencast-O-Matic, is a screen recorder and video editor used widely for lessons, training and product demos. Its free version lets you record your screen and webcam, trim recordings and add basic captions, with hosting available through the ScreenPal platform.",
+    "developer": "ScreenPal",
+    "downloadUrl": "https://screenpal.com/download",
+    "features": [
+      "Screen and webcam recording",
+      "Trim and basic video editing tools",
+      "Captions and annotations",
+      "Hosting and sharing via ScreenPal"
+    ],
+    "license": "Free version",
+    "name": "ScreenPal",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "screenpal",
+    "tagline": "Record and edit screen videos for lessons and demos.",
+    "featured": false
+  },
+  {
+    "accentColor": "#1F4E79",
+    "category": "screen-recording-streaming",
+    "description": "ShareX is a free and open source program for taking screenshots and recording your screen, with powerful annotation and automation tools. After capturing, it can automatically upload images and clips to dozens of hosting services and copy a shareable link to your clipboard.",
+    "developer": "ShareX Team",
+    "downloadUrl": "https://getsharex.com/downloads",
+    "features": [
+      "Screenshot and screen recording capture",
+      "Built-in image editor and annotation",
+      "Automatic upload to many services",
+      "Customisable hotkeys and workflows"
+    ],
+    "license": "Open Source",
+    "name": "ShareX",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "sharex",
+    "tagline": "Capture, record and share your screen in seconds.",
+    "featured": false
+  },
+  {
+    "accentColor": "#80F5D2",
+    "category": "screen-recording-streaming",
+    "description": "Streamlabs Desktop is a free streaming application built on OBS technology that adds ready-made themes, on-screen alerts and widgets for donations and followers. It is aimed at live streamers who want an easier setup, with tools for going live on Twitch, YouTube and Facebook from one dashboard.",
+    "developer": "Streamlabs",
+    "downloadUrl": "https://streamlabs.com/streamlabs-live-streaming-software",
+    "features": [
+      "Built-in alerts and stream widgets",
+      "Ready-made overlay themes",
+      "Stream to Twitch, YouTube and Facebook",
+      "Recording alongside live streaming"
+    ],
+    "license": "Free version",
+    "name": "Streamlabs Desktop",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "streamlabs-desktop",
+    "tagline": "Streaming software with built-in alerts and overlays.",
+    "featured": false
+  },
+  {
+    "accentColor": "#1E88E5",
+    "category": "cloud-backup",
+    "description": "AOMEI Backupper Standard is a free backup program for Windows that can image your whole system or disk, or back up selected files and partitions on a schedule. It supports incremental backups, compression and disk cloning basics, giving home users a safety net against data loss and system failure.",
+    "developer": "AOMEI Technology",
+    "downloadUrl": "https://www.ubackup.com/download.html",
+    "features": [
+      "System, disk, partition and file backup",
+      "Scheduled and incremental backups",
+      "Restore from backup images easily",
+      "Basic disk cloning included"
+    ],
+    "license": "Free version",
+    "name": "AOMEI Backupper Standard",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "aomei-backupper-standard",
+    "tagline": "Free system, disk and file backup for Windows.",
+    "featured": false
+  },
+  {
+    "accentColor": "#5B7C99",
+    "category": "cloud-backup",
+    "description": "Cobian Reflector is the current generation of the long-running Cobian Backup family, a free tool for scheduling automatic backups of files and directories. It supports full, incremental and differential backups, compression and encryption, and can copy to local drives, network locations or FTP servers.",
+    "developer": "CobianSoft",
+    "downloadUrl": "https://www.cobiansoft.com/",
+    "features": [
+      "Scheduled automatic backup tasks",
+      "Full, incremental and differential modes",
+      "Compression and encryption options",
+      "Back up to local, network or FTP targets"
+    ],
+    "license": "Free",
+    "name": "Cobian Reflector",
+    "platforms": [
+      "Windows"
+    ],
+    "slug": "cobian-reflector",
+    "tagline": "A dependable free backup program for Windows.",
+    "featured": false
+  },
+  {
+    "accentColor": "#0061FF",
+    "category": "cloud-backup",
+    "description": "The Dropbox desktop app keeps a folder on your computer automatically synced to the cloud, so your files are backed up and available on every device. The free Basic plan includes a starter amount of storage, file sharing links and recovery of recent file versions, making it easy to share and collaborate.",
+    "developer": "Dropbox, Inc.",
+    "downloadUrl": "https://www.dropbox.com/downloading",
+    "features": [
+      "Automatic folder sync across devices",
+      "Share files with simple links",
+      "Recent file version recovery",
+      "Selective sync to save disk space"
+    ],
+    "license": "Free version",
+    "name": "Dropbox",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "dropbox",
+    "tagline": "Simple cloud storage and file sharing for everyone.",
+    "featured": false
+  },
+  {
+    "accentColor": "#1F4E79",
+    "category": "cloud-backup",
+    "description": "Duplicati is a free, open-source backup client that stores encrypted, compressed and incremental backups on cloud services and remote servers. It runs through a web-based interface, supports scheduling and retention rules, and works with destinations such as Google Drive, OneDrive, Amazon S3 and SFTP.",
+    "developer": "Duplicati Team",
+    "downloadUrl": "https://duplicati.com/download",
+    "features": [
+      "AES-256 encrypted backups",
+      "Incremental and compressed backup sets",
+      "Backs up to many cloud and server targets",
+      "Scheduling and retention policies"
+    ],
+    "license": "Open Source",
+    "name": "Duplicati",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "duplicati",
+    "tagline": "Encrypted backups to almost any storage, for free.",
+    "featured": false
+  },
+  {
+    "accentColor": "#4CAF50",
+    "category": "cloud-backup",
+    "description": "FreeFileSync is a free folder comparison and synchronisation tool that keeps backup copies of your files up to date on external drives, network shares and cloud folders. It detects moved and renamed files, supports two-way and mirror sync, and can run unattended in batch mode for regular backups.",
+    "developer": "FreeFileSync Project",
+    "downloadUrl": "https://freefilesync.org/download.php",
+    "features": [
+      "Visual folder comparison before syncing",
+      "Mirror, two-way and custom sync modes",
+      "Detects moved and renamed files",
+      "Batch jobs for unattended backups"
+    ],
+    "license": "Open Source",
+    "name": "FreeFileSync",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "freefilesync",
+    "tagline": "Compare and synchronise folders quickly and safely.",
+    "featured": false
+  },
+  {
+    "accentColor": "#34A853",
+    "category": "cloud-backup",
+    "description": "Google Drive for Desktop lets you access and sync files stored in Google Drive directly from your computer's file explorer. You can stream files on demand to save disk space or mirror folders for offline use, and back up selected folders from your PC to your Google account's free storage allowance.",
+    "developer": "Google",
+    "downloadUrl": "https://www.google.com/drive/download/",
+    "features": [
+      "Access Drive files in File Explorer or Finder",
+      "Stream files or mirror them for offline use",
+      "Back up chosen PC folders automatically",
+      "Works with your Google account storage"
+    ],
+    "license": "Free version",
+    "name": "Google Drive for Desktop",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "google-drive-for-desktop",
+    "tagline": "Sync your files with Google Drive from your PC.",
+    "featured": false
+  },
+  {
+    "accentColor": "#D9272E",
+    "category": "cloud-backup",
+    "description": "MEGAsync is the desktop sync client for MEGA, a cloud storage service known for end-to-end encryption and a comparatively generous free storage allowance. It syncs chosen folders between your computer and the cloud, supports file sharing with encrypted links, and can back up important folders automatically.",
+    "developer": "MEGA Ltd.",
+    "downloadUrl": "https://mega.nz/desktop",
+    "features": [
+      "End-to-end encrypted cloud storage",
+      "Two-way folder sync and backups",
+      "Share files with encrypted links",
+      "Generous free storage allowance"
+    ],
+    "license": "Free version",
+    "name": "MEGA Desktop App",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "mega-desktop-app",
+    "tagline": "Encrypted cloud storage with a generous free plan.",
+    "featured": false
+  },
+  {
+    "accentColor": "#0364B8",
+    "category": "cloud-backup",
+    "description": "OneDrive is Microsoft's cloud storage service, integrated into Windows and available as a free app with a starter storage allowance. It backs up your Desktop, Documents and Pictures folders, keeps files available on demand to save space, and makes sharing and co-editing Office documents straightforward.",
+    "developer": "Microsoft",
+    "downloadUrl": "https://www.microsoft.com/en-us/microsoft-365/onedrive/download",
+    "features": [
+      "Built into Windows File Explorer",
+      "Files On-Demand saves disk space",
+      "Automatic backup of key folders",
+      "Easy sharing and Office co-editing"
+    ],
+    "license": "Free version",
+    "name": "Microsoft OneDrive",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "slug": "microsoft-onedrive",
+    "tagline": "Microsoft's cloud storage, built into Windows.",
+    "featured": false
+  },
+  {
+    "accentColor": "#20BED6",
+    "category": "cloud-backup",
+    "description": "pCloud Drive creates a virtual drive on your computer so you can open and work with cloud files as if they were stored locally, without using up disk space. The free plan includes starter storage, automatic sync for selected folders, file sharing and built-in media playback for photos, music and video.",
+    "developer": "pCloud AG",
+    "downloadUrl": "https://www.pcloud.com/download-free-online-cloud-file-storage.html",
+    "features": [
+      "Virtual drive with no local space used",
+      "Sync and back up selected folders",
+      "Built-in media player for cloud files",
+      "File sharing and link management"
+    ],
+    "license": "Free version",
+    "name": "pCloud Drive",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "pcloud-drive",
+    "tagline": "Cloud storage that works like a virtual drive.",
+    "featured": false
+  },
+  {
+    "accentColor": "#5298E5",
+    "category": "cloud-backup",
+    "description": "Resilio Sync uses peer-to-peer technology to synchronise folders directly between your devices, which makes it fast for large files and independent of cloud storage limits. The free version covers basic folder sync and sharing between your own devices, with encrypted transfers throughout.",
+    "developer": "Resilio, Inc.",
+    "downloadUrl": "https://www.resilio.com/platforms/desktop/",
+    "features": [
+      "Peer-to-peer sync without cloud limits",
+      "Fast transfers for large files",
+      "Encrypted device-to-device connections",
+      "Share folders with other Sync users"
+    ],
+    "license": "Free version",
+    "name": "Resilio Sync",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "resilio-sync",
+    "tagline": "Fast peer-to-peer sync for large files and folders.",
+    "featured": false
+  },
+  {
+    "accentColor": "#0891B2",
+    "category": "cloud-backup",
+    "description": "Syncthing is a free, open-source program that synchronises files directly between your computers and phones over encrypted connections, without storing anything on a central server. It is ideal for keeping folders in step across your own devices while keeping full control of your data.",
+    "developer": "Syncthing Foundation",
+    "downloadUrl": "https://syncthing.net/downloads/",
+    "features": [
+      "Peer-to-peer sync with no central cloud",
+      "Encrypted connections between devices",
+      "Continuous, automatic folder syncing",
+      "Runs on computers, servers and phones"
+    ],
+    "license": "Open Source",
+    "name": "Syncthing",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "slug": "syncthing",
+    "tagline": "Private file sync between your own devices — no cloud.",
+    "featured": false
+  }
+]

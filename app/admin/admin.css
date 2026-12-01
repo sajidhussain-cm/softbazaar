@@ -1,0 +1,83 @@
+/* SoftBazaar admin — a clean white console with an ink rail and a
+   tangerine active marker. Deliberately unlike the owner's other panels. */
+.admin-shell { display: grid; grid-template-columns: 232px 1fr; min-height: 100vh; background: #fff; }
+.admin-rail {
+  background: var(--ink); color: #efe9df; padding: 22px 0;
+  display: flex; flex-direction: column; gap: 4px; position: sticky; top: 0; height: 100vh;
+}
+.admin-rail .rail-brand { display: flex; align-items: center; gap: 10px; padding: 0 20px 18px; }
+.admin-rail .rail-brand .brand-name { color: #fff; font-size: 18px; }
+.admin-rail nav { display: grid; gap: 2px; padding: 0 10px; }
+.admin-rail nav a {
+  color: #cfc8ba; text-decoration: none; font-size: 14.5px; font-weight: 500;
+  padding: 9px 12px; border-radius: 8px; border-left: 3px solid transparent;
+}
+.admin-rail nav a:hover { color: #fff; background: rgba(255,255,255,.06); }
+.admin-rail nav a.on { color: #fff; background: rgba(255,255,255,.08); border-left-color: var(--tang); }
+.admin-rail .rail-foot { margin-top: auto; padding: 14px 20px 0; border-top: 1px solid rgba(255,255,255,.12); display: grid; gap: 8px; }
+.admin-rail .rail-foot a, .admin-rail .rail-foot button { color: #cfc8ba; font-size: 13.5px; text-decoration: none; background: none; border: 0; text-align: left; padding: 0; cursor: pointer; font-family: inherit; }
+.admin-rail .rail-foot a:hover, .admin-rail .rail-foot button:hover { color: #fff; }
+
+.admin-main { padding: 28px 32px 48px; max-width: 1060px; width: 100%; }
+.admin-main h1 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; font-size: 27px; margin: 0 0 6px; }
+.admin-sub { color: var(--ink-soft); margin: 0 0 24px; font-size: 14.5px; }
+.warn {
+  background: #fdf3e3; border: 1px solid #ecd9ae; color: #7a5b12;
+  padding: 11px 15px; border-radius: 10px; font-size: 14px; margin-bottom: 22px;
+}
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 26px; }
+.stat-card { border: 1px solid var(--line); border-radius: 14px; padding: 18px; background: #fff; }
+.stat-card .num { font-family: var(--font-display); font-weight: 800; font-size: 34px; letter-spacing: -0.02em; }
+.stat-card .lbl { color: var(--ink-faint); font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; }
+.panel-card { border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-bottom: 18px; background: #fff; }
+.panel-card h2 { font-family: var(--font-display); font-size: 18px; font-weight: 700; margin: 0 0 14px; letter-spacing: -0.01em; }
+table.admin-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.admin-table th { text-align: left; color: var(--ink-faint); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+table.admin-table td { padding: 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.admin-table tr:last-child td { border-bottom: 0; }
+.field { display: grid; gap: 6px; margin-bottom: 14px; }
+.field label { font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+.field input[type="text"], .field input[type="email"], .field input[type="url"], .field input[type="password"],
+.field textarea, .field select {
+  font: inherit; font-size: 14.5px; padding: 9px 12px; border: 1px solid var(--line-dark);
+  border-radius: 9px; background: #fff; color: var(--ink); width: 100%;
+}
+.field textarea { min-height: 84px; resize: vertical; }
+.field .hint { font-size: 12.5px; color: var(--ink-faint); }
+.check { display: flex; align-items: center; gap: 9px; font-size: 14.5px; font-weight: 500; }
+.check input { width: 17px; height: 17px; accent-color: var(--tang); }
+.btn {
+  background: var(--tang); color: #fff; border: 0; font: inherit; font-weight: 600; font-size: 14.5px;
+  padding: 10px 20px; border-radius: 999px; cursor: pointer;
+}
+.btn:hover { background: var(--tang-deep); }
+.btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line-dark); }
+.btn.ghost:hover { border-color: var(--ink-faint); }
+.btn.small { padding: 6px 13px; font-size: 13px; }
+.btn.danger { background: #b3261e; }
+.btn:disabled { opacity: .55; cursor: wait; }
+.row-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.toggle { position: relative; width: 40px; height: 22px; flex: none; cursor: pointer; }
+.toggle input { opacity: 0; width: 100%; height: 100%; position: absolute; margin: 0; cursor: pointer; }
+.toggle .track { position: absolute; inset: 0; background: var(--line-dark); border-radius: 999px; transition: background 120ms; pointer-events: none; }
+.toggle .track::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: left 120ms; box-shadow: 0 1px 2px rgba(0,0,0,.25); }
+.toggle input:checked + .track { background: var(--tang); }
+.toggle input:checked + .track::after { left: 21px; }
+.toggle input:focus-visible + .track { outline: 2px solid var(--tang); outline-offset: 2px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.form-grid .full { grid-column: 1 / -1; }
+.notice { font-size: 14px; padding: 10px 14px; border-radius: 9px; margin-bottom: 16px; }
+.notice.ok { background: #e7f3ea; color: var(--good); }
+.notice.err { background: #fdecea; color: #b3261e; }
+
+.login-wrap { min-height: 100vh; display: grid; place-items: center; background: var(--paper); padding: 20px; }
+.login-card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 30px; width: 100%; max-width: 380px; }
+.login-card h1 { font-family: var(--font-display); font-weight: 800; font-size: 23px; letter-spacing: -0.02em; margin: 14px 0 4px; }
+.login-card p { color: var(--ink-soft); font-size: 14px; margin: 0 0 18px; }
+
+@media (max-width: 760px) {
+  .admin-shell { grid-template-columns: 1fr; }
+  .admin-rail { position: static; height: auto; }
+  .stat-grid, .form-grid { grid-template-columns: 1fr; }
+  .admin-main { padding: 22px 18px 40px; }
+}
