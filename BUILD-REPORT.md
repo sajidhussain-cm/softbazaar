@@ -124,3 +124,127 @@ footer note). Edits persist to `data/*.json` locally.
 ## Addendum (post-build, before first deploy)
 
 - VLC Media Player re-added (catalog now 183 titles; Video Players & Media now 13). Its official page (videolan.org) confirms the current Windows release; the official 64-bit installer URL on get.videolan.org returned HTTP 200 on re-check and is recorded in the verification log.
+
+---
+
+# Redesign (v2) — premium pass + real icons
+
+Owner review of v1 rejected the design as childish. Three complaints:
+(1) no premium/professional feel, (2) unprofessional favicon, (3) letter
+monograms instead of the real software icons. All three were fixed; the
+catalog, download URLs, search, categories, detail pages, admin behaviour
+and settings were not touched functionally.
+
+## Audit findings on v1 (client-eye)
+
+- Monogram tiles everywhere: software was identified by initials on a
+  coloured square — the opposite of how people recognise software.
+- Hero visual was three oversized rotated letter tiles; nothing on the
+  page proved the catalogue was real.
+- Favicon was a flat tangerine square with plain "SB" text — no depth,
+  no craft, weak at 16px.
+- Cards were thin: 56px tiles, 16px names, flat surfaces, no shadow
+  system, hover state was a border colour change only.
+- Footer repeated a "More shelves" heading twice; admin was serviceable
+  but visually disconnected from the storefront brand.
+
+## Real icons — pipeline and coverage
+
+Pipeline scripts in `tests/`: `fetch-icons.py` (vendor apple-touch/icon
+links → Simple Icons → Wikimedia Commons → GitHub repo assets/avatar →
+Google favicon service), `fix-icons.py` (Simple Icons via the jsDelivr
+npm package — the cdn.simpleicons.org endpoint 404s on brands the package
+still ships, e.g. Slack/Node.js — plus GitHub org avatars, Commons
+search, vendor-page logo scrapes), `swap-icons.py` / `swap-icons-2.py`
+(review-driven replacements + GitHub tree search + Flathub appstream
+icons). Every icon is stored locally in `public/icons/` and recorded in
+`catalog-parts/icon-manifest.json` (file, source, dimensions, verified).
+
+**Result: 171 of 183 titles (93.4%) show their genuine product icon.**
+Every icon was verified on rendered contact sheets of the whole catalog
+(`screenshots/icons-sheet-a.png`, `icons-sheet-b.png`). 27 initially
+fetched icons were REJECTED on visual review as wrong product, personal
+avatars/photos, parent-company logos or invisible glyphs — including
+Mozilla Firefox (wrong glyph), QMPlay2 / LosslessCut / VidCutter /
+RawTherapee (personal avatars and pet photos), Microsoft Teams /
+OneDrive / Visual Studio / PowerToys (generic Microsoft squares),
+Krita / Okular / Calligra (generic KDE site favicon), Signal (invisible
+white glyph), WinSCP (a SourceForge badge), TreeSize (a JAM Software
+company logo, then a screenshot — replaced with the genuine 80px product
+icon, a documented exception to the ≥96px rule), CPU-Z / HWMonitor (a
+CPUID banner photo — replaced with CPUID's own product SVGs).
+
+**Fallbacks (12) — designed monogram tile, no obtainable genuine icon:**
+Battle.net, Cakewalk by BandLab, CamStudio, Cobian Reflector,
+Everything (voidtools), JDownloader 2, KeePass, Microsoft PowerToys,
+ocenaudio, PDFgear, PuTTY, Recuva. In each case the vendor blocks bots,
+serves only sub-96px favicons, or does not publish the icon anywhere
+reachable; a wrong logo was judged worse than an honest placeholder.
+
+## Redesign changes
+
+- `DESIGN.md` rewritten for v2 before code (reference study: Apple App
+  Store app-row grammar, Microsoft Store hero/rail rhythm, Setapp
+  curation wall + trust band, ThemeForest-grade directory tiles, Taste
+  motion rules, shadcn/ui token discipline).
+- Hero: eyebrow + 60px Archivo headline, large search, stat row with
+  hairline dividers, and a framed mosaic panel of 20 REAL icons.
+- Featured: App-Store-style wide rows (76px icon, name/tagline/developer,
+  license badge, pill Download) in one bordered panel.
+- New "Browse the shelves" category-tile band with live counts; new ink
+  promise band mid-page (official sources / latest safe version /
+  genuinely free).
+- Cards: 64px real-icon tiles on white frames, 17px names, one shadow
+  system (rest/lift/panel), 2px hover lift, download arrow glyph.
+- Detail page: 120px icon hero panel; sticky download card in the right
+  rail (big button, honest line, information list); similar shelf.
+- Header/footer: brand-mark image replaces the text tile; footer is now
+  an ink bookend — brand block, all 15 categories in three columns under
+  one heading, Site column.
+- Admin: brand mark in rail + login, icon thumbnails in the software
+  table, panel shadows; behaviour unchanged.
+- Favicon: crafted app-tile mark — tangerine squircle with a subtle
+  vertical sheen and a bold Archivo-800 "S". Two variants (tangerine and
+  deep-ink) were rendered and judged at 512/64/32/16px on light and dark;
+  the ink variant disappears at 16px on dark tab bars, so tangerine
+  ships. Full set from one master via `tests/make-favicon.py`:
+  `app/icon.png` 512, `app/favicon.ico` (16/24/32/48/64),
+  `app/apple-icon.png` 180, `public/favicon-16/32.png`,
+  `public/brand-mark.png`.
+- OG image regenerated (`tests/make-og.py`): brand mark + wordmark +
+  headline + mosaic of 16 real icons.
+
+## Test results (final build, all actually run)
+
+- `npm test`: **4,952 passed, 0 failed** — original catalog integrity
+  suite plus new icon checks (manifest record per entry, file exists,
+  type/dimensions match manifest, ≥96px floor with the one documented
+  exception, fallbacks must be marked unverified, ≥85% real coverage).
+- Production build: clean; home First Load JS ~96 kB class, shared 87.2 kB.
+- Route sweep on the production server: **34/34 × HTTP 200** (home, 15
+  categories, sampled details incl. vlc-media-player and putty, search,
+  admin login, favicon set, OG image, sitemap, robots).
+- Playwright `tests/e2e.py`: **12/12 passed** — 0px overflow at 1440 and
+  390, zero console/page errors, search finds Firefox, detail download
+  href verified as the official mozilla.org URL, admin login + Brave
+  toggle off/on round-trip.
+- Screenshots visually reviewed: home (1440 viewport + scrolled full
+  page), home 390, category 1440, Firefox detail 1440, VLC detail 390,
+  admin dashboard 1440, both icon contact sheets. Two defects found in
+  review and fixed: mobile hero stats wrapped with a stray divider
+  (fixed), footer category list collapsed to one column (CSS columns
+  vs grid specificity — fixed and re-shot).
+
+## Limitations
+
+- Card icons use `loading="lazy"` (183 icons, 2.8 MB total on disk);
+  they load on scroll exactly like other stores. Stitched full-page
+  screenshots taken without scrolling show empty tile frames — a
+  capture artifact, verified by a scroll-through pass.
+- 12 fallback monograms remain (listed above); each can be upgraded by
+  adding one file to `public/icons/` + one manifest record — the admin
+  panel cannot do this yet.
+- Wide vendor wordmarks (RawTherapee, Revo Uninstaller, AOMEI) render
+  small in square tiles; they are the genuine logos those vendors ship.
+- Admin/catalog persistence caveat from v1 is unchanged (data/*.json is
+  ephemeral on Vercel).

@@ -1,0 +1,738 @@
+{
+ "adobe-acrobat-reader": {
+  "detail": "www.adobe.com",
+  "file": "/icons/adobe-acrobat-reader.png",
+  "height": 128,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 128
+ },
+ "adwcleaner": {
+  "detail": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/10/app.png?w=192",
+  "file": "/icons/adwcleaner.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "aimp": {
+  "detail": "https://aimp.ru/v2/theme/images/tile180.png",
+  "file": "/icons/aimp.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "anytype": {
+  "detail": "https://anytype.io/apple-touch-icon.png",
+  "file": "/icons/anytype.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "apache-openoffice": {
+  "detail": "apacheopenoffice",
+  "file": "/icons/apache-openoffice.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "audacity": {
+  "detail": "https://www.audacityteam.org/favicon.svg",
+  "file": "/icons/audacity.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "avast-free-antivirus": {
+  "detail": "https://www.avast.com/etc.clientlibs/avast/clientlibs/generated/resources/apple-touch-avast-192x192.png",
+  "file": "/icons/avast-free-antivirus.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "avg-antivirus-free": {
+  "detail": "https://static2.avg.com/10005063/web/i/favicons/apple-touch-avg-192x192.png",
+  "file": "/icons/avg-antivirus-free.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "bitdefender-antivirus-free": {
+  "detail": "https://www.bitdefender.com/content/dam/bitdefender/favicon/android-icon-192x192.png",
+  "file": "/icons/bitdefender-antivirus-free.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "bitwarden": {
+  "detail": "https://bitwarden.com/icons/icon-512x512.png",
+  "file": "/icons/bitwarden.png",
+  "height": 512,
+  "source": "vendor",
+  "verified": true,
+  "width": 512
+ },
+ "brave-browser": {
+  "detail": "https://brave.com/static-assets/images/cropped-brave_appicon_release-192x192.png",
+  "file": "/icons/brave-browser.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "cakewalk-by-bandlab": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "calligra-suite": {
+  "detail": "apple-touch-icon.png",
+  "file": "/icons/calligra-suite.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "canva": {
+  "detail": "www.canva.com",
+  "file": "/icons/canva.png",
+  "height": 128,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 128
+ },
+ "capcut-desktop": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "chromium": {
+  "detail": "apple-touch-icon.png",
+  "file": "/icons/chromium.png",
+  "height": 288,
+  "source": "vendor",
+  "verified": true,
+  "width": 288
+ },
+ "clamwin": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "clipchamp": {
+  "detail": "https://clipchamp.com/favicon.ico?favicon.0890v04dwhypd.ico",
+  "file": "/icons/clipchamp.png",
+  "height": 256,
+  "source": "vendor",
+  "verified": true,
+  "width": 256
+ },
+ "darktable": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "davinci-resolve": {
+  "detail": "apple-touch-icon.png",
+  "file": "/icons/davinci-resolve.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "evernote": {
+  "detail": "https://evernote.com/images/evernote-logo-icon.svg",
+  "file": "/icons/evernote.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "evince": {
+  "detail": "apps.gnome.org",
+  "file": "/icons/evince.png",
+  "height": 128,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 128
+ },
+ "figma": {
+  "detail": "https://static.figma.com/app/icon/2/favicon.svg",
+  "file": "/icons/figma.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "floorp": {
+  "detail": "https://floorp.app/icon.svg?51b46abeef3fc9d9",
+  "file": "/icons/floorp.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "focuswriter": {
+  "detail": "https://gottcode.org/icon192.png",
+  "file": "/icons/focuswriter.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "foobar2000": {
+  "detail": "foobar2000",
+  "file": "/icons/foobar2000.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "foxit-pdf-reader": {
+  "detail": "https://www.foxit.com/assets/favicons/favicon180.png",
+  "file": "/icons/foxit-pdf-reader.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "freeoffice": {
+  "detail": "https://www.freeoffice.com/templates/joomaker/images/softmaker-favicon.svg",
+  "file": "/icons/freeoffice.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "gimp": {
+  "detail": "gimp",
+  "file": "/icons/gimp.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "google-chrome": {
+  "detail": "https://www.google.com/chrome/static/images/favicons/android-icon-192x192.png",
+  "file": "/icons/google-chrome.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "inkscape": {
+  "detail": "inkscape",
+  "file": "/icons/inkscape.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "irfanview": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "itunes": {
+  "detail": "itunes",
+  "file": "/icons/itunes.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "kdenlive": {
+  "detail": "apple-touch-icon.png",
+  "file": "/icons/kdenlive.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "keepass": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "keepassxc": {
+  "detail": "https://keepassxc.org/assets/img/apple-touch-icon-precomposed.png",
+  "file": "/icons/keepassxc.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "kmplayer": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "kodi": {
+  "detail": "kodi",
+  "file": "/icons/kodi.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "krita": {
+  "detail": "apple-touch-icon.png",
+  "file": "/icons/krita.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "libreoffice": {
+  "detail": "libreoffice",
+  "file": "/icons/libreoffice.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "librewolf": {
+  "detail": "librewolf",
+  "file": "/icons/librewolf.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "lightworks": {
+  "detail": "https://lwks.com/hubfs/lightworks-2026/icons/favicon/favicon.svg?v=20261009",
+  "file": "/icons/lightworks.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "lmms": {
+  "detail": "lmms",
+  "file": "/icons/lmms.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "logseq": {
+  "detail": "https://asset.logseq.com/static/img/logo.png",
+  "file": "/icons/logseq.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "losslesscut": {
+  "detail": "mifi",
+  "file": "/icons/losslesscut.png",
+  "height": 256,
+  "source": "github-avatar",
+  "verified": true,
+  "width": 256
+ },
+ "malwarebytes-free": {
+  "detail": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/10/app.png?w=192",
+  "file": "/icons/malwarebytes-free.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "mediamonkey": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "microsoft-edge": {
+  "detail": "https://explore.microsoft.com/apple-touch-icon.png",
+  "file": "/icons/microsoft-edge.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "microsoft-onenote": {
+  "detail": "https://res.cdn.office.net/files/fabric-cdn-prod_20251117.001/assets/brand-icons/product/svg/onenote_16x1.svg",
+  "file": "/icons/microsoft-onenote.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "mixxx": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "mozilla-firefox": {
+  "detail": "https://www.mozilla.org/media/img/favicons/mozilla/favicon-196x196.e143075360ea.png",
+  "file": "/icons/mozilla-firefox.png",
+  "height": 196,
+  "source": "vendor",
+  "verified": true,
+  "width": 196
+ },
+ "mpc-be": {
+  "detail": "Aleksoid1978",
+  "file": "/icons/mpc-be.png",
+  "height": 212,
+  "source": "github-avatar",
+  "verified": true,
+  "width": 212
+ },
+ "mpc-hc": {
+  "detail": "apple-touch-icon.png",
+  "file": "/icons/mpc-hc.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "mpv": {
+  "detail": "mpv",
+  "file": "/icons/mpv.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "musescore": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "musicbee": {
+  "detail": "https://getmusicbee.com/img/mb_icon_touch.png?1.9.5",
+  "file": "/icons/musicbee.png",
+  "height": 144,
+  "source": "vendor",
+  "verified": true,
+  "width": 144
+ },
+ "mypaint": {
+  "detail": "mypaint",
+  "file": "/icons/mypaint.png",
+  "height": 256,
+  "source": "github-avatar",
+  "verified": true,
+  "width": 256
+ },
+ "notepad-plus-plus": {
+  "detail": "https://notepad-plus-plus.org/apple-touch-icon.png",
+  "file": "/icons/notepad-plus-plus.png",
+  "height": 256,
+  "source": "vendor",
+  "verified": true,
+  "width": 256
+ },
+ "obsidian": {
+  "detail": "https://obsidian.md/favicon.svg",
+  "file": "/icons/obsidian.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "ocenaudio": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "okular": {
+  "detail": "apple-touch-icon.png",
+  "file": "/icons/okular.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "olive-video-editor": {
+  "detail": "https://olivevideoeditor.org/img/olive-adaptive.svg",
+  "file": "/icons/olive-video-editor.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "onlyoffice": {
+  "detail": "https://static-site.onlyoffice.com/public/images/favicons/favicon325.png",
+  "file": "/icons/onlyoffice.png",
+  "height": 325,
+  "source": "vendor",
+  "verified": true,
+  "width": 325
+ },
+ "openshot-video-editor": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "opera": {
+  "detail": "https://cdn-production-opera-website.operacdn.com/staticfiles/assets/images/favicon/opera/apple-touch-icon-180x180.91bbceaeaa8a.png",
+  "file": "/icons/opera.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "paint-net": {
+  "detail": "https://paint.net/apple-touch-icon.png",
+  "file": "/icons/paint-net.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "pdf-xchange-editor": {
+  "detail": "https://cdn.pdf-xchange.com/static/common/images/apple-touch-icon-114x114.png",
+  "file": "/icons/pdf-xchange-editor.png",
+  "height": 114,
+  "source": "vendor",
+  "verified": true,
+  "width": 114
+ },
+ "pdf24-creator": {
+  "detail": "https://tools.pdf24.org/static/img/appIcons/v3/icon_192.png?v=5ca75609",
+  "file": "/icons/pdf24-creator.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "pdfgear": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "pdfsam-basic": {
+  "detail": "https://pdfsam.org/icns/android-chrome-192x192.png",
+  "file": "/icons/pdfsam-basic.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "pinta": {
+  "detail": "www.pinta-project.com",
+  "file": "/icons/pinta.png",
+  "height": 128,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 128
+ },
+ "plex": {
+  "detail": "https://watch.plex.tv/icons/icon-512x512.png",
+  "file": "/icons/plex.png",
+  "height": 512,
+  "source": "vendor",
+  "verified": true,
+  "width": 512
+ },
+ "qmplay2": {
+  "detail": "zaps166",
+  "file": "/icons/qmplay2.png",
+  "height": 256,
+  "source": "github-avatar",
+  "verified": true,
+  "width": 256
+ },
+ "rawtherapee": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "scribus": {
+  "detail": "www.scribus.net",
+  "file": "/icons/scribus.png",
+  "height": 128,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 128
+ },
+ "sejda-pdf-desktop": {
+  "detail": "www.sejda.com",
+  "file": "/icons/sejda-pdf-desktop.png",
+  "height": 128,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 128
+ },
+ "shotcut": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "smplayer": {
+  "detail": "www.smplayer.info",
+  "file": "/icons/smplayer.png",
+  "height": 128,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 128
+ },
+ "spotify": {
+  "detail": "spotify",
+  "file": "/icons/spotify.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "standard-notes": {
+  "detail": "https://standardnotes.com/apple-touch-icon.png",
+  "file": "/icons/standard-notes.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "stirling-pdf": {
+  "detail": "Stirling-Tools",
+  "file": "/icons/stirling-pdf.png",
+  "height": 256,
+  "source": "github-avatar",
+  "verified": true,
+  "width": 256
+ },
+ "sumatrapdf": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "tenacity": {
+  "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
+  "file": null,
+  "height": null,
+  "source": null,
+  "verified": false,
+  "width": null
+ },
+ "tor-browser": {
+  "detail": "torbrowser",
+  "file": "/icons/tor-browser.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "vidcutter": {
+  "detail": "ozmartian",
+  "file": "/icons/vidcutter.png",
+  "height": 200,
+  "source": "github-avatar",
+  "verified": true,
+  "width": 200
+ },
+ "vivaldi": {
+  "detail": "https://vivaldi.com/wp-content/uploads/cropped-favicon-192x192.png",
+  "file": "/icons/vivaldi.png",
+  "height": 192,
+  "source": "vendor",
+  "verified": true,
+  "width": 192
+ },
+ "vsdc-free-video-editor": {
+  "detail": "https://www.videosoftdev.com/favicon.svg",
+  "file": "/icons/vsdc-free-video-editor.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "waterfox": {
+  "detail": "https://www.waterfox.com/favicons/favicon.svg",
+  "file": "/icons/waterfox.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "winamp": {
+  "detail": "https://framerusercontent.com/images/M9xDW4qATiFnAooyuUYNyq4KV2Q.png",
+  "file": "/icons/winamp.png",
+  "height": 778,
+  "source": "vendor",
+  "verified": true,
+  "width": 470
+ },
+ "wps-office": {
+  "detail": "https://www.wps.com/apple-touch-icon.png",
+  "file": "/icons/wps-office.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "xodo": {
+  "detail": "https://cdn.xodo.com/21.46.0/public/favicon/favicon-xodo-96.png",
+  "file": "/icons/xodo.png",
+  "height": 96,
+  "source": "vendor",
+  "verified": true,
+  "width": 96
+ },
+ "zen-browser": {
+  "detail": "https://zen-browser.app/favicon.svg",
+  "file": "/icons/zen-browser.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ }
+}

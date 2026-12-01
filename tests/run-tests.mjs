@@ -4,13 +4,14 @@
 // license vocabulary, https official download URLs, plausible accent colors,
 // and — critically — that every entry's download link PASSED the link
 // verification run recorded in catalog-parts/verification.json.
-import { readFileSync } from "fs";
+import { readFileSync, existsSync } from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const catalog = JSON.parse(readFileSync(path.join(root, "lib/catalog-data.json"), "utf8"));
 const verification = JSON.parse(readFileSync(path.join(root, "catalog-parts/verification.json"), "utf8"));
+const iconManifest = JSON.parse(readFileSync(path.join(root, "catalog-parts/icon-manifest.json"), "utf8"));
 const { CATEGORIES } = await import("../lib/categories.js");
 
 let pass = 0, fail = 0;
@@ -58,7 +59,45 @@ for (const e of catalog) {
 const featured = catalog.filter((e) => e.featured);
 check("featured count between 10 and 18", featured.length >= 10 && featured.length <= 18, `got ${featured.length}`);
 
-console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries)`);
+// ── Icon manifest (v2): every entry has a record; shipped icon files
+// exist, are the type the manifest claims, and match its dimensions.
+// Real icons must cover at least 85% of the catalog. Documented size
+// exception: treesize-free's genuine vendor icon ships at 80px.
+const ICON_SIZE_EXCEPTIONS = { "treesize-free": 80 };
+let iconCount = 0;
+for (const e of catalog) {
+  const rec = iconManifest[e.slug];
+  check(`icon record exists: ${e.slug}`, !!rec);
+  if (!rec) continue;
+  if (!rec.file) {
+    check(`icon fallback is honest (unverified): ${e.slug}`, rec.verified === false);
+    continue;
+  }
+  iconCount++;
+  const filePath = path.join(root, "public", rec.file.replace(/^\//, ""));
+  check(`icon file exists: ${e.slug}`, existsSync(filePath));
+  if (!existsSync(filePath)) continue;
+  const bytes = readFileSync(filePath);
+  if (rec.file.endsWith(".svg")) {
+    check(`icon is a real svg: ${e.slug}`, bytes.toString("utf8").includes("<svg") && rec.width === "svg");
+  } else {
+    const isPng = bytes.length > 24 && bytes[0] === 0x89 && bytes[1] === 0x50;
+    check(`icon raster is png: ${e.slug}`, isPng);
+    if (isPng) {
+      const w = bytes.readUInt32BE(16);
+      const h = bytes.readUInt32BE(20);
+      check(`icon dims match manifest: ${e.slug}`, w === rec.width && h === rec.height);
+      const minOk = ICON_SIZE_EXCEPTIONS[e.slug] ?? 96;
+      check(`icon large enough: ${e.slug}`, Math.min(w, h) >= minOk);
+    }
+  }
+}
+check("real icons cover at least 85% of the catalog", iconCount / catalog.length >= 0.85, `got ${iconCount}/${catalog.length}`);
+for (const slug of Object.keys(iconManifest)) {
+  check(`icon manifest has no orphan record: ${slug}`, catalog.some((e) => e.slug === slug));
+}
+
+console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {
   console.log("\nFAILURES (first 40):");
   for (const f of failures.slice(0, 40)) console.log(" -", f);

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
-import SoftwareCard, { LicenseBadge } from "../../../../components/SoftwareCard";
+import SoftwareCard, { LicenseBadge, DownloadArrow } from "../../../../components/SoftwareCard";
 import { categoryBySlug } from "../../../../lib/categories";
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
 
@@ -36,9 +36,9 @@ export default async function SoftwarePage({ params }) {
         {" "}› {entry.name}
       </p>
 
-      <div className="detail-head">
+      <div className="detail-hero">
         <AppTile entry={entry} size="lg" />
-        <div>
+        <div className="detail-hero-text">
           <h1>{entry.name}</h1>
           <p className="detail-tag">{entry.tagline}</p>
           <div className="badge-row">
@@ -47,16 +47,8 @@ export default async function SoftwarePage({ params }) {
               <span className="badge" key={p}>{p}</span>
             ))}
           </div>
+          <p className="detail-dev">By {entry.developer}</p>
         </div>
-      </div>
-
-      <div className="dl-block">
-        <a className="dl-btn big" href={entry.downloadUrl} target="_blank" rel="noopener">
-          Download {entry.name}
-        </a>
-        <p className="honest">
-          Official download from the developer — always the latest safe version.
-        </p>
       </div>
 
       <div className="detail-cols">
@@ -74,8 +66,14 @@ export default async function SoftwarePage({ params }) {
             </>
           ) : null}
         </div>
-        <aside className="info-card" aria-label="Software information">
-          <dl>
+        <aside className="dl-card" aria-label={`Download ${entry.name}`}>
+          <a className="dl-btn big" href={entry.downloadUrl} target="_blank" rel="noopener">
+            <DownloadArrow /> Download {entry.name}
+          </a>
+          <p className="honest">
+            Official download from the developer — always the latest safe version.
+          </p>
+          <dl className="info-list">
             <div>
               <dt>Developer</dt>
               <dd>{entry.developer}</dd>

@@ -22,7 +22,7 @@ export default async function AdminLayout({ children }) {
     <div className="admin-shell">
       <aside className="admin-rail">
         <div className="rail-brand">
-          <span className="brand-tile">SB</span>
+          <img className="brand-mark" src="/brand-mark.png" alt="" width={38} height={38} />
           <span className="brand-name">{settings.siteName}</span>
         </div>
         <nav aria-label="Admin">

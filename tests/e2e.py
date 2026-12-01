@@ -32,7 +32,7 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
-    check("home shows catalog count 182", "182" in page.content())
+    check("home shows catalog count 183", "183" in page.content())
     page.screenshot(path=f"{SHOTS}/home-1440.png", full_page=False)
 
     # Header search for a known title.

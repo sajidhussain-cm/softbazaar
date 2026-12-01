@@ -168,7 +168,18 @@ export default function SoftwareManager() {
               <tbody>
                 {shown.map((e) => (
                   <tr key={e.slug}>
-                    <td><strong>{e.name}</strong><br /><span style={{ color: "var(--ink-faint)", fontSize: 12.5 }}>{e.slug}</span></td>
+                    <td>
+                      <span className="admin-title-cell">
+                        {e.icon ? (
+                          <img className="admin-thumb" src={e.icon} alt="" width={34} height={34} />
+                        ) : (
+                          <span className="admin-thumb mono" style={{ background: e.accentColor || "#171512" }}>
+                            {(e.name || "?").slice(0, 1)}
+                          </span>
+                        )}
+                        <span><strong>{e.name}</strong><br /><span style={{ color: "var(--ink-faint)", fontSize: 12.5 }}>{e.slug}</span></span>
+                      </span>
+                    </td>
                     <td>{CATEGORIES.find((c) => c.slug === e.category)?.name || e.category}</td>
                     <td>
                       <label className="toggle">
