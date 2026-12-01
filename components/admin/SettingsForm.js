@@ -45,6 +45,20 @@ export default function SettingsForm({ initial }) {
         <input type="email" value={s.contactEmail} onChange={set("contactEmail")} required />
       </div>
       <div className="field">
+        <label>Google AdSense publisher ID</label>
+        <input
+          type="text"
+          value={s.adsensePublisherId || ""}
+          onChange={set("adsensePublisherId")}
+          placeholder="ca-pub-…"
+        />
+        <p className="hint">
+          Leave empty to keep advertising fully off — the ad positions on
+          the store render nothing at all. Paste your publisher ID
+          (ca-pub-…) and standard responsive ads start filling them.
+        </p>
+      </div>
+      <div className="field">
         <label>Footer note</label>
         <textarea value={s.footerNote} onChange={set("footerNote")} />
       </div>

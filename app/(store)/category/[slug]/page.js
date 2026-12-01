@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import SoftwareCard from "../../../../components/SoftwareCard";
+import CardGrid from "../../../../components/CardGrid";
 import { CATEGORIES, categoryBySlug } from "../../../../lib/categories";
 import { getByCategory } from "../../../../lib/software";
 import { SITE_NAME } from "../../../../lib/site";
@@ -31,11 +31,7 @@ export default async function CategoryPage({ params }) {
       </div>
       <section className="shelf" style={{ paddingTop: 22 }}>
         {entries.length ? (
-          <div className="grid">
-            {entries.map((e) => (
-              <SoftwareCard key={e.slug} entry={e} />
-            ))}
-          </div>
+          <CardGrid entries={entries} />
         ) : (
           <p className="empty">
             <strong>No titles on this shelf yet.</strong> We are stocking it —

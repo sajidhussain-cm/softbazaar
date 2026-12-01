@@ -97,6 +97,28 @@ for (const slug of Object.keys(iconManifest)) {
   check(`icon manifest has no orphan record: ${slug}`, catalog.some((e) => e.slug === slug));
 }
 
+// ── Release guards (v3 sky wash + owner fixes) ─────────────────────────
+// Cheap source-level promises this release makes; the browser pass in
+// tests/e2e-sky.py verifies them live.
+const srcOf = (p) => readFileSync(path.join(root, p), "utf8");
+check("settings default adsensePublisherId is empty",
+  srcOf("lib/settings.js").includes('adsensePublisherId: ""'));
+check("ad slot renders nothing without a publisher ID",
+  srcOf("components/AdSlot.js").includes("if (!publisherId) return null"));
+check("header renders no search box",
+  !srcOf("components/Header.js").includes("SearchBox") &&
+  !srcOf("app/globals.css").includes(".header-search"));
+check("chip rail derives its active chip from usePathname",
+  srcOf("components/ChipRail.js").includes("usePathname"));
+const lwSvg = srcOf("public/icons/lightworks.svg");
+check("lightworks icon has no colour-scheme switch or inverted glyph",
+  !lwSvg.includes("prefers-color-scheme") &&
+  !lwSvg.includes('fill="white"') &&
+  !lwSvg.includes("fill:white") &&
+  lwSvg.includes('viewBox="0 0 320 320"'));
+check("homepage promise band carries the untouched-file claim",
+  srcOf("app/(store)/page.js").includes("never hosts, repackages or bundles files"));
+
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {
   console.log("\nFAILURES (first 40):");

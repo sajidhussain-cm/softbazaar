@@ -1,17 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><style>
-    #light-icon {
-      display: inline;
-    }
-    #dark-icon {
-      display: none;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      #light-icon {
-        display: none;
-      }
-      #dark-icon {
-        display: inline;
-      }
-    }
-  </style><g id="light-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g><g transform="matrix(3.125,0,0,3.125,0,0)"><svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" fill="none"><rect y="69" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect y="114.715" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect y="160.428" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect y="206.143" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="228.566" y="206.143" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="137.143" y="206.143" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="91.4277" y="114.715" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="45.709" y="206.143" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="91.4277" y="69" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="91.4277" y="160.428" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="182.857" y="69" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="274.285" y="160.428" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="182.857" y="114.715" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="274.285" y="69" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="274.285" y="114.715" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect><rect x="182.857" y="160.428" width="45.714" height="45.7142" fill="black" style="fill:black;fill-opacity:1;"></rect></svg></g></g></svg></g><g id="dark-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g><g transform="matrix(3.125,0,0,3.125,0,0)"><svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" fill="none"><rect y="69" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect y="114.715" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect y="160.428" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect y="206.143" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="228.566" y="206.143" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="137.143" y="206.143" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="91.4277" y="114.715" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="45.709" y="206.143" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="91.4277" y="69" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="91.4277" y="160.428" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="182.857" y="69" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="274.285" y="160.428" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="182.857" y="114.715" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="274.285" y="69" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="274.285" y="114.715" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect><rect x="182.857" y="160.428" width="45.714" height="45.7142" fill="white" style="fill:white;fill-opacity:1;"></rect></svg></g></g></svg></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <!-- Lightworks logo — the vendor glyph (black blocks), flattened from
+       the dual-variant favicon package: the inverted variant and its
+       colour-scheme switch are removed so the mark renders identically
+       on the store's light icon tiles in every scheme. -->
+  <rect y="69" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="114.715" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="160.428" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="206.143" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="206.143" x="228.566" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="206.143" x="137.143" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="114.715" x="91.4277" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="206.143" x="45.709" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="69" x="91.4277" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="160.428" x="91.4277" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="69" x="182.857" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="160.428" x="274.285" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="114.715" x="182.857" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="69" x="274.285" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="114.715" x="274.285" width="45.714" height="45.7142" fill="#000000"/>
+  <rect y="160.428" x="182.857" width="45.714" height="45.7142" fill="#000000"/>
+</svg>

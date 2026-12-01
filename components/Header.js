@@ -1,10 +1,10 @@
 import Link from "next/link";
-import SearchBox from "./SearchBox";
-import { CATEGORIES } from "../lib/categories";
+import ChipRail from "./ChipRail";
 
-// Sticky store header: brand, the wide search (the store's front door),
-// and the category chip rail. `active` is a category slug, "home", or null.
-export default function Header({ siteName, active = null }) {
+// Sticky store header: brand, section links, the live title-count pill,
+// and the category chip rail. There is deliberately no search box here —
+// the hero carries the store's one search (owner decision, 2026-12-02).
+export default function Header({ siteName, totalCount = 0 }) {
   const [first, ...rest] = (siteName || "SoftBazaar").split(/(?<=^.{4})/);
   return (
     <header className="site-header">
@@ -16,30 +16,17 @@ export default function Header({ siteName, active = null }) {
             <em>{rest.join("")}</em>
           </span>
         </Link>
-        <div className="header-search">
-          <SearchBox />
-        </div>
         <nav className="header-links" aria-label="Site">
+          <Link href="/#categories">Categories</Link>
+          <Link href="/#featured">Featured</Link>
+          <Link href="/#top-shelves">Top shelves</Link>
           <Link href="/about">About</Link>
-          <Link href="/contact">Contact</Link>
         </nav>
+        <span className="header-pill">
+          <strong>{totalCount}</strong>&nbsp;free titles
+        </span>
       </div>
-      <div className="chip-rail">
-        <div className="wrap chip-row">
-          <Link className={`chip${active === "home" ? " on" : ""}`} href="/">
-            All software
-          </Link>
-          {CATEGORIES.map((c) => (
-            <Link
-              key={c.slug}
-              className={`chip${active === c.slug ? " on" : ""}`}
-              href={`/category/${c.slug}`}
-            >
-              {c.name}
-            </Link>
-          ))}
-        </div>
-      </div>
+      <ChipRail />
     </header>
   );
 }

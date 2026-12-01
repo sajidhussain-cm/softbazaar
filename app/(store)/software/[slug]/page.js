@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
+import AdSlot from "../../../../components/AdSlot";
 import SoftwareCard, { LicenseBadge, DownloadArrow } from "../../../../components/SoftwareCard";
 import { categoryBySlug } from "../../../../lib/categories";
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
@@ -99,6 +100,7 @@ export default async function SoftwarePage({ params }) {
               <dd>Free</dd>
             </div>
           </dl>
+          <AdSlot variant="sidebar" />
         </aside>
       </div>
 

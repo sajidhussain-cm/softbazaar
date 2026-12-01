@@ -248,3 +248,87 @@ reachable; a wrong logo was judged worse than an honest placeholder.
   small in square tiles; they are the genuine logos those vendors ship.
 - Admin/catalog persistence caveat from v1 is unchanged (data/*.json is
   ephemeral on Vercel).
+
+---
+
+## v3 addendum — Sky Gradient Wash + owner homepage changes (2026-12-02)
+
+Built on the v2 warm-paper design (the Slate Glass build was applied,
+rejected by the owner and reverted the same night; this release starts
+from that reverted state). Backup first: branch
+`backup-2026-12-02-pre-sky` + archive in the Vibe Builder library.
+
+- **Background — Sky Gradient Wash (owner pick, option 2 of 5):** the
+  cream ground is replaced site-wide on store pages by
+  `linear-gradient(180deg, #DCEEFF 0, #EDF5FD 380px, #FFFFFF 900px)` —
+  light sky at the top melting into pure white; the final stop extends
+  so long pages stay white. Supporting tokens cooled to match
+  (`--paper-deep #E9F1F9`, `--line #E0E8F1`, `--line-dark #C2D2E2`);
+  ink and tangerine unchanged; white cards stay white. The admin
+  console re-pins the v2 warm tokens in admin.css, so the panel's look
+  is deliberately unchanged.
+- **Header:** the search box is gone. Brand left; section links
+  (Categories / Featured / Top shelves / About) right; an ink pill at
+  the far right shows the live title count, computed from the
+  catalogue. The chip rail now derives its active chip from the live
+  route via a client component (`usePathname`) — see FIX B.
+- **Hero:** centred copy (kicker with tangerine rules, headline,
+  sub-line, stat chips), ONE full-width search bar spanning the
+  content width (same `/search` behaviour — now the page's only
+  search), then the trending wall as ONE sliding row: white panel,
+  the `getTrending()` set rendered twice, `translateX(−50%)` over
+  58s, hover/focus pause, name pill on hover, aria-hidden duplicate
+  set, reduced-motion → swipeable strip. The static mosaic is gone.
+  `getTrending()` = Featured titles first (owner-controlled via
+  /admin/software) + well-known fillers, capped at 20.
+- **Promise band moved to the end:** it is now the homepage's last
+  section, after every shelf, sitting flush against the ink footer.
+  Its first column was sharpened (owner's copy item): the store
+  "never hosts, repackages or bundles files", every download arrives
+  untouched from the developer's own servers — "exactly as safe as
+  downloading from the developer's own website". No absolute
+  guarantees.
+- **AdSense-ready slots:** `components/AdSlot.js` (+ `AdPush`) and a
+  new `adsensePublisherId` site setting (Admin → Site settings,
+  default EMPTY). Positions: leaderboard under the hero, in-feed
+  inside long card grids after the 8th card (`components/CardGrid.js`,
+  home shelves + category pages), detail-page sidebar, end-of-page
+  above the footer. HARD RULE verified both ways: empty ID → zero ad
+  containers in the DOM; a test ID → all positions render responsive
+  units with that client ID (home 17, category 2, detail 2). No real
+  publisher ID was inserted.
+- **FIX A — Lightworks icon blank:** the diagnosis supplied with the
+  job had the two glyph groups inverted. Parsing the file showed the
+  default-shown group (`#light-icon`) is the BLACK-filled glyph and
+  the white-filled group (`#dark-icon`) appears only under
+  `prefers-color-scheme: dark` — so the tile went blank for visitors
+  whose OS/browser runs a dark colour scheme (white glyph on the
+  light tile bed). Geometry of both groups is identical (verified
+  programmatically). The file is now a standalone SVG containing only
+  the black glyph (16 rects, `viewBox="0 0 320 320"`, scheme switch
+  removed); same path, manifest untouched. Card + detail screenshots
+  show the mark clearly.
+- **FIX B — wrong chip lit:** the rail used to receive one fixed
+  `active` value from the store layout, so category pages lit "All
+  software". The rail is now `components/ChipRail.js`, a client
+  component that reads `usePathname`: "/" → All software,
+  "/category/<slug>" → that chip, anything else → none. Playwright
+  asserts all three cases.
+- **Tests:** `npm test` 4,958/0 (6 new source-level guards: AdSense
+  default empty + render-nothing gate, no header search, chip rail
+  uses usePathname, Lightworks has no scheme switch, promise copy
+  present). Production build clean. New `tests/e2e-sky.py` 33/33
+  (header search absence, pill count, gradient computed style, hero
+  search → /search?q=Firefox, marquee 40 tiles + measured 46px/1.2s
+  slide + hover pause/pill, promise band last + copy, zero ad
+  containers on home/category/detail, FIX A + FIX B assertions, admin
+  AdSense field, 0px overflow at 1440 + 390, zero console errors).
+  Legacy `tests/e2e.py` 12/12 (its header-search step now uses the
+  hero search). Route sweep 22/22 × 200.
+- **Limitations (honest):** ad units use AdSense's responsive auto
+  format — no per-unit slot IDs exist yet, so placement-level
+  reporting/control in AdSense would need slot IDs added later; the
+  script load also enables Auto Ads if the owner turns it on in his
+  AdSense account. Everything else from the v2 limitations list is
+  unchanged (12 monogram fallbacks; data/*.json persistence ephemeral
+  on Vercel; default admin password until the owner changes it).

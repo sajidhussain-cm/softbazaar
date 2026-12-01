@@ -35,9 +35,10 @@ with sync_playwright() as pw:
     check("home shows catalog count 183", "183" in page.content())
     page.screenshot(path=f"{SHOTS}/home-1440.png", full_page=False)
 
-    # Header search for a known title.
-    page.fill("header .search-box input", "Firefox")
-    page.click("header .search-box button")
+    # Hero search for a known title (the header carries no search box
+    # since v3 — the hero search is the store's one search).
+    page.fill(".hero .search-box input", "Firefox")
+    page.click(".hero .search-box button")
     page.wait_until = None
     page.wait_for_load_state("networkidle")
     check("search 'Firefox' finds Mozilla Firefox", "Mozilla Firefox" in page.content())

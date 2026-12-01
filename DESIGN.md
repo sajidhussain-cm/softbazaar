@@ -1,7 +1,15 @@
-# SoftBazaar — Design Document (v2, premium redesign)
+# SoftBazaar — Design Document (v3, Sky Gradient Wash)
 
 Written before code, per the design.md standard. This file is the contract:
 if a screen disagrees with it, the screen is wrong.
+
+**v3 changes (owner-approved, 2026-12-02):** the warm cream ground is
+retired for the picked "Sky Gradient Wash" background; the header loses
+its search box (the hero search is the store's one search) and gains
+section links + a live title-count pill; the hero is centred with one
+full-width search and stat chips; the static mosaic becomes ONE sliding
+trending row; the promise band closes the page; AdSense-ready ad
+positions are built in (invisible until the owner adds a publisher ID).
 
 ## Why v2 exists
 
@@ -21,9 +29,10 @@ first, then rebuilds the surfaces around them.
 - **Microsoft Store** — hero composition: one strong feature panel beside
   the headline, rail rhythm (section title left, "See all" right), and a
   disciplined elevation system (cards rest flat, lift on hover only).
-- **Setapp** — curation as the premium signal: an icon mosaic wall as
-  proof of catalogue, a dark ink band carrying the trust story in plain
-  feature columns, confident single-idea headline.
+- **Setapp** — curation as the premium signal: real icons presented as
+  proof of catalogue (ours: the sliding trending row), a dark ink band
+  carrying the trust story in plain feature columns, confident
+  single-idea headline.
 - **ThemeForest-grade directory templates** — category tiles with live
   counts, a consistent badge system, dense-but-breathing grids.
 - **Taste skill (library)** — real full-colour brand marks over invented
@@ -34,11 +43,14 @@ first, then rebuilds the surfaces around them.
 
 ## Identity
 
-SoftBazaar stays **warm paper + ink + tangerine** — but grown up. The paper
-is quieter, the ink deeper, the tangerine used like a price-tag accent on a
-well-run shop: download actions, the brand mark, active states — never
-full-bleed decoration. Depth comes from layered surfaces and soft,
-realistic shadows, not from colour noise.
+SoftBazaar is **ink + tangerine on a sky-washed white ground** — grown
+up. The ground is a soft top-to-bottom gradient: light sky `#DCEEFF` at
+the very top melting into pure white by roughly 900px, then white for
+the rest of the page however long it runs. The ink stays deep, the
+tangerine is used like a price-tag accent on a well-run shop: download
+actions, the brand mark, active states — never full-bleed decoration.
+Depth comes from layered surfaces and soft, realistic shadows, not
+from colour noise.
 
 Distinct from the owner's other properties: MyPDF Tools = pink/violet ·
 SnipLink = violet/lavender · Stackloria = crimson editorial · 4B Traders =
@@ -48,15 +60,16 @@ emerald/ivory · Numora = navy Ledger · SMSA = ink editorial.
 
 | Token | Value | Use |
 |---|---|---|
-| `--paper` | `#FAF7F2` | page background (warm paper) |
-| `--paper-deep` | `#F0EAE0` | category band, footer top border zone |
+| page ground | `linear-gradient(180deg, #DCEEFF 0, #EDF5FD 380px, #FFFFFF 900px)` | Sky Gradient Wash — sky at the top melting to white; the final stop extends, so long pages stay white without banding |
+| `--paper` | `#FFFFFF` | light text/surfaces on ink bands |
+| `--paper-deep` | `#E9F1F9` | cool ice tint (badges) |
 | `--card` | `#FFFFFF` | cards, icon tiles |
 | `--ink` | `#16130E` | primary text, dark band, wordmark |
 | `--ink-2` | `#221E17` | dark band surface (layered on ink) |
 | `--ink-soft` | `#57534A` | secondary text |
 | `--ink-faint` | `#8A8474` | meta text, counts |
-| `--line` | `#E6DFD2` | hairlines, card borders |
-| `--line-dark` | `#CFC5B0` | input borders, hover borders |
+| `--line` | `#E0E8F1` | hairlines, card borders |
+| `--line-dark` | `#C2D2E2` | input borders, hover borders |
 | `--tang` | `#F04E12` | accent: download buttons, brand mark, active |
 | `--tang-deep` | `#CE4209` | accent hover/pressed |
 | `--tang-wash` | `#FDEEE6` | accent tint (badges, focus rings) |
@@ -90,20 +103,31 @@ Wikimedia → GitHub → favicon service), stored locally in `public/icons/`.
 - **Fallback:** only when no genuine icon could be obtained — the v1
   monogram (initials on the entry's accent colour), now treated as a
   designed placeholder with the same radius/shadow system, never the norm.
-- Hero mosaic: a framed panel wall of real icon tiles (varied sizes on a
-  strict grid, no rotation, no decoration) — the catalogue is the visual.
+- Trending row: real icon tiles sliding sideways in one row inside a
+  framed white panel (the set rendered twice for a seamless loop) — the
+  catalogue is the visual.
 
 ## Layout grammar
 
-- **Header (sticky):** taller and more substantial — brand mark image +
-  wordmark, wide search pill with soft shadow, right links. Below, the
-  chip rail (All + 15 categories) with counts on the category page only.
-  A hairline + 1px paper-deep underlay gives the bar weight.
-- **Hero:** two columns at desktop. Left: eyebrow ("The free software
-  store for PC"), one big headline, one honest sub-line, the search
-  repeated large, then a stat row with hairline dividers (titles ·
-  categories · 100% official). Right: the icon mosaic panel (Setapp-style
-  proof) with the panel shadow, tilting nothing, promising nothing fake.
+- **Header (sticky):** brand mark image + wordmark left; section links
+  (Categories · Featured · Top shelves · About) right; a small ink pill
+  at the far right shows the live title count ("183 free titles",
+  computed from the catalogue). **No search box in the header** (v3) —
+  the hero search is the store's one search. Below, the chip rail
+  (All + 15 categories); the rail reads the live route (`usePathname`)
+  and lights the chip of the page being viewed — home → All software,
+  a category page → that category, any other page → none.
+- **Hero:** centred at every width. Eyebrow ("The free software store
+  for PC") between two short tangerine rules, one big two-line headline
+  (second line tangerine), one honest sub-line, then **one long
+  full-width search bar** spanning the content width, then the stat
+  chips (translucent white pills: titles · categories · 100%
+  official). Below the hero copy, the **trending wall panel**: one row
+  of real icons sliding sideways in a seamless loop (set ×2,
+  translateX(−50%), 58s/lap; hover/focus pauses; name pill on hover;
+  reduced motion → static swipeable strip). Membership = `getTrending()`
+  (Featured titles first — owner-controlled in /admin/software — then
+  well-known fillers).
 - **Featured shelf:** App-Store rows — two-column list of wide rows
   (76px tile, name, tagline, license badge, pill Download at right),
   hairline-separated inside one bordered panel. This is the shelf that
@@ -118,8 +142,22 @@ Wikimedia → GitHub → favicon service), stored locally in `public/icons/`.
   + border darkens. Press: settle back. 160ms ease-out, one curve.
 - **Promise band:** full-width ink section — "Every download comes
   straight from the developer." + three plain columns (Official sources
-  only · Always the latest safe version · No bundles, no repacked
-  installers). No stats invented; the columns restate the store's rules.
+  only · Always the latest safe version · Genuinely free, checked by
+  hand). No stats invented; the columns restate the store's rules. **It
+  is the LAST section of the homepage** (v3): all shelves come first,
+  and it sits flush against the ink footer as one bookend. The first
+  column states the safety claim plainly — the store never hosts,
+  repackages or bundles files, and every download arrives untouched
+  from the developer's own servers, exactly as safe as downloading
+  from the developer's own website. No absolute guarantees.
+- **Advertising (AdSense-ready):** four positions — leaderboard under
+  the hero/search zone; in-feed inside long card grids (home shelves +
+  category pages) after the eighth card; one in the detail sidebar
+  under the download card; one at page end above the footer. All render
+  through `AdSlot`, gated on the `adsensePublisherId` setting (Admin →
+  Site settings): **while the ID is empty the slots render nothing at
+  all** — no boxes, no placeholders, no layout shift. No publisher ID
+  is ever hardcoded.
 - **Detail page:** breadcrumb; hero block = 120px icon tile in a white
   panel beside name/tagline/badges; right rail = download card (big
   tangerine button, honest line, information list) that sticks on desktop;
@@ -145,8 +183,10 @@ one master: `app/icon.png` 512, `app/favicon.ico` (16/24/32/48/64),
 
 Restrained (Taste discipline): hover lift 2px on cards, 1px press,
 160ms ease-out everywhere, focus ring = 2px tangerine at 2px offset shown
-immediately. No scroll effects, no parallax, no reveal fades.
-`prefers-reduced-motion` removes the transforms.
+immediately. No scroll effects, no parallax, no reveal fades. The one
+sanctioned exception is the trending row's 58s linear loop (pauses on
+hover/focus). `prefers-reduced-motion` removes the transforms and
+stills the row into a swipeable strip.
 
 ## Hard rules
 

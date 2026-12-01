@@ -1,26 +1,27 @@
-import { headers } from "next/headers";
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
+import AdSlot from "../../components/AdSlot";
 import { getSettings } from "../../lib/settings";
+import { getActiveSoftware } from "../../lib/software";
 
-// Storefront shell: announcement bar, sticky header (with the chip rail's
-// active state derived from the path the middleware stamps on the request),
-// page content, footer. The admin panel lives outside this group and gets
-// its own console shell.
+// Storefront shell: announcement bar, sticky header (its chip rail works
+// out the active shelf from the live route on the client), page content,
+// the end-of-page ad position, footer. The admin panel lives outside
+// this group and gets its own console shell.
 export default async function StoreLayout({ children }) {
   const settings = await getSettings();
-  const pathname = headers().get("x-pathname") || "/";
-  let active = null;
-  if (pathname === "/") active = "home";
-  else if (pathname.startsWith("/category/")) active = pathname.split("/")[2];
+  const all = await getActiveSoftware();
 
   return (
     <>
       {settings.announcement?.enabled && settings.announcement?.text ? (
         <div className="announce">{settings.announcement.text}</div>
       ) : null}
-      <Header siteName={settings.siteName} active={active} />
+      <Header siteName={settings.siteName} totalCount={all.length} />
       <main>{children}</main>
+      <div className="wrap">
+        <AdSlot variant="pageend" />
+      </div>
       <Footer settings={settings} />
     </>
   );

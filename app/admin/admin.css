@@ -1,5 +1,14 @@
 /* SoftBazaar admin — a clean white console with an ink rail and a
    tangerine active marker. Deliberately unlike the owner's other panels. */
+/* The console keeps the v2 warm hairlines and paper even as the
+   storefront moves to the sky gradient wash — the panel's look is
+   deliberately unchanged, so the shared tokens are re-pinned here. */
+.admin-shell, .login-wrap {
+  --paper: #faf7f2;
+  --paper-deep: #f0eae0;
+  --line: #e6dfd2;
+  --line-dark: #cfc5b0;
+}
 .admin-shell { display: grid; grid-template-columns: 232px 1fr; min-height: 100vh; background: #fff; }
 .admin-rail {
   background: var(--ink); color: #efe9df; padding: 22px 0;

@@ -1,15 +1,16 @@
-/* SoftBazaar v2 — warm paper, deep ink, tangerine. See DESIGN.md.
-   One shadow system, one ease curve, real icons in white frames. */
+/* SoftBazaar v3 — sky gradient wash over white, deep ink, tangerine.
+   See DESIGN.md. One shadow system, one ease curve, real icons in
+   white frames. */
 :root {
-  --paper: #faf7f2;
-  --paper-deep: #f0eae0;
+  --paper: #ffffff;
+  --paper-deep: #e9f1f9;
   --card: #ffffff;
   --ink: #16130e;
   --ink-2: #221e17;
   --ink-soft: #57534a;
   --ink-faint: #8a8474;
-  --line: #e6dfd2;
-  --line-dark: #cfc5b0;
+  --line: #e0e8f1;
+  --line-dark: #c2d2e2;
   --tang: #f04e12;
   --tang-deep: #ce4209;
   --tang-wash: #fdeee6;
@@ -24,10 +25,14 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; background: #ffffff; }
 body {
   margin: 0;
-  background: var(--paper);
+  /* Sky Gradient Wash (owner pick, 2026-12-02): light sky at the very
+     top melting into pure white by ~900px, then white for the rest of
+     the page however long it runs — the gradient's final stop simply
+     extends, so long pages never band or repeat. */
+  background: linear-gradient(180deg, #dceeff 0, #edf5fd 380px, #ffffff 900px);
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 15.5px;
@@ -50,7 +55,7 @@ img { max-width: 100%; }
 /* ── Header ───────────────────────────────────── */
 .site-header {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(250, 247, 242, 0.97);
+  background: rgba(240, 247, 254, 0.88);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
   box-shadow: 0 1px 0 rgba(22, 19, 14, .02);
@@ -66,7 +71,6 @@ img { max-width: 100%; }
 }
 .brand-name { font-family: var(--font-display); font-weight: 800; font-size: 22.5px; letter-spacing: -0.02em; }
 .brand-name em { font-style: normal; color: var(--tang); }
-.header-search { flex: 1; max-width: 580px; }
 .search-box {
   display: flex; align-items: center; background: var(--card);
   border: 1px solid var(--line-dark); border-radius: 999px;
@@ -83,11 +87,16 @@ img { max-width: 100%; }
 }
 .search-box button:hover { background: var(--tang-deep); }
 .search-box button:active { transform: translateY(1px); }
-.header-links { display: flex; gap: 22px; flex: none; }
+.header-links { display: flex; gap: 30px; flex: none; margin-left: auto; align-items: center; }
 .header-links a { text-decoration: none; font-weight: 500; font-size: 15px; color: var(--ink-soft); }
 .header-links a:hover { color: var(--ink); }
+.header-pill {
+  flex: none; background: var(--ink); color: #fff; white-space: nowrap;
+  font-size: 13.5px; font-weight: 500; padding: 9px 16px; border-radius: 999px;
+}
+.header-pill strong { color: #ffb59d; font-weight: 700; }
 
-.chip-rail { border-top: 1px solid var(--line); background: rgba(240, 234, 224, .45); }
+.chip-rail { border-top: 1px solid var(--line); background: rgba(255, 255, 255, .5); }
 .chip-row { display: flex; gap: 8px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; scrollbar-width: none; }
 .chip-row::-webkit-scrollbar { display: none; }
 .chip {
@@ -100,38 +109,91 @@ img { max-width: 100%; }
 .chip.on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 
 /* ── Hero ─────────────────────────────────────── */
-.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
-.hero-inner {
-  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
-  gap: 48px; align-items: center; padding-top: 56px; padding-bottom: 54px;
-}
+.hero { position: relative; }
+.hero-inner { text-align: center; padding-top: 56px; }
 .hero-eyebrow {
   font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
   color: var(--tang-deep); margin: 0 0 16px;
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+}
+.hero-eyebrow::before, .hero-eyebrow::after {
+  content: ""; width: 26px; height: 2px; border-radius: 2px;
+  background: var(--tang); opacity: .65; flex: none;
 }
 .hero h1 {
   font-family: var(--font-display); font-weight: 800; letter-spacing: -0.025em;
-  font-size: clamp(38px, 4.6vw, 60px); line-height: 1.03; margin: 0 0 16px;
+  font-size: clamp(38px, 4.6vw, 60px); line-height: 1.03; margin: 0 auto 16px;
+  max-width: 860px;
 }
 .hero h1 .tang { color: var(--tang); }
-.hero-sub { font-size: 17.5px; line-height: 1.55; color: var(--ink-soft); max-width: 540px; margin: 0 0 26px; }
-.hero-search { max-width: 560px; margin-bottom: 26px; }
+.hero-sub { font-size: 17.5px; line-height: 1.55; color: var(--ink-soft); max-width: 640px; margin: 0 auto 28px; }
+.hero-search { margin-bottom: 24px; text-align: left; }
 .hero-search .search-box { padding: 5px 5px 5px 19px; }
 .hero-search .search-box button { padding: 11px 24px; font-size: 15px; }
 .hero-search .search-box input { font-size: 15.5px; }
-.hero-stats { display: flex; gap: 0; flex-wrap: wrap; font-size: 14.5px; color: var(--ink-faint); }
-.hero-stats span { padding: 0 18px; border-left: 1px solid var(--line-dark); }
-.hero-stats span:first-child { padding-left: 0; border-left: 0; }
-.hero-stats strong { color: var(--ink); font-weight: 700; font-size: 16px; margin-right: 5px; }
-
-.mosaic {
-  background: var(--card); border: 1px solid var(--line); border-radius: 24px;
-  box-shadow: var(--shadow-panel); padding: 22px 22px 14px;
+.hero-stats { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; font-size: 14px; color: var(--ink-soft); }
+.hero-stats span {
+  background: rgba(255, 255, 255, .78); border: 1px solid var(--line);
+  border-radius: 12px; padding: 10px 18px;
 }
-.mosaic-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
-.mosaic-cap {
-  margin: 14px 2px 4px; padding-top: 12px; border-top: 1px solid var(--line);
-  font-size: 13.5px; color: var(--ink-faint); font-weight: 500;
+.hero-stats strong { color: var(--ink); font-weight: 700; font-size: 15px; margin-right: 5px }
+
+/* ── Trending wall: white panel + moving row ──── */
+.wall-panel {
+  background: var(--card); border: 1px solid var(--line); border-radius: 24px;
+  box-shadow: var(--shadow-panel); padding: 22px 22px 14px; margin: 36px 0 48px;
+  text-align: left;
+}
+.wall-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+.wall-title {
+  font-family: var(--font-display); font-weight: 700; font-size: 16.5px;
+  display: flex; align-items: center; gap: 9px;
+}
+.wall-title .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--tang); flex: none; }
+.wall-note { font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); }
+.wall-foot { margin: 10px 2px 2px; font-size: 13px; color: var(--ink-faint); }
+
+/* One row, sliding sideways forever. The track holds the trending set
+   twice; translating it -50% loops seamlessly. Hover or keyboard focus
+   pauses the queue so a tile can be clicked. */
+.marquee {
+  overflow: hidden; padding: 8px 4px 16px; margin: 0 -4px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.marquee-track {
+  display: flex; width: max-content;
+  animation: mq-scroll 58s linear infinite;
+}
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track { animation-play-state: paused; }
+@keyframes mq-scroll { to { transform: translateX(-50%); } }
+.mq-tile {
+  position: relative; flex: none; width: 96px; margin-right: 13px;
+  display: flex; align-items: center; justify-content: center;
+  text-decoration: none;
+  transition: transform .22s var(--ease);
+}
+.mq-tile:hover, .mq-tile:focus-visible { transform: translateY(-4px); z-index: 6; outline: none; }
+.mq-tile .tile {
+  width: 100%; height: auto; aspect-ratio: 1;
+  transition: box-shadow .22s var(--ease);
+}
+.mq-tile:hover .tile, .mq-tile:focus-visible .tile {
+  box-shadow: var(--shadow-lift), 0 0 0 2px var(--tang);
+}
+.tile-name {
+  position: absolute; left: 50%; bottom: -9px; z-index: 7;
+  transform: translate(-50%, 4px);
+  background: var(--ink); color: #fff;
+  font-size: 11.5px; font-weight: 600; line-height: 1.3;
+  padding: 5px 11px; border-radius: 999px; white-space: nowrap;
+  opacity: 0; pointer-events: none;
+  transition: opacity .18s, transform .18s;
+  box-shadow: var(--shadow-lift);
+}
+.mq-tile:hover .tile-name, .mq-tile:focus-visible .tile-name {
+  opacity: 1; transform: translate(-50%, 0);
 }
 
 /* ── Icon tiles ───────────────────────────────── */
@@ -152,10 +214,11 @@ img { max-width: 100%; }
 .tile.md { width: 64px; height: 64px; font-size: 23px; }
 .tile.feat { width: 76px; height: 76px; font-size: 27px; }
 .tile.lg { width: 120px; height: 120px; font-size: 44px; }
-.mosaic .tile { width: 100%; height: auto; aspect-ratio: 1; }
 
 /* ── Shelves & cards ──────────────────────────── */
 .shelf { padding: 38px 0 4px; }
+/* Header nav anchors land below the sticky header, never under it. */
+[id="featured"], [id="categories"], [id="top-shelves"] { scroll-margin-top: 138px; }
 .shelf-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px; }
 .shelf-head h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; font-size: 28px; margin: 0; }
 .shelf-head .count { color: var(--ink-faint); font-size: 14px; font-variant-numeric: tabular-nums; }
@@ -296,8 +359,20 @@ img { max-width: 100%; }
 .empty { padding: 40px 0 60px; color: var(--ink-soft); }
 .empty strong { color: var(--ink); }
 
+/* ── Ad slots (AdSense-ready) ─────────────────── */
+/* While no publisher ID is set in /admin/settings, AdSlot renders
+   nothing at all — these rules only ever apply to live ad units. */
+.ad-slot { margin: 28px auto; max-width: 970px; }
+.ad-slot ins.adsbygoogle { display: block; }
+.ad-infeed { margin: 0; max-width: none; }
+.ad-sidebar { margin: 18px auto 0; max-width: none; }
+.ad-pageend { margin-bottom: 4px; }
+
 /* ── Footer (ink bookend) ─────────────────────── */
 .site-footer { background: var(--ink); color: #ede8de; margin-top: 64px; }
+/* When the homepage's ink promise band closes the page, it sits flush
+   against the ink footer — one continuous bookend, no white stripe. */
+body:has(> main .promise) > .site-footer { margin-top: 0; }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 2.2fr 0.7fr; gap: 30px; padding: 46px 24px 30px; }
 .footer-grid ul.footer-cats { display: block; columns: 3; column-gap: 26px; }
 .footer-cats li { break-inside: avoid; margin-bottom: 8px; }
@@ -313,14 +388,15 @@ img { max-width: 100%; }
 /* ── Reduced motion ───────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .card, .cat-tile, .dl-btn, .search-box button { transition: none; }
-  .card:hover, .cat-tile:hover { transform: none; }
+  .card, .cat-tile, .dl-btn, .search-box button, .mq-tile { transition: none; }
+  .card:hover, .cat-tile:hover, .mq-tile:hover { transform: none; }
+  /* The trending queue stops sliding and becomes a swipeable strip. */
+  .marquee { overflow-x: auto; }
+  .marquee-track { animation: none; }
 }
 
 /* ── Responsive ───────────────────────────────── */
 @media (max-width: 1020px) {
-  .hero-inner { grid-template-columns: 1fr; gap: 34px; }
-  .mosaic { max-width: 560px; }
   .feat-panel { grid-template-columns: 1fr; }
   .feat-panel .feat-row:nth-last-child(-n+2) { border-bottom: 1px solid var(--line); }
   .feat-panel .feat-row:last-child { border-bottom: 0; }
@@ -335,13 +411,12 @@ img { max-width: 100%; }
 @media (max-width: 640px) {
   .wrap { padding: 0 16px; }
   .header-links { display: none; }
-  .header-search { display: none; }
-  .hero-inner { padding-top: 36px; padding-bottom: 38px; }
+  .header-pill { font-size: 12.5px; padding: 8px 13px; }
+  .hero-inner { padding-top: 36px; }
   .hero h1 { font-size: 36px; }
-  .hero-stats { gap: 8px 16px; }
-  .hero-stats span { padding: 0; border-left: 0; }
-  .mosaic-grid { grid-template-columns: repeat(5, 1fr); gap: 8px; }
-  .mosaic { padding: 14px 14px 8px; border-radius: 18px; }
+  .hero-stats { gap: 8px; }
+  .wall-panel { padding: 16px 14px 10px; border-radius: 18px; margin: 28px 0 38px; }
+  .mq-tile { width: 76px; margin-right: 10px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 12px; }
   .card { padding: 14px; }
   .tile.md { width: 52px; height: 52px; font-size: 19px; }
