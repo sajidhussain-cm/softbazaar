@@ -27,9 +27,7 @@ export default function AdminLoginPage() {
   return (
     <div className="login-wrap">
       <form className="login-card" onSubmit={submit}>
-        <span className="brand-tile">
-          <img src="/brand-mark.png" alt="" width={33} height={33} />
-        </span>
+        <img className="brand-mark" src="/brand-mark.png" alt="" width={46} height={46} style={{ borderRadius: 13 }} />
         <h1>SoftBazaar admin</h1>
         <p>Sign in to manage the shelves and the site settings.</p>
         {error ? <div className="notice err">{error}</div> : null}

@@ -4,12 +4,10 @@ import { CATEGORIES } from "../lib/categories";
 export default function Footer({ settings }) {
   return (
     <footer className="site-footer">
-      <div className="footer-grid">
+      <div className="wrap footer-grid">
         <div className="footer-brand">
           <span className="brand" style={{ marginBottom: 12 }}>
-            <span className="brand-tile">
-              <img src="/brand-mark.png" alt="" width={30} height={30} />
-            </span>
+            <img className="brand-mark" src="/brand-mark.png" alt="" width={42} height={42} />
             <span className="brand-name">{settings.siteName}</span>
           </span>
           <p>{settings.footerNote}</p>
@@ -35,7 +33,7 @@ export default function Footer({ settings }) {
           </ul>
         </nav>
       </div>
-      <div className="footer-legal">
+      <div className="wrap footer-legal">
         <span>
           © {new Date().getFullYear()} {settings.siteName}. All software names and
           trademarks belong to their respective owners. {settings.siteName} does

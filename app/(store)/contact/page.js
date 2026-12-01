@@ -17,7 +17,7 @@ export default async function ContactPage() {
       <div className="prose">
         <p>
           The fastest way to reach us is email:{" "}
-          <a href={`mailto:${settings.contactEmail}`} style={{ color: "var(--acc)", fontWeight: 600 }}>
+          <a href={`mailto:${settings.contactEmail}`} style={{ color: "var(--tang-deep)", fontWeight: 600 }}>
             {settings.contactEmail}
           </a>
         </p>

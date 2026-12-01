@@ -3,7 +3,7 @@ import SoftwareCard, { LicenseBadge, DownloadArrow } from "../../components/Soft
 import SearchBox from "../../components/SearchBox";
 import AppTile from "../../components/AppTile";
 import { CATEGORIES } from "../../lib/categories";
-import { getActiveSoftware, getFeatured, getTrending } from "../../lib/software";
+import { getActiveSoftware, getFeatured } from "../../lib/software";
 import { getSettings } from "../../lib/settings";
 
 export const metadata = { alternates: { canonical: "/" } };
@@ -26,8 +26,8 @@ function Shelf({ title, entries, href }) {
   );
 }
 
-// App-Store grammar in dir-08 dress: one wide glass row per title — icon
-// bed, name, tagline, license pill, and the sky Download action at right.
+// App-Store grammar: one wide row per title — big icon, name, tagline,
+// developer, and the single pill action at the right edge.
 function FeaturedRow({ entry }) {
   return (
     <div className="feat-row">
@@ -36,6 +36,7 @@ function FeaturedRow({ entry }) {
         <span className="feat-text">
           <span className="feat-name">{entry.name}</span>
           <span className="feat-tag">{entry.tagline}</span>
+          <span className="feat-dev">{entry.developer}</span>
         </span>
       </Link>
       <div className="feat-side">
@@ -51,25 +52,6 @@ function FeaturedRow({ entry }) {
         </a>
       </div>
     </div>
-  );
-}
-
-// One tile of the trending queue. The set is rendered twice for the
-// seamless loop; the second pass is hidden from assistive tech and out
-// of the tab order — it is pure motion dressing.
-function WallTile({ entry, dup = false }) {
-  return (
-    <Link
-      className="mq-tile"
-      href={`/software/${entry.slug}`}
-      title={entry.name}
-      aria-label={dup ? undefined : entry.name}
-      aria-hidden={dup || undefined}
-      tabIndex={dup ? -1 : undefined}
-    >
-      <AppTile entry={entry} />
-      <span className="tile-name" aria-hidden="true">{entry.name}</span>
-    </Link>
   );
 }
 
@@ -113,10 +95,19 @@ export default async function HomePage() {
   const settings = await getSettings();
   const all = await getActiveSoftware();
   const featured = await getFeatured();
-  const trending = await getTrending();
   const counts = Object.fromEntries(
     CATEGORIES.map((c) => [c.slug, all.filter((s) => s.category === c.slug).length])
   );
+  // Hero mosaic: the featured names first, then one face per remaining
+  // shelf — real icons preferred, so the wall reads as the catalogue.
+  const seen = new Set();
+  const mosaic = [];
+  for (const e of [...featured, ...all]) {
+    if (seen.has(e.slug)) continue;
+    seen.add(e.slug);
+    mosaic.push(e);
+    if (mosaic.length >= 20) break;
+  }
   const shelves = CATEGORIES.map((c) => ({
     cat: c,
     entries: all.filter((s) => s.category === c.slug),
@@ -124,63 +115,41 @@ export default async function HomePage() {
 
   return (
     <>
-      <section className="hero wrap">
-        <p className="hero-eyebrow">The free software store for PC</p>
-        <h1>
-          Free software for your PC.{" "}
-          <em>Straight from the developer.</em>
-        </h1>
-        <p className="hero-sub">
-          Every title on {settings.siteName} is genuinely free — open
-          source, freeware, or the official free version — and every
-          download comes directly from the developer&apos;s own servers.
-          No bundles, no repacked installers, no tricks.
-        </p>
-        <div className="hero-search">
-          <SearchBox />
-        </div>
-        <div className="hero-stats">
-          <div className="hero-stat">
-            <strong>{all.length}</strong>
-            <span>free titles</span>
+      <section className="hero">
+        <div className="wrap hero-inner">
+          <div className="hero-copy">
+            <p className="hero-eyebrow">The free software store for PC</p>
+            <h1>
+              Free software for your PC.<br />
+              <span className="tang">Straight from the developer.</span>
+            </h1>
+            <p className="hero-sub">
+              Every title on {settings.siteName} is genuinely free — open
+              source, freeware, or the official free version — and every
+              download comes directly from the developer&apos;s own servers.
+              No bundles, no repacked installers, no tricks.
+            </p>
+            <div className="hero-search">
+              <SearchBox />
+            </div>
+            <div className="hero-stats">
+              <span><strong>{all.length}</strong> free titles</span>
+              <span><strong>{CATEGORIES.length}</strong> categories</span>
+              <span><strong>100%</strong> official downloads</span>
+            </div>
           </div>
-          <div className="hero-stat">
-            <strong>{CATEGORIES.length}</strong>
-            <span>categories</span>
-          </div>
-          <div className="hero-stat">
-            <strong>100%</strong>
-            <span>official downloads</span>
+          <div className="mosaic" aria-hidden="true">
+            <div className="mosaic-grid">
+              {mosaic.map((e) => (
+                <AppTile key={e.slug} entry={e} />
+              ))}
+            </div>
+            <p className="mosaic-cap">
+              Real icons, real software — {all.length} titles on the shelves.
+            </p>
           </div>
         </div>
       </section>
-
-      {trending.length ? (
-        <div className="wrap">
-          <section className="wall-panel" aria-label="Trending software">
-            <div className="wall-head">
-              <span className="wall-title">
-                <i className="dot" aria-hidden="true" />
-                Trending on {settings.siteName}
-              </span>
-              <span className="wall-note">Updated weekly</span>
-            </div>
-            <div className="marquee">
-              <div className="marquee-track">
-                {trending.map((e) => (
-                  <WallTile key={e.slug} entry={e} />
-                ))}
-                {trending.map((e) => (
-                  <WallTile key={`dup-${e.slug}`} entry={e} dup />
-                ))}
-              </div>
-            </div>
-            <p className="wall-foot">
-              Every icon is a door — tap one to open the title and download it.
-            </p>
-          </section>
-        </div>
-      ) : null}
 
       {featured.length ? (
         <section className="shelf wrap">
@@ -188,7 +157,7 @@ export default async function HomePage() {
             <h2>Featured</h2>
             <span className="count">{featured.length} titles</span>
           </div>
-          <div className="feat-list">
+          <div className="feat-panel">
             {featured.map((e) => (
               <FeaturedRow key={e.slug} entry={e} />
             ))}
