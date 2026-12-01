@@ -1,9 +1,10 @@
 import Link from "next/link";
-import ChipRail from "./ChipRail";
 
-// Sticky store header: brand, section links, the live title-count pill,
-// and the category chip rail. There is deliberately no search box here —
-// the hero carries the store's one search (owner decision, 2026-12-02).
+// Store header: brand, section links, and the live title-count pill.
+// It is NOT sticky — it scrolls away with the page; only the category
+// chip rail (rendered separately by the store layout) stays pinned
+// (owner decision, 2026-12-02). There is deliberately no search box
+// here — the hero carries the store's one search.
 export default function Header({ siteName, totalCount = 0 }) {
   const [first, ...rest] = (siteName || "SoftBazaar").split(/(?<=^.{4})/);
   return (
@@ -26,7 +27,6 @@ export default function Header({ siteName, totalCount = 0 }) {
           <strong>{totalCount}</strong>&nbsp;titles
         </span>
       </div>
-      <ChipRail />
     </header>
   );
 }

@@ -154,7 +154,7 @@ export default async function HomePage() {
 
         {trending.length ? (
           <div className="wrap">
-            <section className="wall-panel" aria-label="Trending software">
+            <section className="trend-strip" aria-label="Trending software">
               <div className="wall-head">
                 <span className="wall-title">
                   <i className="dot" aria-hidden="true" />

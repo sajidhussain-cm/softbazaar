@@ -82,7 +82,7 @@ with sync_playwright() as pw:
     # "stable". Park the pointer at the marquee's centre — whatever
     # tile is passing under it is the one whose name pill must show,
     # and the track's transform must freeze while the pointer stays.
-    page.locator(".wall-panel").scroll_into_view_if_needed()
+    page.locator(".trend-strip").scroll_into_view_if_needed()
     page.wait_for_timeout(900)
     mq = page.locator(".marquee").bounding_box()
     cx, cy = mq["x"] + mq["width"] / 2, mq["y"] + mq["height"] / 2

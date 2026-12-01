@@ -400,3 +400,45 @@ from that reverted state). Backup first: branch
   pack report and the manifest details. Paid titles carry no prices by
   design (makers change them; the official page is one click away).
   Everything else from the v3 limitations list is unchanged.
+
+## Addendum — Sticky rail + borderless trending strip (2026-12-02)
+
+Owner fixes from his own screenshots of the live site. Backup first:
+branch `backup-2026-12-02-pre-sticky` at b83a906 + archive
+`~/workspace/vibe-builder-library/backups/softbazaar-pre-sticky-2026-12-02.tar.gz`.
+
+- **Issue 1 — sticky stack.** The brand header and the chip rail used to
+  stick together (~138px of screen gone while scrolling, content sliding
+  under the rail). Now: `.site-header` is no longer sticky and scrolls
+  away; `ChipRail` moved out of `Header.js` into `app/(store)/layout.js`
+  as the header's sibling (a sticky element can only travel inside its
+  parent's box), and `.chip-rail` itself is `position: sticky; top: 0`
+  with a solid `#eef6fd` background, hairline borders and a soft bottom
+  shadow — content never shows through it. Anchor offsets retuned to the
+  rail alone: `scroll-margin-top` 138px → 74px for #featured /
+  #categories / #top-shelves (rail measures 59px; anchors land at 74px).
+  Dependent adjustment: the detail page's sticky download card offset
+  132px → 76px, so it sits just under the rail instead of floating
+  below a dead gap. Mobile is the same: rail only.
+- **Issue 3 — trending panel removed.** `.wall-panel` (white card,
+  border, panel shadow, 22px padding) is gone. The section is now
+  `.trend-strip`: a slim muted label line ("● Trending on SoftBazaar" /
+  "Updated weekly"), then the unchanged marquee riding directly on the
+  sky-gradient background, then the caption line. Tiles keep their own
+  white rounded squares + shadow. Section margins/padding reduced
+  (36px/48px → 30px/42px; marquee padding trimmed).
+- **Tests:** `npm test` 5,567 passed / 0 failed (5 new source guards:
+  header not sticky, rail sticky + solid, rail outside header, anchor
+  margin 74px, no wall-panel). Production build clean. New Playwright
+  gate `tests/e2e-sticky.py`: **14/14** — header fully out of view after
+  600px scroll while the rail stays at top 0 (desktop + 390px), rail
+  background solid `rgb(238, 246, 253)`, Featured anchor lands at 74px
+  vs rail bottom 59px, no `.wall-panel` in the DOM, strip background
+  transparent, marquee measured sliding (−78px → −123px in 1.2s), 0px
+  overflow, zero console errors. Legacy suites re-run green: e2e 12/12,
+  e2e-sky 33/33 (one `.wall-panel` scroll-target selector updated to
+  `.trend-strip`), e2e-paid 36/36. Screenshots `sticky-home-top-1440.png`,
+  `sticky-home-scrolled-1440.png`, `sticky-home-scrolled-390.png`,
+  `sticky-trending-strip.png` — reviewed: the scrolled view shows only
+  the slim rail pinned over the Featured shelf; the strip reads light,
+  tiles floating on the wash.

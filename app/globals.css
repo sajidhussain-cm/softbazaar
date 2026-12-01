@@ -53,10 +53,10 @@ img { max-width: 100%; }
 }
 
 /* ── Header ───────────────────────────────────── */
+/* Not sticky: the brand row scrolls away with the page so it never
+   eats screen height; only the chip rail below stays pinned. */
 .site-header {
-  position: sticky; top: 0; z-index: 50;
   background: rgba(240, 247, 254, 0.88);
-  backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
   box-shadow: 0 1px 0 rgba(22, 19, 14, .02);
 }
@@ -96,7 +96,17 @@ img { max-width: 100%; }
 }
 .header-pill strong { color: #ffb59d; font-weight: 700; }
 
-.chip-rail { border-top: 1px solid var(--line); background: rgba(255, 255, 255, .5); }
+/* The one sticky element on the store: the category rail. Solid
+   background (never translucent) so scrolled content can't show
+   through it or look clipped underneath, plus a soft shadow that
+   only reads while content passes below. ~59px tall all-in. */
+.chip-rail {
+  position: sticky; top: 0; z-index: 50;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: #eef6fd;
+  box-shadow: 0 10px 20px -14px rgba(22, 19, 14, .35);
+}
 .chip-row { display: flex; gap: 8px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; scrollbar-width: none; }
 .chip-row::-webkit-scrollbar { display: none; }
 .chip {
@@ -138,15 +148,14 @@ img { max-width: 100%; }
 }
 .hero-stats strong { color: var(--ink); font-weight: 700; font-size: 15px; margin-right: 5px }
 
-/* ── Trending wall: white panel + moving row ──── */
-.wall-panel {
-  background: var(--card); border: 1px solid var(--line); border-radius: 24px;
-  box-shadow: var(--shadow-panel); padding: 22px 22px 14px; margin: 36px 0 48px;
-  text-align: left;
-}
-.wall-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+/* ── Trending strip: borderless moving row ────── */
+/* No panel, no card — the row rides directly on the page's sky wash;
+   only the app tiles keep their own white squares for definition. */
+.trend-strip { margin: 30px 0 42px; text-align: left; }
+.wall-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 2px; }
 .wall-title {
-  font-family: var(--font-display); font-weight: 700; font-size: 16.5px;
+  font-family: var(--font-display); font-weight: 600; font-size: 14.5px;
+  color: var(--ink-soft);
   display: flex; align-items: center; gap: 9px;
 }
 .wall-title .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--tang); flex: none; }
@@ -157,7 +166,7 @@ img { max-width: 100%; }
    twice; translating it -50% loops seamlessly. Hover or keyboard focus
    pauses the queue so a tile can be clicked. */
 .marquee {
-  overflow: hidden; padding: 8px 4px 16px; margin: 0 -4px;
+  overflow: hidden; padding: 6px 4px 12px; margin: 0 -4px;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
 }
@@ -217,8 +226,8 @@ img { max-width: 100%; }
 
 /* ── Shelves & cards ──────────────────────────── */
 .shelf { padding: 38px 0 4px; }
-/* Header nav anchors land below the sticky header, never under it. */
-[id="featured"], [id="categories"], [id="top-shelves"] { scroll-margin-top: 138px; }
+/* Header nav anchors land below the sticky chip rail (~59px), never under it. */
+[id="featured"], [id="categories"], [id="top-shelves"] { scroll-margin-top: 74px; }
 .shelf-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px; }
 .shelf-head h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; font-size: 28px; margin: 0; }
 .shelf-head .count { color: var(--ink-faint); font-size: 14px; font-variant-numeric: tabular-nums; }
@@ -347,7 +356,7 @@ img { max-width: 100%; }
 .feature-list li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 8px; height: 8px; border-radius: 2px; background: var(--tang); }
 .dl-card {
   background: var(--card); border: 1px solid var(--line); border-radius: 20px;
-  box-shadow: var(--shadow-rest); padding: 22px; position: sticky; top: 132px;
+  box-shadow: var(--shadow-rest); padding: 22px; position: sticky; top: 76px;
 }
 .honest { font-size: 13.5px; color: var(--ink-faint); margin: 12px 0 0; text-align: center; }
 .info-list { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--line); display: grid; gap: 11px; }
@@ -423,7 +432,7 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
   .hero-inner { padding-top: 36px; }
   .hero h1 { font-size: 36px; }
   .hero-stats { gap: 8px; }
-  .wall-panel { padding: 16px 14px 10px; border-radius: 18px; margin: 28px 0 38px; }
+  .trend-strip { margin: 24px 0 32px; }
   .mq-tile { width: 76px; margin-right: 10px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 12px; }
   .card { padding: 14px; }

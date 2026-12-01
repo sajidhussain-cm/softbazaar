@@ -148,6 +148,24 @@ for (const p of freeOnlySurfaces) {
   check(`no free-only claim left in ${p}`, !/genuinely free/i.test(srcOf(p)));
 }
 
+// ── Release guards (sticky rail + borderless trending, 2026-12-02) ───
+// Owner fixes: the brand header scrolls away and only the chip rail
+// stays pinned; the trending row has no white panel around it.
+const gcss = srcOf("app/globals.css");
+check("site header is not sticky",
+  !/\.site-header \{[^}]*position:\s*sticky/.test(gcss));
+check("chip rail is the sticky element, solid background",
+  /\.chip-rail \{[^}]*position:\s*sticky/.test(gcss) &&
+  /\.chip-rail \{[^}]*background:\s*#eef6fd/.test(gcss));
+check("chip rail renders outside the header",
+  srcOf("app/(store)/layout.js").includes("<ChipRail />") &&
+  !srcOf("components/Header.js").includes("ChipRail"));
+check("anchor targets clear the sticky rail",
+  gcss.includes("scroll-margin-top: 74px"));
+check("trending strip has no panel",
+  !srcOf("app/(store)/page.js").includes("wall-panel") && !gcss.includes(".wall-panel") &&
+  srcOf("app/(store)/page.js").includes('className="trend-strip"'));
+
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {
   console.log("\nFAILURES (first 40):");
