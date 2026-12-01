@@ -20,7 +20,7 @@ export default async function SearchPage({ searchParams }) {
         <p>
           {q
             ? results.length
-              ? `${results.length} free ${results.length === 1 ? "title matches" : "titles match"} your search.`
+              ? `${results.length} ${results.length === 1 ? "title matches" : "titles match"} your search.`
               : "Nothing on the shelves matches that — try a shorter word, or browse the categories above."
             : "Type a name or a job — “Firefox”, “photo editor”, “password”."}
         </p>

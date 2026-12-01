@@ -20,7 +20,7 @@ export async function generateMetadata() {
   return {
     metadataBase: new URL(SITE_URL),
     title: {
-      default: `${s.siteName} — Free software for your PC, straight from the developer`,
+      default: `${s.siteName} — Software for your PC, straight from the developer`,
       template: `%s | ${s.siteName}`,
     },
     description: s.description,
@@ -30,7 +30,7 @@ export async function generateMetadata() {
       title: `${s.siteName} — ${s.tagline}`,
       description: s.description,
       url: SITE_URL,
-      images: [{ url: "/og-image.png", width: 1200, height: 630, alt: `${s.siteName} — free software for your PC` }],
+      images: [{ url: "/og-image.png", width: 1200, height: 630, alt: `${s.siteName} — software for your PC` }],
     },
     twitter: {
       card: "summary_large_image",

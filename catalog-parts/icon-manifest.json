@@ -1280,7 +1280,7 @@
   "width": 1024
  },
  "treesize-free": {
-  "detail": "jam-software.com TreeSize.png \u2014 genuine product icon at 80px (below 96 standard; documented exception, displays at 64-76px)",
+  "detail": "jam-software.com TreeSize.png — genuine product icon at 80px (below 96 standard; documented exception, displays at 64-76px)",
   "file": "/icons/treesize-free.png",
   "height": 80,
   "source": "vendor-scrape",
@@ -1458,6 +1458,182 @@
  "zoom": {
   "detail": "zoom",
   "file": "/icons/zoom.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "microsoft-365": {
+  "detail": "Microsoft 365 logo (2022), extracted from microsoft365.com, via Wikimedia Commons File:Microsoft 365 (2022).svg",
+  "file": "/icons/microsoft-365.svg",
+  "height": "svg",
+  "source": "wikimedia",
+  "verified": true,
+  "width": "svg"
+ },
+ "microsoft-office-2024": {
+  "detail": "Office 'O' glyph cropped (viewBox) from Microsoft Office 2019 - 2024 logo.svg, Wikimedia Commons; text group removed, glyph untouched",
+  "file": "/icons/microsoft-office-2024.svg",
+  "height": "svg",
+  "source": "wikimedia",
+  "verified": true,
+  "width": "svg"
+ },
+ "adobe-photoshop": {
+  "detail": "Simple Icons Photoshop glyph in official letter colour #31A8FF on the official app-icon ground #001E36, rendered 256px",
+  "file": "/icons/adobe-photoshop.png",
+  "height": 256,
+  "source": "simple-icons composite",
+  "verified": true,
+  "width": 256
+ },
+ "adobe-premiere-pro": {
+  "detail": "Simple Icons Premiere Pro glyph #9999FF on official app-icon ground #00005B, rendered 256px",
+  "file": "/icons/adobe-premiere-pro.png",
+  "height": 256,
+  "source": "simple-icons composite",
+  "verified": true,
+  "width": 256
+ },
+ "adobe-after-effects": {
+  "detail": "Simple Icons After Effects glyph #9999FF on official app-icon ground #00005B, rendered 256px",
+  "file": "/icons/adobe-after-effects.png",
+  "height": 256,
+  "source": "simple-icons composite",
+  "verified": true,
+  "width": 256
+ },
+ "adobe-illustrator": {
+  "detail": "Simple Icons Illustrator glyph #FF9A00 on official app-icon ground #330000, rendered 256px",
+  "file": "/icons/adobe-illustrator.png",
+  "height": 256,
+  "source": "simple-icons composite",
+  "verified": true,
+  "width": 256
+ },
+ "adobe-acrobat-pro": {
+  "detail": "adobe.com favicon (Adobe 'A' mark) at 128px — same verified file the main catalog ships for Acrobat Reader; Adobe does not publish the Acrobat swirl at >=96px in any reachable official asset",
+  "file": "/icons/adobe-acrobat-pro.png",
+  "height": 128,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 128
+ },
+ "adobe-lightroom": {
+  "detail": "Simple Icons Lightroom glyph #31A8FF on official app-icon ground #001E36, rendered 256px",
+  "file": "/icons/adobe-lightroom.png",
+  "height": 256,
+  "source": "simple-icons composite",
+  "verified": true,
+  "width": 256
+ },
+ "internet-download-manager": {
+  "detail": "Official product box render from internetdownloadmanager.com (/images/idm_box_min.png), 283x285 — the vendor publishes no clean icon asset >=96px",
+  "file": "/icons/internet-download-manager.png",
+  "height": 285,
+  "source": "vendor",
+  "verified": true,
+  "width": 283
+ },
+ "winrar": {
+  "detail": "WinRAR books icon for win-rar.com via Google faviconV2 at 180px (JPEG converted to PNG)",
+  "file": "/icons/winrar.png",
+  "height": 180,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 180
+ },
+ "norton-360": {
+  "detail": "Simple Icons Norton glyph in brand colour #FFE01A (yellow disc, dark check)",
+  "file": "/icons/norton-360.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "mcafee-total-protection": {
+  "detail": "Simple Icons McAfee shield glyph in brand colour #C01818",
+  "file": "/icons/mcafee-total-protection.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "bitdefender-total-security": {
+  "detail": "Simple Icons Bitdefender glyph in brand colour #ED1C24",
+  "file": "/icons/bitdefender-total-security.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "autodesk-autocad": {
+  "detail": "Simple Icons Autodesk 'A' glyph (black) — the mark AutoCAD carries as part of the Autodesk family",
+  "file": "/icons/autodesk-autocad.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "sketchup-pro": {
+  "detail": "Simple Icons SketchUp glyph in brand colour #005F9E",
+  "file": "/icons/sketchup-pro.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "coreldraw-graphics-suite": {
+  "detail": "Simple Icons CorelDRAW balloon glyph (black)",
+  "file": "/icons/coreldraw-graphics-suite.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "camtasia": {
+  "detail": "TechSmith (maker) favicon via Google faviconV2 at 192px — Camtasia's own product icon is not published at >=96px in any reachable official asset",
+  "file": "/icons/camtasia.png",
+  "height": 192,
+  "source": "google-favicon",
+  "verified": true,
+  "width": 192
+ },
+ "wondershare-filmora": {
+  "detail": "Simple Icons Wondershare glyph (black) — the maker's brand mark; Filmora's own favicon is only 32px, below the size floor",
+  "file": "/icons/wondershare-filmora.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "fl-studio": {
+  "detail": "image-line.com apple-touch-icon, 180px — the genuine FL Studio fruit icon",
+  "file": "/icons/fl-studio.png",
+  "height": 180,
+  "source": "vendor",
+  "verified": true,
+  "width": 180
+ },
+ "ableton-live": {
+  "detail": "Simple Icons Ableton Live glyph (black bars)",
+  "file": "/icons/ableton-live.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "microsoft-visio": {
+  "detail": "Simple Icons Microsoft Visio glyph in brand colour #3955C5",
+  "file": "/icons/microsoft-visio.svg",
+  "height": "svg",
+  "source": "simple-icons",
+  "verified": true,
+  "width": "svg"
+ },
+ "anydesk": {
+  "detail": "Simple Icons AnyDesk glyph in brand colour #EF443B",
+  "file": "/icons/anydesk.svg",
   "height": "svg",
   "source": "simple-icons",
   "verified": true,

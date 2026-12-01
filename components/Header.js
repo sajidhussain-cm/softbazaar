@@ -23,7 +23,7 @@ export default function Header({ siteName, totalCount = 0 }) {
           <Link href="/about">About</Link>
         </nav>
         <span className="header-pill">
-          <strong>{totalCount}</strong>&nbsp;free titles
+          <strong>{totalCount}</strong>&nbsp;titles
         </span>
       </div>
       <ChipRail />

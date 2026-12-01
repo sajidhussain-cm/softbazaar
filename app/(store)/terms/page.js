@@ -16,11 +16,12 @@ export default async function TermsPage() {
       <div className="prose">
         <h2>The service</h2>
         <p>
-          {settings.siteName} is a directory of free software. Every title
-          listed is, to the best of our knowledge at the time of listing,
-          available free of charge from its developer as open-source software,
-          freeware, or an official free version. Listings are provided for
-          information only.
+          {settings.siteName} is a directory of free and paid software. Every
+          free title listed is, to the best of our knowledge at the time of
+          listing, available free of charge from its developer as open-source
+          software, freeware, or an official free version; paid titles are
+          labelled as paid and are sold by their developers under their own
+          terms. Listings are provided for information only.
         </p>
         <h2>Downloads and third-party software</h2>
         <p>

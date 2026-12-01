@@ -19,14 +19,15 @@ export default async function AboutPage() {
       </div>
       <div className="prose">
         <p>
-          {settings.siteName} collects the best genuinely free software for
-          Windows, Mac and Linux in one place — currently {all.length} titles
-          across {CATEGORIES.length} categories — and sends you straight to
-          the developer&apos;s own download when you find something you want.
+          {settings.siteName} collects the best software for Windows, Mac and
+          Linux in one place — the free essentials and the big paid names
+          alike, currently {all.length} titles across {CATEGORIES.length}{" "}
+          categories — and sends you straight to the developer&apos;s own
+          download when you find something you want.
         </p>
         <h2>What earns a place here</h2>
         <ul>
-          <li><strong>It is genuinely free.</strong> Open source, freeware, or the official free version of a commercial product — clearly labelled either way. No trials dressed up as free software, no paid products.</li>
+          <li><strong>Its price is honest.</strong> Free titles are open source, freeware, or the official free version of a commercial product. Paid titles are welcome too — the famous names people actually look for — but they are always labelled Paid in plain sight, and any free trial noted is the maker&apos;s own, from the maker&apos;s own page. No trials dressed up as free software.</li>
           <li><strong>The download is official.</strong> Every Download button points at the developer&apos;s own servers, so you always get the latest, safest version — never a repacked copy from a file-sharing site.</li>
           <li><strong>It respects your machine.</strong> No bundled installers, no download managers, nothing that sneaks extra software onto your PC.</li>
         </ul>

@@ -22,7 +22,7 @@ function check(name, ok, detail = "") {
 }
 
 const categorySlugs = new Set(CATEGORIES.map((c) => c.slug));
-const LICENSES = new Set(["Open Source", "Free", "Free version"]);
+const LICENSES = new Set(["Open Source", "Free", "Free version", "Paid", "Paid · Free Trial"]);
 const REQUIRED = ["name", "slug", "category", "tagline", "description", "features", "license", "platforms", "developer", "downloadUrl", "accentColor"];
 
 check("catalog has at least 150 entries", catalog.length >= 150, `got ${catalog.length}`);
@@ -118,6 +118,35 @@ check("lightworks icon has no colour-scheme switch or inverted glyph",
   lwSvg.includes('viewBox="0 0 320 320"'));
 check("homepage promise band carries the untouched-file claim",
   srcOf("app/(store)/page.js").includes("never hosts, repackages or bundles files"));
+
+// ── Release guards (paid catalogue, 2026-12-02) ──────────────────────
+// The store now carries honestly-labelled paid titles next to the free
+// ones. These guards keep the two promises: paid entries exist and are
+// labelled paid, and no surface claims the catalogue is free-only.
+const paid = catalog.filter((e) => e.license === "Paid" || e.license === "Paid · Free Trial");
+check("catalog carries exactly 22 paid titles", paid.length === 22, `got ${paid.length}`);
+check("every paid title's download is the maker's official host",
+  paid.every((e) => !/(uptobox|rapidgator|nitroflare|turbobit|mediafire)/i.test(e.downloadUrl)));
+for (const slug of ["microsoft-365", "adobe-photoshop"]) {
+  const e = catalog.find((x) => x.slug === slug);
+  check(`${slug} is listed and featured`, !!e && e.featured === true);
+}
+check("paid badges get their own classes in SoftwareCard",
+  srcOf("components/SoftwareCard.js").includes('"badge paid"') &&
+  srcOf("components/SoftwareCard.js").includes('"badge trial"'));
+check("detail page never hardcodes a Free price",
+  !srcOf("app/(store)/software/[slug]/page.js").includes("<dd>Free</dd>"));
+const freeOnlySurfaces = [
+  "app/(store)/page.js",
+  "app/(store)/about/page.js",
+  "app/(store)/contact/page.js",
+  "app/(store)/terms/page.js",
+  "lib/site.js",
+  "lib/categories.js",
+];
+for (const p of freeOnlySurfaces) {
+  check(`no free-only claim left in ${p}`, !/genuinely free/i.test(srcOf(p)));
+}
 
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {

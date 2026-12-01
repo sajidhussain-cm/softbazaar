@@ -2,16 +2,20 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
-import SoftwareCard, { LicenseBadge, DownloadArrow } from "../../../../components/SoftwareCard";
+import SoftwareCard, { LicenseBadge, DownloadArrow, isPaidLicense } from "../../../../components/SoftwareCard";
 import { categoryBySlug } from "../../../../lib/categories";
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
 
 export async function generateMetadata({ params }) {
   const entry = await getSoftwareBySlug(params.slug);
   if (!entry) return {};
+  const paid = isPaidLicense(entry.license);
+  const trial = entry.license === "Paid · Free Trial";
   return {
-    title: `${entry.name} — free download`,
-    description: `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
+    title: paid ? `${entry.name} — official download` : `${entry.name} — free download`,
+    description: paid
+      ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page — paid software${trial ? ", free trial available" : ""}.`
+      : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
     alternates: { canonical: `/software/${entry.slug}` },
   };
 }
@@ -74,6 +78,14 @@ export default async function SoftwarePage({ params }) {
           <p className="honest">
             Official download from the developer — always the latest safe version.
           </p>
+          {isPaidLicense(entry.license) ? (
+            <p className="paid-note">
+              <strong>{entry.name} is paid software.</strong>{" "}
+              {entry.license === "Paid · Free Trial"
+                ? `${entry.developer} offers a free trial — this button takes you to ${entry.developer}'s official page, where the trial and the paid plans live.`
+                : `This button takes you to ${entry.developer}'s official page, where the paid plans live.`}
+            </p>
+          ) : null}
           <dl className="info-list">
             <div>
               <dt>Developer</dt>
@@ -97,7 +109,13 @@ export default async function SoftwarePage({ params }) {
             ) : null}
             <div>
               <dt>Price</dt>
-              <dd>Free</dd>
+              <dd>
+                {entry.license === "Paid"
+                  ? "Paid"
+                  : entry.license === "Paid · Free Trial"
+                    ? "Paid — free trial available"
+                    : "Free"}
+              </dd>
             </div>
           </dl>
           <AdSlot variant="sidebar" />

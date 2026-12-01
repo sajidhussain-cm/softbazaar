@@ -2737,7 +2737,7 @@
   "accentColor": "#3D7A33",
   "category": "download-internet",
   "description": "WinSCP is a free Windows tool for transferring files over SFTP, SCP, FTP and WebDAV, with strong support for SSH security. Beyond transfers, it can synchronize folders, edit remote files, and automate repeat jobs with scripts.",
-  "developer": "Martin P\u0159ikryl",
+  "developer": "Martin Přikryl",
   "downloadUrl": "https://winscp.net/eng/download.php",
   "features": [
    "SFTP, SCP, FTP and WebDAV support",
@@ -3254,7 +3254,7 @@
   "accentColor": "#F5A623",
   "category": "gaming",
   "description": "PPSSPP is an open-source PSP emulator that runs games you own at much higher resolutions than the original handheld, with texture upscaling and save states. It supports transferring saves from a real PSP and works with a wide range of controllers.",
-  "developer": "Henrik Rydg\u00e5rd",
+  "developer": "Henrik Rydgård",
   "downloadUrl": "https://www.ppsspp.org/download/",
   "features": [
    "HD upscaling and texture filtering",
@@ -4167,7 +4167,7 @@
    "Linux"
   ],
   "slug": "syncthing",
-  "tagline": "Private file sync between your own devices \u2014 no cloud.",
+  "tagline": "Private file sync between your own devices — no cloud.",
   "featured": false
  },
  {
@@ -4193,5 +4193,509 @@
   "slug": "vlc-media-player",
   "tagline": "The player that opens almost any video or audio file.",
   "featured": true
+ },
+ {
+  "accentColor": "#2564CF",
+  "category": "office-productivity",
+  "description": "Microsoft 365 is the subscription edition of MS Office: Word, Excel, PowerPoint, Outlook, OneNote and Teams, always on the latest version, with 1 TB of OneDrive cloud storage per person. Plans cover one person or a whole family across PC, Mac and phones, and Microsoft offers a one-month free trial from the official page. Downloading and activation happen through your Microsoft account, so the copy you get is always the genuine one from Microsoft.",
+  "developer": "Microsoft",
+  "downloadUrl": "https://www.microsoft.com/en-us/microsoft-365/try",
+  "features": [
+   "Word, Excel, PowerPoint, Outlook and OneNote included",
+   "Always the latest version while subscribed",
+   "1 TB OneDrive cloud storage per person",
+   "Works on Windows, Mac and mobile",
+   "One-month free trial from Microsoft"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Microsoft 365",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "microsoft-365",
+  "tagline": "Word, Excel, PowerPoint and Outlook — the full Office suite by subscription.",
+  "featured": true
+ },
+ {
+  "accentColor": "#D83B01",
+  "category": "office-productivity",
+  "description": "Office Home 2024 is the classic buy-once edition of MS Office for people who do not want a subscription. It includes Word, Excel, PowerPoint and OneNote for one PC or Mac, bought with a single payment and delivered digitally by Microsoft. This listing points to the official Microsoft Store product page, where you buy the licence and then download the apps through your Microsoft account.",
+  "developer": "Microsoft",
+  "downloadUrl": "https://www.microsoft.com/en-us/microsoft-365/p/office-home-2024/cfq7ttc-pn1z",
+  "features": [
+   "Word, Excel, PowerPoint and OneNote",
+   "One-time payment — no subscription",
+   "Licence for one PC or Mac",
+   "Digital delivery via Microsoft account",
+   "Classic desktop apps, works offline"
+  ],
+  "license": "Paid",
+  "name": "Microsoft Office 2024",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "microsoft-office-2024",
+  "tagline": "The one-time-purchase Office: Word, Excel and PowerPoint, no subscription.",
+  "featured": false
+ },
+ {
+  "accentColor": "#31A8FF",
+  "category": "photo-design",
+  "description": "Photoshop is Adobe's flagship editor for photos, raster graphics and digital art — layers, masks, retouching, compositing and, in recent versions, generative AI tools for removing objects and extending images. It is paid software sold by subscription; Adobe's official page offers a 7-day free trial, and the download installs through Adobe Creative Cloud so it is always the genuine, up-to-date app.",
+  "developer": "Adobe",
+  "downloadUrl": "https://www.adobe.com/products/photoshop/free-trial-download.html",
+  "features": [
+   "Layer-based photo editing and compositing",
+   "Generative Fill and AI object removal",
+   "Professional retouching and colour tools",
+   "PSD support and Creative Cloud libraries",
+   "7-day free trial from Adobe"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Adobe Photoshop",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "adobe-photoshop",
+  "tagline": "The industry-standard photo editor and image studio.",
+  "featured": true
+ },
+ {
+  "accentColor": "#9999FF",
+  "category": "video-editing",
+  "description": "Premiere Pro is the editor behind a large share of YouTube channels, films and TV work: a full multitrack timeline, colour grading with Lumetri, captions, and tight integration with After Effects and Photoshop. It is subscription software; the official Adobe page gives a 7-day free trial and installs the real app through Creative Cloud.",
+  "developer": "Adobe",
+  "downloadUrl": "https://www.adobe.com/products/premiere/free-trial-download.html",
+  "features": [
+   "Multitrack timeline editing",
+   "Lumetri colour correction and grading",
+   "Auto captions and speech-to-text",
+   "Works with After Effects and Photoshop files",
+   "7-day free trial from Adobe"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Adobe Premiere Pro",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "adobe-premiere-pro",
+  "tagline": "Professional timeline video editing from Adobe.",
+  "featured": false
+ },
+ {
+  "accentColor": "#9999FF",
+  "category": "video-editing",
+  "description": "After Effects is Adobe's compositing and animation studio — titles, lower thirds, tracking, keying and full visual-effects shots for film and social video. It pairs with Premiere Pro timelines and is sold by subscription, with a 7-day free trial on Adobe's official page and installation through Creative Cloud.",
+  "developer": "Adobe",
+  "downloadUrl": "https://www.adobe.com/products/aftereffects/free-trial-download.html",
+  "features": [
+   "Motion graphics and title animation",
+   "Green-screen keying and rotoscoping",
+   "Motion tracking and stabilisation",
+   "Sends shots to and from Premiere Pro",
+   "7-day free trial from Adobe"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Adobe After Effects",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "adobe-after-effects",
+  "tagline": "Motion graphics and visual effects for video.",
+  "featured": false
+ },
+ {
+  "accentColor": "#FF9A00",
+  "category": "photo-design",
+  "description": "Illustrator is Adobe's vector graphics editor for logos, icons, illustrations and typography — artwork that scales from a business card to a billboard without losing quality. It is subscription software with a 7-day free trial on the official Adobe page, installed and kept current through Creative Cloud.",
+  "developer": "Adobe",
+  "downloadUrl": "https://www.adobe.com/products/illustrator/free-trial-download.html",
+  "features": [
+   "Vector drawing that scales to any size",
+   "Logo, icon and typography tools",
+   "Pen, shape and gradient mesh tools",
+   "Exports SVG, PDF, EPS and print-ready files",
+   "7-day free trial from Adobe"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Adobe Illustrator",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "adobe-illustrator",
+  "tagline": "Vector illustration and logo design, the professional standard.",
+  "featured": false
+ },
+ {
+  "accentColor": "#EC1C24",
+  "category": "pdf-tools",
+  "description": "Acrobat Pro is the full version of Adobe's PDF software: edit text and images inside PDFs, convert files to and from Word, Excel and PowerPoint, fill and sign forms, and protect documents with passwords. The free Reader only views files; Pro is the paid edition, and Adobe's official page offers a 7-day free trial with the download handled by Adobe itself.",
+  "developer": "Adobe",
+  "downloadUrl": "https://www.adobe.com/acrobat/free-trial-download.html",
+  "features": [
+   "Edit text and images inside PDFs",
+   "Convert PDF to Word, Excel and PowerPoint",
+   "Fill, sign and request e-signatures",
+   "Password protection and redaction",
+   "7-day free trial from Adobe"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Adobe Acrobat Pro",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "adobe-acrobat-pro",
+  "tagline": "The complete PDF editor — edit, convert, sign and protect.",
+  "featured": false
+ },
+ {
+  "accentColor": "#31A8FF",
+  "category": "photo-design",
+  "description": "Lightroom is Adobe's editor built for photographers with large libraries: import a whole shoot, organise it, and apply consistent colour and corrections across hundreds of photos, with every change non-destructive. It is subscription software; Adobe's official page offers a 7-day free trial and the app installs through Creative Cloud.",
+  "developer": "Adobe",
+  "downloadUrl": "https://www.adobe.com/products/photoshop-lightroom/free-trial-download.html",
+  "features": [
+   "Catalogue and organise large photo libraries",
+   "Non-destructive editing — originals untouched",
+   "Batch corrections across a whole shoot",
+   "Presets and AI masking tools",
+   "7-day free trial from Adobe"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Adobe Lightroom",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "adobe-lightroom",
+  "tagline": "Photo organising and editing for whole shoots at once.",
+  "featured": false
+ },
+ {
+  "accentColor": "#1F6FB2",
+  "category": "download-internet",
+  "description": "Internet Download Manager (IDM) splits files into segments and downloads them in parallel, which can make large downloads noticeably faster and lets you resume broken ones. It integrates with Chrome, Edge, Firefox and other browsers and can grab videos from many sites. IDM is paid software with a 30-day free trial from Tonec's official download page — after the trial, a licence is a one-time purchase.",
+  "developer": "Tonec",
+  "downloadUrl": "https://www.internetdownloadmanager.com/download.html",
+  "features": [
+   "Multipart downloading for faster speeds",
+   "Resume interrupted downloads",
+   "Browser integration for Chrome, Edge and Firefox",
+   "Download queues and scheduling",
+   "30-day free trial; one-time licence"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Internet Download Manager",
+  "platforms": [
+   "Windows"
+  ],
+  "slug": "internet-download-manager",
+  "tagline": "The veteran download accelerator for Windows.",
+  "featured": false
+ },
+ {
+  "accentColor": "#3E7CB1",
+  "category": "system-utilities",
+  "description": "WinRAR has been the standard tool for opening and creating RAR and ZIP archives for decades, with strong compression, archive repair and password encryption. It is paid software distributed as a 40-day trial from the official win-rar.com download page; a licence is a one-time payment and the trial simply asks you to register when it ends.",
+  "developer": "win.rar GmbH",
+  "downloadUrl": "https://www.win-rar.com/download.html",
+  "features": [
+   "Creates and opens RAR and ZIP archives",
+   "Opens 7Z, TAR, ISO and many more formats",
+   "AES-256 archive encryption",
+   "Repair damaged archives",
+   "40-day trial; one-time licence"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "WinRAR",
+  "platforms": [
+   "Windows"
+  ],
+  "slug": "winrar",
+  "tagline": "The classic archiver for RAR and ZIP files.",
+  "featured": false
+ },
+ {
+  "accentColor": "#F2B705",
+  "category": "security-antivirus",
+  "description": "Norton 360 is Norton's full consumer security suite: real-time antivirus and firewall, a no-log VPN, a password manager, cloud backup for Windows PCs and dark-web monitoring depending on the plan. It is subscription software sold by Norton (Gen Digital); the official downloads page is where Norton delivers the installer once you have a plan or start from there.",
+  "developer": "Gen Digital (Norton)",
+  "downloadUrl": "https://us.norton.com/downloads",
+  "features": [
+   "Real-time antivirus and smart firewall",
+   "Secure VPN included",
+   "Password manager and dark-web monitoring",
+   "PC cloud backup on higher plans",
+   "Covers multiple devices per plan"
+  ],
+  "license": "Paid",
+  "name": "Norton 360",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "norton-360",
+  "tagline": "Antivirus, VPN and identity protection in one subscription.",
+  "featured": false
+ },
+ {
+  "accentColor": "#C01818",
+  "category": "security-antivirus",
+  "description": "McAfee Total Protection combines antivirus for your devices with a secure VPN, a password manager, identity monitoring and personal-data cleanup features under one subscription. Plans cover one person or a family across Windows, Mac and phones. The official McAfee product page is where plans are sold and the genuine installer is delivered.",
+  "developer": "McAfee",
+  "downloadUrl": "https://www.mcafee.com/en-us/antivirus/mcafee-total-protection.html",
+  "features": [
+   "Antivirus for PC, Mac and mobile",
+   "VPN and password manager included",
+   "Identity monitoring and alerts",
+   "Personal data cleanup tools",
+   "Family plans available"
+  ],
+  "license": "Paid",
+  "name": "McAfee Total Protection",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "mcafee-total-protection",
+  "tagline": "Antivirus plus privacy and identity tools from McAfee.",
+  "featured": false
+ },
+ {
+  "accentColor": "#ED1C24",
+  "category": "security-antivirus",
+  "description": "Bitdefender Total Security is the Romanian security firm's full suite: multi-layer antivirus and ransomware protection, a password manager, a limited VPN, webcam and microphone protection, and parental controls. Independent labs consistently rank its detection at the top. Bitdefender's official page offers a 30-day free trial before the subscription starts.",
+  "developer": "Bitdefender",
+  "downloadUrl": "https://www.bitdefender.com/en-us/consumer/total-security",
+  "features": [
+   "Multi-layer antivirus and ransomware defence",
+   "Password manager included",
+   "200 MB/day VPN included",
+   "Webcam and microphone protection",
+   "30-day free trial from Bitdefender"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Bitdefender Total Security",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "bitdefender-total-security",
+  "tagline": "Top-rated antivirus with privacy tools for up to five devices.",
+  "featured": false
+ },
+ {
+  "accentColor": "#0696D7",
+  "category": "photo-design",
+  "description": "AutoCAD is Autodesk's computer-aided design software used by architects, engineers and manufacturers for precise 2D drawings and 3D models, including industry toolsets for architecture, mechanical and electrical work. It is subscription software; Autodesk's official page offers a 15-day free trial, and downloads are delivered through your Autodesk account.",
+  "developer": "Autodesk",
+  "downloadUrl": "https://www.autodesk.com/products/autocad/free-trial",
+  "features": [
+   "Precision 2D drafting and annotation",
+   "3D modelling and visualisation",
+   "Industry toolsets included in the trial",
+   "DWG file standard support",
+   "15-day free trial from Autodesk"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Autodesk AutoCAD",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "autodesk-autocad",
+  "tagline": "The professional CAD standard for 2D drafting and 3D design.",
+  "featured": false
+ },
+ {
+  "accentColor": "#005F9E",
+  "category": "photo-design",
+  "description": "SketchUp Pro is the approachable 3D modeller used for buildings, interiors, woodworking and product concepts: push-and-pull modelling that beginners pick up quickly, with LayOut for drawings and a huge library of ready-made models. It is subscription software from Trimble; the official download page leads to the free trial and the genuine desktop installer.",
+  "developer": "Trimble",
+  "downloadUrl": "https://www.sketchup.com/download",
+  "features": [
+   "Push/pull 3D modelling, easy to learn",
+   "LayOut for 2D drawings from your models",
+   "3D Warehouse model library",
+   "Import/export DWG, STL and more",
+   "Free trial from the official page"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "SketchUp Pro",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "sketchup-pro",
+  "tagline": "Friendly 3D modelling for architecture and interiors.",
+  "featured": false
+ },
+ {
+  "accentColor": "#00A651",
+  "category": "photo-design",
+  "description": "CorelDRAW Graphics Suite is the long-running alternative to Adobe for vector illustration and page layout, widely used by print shops and sign makers. The suite bundles CorelDRAW for vector and layout work, PHOTO-PAINT for image editing, and font management tools. Corel's official trials page offers a 15-day free trial, with subscription or one-time purchase options afterwards.",
+  "developer": "Corel",
+  "downloadUrl": "https://www.coreldraw.com/en/free-trials/",
+  "features": [
+   "Vector illustration and page layout",
+   "PHOTO-PAINT image editor included",
+   "Strong print and signage workflows",
+   "Font management tools included",
+   "15-day free trial from Corel"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "CorelDRAW Graphics Suite",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "coreldraw-graphics-suite",
+  "tagline": "Vector design, layout and photo editing in one suite.",
+  "featured": false
+ },
+ {
+  "accentColor": "#43A047",
+  "category": "screen-recording-streaming",
+  "description": "Camtasia records your screen and webcam and gives you a simple editor built for training videos, lessons and software demos — cursor effects, callouts, quizzes and clean exports. It is paid software from TechSmith sold as a licence, with a free trial available from the official product page, so you can test it on your own machine first.",
+  "developer": "TechSmith",
+  "downloadUrl": "https://www.techsmith.com/camtasia/",
+  "features": [
+   "Records screen, webcam and audio together",
+   "Editor designed for tutorials and demos",
+   "Cursor effects, callouts and annotations",
+   "Quizzes and captions for training videos",
+   "Free trial from TechSmith"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Camtasia",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "camtasia",
+  "tagline": "Screen recording and video editing made for tutorials.",
+  "featured": false
+ },
+ {
+  "accentColor": "#00BFA6",
+  "category": "video-editing",
+  "description": "Filmora is Wondershare's editor for creators who want results fast: drag-and-drop editing, titles, transitions, effects and AI tools such as auto captions and background removal. The official download is free to install and try — exports carry a watermark until you buy a plan, which is how Wondershare runs its trial. Paid plans are sold per year or as a perpetual licence.",
+  "developer": "Wondershare",
+  "downloadUrl": "https://filmora.wondershare.com/video-editor/",
+  "features": [
+   "Simple drag-and-drop timeline",
+   "Large built-in effects and title library",
+   "AI captions and background removal",
+   "Free download; watermark until you buy",
+   "Perpetual licence option"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Wondershare Filmora",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "wondershare-filmora",
+  "tagline": "An easy video editor with a serious effects library.",
+  "featured": false
+ },
+ {
+  "accentColor": "#FF7629",
+  "category": "audio-music",
+  "description": "FL Studio is Image-Line's digital audio workstation, famous for its step sequencer and piano roll and used across electronic music and hip-hop production. The official download is a fully working trial — you can make and export music, you just cannot reopen saved projects until you buy. Licences are one-time payments with lifetime free updates, which is rare in music software.",
+  "developer": "Image-Line",
+  "downloadUrl": "https://www.image-line.com/fl-studio/download",
+  "features": [
+   "Step sequencer and piano roll workflow",
+   "Full recording, mixing and mastering tools",
+   "Large library of instruments and effects",
+   "Trial exports audio; projects need a licence to reopen",
+   "Lifetime free updates with paid editions"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "FL Studio",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "fl-studio",
+  "tagline": "The pattern-based music production studio.",
+  "featured": false
+ },
+ {
+  "accentColor": "#222222",
+  "category": "audio-music",
+  "description": "Ableton Live is built around two views: a traditional arrangement timeline and the Session View grid for launching clips, which made it the standard for electronic producers and live performers. Ableton's official page offers a generous 90-day free trial of Live, so there is plenty of time to learn it before paying.",
+  "developer": "Ableton",
+  "downloadUrl": "https://www.ableton.com/en/trial/",
+  "features": [
+   "Session View clip launching for live play",
+   "Arrangement view for full productions",
+   "Instruments, effects and Max for Live (Suite)",
+   "Excellent hardware controller support",
+   "90-day free trial from Ableton"
+  ],
+  "license": "Paid · Free Trial",
+  "name": "Ableton Live",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "ableton-live",
+  "tagline": "The live-performance and studio DAW.",
+  "featured": false
+ },
+ {
+  "accentColor": "#3955C5",
+  "category": "office-productivity",
+  "description": "Visio is Microsoft's diagramming app for flowcharts, org charts, network diagrams, floor plans and process maps, with thousands of shapes and stencils and data-linked diagrams that update from Excel. The desktop app is part of Visio Plan 2, a paid subscription; the official Microsoft page is where plans are compared and the download is delivered after purchase.",
+  "developer": "Microsoft",
+  "downloadUrl": "https://www.microsoft.com/en-us/microsoft-365/visio/visio-plan-2",
+  "features": [
+   "Flowcharts, org charts and network diagrams",
+   "Thousands of shapes and templates",
+   "Data-linked diagrams from Excel",
+   "Works alongside Microsoft 365 apps",
+   "Desktop app plus Visio on the web (Plan 2)"
+  ],
+  "license": "Paid",
+  "name": "Microsoft Visio",
+  "platforms": [
+   "Windows"
+  ],
+  "slug": "microsoft-visio",
+  "tagline": "Professional diagrams and flowcharts from Microsoft.",
+  "featured": false
+ },
+ {
+  "accentColor": "#EF443B",
+  "category": "system-utilities",
+  "description": "AnyDesk is a small, fast remote-desktop program for accessing another computer as if you were sitting at it — used heavily for IT support and remote work. Personal use is free, but using it for work or supporting customers requires a paid commercial licence, which is how this listing classifies it. The download itself comes straight from AnyDesk's official downloads page.",
+  "developer": "AnyDesk Software",
+  "downloadUrl": "https://anydesk.com/en/downloads",
+  "features": [
+   "Low-latency remote desktop control",
+   "File transfer between machines",
+   "Works on Windows, Mac, Linux and mobile",
+   "Address book and session recording (paid plans)",
+   "Free for personal use; paid for commercial use"
+  ],
+  "license": "Paid",
+  "name": "AnyDesk",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "slug": "anydesk",
+  "tagline": "Fast remote desktop for support and working from anywhere.",
+  "featured": false
  }
 ]

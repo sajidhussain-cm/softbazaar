@@ -12,8 +12,8 @@ export async function generateMetadata({ params }) {
   const cat = categoryBySlug(params.slug);
   if (!cat) return {};
   return {
-    title: `${cat.name} — free downloads`,
-    description: `Download free ${cat.name.toLowerCase()} software for your PC. ${cat.blurb} Every download comes directly from the developer.`,
+    title: `${cat.name} — downloads`,
+    description: `Download ${cat.name.toLowerCase()} software for your PC — free and paid titles, honestly labelled. ${cat.blurb} Every download comes directly from the developer.`,
     alternates: { canonical: `/category/${cat.slug}` },
   };
 }
@@ -35,8 +35,8 @@ export default async function CategoryPage({ params }) {
         ) : (
           <p className="empty">
             <strong>No titles on this shelf yet.</strong> We are stocking it —
-            every title has to be genuinely free with an official download
-            before it earns a place on {SITE_NAME}.
+            every title has to earn its place with an official download from
+            its developer before it appears on {SITE_NAME}.
           </p>
         )}
       </section>

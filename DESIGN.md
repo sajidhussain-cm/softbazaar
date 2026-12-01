@@ -1,4 +1,4 @@
-# SoftBazaar — Design Document (v3, Sky Gradient Wash)
+# SoftBazaar — Design Document (v3, Sky Gradient Wash + paid catalogue)
 
 Written before code, per the design.md standard. This file is the contract:
 if a screen disagrees with it, the screen is wrong.
@@ -74,6 +74,8 @@ emerald/ivory · Numora = navy Ledger · SMSA = ink editorial.
 | `--tang-deep` | `#CE4209` | accent hover/pressed |
 | `--tang-wash` | `#FDEEE6` | accent tint (badges, focus rings) |
 | `--good` | `#1E7B34` | "Open Source" badge only |
+| badge — Paid | `--ink` solid, white text | "Paid" licence badge — a different family from the tinted free badges, on purpose |
+| badge — Paid · Free Trial | `--card` white, 1.5px inset `--ink` ring, ink text | "Paid · Free Trial" licence badge — outline sibling of the solid Paid badge |
 
 Shadows (one system, three steps):
 - rest: `0 1px 2px rgba(22,19,14,.05), 0 1px 3px rgba(22,19,14,.06)`
@@ -111,13 +113,13 @@ Wikimedia → GitHub → favicon service), stored locally in `public/icons/`.
 
 - **Header (sticky):** brand mark image + wordmark left; section links
   (Categories · Featured · Top shelves · About) right; a small ink pill
-  at the far right shows the live title count ("183 free titles",
-  computed from the catalogue). **No search box in the header** (v3) —
+  at the far right shows the live title count ("205 titles",
+  computed from the catalogue — a plain total, never captioned "free"). **No search box in the header** (v3) —
   the hero search is the store's one search. Below, the chip rail
   (All + 15 categories); the rail reads the live route (`usePathname`)
   and lights the chip of the page being viewed — home → All software,
   a category page → that category, any other page → none.
-- **Hero:** centred at every width. Eyebrow ("The free software store
+- **Hero:** centred at every width. Eyebrow ("The software store
   for PC") between two short tangerine rules, one big two-line headline
   (second line tangerine), one honest sub-line, then **one long
   full-width search bar** spanning the content width, then the stat
@@ -140,9 +142,20 @@ Wikimedia → GitHub → favicon service), stored locally in `public/icons/`.
   tile, name 17px Archivo 700, tagline 14px clamped to two lines, bottom
   row: license badge + Download pill. Hover: lift shadow + translateY(−2px)
   + border darkens. Press: settle back. 160ms ease-out, one curve.
+- **Paid titles (2026-12-02):** the catalogue carries honestly-labelled
+  paid software next to the free titles (owner decision — the store is
+  SoftBazaar, not a free-only bazaar). Two licence values, two badge
+  treatments that must never read as free: `Paid` = solid ink pill,
+  white text; `Paid · Free Trial` = white pill with a 1.5px ink inset
+  ring, ink text. A paid detail page states plainly beside the download
+  button that the title is paid software (and that a free trial exists
+  where the licence says so), its price row never reads "Free", and its
+  metadata never claims a free download. No surface may claim the
+  catalogue is free-only; counts are plain live totals. Downloads for
+  paid titles go to the maker's official page, exactly like free ones.
 - **Promise band:** full-width ink section — "Every download comes
   straight from the developer." + three plain columns (Official sources
-  only · Always the latest safe version · Genuinely free, checked by
+  only · Always the latest safe version · Honestly labelled, checked by
   hand). No stats invented; the columns restate the store's rules. **It
   is the LAST section of the homepage** (v3): all shelves come first,
   and it sits flush against the ink footer as one bookend. The first

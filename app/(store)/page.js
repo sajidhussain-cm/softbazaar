@@ -99,11 +99,12 @@ function PromiseBand({ siteName }) {
             </p>
           </div>
           <div>
-            <h3>Genuinely free, checked by hand</h3>
+            <h3>Honestly labelled, checked by hand</h3>
             <p>
-              Every title on the shelves is open source, freeware, or the
-              official free version. If a title stops being free, it leaves
-              the store.
+              Free titles are open source, freeware, or the official free
+              version; paid titles are marked Paid in plain sight, with a
+              free trial noted where the maker offers one. Nothing wears a
+              free badge it has not earned.
             </p>
           </div>
         </div>
@@ -129,22 +130,23 @@ export default async function HomePage() {
     <>
       <section className="hero">
         <div className="wrap hero-inner">
-          <p className="hero-eyebrow">The free software store for PC</p>
+          <p className="hero-eyebrow">The software store for PC</p>
           <h1>
-            Free software for your PC.<br />
+            Software for your PC.<br />
             <span className="tang">Straight from the developer.</span>
           </h1>
           <p className="hero-sub">
-            Every title on {settings.siteName} is genuinely free — open
-            source, freeware, or the official free version — and every
-            download comes directly from the developer&apos;s own servers.
-            No bundles, no repacked installers, no tricks.
+            The best free software — open source, freeware and official free
+            versions — shelved next to the big paid names, every title
+            clearly labelled. Every download comes directly from the
+            developer&apos;s own servers. No bundles, no repacked
+            installers, no tricks.
           </p>
           <div className="hero-search">
             <SearchBox />
           </div>
           <div className="hero-stats">
-            <span><strong>{all.length}</strong> free titles</span>
+            <span><strong>{all.length}</strong> titles — free &amp; paid</span>
             <span><strong>{CATEGORIES.length}</strong> categories</span>
             <span><strong>100%</strong> official downloads</span>
           </div>

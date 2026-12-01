@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { CATEGORIES } from "../../lib/categories";
 
-const LICENSES = ["Open Source", "Free", "Free version"];
+const LICENSES = ["Open Source", "Free", "Free version", "Paid", "Paid · Free Trial"];
 const emptyForm = {
   name: "", slug: "", category: CATEGORIES[0].slug, tagline: "", description: "",
   features: "", license: "Free", platforms: "Windows", developer: "",

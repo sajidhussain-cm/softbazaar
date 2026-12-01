@@ -24,10 +24,11 @@ export default async function ContactPage() {
         <h2>Suggesting software</h2>
         <p>
           We add new titles every week. A suggestion is most likely to make
-          the shelves if the software is genuinely free (open source, freeware,
-          or an official free version) and the developer offers a direct
-          download from their own site. Paid software, trials and download
-          portals are not listed.
+          the shelves if the developer offers a direct download from their
+          own site and the price is honest — free software (open source,
+          freeware, or an official free version), or a paid title worth
+          listing as paid, clearly labelled. Download portals and repacked
+          copies are never listed.
         </p>
         <h2>Broken link?</h2>
         <p>

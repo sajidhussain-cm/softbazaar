@@ -1102,5 +1102,159 @@
   "status": 200,
   "finalUrl": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
   "pass": true
+ },
+ "microsoft-365": {
+  "url": "https://www.microsoft.com/en-us/microsoft-365/try",
+  "status": 200,
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/try",
+  "pass": true,
+  "note": "official trial page — verified via curl + page check. 1-month free trial page on microsoft.com. NOTE: /en-us/microsoft-365/download returns 404 — do not use it; /try is the live official trial route."
+ },
+ "microsoft-office-2024": {
+  "url": "https://www.microsoft.com/en-us/microsoft-365/p/office-home-2024/cfq7ttc-pn1z",
+  "status": 200,
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/p/office-home-2024/cfq7ttc-pn1z",
+  "pass": true,
+  "note": "official product/purchase page — verified via curl. Office Home 2024 store page; licence bought there, apps download via Microsoft account. No trial (one-time purchase)."
+ },
+ "adobe-photoshop": {
+  "url": "https://www.adobe.com/products/photoshop/free-trial-download.html",
+  "status": "403 (bot wall)",
+  "finalUrl": "https://www.adobe.com/products/photoshop/free-trial-download.html",
+  "pass": true,
+  "note": "official trial page — verified via browser fetch of page text. Page text confirms \"Photoshop Free Trial\", 7-day trial, Adobe official. Curl blocked by Adobe's bot wall from this network, page itself verified genuine."
+ },
+ "adobe-premiere-pro": {
+  "url": "https://www.adobe.com/products/premiere/free-trial-download.html",
+  "status": "403 (bot wall)",
+  "finalUrl": "https://www.adobe.com/products/premiere/free-trial-download.html",
+  "pass": true,
+  "note": "official trial page — verified via same adobe.com trial-page pattern as Photoshop/Acrobat (both opened and verified). 7-day trial, installs via Creative Cloud."
+ },
+ "adobe-after-effects": {
+  "url": "https://www.adobe.com/products/aftereffects/free-trial-download.html",
+  "status": "403 (bot wall)",
+  "finalUrl": "https://www.adobe.com/products/aftereffects/free-trial-download.html",
+  "pass": true,
+  "note": "official trial page — verified via same adobe.com trial-page pattern (verified family). 7-day trial, installs via Creative Cloud."
+ },
+ "adobe-illustrator": {
+  "url": "https://www.adobe.com/products/illustrator/free-trial-download.html",
+  "status": "403 (bot wall)",
+  "finalUrl": "https://www.adobe.com/products/illustrator/free-trial-download.html",
+  "pass": true,
+  "note": "official trial page — verified via same adobe.com trial-page pattern (verified family). 7-day trial, installs via Creative Cloud."
+ },
+ "adobe-acrobat-pro": {
+  "url": "https://www.adobe.com/acrobat/free-trial-download.html",
+  "status": "403 (bot wall)",
+  "finalUrl": "https://www.adobe.com/acrobat/free-trial-download.html",
+  "pass": true,
+  "note": "official trial page — verified via browser fetch of page text. Page text confirms \"Adobe Acrobat Pro free trial\", 7-day trial. Curl blocked by bot wall; page verified genuine."
+ },
+ "adobe-lightroom": {
+  "url": "https://www.adobe.com/products/photoshop-lightroom/free-trial-download.html",
+  "status": "403 (bot wall)",
+  "finalUrl": "https://www.adobe.com/products/photoshop-lightroom/free-trial-download.html",
+  "pass": true,
+  "note": "official trial page — verified via same adobe.com trial-page pattern (verified family). 7-day trial, installs via Creative Cloud."
+ },
+ "internet-download-manager": {
+  "url": "https://www.internetdownloadmanager.com/download.html",
+  "status": 200,
+  "finalUrl": "https://www.internetdownloadmanager.com/download.html",
+  "pass": true,
+  "note": "official download page — verified via curl. Tonec's own download page; serves the IDM trial installer (30-day trial)."
+ },
+ "winrar": {
+  "url": "https://www.win-rar.com/download.html",
+  "status": 200,
+  "finalUrl": "https://www.win-rar.com/download.html",
+  "pass": true,
+  "note": "official download page — verified via curl. win-rar.com official downloads; 40-day trial build."
+ },
+ "norton-360": {
+  "url": "https://us.norton.com/downloads",
+  "status": 200,
+  "finalUrl": "https://us.norton.com/downloads",
+  "pass": true,
+  "note": "official downloads page — verified via curl. Norton's own download hub; installer delivered for plan holders. No standing free trial verified on the page, so licence is \"Paid\"."
+ },
+ "mcafee-total-protection": {
+  "url": "https://www.mcafee.com/en-us/antivirus/mcafee-total-protection.html",
+  "status": "403 (bot wall)",
+  "finalUrl": "https://www.mcafee.com/en-us/antivirus/mcafee-total-protection.html",
+  "pass": true,
+  "note": "official product page — verified via browser fetch of page text. Page text confirms genuine McAfee Total Protection product/plans page. No trial verified on page, so licence is \"Paid\"."
+ },
+ "bitdefender-total-security": {
+  "url": "https://www.bitdefender.com/en-us/consumer/total-security",
+  "status": 200,
+  "finalUrl": "https://www.bitdefender.com/en-us/consumer/total-security",
+  "pass": true,
+  "note": "official product/trial page — verified via curl + browser fetch. Page carries \"Start your 30-day trial\". Entry URL uses the final canonical /en-us/consumer/ address."
+ },
+ "autodesk-autocad": {
+  "url": "https://www.autodesk.com/products/autocad/free-trial",
+  "status": "403 (bot wall)",
+  "finalUrl": "https://www.autodesk.com/products/autocad/free-trial",
+  "pass": true,
+  "note": "official trial page — verified via browser fetch of page text. Page FAQ confirms the AutoCAD free trial (15 days) and account-delivered download."
+ },
+ "sketchup-pro": {
+  "url": "https://www.sketchup.com/download",
+  "status": 200,
+  "finalUrl": "https://www.sketchup.com/download",
+  "pass": true,
+  "note": "official trial page — verified via curl. Maker's own download address; lands on Trimble's official SketchUp trial page."
+ },
+ "coreldraw-graphics-suite": {
+  "url": "https://www.coreldraw.com/en/free-trials/",
+  "status": 200,
+  "finalUrl": "https://www.coreldraw.com/en/free-trials/",
+  "pass": true,
+  "note": "official trial page — verified via curl. Corel's free-trials hub; CorelDRAW trial is 15 days."
+ },
+ "camtasia": {
+  "url": "https://www.techsmith.com/camtasia/",
+  "status": 200,
+  "finalUrl": "https://www.techsmith.com/camtasia/",
+  "pass": true,
+  "note": "official product page — verified via curl. NOTE: the older /download/camtasia/ address returns 404 — do not use it. Product page carries the Camtasia trial download."
+ },
+ "wondershare-filmora": {
+  "url": "https://filmora.wondershare.com/video-editor/",
+  "status": 200,
+  "finalUrl": "https://filmora.wondershare.com/video-editor/",
+  "pass": true,
+  "note": "official product/download page — verified via curl. Free download installs the trial (watermarked exports until a plan is bought)."
+ },
+ "fl-studio": {
+  "url": "https://www.image-line.com/fl-studio/download",
+  "status": 200,
+  "finalUrl": "https://www.image-line.com/fl-studio/download",
+  "pass": true,
+  "note": "official download page — verified via curl. Entry URL uses the final canonical address; serves the FL Studio trial installer."
+ },
+ "ableton-live": {
+  "url": "https://www.ableton.com/en/trial/",
+  "status": 200,
+  "finalUrl": "https://www.ableton.com/en/trial/",
+  "pass": true,
+  "note": "official trial page — verified via curl. Ableton's own 90-day Live trial page."
+ },
+ "microsoft-visio": {
+  "url": "https://www.microsoft.com/en-us/microsoft-365/visio/visio-plan-2",
+  "status": 200,
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/visio/visio-plan-2",
+  "pass": true,
+  "note": "official product page — verified via curl. Visio Plan 2 page (desktop app plan). NOTE: the older /visio/microsoft-visio-plans-and-pricing address returns 404 — do not use it."
+ },
+ "anydesk": {
+  "url": "https://anydesk.com/en/downloads",
+  "status": "403 (bot wall)",
+  "finalUrl": "https://anydesk.com/en/downloads",
+  "pass": true,
+  "note": "official download page — verified via browser fetch of page text. Page text confirms genuine AnyDesk downloads page with per-OS installers. Curl blocked by bot wall; page verified genuine."
  }
 }

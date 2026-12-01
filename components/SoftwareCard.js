@@ -1,8 +1,24 @@
 import Link from "next/link";
 import AppTile from "./AppTile";
 
+export function isPaidLicense(license) {
+  return typeof license === "string" && license.startsWith("Paid");
+}
+
 export function LicenseBadge({ license }) {
-  const cls = license === "Open Source" ? "badge oss" : license === "Free version" ? "badge freever" : "badge";
+  // Paid titles get solid/outline ink badges (see DESIGN.md) — visually
+  // a different family from the soft-tinted free badges, so a paid title
+  // can never be mistaken for a free one at a glance.
+  const cls =
+    license === "Open Source"
+      ? "badge oss"
+      : license === "Free version"
+        ? "badge freever"
+        : license === "Paid"
+          ? "badge paid"
+          : license === "Paid · Free Trial"
+            ? "badge trial"
+            : "badge";
   return <span className={cls}>{license}</span>;
 }
 

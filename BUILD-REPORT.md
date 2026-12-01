@@ -332,3 +332,71 @@ from that reverted state). Backup first: branch
   AdSense account. Everything else from the v2 limitations list is
   unchanged (12 monogram fallbacks; data/*.json persistence ephemeral
   on Vercel; default admin password until the owner changes it).
+
+## Paid catalogue addendum — 22 paid titles integrated (2026-12-02)
+
+- **What:** the verified paid pack (`~/workspace/softbazaar-paid-pack/`)
+  is merged into the live catalogue: 183 → **205 titles**. Every paid
+  download points at the maker's official page (trial or product page);
+  no prices were invented (the schema has no price field). Icons: 22
+  genuine marks merged into `public/icons/` + the icon manifest (real
+  icons now 193/205). Verification records merged into
+  `catalog-parts/verification.json` with honest statuses (the bot-walled
+  vendors — Adobe, McAfee, Autodesk, AnyDesk — are recorded as verified
+  by page-text fetch, not curl). Backup first: branch
+  `backup-2026-12-02-pre-paid` + archive in the library backups folder.
+- **Featured:** `microsoft-365` and `adobe-photoshop` are featured
+  (featured total 16 → 18, the test cap), so both ride the sliding
+  trending row and the Featured shelf. Owner can change this in
+  /admin/software at any time.
+- **Badges:** two new licence values — `Paid` renders as a solid ink
+  pill (`.badge.paid`), `Paid · Free Trial` as a white pill with a 1.5px
+  ink inset ring (`.badge.trial`) — a deliberately different family from
+  the soft-tinted free badges. The admin API validation and the admin
+  software form accept both new values, so paid entries stay editable.
+- **Detail pages:** a paid title states plainly beside its download
+  button that it is paid software (with the maker's free trial noted
+  where the licence carries one), the price row reads "Paid" / "Paid —
+  free trial available" instead of the previously hardcoded "Free", and
+  the page metadata no longer claims a free download.
+- **Copy:** every free-only claim was removed or rewritten — site
+  description + tagline (`lib/site.js`), layout title/OG alt, hero
+  eyebrow/headline/sub-line/stat ("205 titles — free & paid"), header
+  pill ("205 titles"), promise band's third column ("Honestly labelled,
+  checked by hand"), About (including the old "no paid products" rule,
+  replaced by an honest-pricing rule), Contact suggestion criteria,
+  Terms, category metadata + empty-state line, the four price-promising
+  category blurbs, search box placeholder, search results line, the
+  settings footer-note default and an admin placeholder example.
+  Nothing on the site claims the catalogue is free-only, and nothing
+  claims a paid title is free.
+- **Icon fix found on the way in:** `microsoft-office-2024.svg` shipped
+  from the pack with an Inkscape-style namespaced root (`<ns0:svg>`,
+  every element prefixed). Normalized to a plain `<svg>` document
+  (prefix stripped throughout, XML re-validated) — the genuine Office
+  "O" glyph, rendering verified on the card screenshot.
+- **Tests:** `npm test` **5,562 passed, 0 failed** (license vocabulary
+  extended; new guards: exactly 22 paid titles, both famous names
+  featured, paid badge classes present, no hardcoded Free price, no
+  "genuinely free" left in the six free-only surfaces). Production build
+  clean. New `tests/e2e-paid.py` **36/36**: pill + hero stats show the
+  true 205, trending row carries Microsoft 365 + Photoshop, alias
+  searches (excel / ms office / photoshop / idm) find the paid titles,
+  paid detail pages show badge + paid note + official button URL +
+  honest price row (Norton verified as plain Paid with NO trial
+  claimed), Office category renders all 17 cards with the trial badge
+  on the Microsoft 365 card, sitemap lists exactly 205 software pages,
+  0px overflow at 1440 + 390, zero console errors. Legacy suites still
+  green: `tests/e2e.py` 12/12 (count updated to 205), `tests/e2e-sky.py`
+  33/33 (its stale "183 free titles" pill assertion updated to the new
+  wording). Screenshots: `paid-home-1440.png`,
+  `paid-detail-microsoft-365-1440.png` (+390),
+  `paid-category-office-1440.png`, card close-ups
+  `paid-m365-card.png` / `paid-office-2024-card.png` — all reviewed.
+- **Limitations (honest):** four pack icons are documented best-
+  available marks rather than perfect product icons (Acrobat Pro =
+  Adobe "A" favicon, Camtasia = TechSmith favicon, Filmora =
+  Wondershare glyph, IDM = the maker's box render) — recorded in the
+  pack report and the manifest details. Paid titles carry no prices by
+  design (makers change them; the official page is one click away).
+  Everything else from the v3 limitations list is unchanged.

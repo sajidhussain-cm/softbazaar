@@ -9,7 +9,7 @@ async function authed() {
   return isValidSessionToken(token);
 }
 
-const LICENSES = new Set(["Open Source", "Free", "Free version"]);
+const LICENSES = new Set(["Open Source", "Free", "Free version", "Paid", "Paid · Free Trial"]);
 const CATEGORY_SLUGS = new Set(CATEGORIES.map((c) => c.slug));
 
 function validate(entries) {
@@ -23,7 +23,7 @@ function validate(entries) {
     if (slugs.has(e.slug)) return `Duplicate slug: ${e.slug}`;
     slugs.add(e.slug);
     if (!CATEGORY_SLUGS.has(e.category)) return `${e.name}: unknown category “${e.category}”.`;
-    if (!LICENSES.has(e.license)) return `${e.name}: license must be Open Source, Free, or Free version.`;
+    if (!LICENSES.has(e.license)) return `${e.name}: license must be Open Source, Free, Free version, Paid, or Paid · Free Trial.`;
     let url;
     try { url = new URL(e.downloadUrl); } catch { return `${e.name}: download URL is not a valid URL.`; }
     if (url.protocol !== "https:") return `${e.name}: download URL must be https.`;

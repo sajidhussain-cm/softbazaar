@@ -8,8 +8,8 @@ export default function SearchBox({ autoFocus = false, defaultValue = "" }) {
       <input
         type="search"
         name="q"
-        placeholder="Search free software — try “Firefox” or “photo editor”"
-        aria-label="Search free software"
+        placeholder="Search software — try “Excel” or “photo editor”"
+        aria-label="Search software"
         autoFocus={autoFocus}
         defaultValue={defaultValue}
       />

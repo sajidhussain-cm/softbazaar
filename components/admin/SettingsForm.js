@@ -78,7 +78,7 @@ export default function SettingsForm({ initial }) {
           type="text"
           value={s.announcement?.text || ""}
           onChange={(e) => setS((v) => ({ ...v, announcement: { ...v.announcement, text: e.target.value } }))}
-          placeholder="e.g. 25 new titles added this week — all free, all official."
+          placeholder="e.g. 25 new titles added this week — all official downloads."
         />
       </div>
       <button className="btn" type="submit" disabled={busy}>
