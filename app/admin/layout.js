@@ -16,6 +16,9 @@ export default async function AdminLayout({ children }) {
   const nav = [
     { href: "/admin", label: "Dashboard", on: pathname === "/admin" },
     { href: "/admin/software", label: "Software", on: pathname.startsWith("/admin/software") },
+    { href: "/admin/inbox", label: "Inbox", on: pathname.startsWith("/admin/inbox") },
+    { href: "/admin/reviews", label: "Reviews", on: pathname.startsWith("/admin/reviews") },
+    { href: "/admin/subscribers", label: "Subscribers", on: pathname.startsWith("/admin/subscribers") },
     { href: "/admin/settings", label: "Site settings", on: pathname.startsWith("/admin/settings") },
   ];
   return (

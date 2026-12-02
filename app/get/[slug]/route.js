@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getSoftwareBySlug } from "../../../lib/software";
+import { recordDownload } from "../../../lib/store";
 
 // ── The download gateway ───────────────────────────────────────────────
 // Every free title's Download button points here (/get/<slug>) instead of
@@ -14,6 +15,13 @@ export async function GET(request, { params }) {
   const entry = await getSoftwareBySlug(params.slug);
   if (!entry) {
     return new NextResponse("Not found", { status: 404 });
+  }
+  // Count the download for the owner's dashboard (top downloads). Strictly
+  // best-effort: a counting failure must never delay or break the redirect.
+  try {
+    await recordDownload(entry.slug);
+  } catch {
+    /* the redirect matters, the count does not */
   }
   return NextResponse.redirect(entry.downloadUrl, { status: 302 });
 }
