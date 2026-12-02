@@ -26,6 +26,8 @@ export default function Footer({ settings }) {
           <h3>Site</h3>
           <ul>
             <li><Link href="/about">About</Link></li>
+            <li><Link href="/guides">Guides</Link></li>
+            <li><Link href="/compare">Comparisons</Link></li>
             <li><Link href="/contact">Contact</Link></li>
             <li><Link href="/privacy">Privacy</Link></li>
             <li><Link href="/terms">Terms</Link></li>

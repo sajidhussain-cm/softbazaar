@@ -1,0 +1,47 @@
+import Link from "next/link";
+import AppTile from "../../../components/AppTile";
+import { COMPARISONS, comparisonSlug } from "../../../lib/comparisons";
+import { getActiveSoftware } from "../../../lib/software";
+
+export const metadata = {
+  title: "Comparisons — head-to-head, from the shelves",
+  description:
+    "Honest head-to-head comparisons between real titles on SoftBazaar — the facts side by side, and a plain verdict on who should pick which.",
+  alternates: { canonical: "/compare" },
+};
+
+export default async function CompareIndex() {
+  const all = await getActiveSoftware();
+  const bySlug = new Map(all.map((e) => [e.slug, e]));
+  const pairs = COMPARISONS.map((c) => ({
+    c,
+    a: bySlug.get(c.a),
+    b: bySlug.get(c.b),
+  })).filter((p) => p.a && p.b);
+
+  return (
+    <div className="wrap">
+      <div className="page-head">
+        <h1>Comparisons</h1>
+        <p>
+          The questions visitors actually ask — two well-known titles, the
+          facts side by side, and a verdict that names who each one suits.
+        </p>
+      </div>
+      <div className="guide-grid">
+        {pairs.map(({ c, a, b }) => (
+          <Link key={comparisonSlug(c)} className="guide-card" href={`/compare/${comparisonSlug(c)}`}>
+            <span className="guide-kicker">Head to head</span>
+            <h2>{a.name} vs {b.name}</h2>
+            <p>{c.intro.split(". ")[0]}.</p>
+            <span style={{ display: "flex", gap: 10, alignItems: "center" }}>
+              <AppTile entry={a} size="sm" />
+              <span className="guide-kicker" style={{ color: "var(--ink-faint)" }}>vs</span>
+              <AppTile entry={b} size="sm" />
+            </span>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}

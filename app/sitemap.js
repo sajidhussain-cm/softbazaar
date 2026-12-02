@@ -2,6 +2,8 @@ export const dynamic = "force-dynamic";
 import { SITE_URL } from "../lib/site";
 import { CATEGORIES } from "../lib/categories";
 import { getActiveSoftware } from "../lib/software";
+import { GUIDES } from "../lib/guides";
+import { COMPARISONS, comparisonSlug } from "../lib/comparisons";
 
 export default async function sitemap() {
   const software = await getActiveSoftware();
@@ -16,6 +18,11 @@ export default async function sitemap() {
     entry("/", 1.0, "weekly"),
     ...CATEGORIES.map((c) => entry(`/category/${c.slug}`, 0.8, "weekly")),
     ...software.map((s) => entry(`/software/${s.slug}`, 0.7)),
+    entry("/guides", 0.6, "weekly"),
+    ...GUIDES.map((g) => entry(`/guides/${g.slug}`, 0.6)),
+    entry("/compare", 0.6, "weekly"),
+    ...COMPARISONS.map((c) => entry(`/compare/${comparisonSlug(c)}`, 0.6)),
+    entry("/report", 0.3),
     entry("/about", 0.5),
     entry("/contact", 0.5),
     entry("/privacy", 0.3),

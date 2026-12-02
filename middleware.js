@@ -44,5 +44,5 @@ export async function middleware(request) {
 }
 
 export const config = {
-  matcher: ["/admin/:path*", "/", "/category/:path*", "/software/:path*", "/search", "/about", "/contact", "/privacy", "/terms"],
+  matcher: ["/admin/:path*", "/", "/category/:path*", "/software/:path*", "/search", "/about", "/contact", "/privacy", "/terms", "/guides/:path*", "/compare/:path*", "/report"],
 };
