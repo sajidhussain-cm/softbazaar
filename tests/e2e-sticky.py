@@ -7,8 +7,9 @@ Owner fixes verified live:
   out of view, while the category chip rail stays pinned at top: 0
 - the rail's background is solid (content never shows through it)
 - header nav anchors (#featured etc.) land BELOW the rail, not under it
-- the trending row has NO white panel: .wall-panel is gone, .trend-strip
-  is transparent, and the marquee still measurably slides
+- the trending row has NO white panel: .wall-panel is gone; since the
+  sections release it is the T5 ticker tape (double-ruled strip), and
+  the tape still measurably slides
 - 0px overflow and zero console/page errors at 1440 + 390
 Screenshots land in screenshots/ with the sticky- prefix.
 Run with the Vibe Builder venv python.
@@ -45,29 +46,29 @@ with sync_playwright() as pw:
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
 
-    # Trending: no panel, strip transparent, marquee moving.
+    # Trending: no panel; the T5 ticker tape (double rules) still slides.
     check("no .wall-panel element exists", page.locator(".wall-panel").count() == 0)
-    check("trending strip exists", page.locator(".trend-strip").count() == 1)
-    strip_bg = page.evaluate(
-        "getComputedStyle(document.querySelector('.trend-strip')).backgroundColor")
-    check("trending strip background is transparent", strip_bg in ("rgba(0, 0, 0, 0)", "transparent"), strip_bg)
+    check("ticker tape strip exists", page.locator(".tape-strip").count() == 1)
     strip_border = page.evaluate(
-        "getComputedStyle(document.querySelector('.trend-strip')).borderTopWidth")
-    check("trending strip has no border", strip_border == "0px", strip_border)
+        "getComputedStyle(document.querySelector('.tape-strip')).borderTopWidth")
+    check("tape strip carries its 3px double rule", strip_border == "3px", strip_border)
+    strip_style = page.evaluate(
+        "getComputedStyle(document.querySelector('.tape-strip')).borderTopStyle")
+    check("tape strip rule style is double", strip_style == "double", strip_style)
 
     def track_x():
         return page.evaluate("""() => {
-          const t = document.querySelector('.marquee-track');
+          const t = document.querySelector('.tape-track');
           const m = new DOMMatrixReadOnly(getComputedStyle(t).transform);
           return m.e;
         }""")
-    page.locator(".trend-strip").scroll_into_view_if_needed()
+    page.locator(".tape-strip").scroll_into_view_if_needed()
     page.wait_for_timeout(400)
     x0 = track_x()
     page.wait_for_timeout(1200)
     x1 = track_x()
-    check("marquee still slides", abs(x1 - x0) > 20, f"{x0:.0f}px -> {x1:.0f}px in 1.2s")
-    page.locator(".trend-strip").screenshot(path=f"{SHOTS}/sticky-trending-strip.png")
+    check("tape still slides", abs(x1 - x0) > 20, f"{x0:.0f}px -> {x1:.0f}px in 1.2s")
+    page.locator(".tape-strip").screenshot(path=f"{SHOTS}/sticky-trending-tape.png")
 
     page.goto(BASE + "/", wait_until="networkidle")
     page.wait_for_timeout(400)

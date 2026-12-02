@@ -43,12 +43,12 @@ with sync_playwright() as pw:
     check("home H1 no longer claims free software", "Free software for your PC" not in content)
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
-    # Trending row: the two newly featured famous names ride the marquee.
-    check("trending row carries Microsoft 365", page.locator(".marquee a[href='/software/microsoft-365']").count() >= 1)
-    check("trending row carries Adobe Photoshop", page.locator(".marquee a[href='/software/adobe-photoshop']").count() >= 1)
+    # Trending tape: the two newly featured famous names ride the ticker.
+    check("trending tape carries Microsoft 365", page.locator(".tape-track a[href='/software/microsoft-365']").count() >= 1)
+    check("trending tape carries Adobe Photoshop", page.locator(".tape-track a[href='/software/adobe-photoshop']").count() >= 1)
     # Featured shelf rows show the trial badge family, not a free badge.
-    check("featured row badge for Microsoft 365 is the trial badge",
-          page.locator("#featured .feat-row .badge.trial", has_text="Paid · Free Trial").count() >= 1)
+    check("featured pick badge for Microsoft 365 is the trial badge",
+          page.locator("#featured .pick .badge.trial", has_text="Paid · Free Trial").count() >= 1)
     page.screenshot(path=f"{SHOTS}/paid-home-1440.png", full_page=False)
 
     # ── Alias search ──────────────────────────────────────────────

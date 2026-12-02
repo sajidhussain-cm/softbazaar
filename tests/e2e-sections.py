@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""SoftBazaar sections release gate (owner picks T5 + F2 + shelves
+removal, 2026-12-02) — Playwright, headless Chromium against the
+production server on :3100.
+
+Verifies:
+- Trending is the T5 Ticker Tape: one slim strip with 3px double rules,
+  small tiles with the app NAME printed beside each, tangerine dot
+  separators, and the tape measurably slides; hover pauses it
+- Featured is the F2 Pick Rail: every featured title is a pick card in
+  one horizontal scroll-snap rail; the arrows page it; mouse drag
+  scrolls it; free picks download via /get/<slug>, paid picks say
+  "Get from official site"
+- "Browse the shelves" is gone from the homepage, and the header
+  Categories link lands on the chip rail (id="categories"), no dead
+  anchor
+- reduced motion stills the tape into a swipeable strip
+- 0px overflow and zero console/page errors at 1440 + 390
+Screenshots land in screenshots/ with the sections- prefix.
+Run with the Vibe Builder venv python.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.expanduser("~/workspace/vibe-builder-library/installed"))
+from playwright.sync_api import sync_playwright  # noqa: E402
+
+BASE = "http://localhost:3100"
+SHOTS = os.path.expanduser("~/workspace/softbazaar/screenshots")
+os.makedirs(SHOTS, exist_ok=True)
+
+results = []
+def check(name, ok, detail=""):
+    results.append((name, ok, detail))
+    print(("PASS " if ok else "FAIL ") + name + (f" — {detail}" if detail else ""))
+
+with sync_playwright() as pw:
+    browser = pw.chromium.launch()
+    errors = []
+
+    def watch(page):
+        page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
+        page.on("pageerror", lambda e: errors.append(str(e)))
+
+    # ── Desktop home ──────────────────────────────────────────────
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    watch(page)
+    page.goto(BASE + "/", wait_until="networkidle")
+    page.wait_for_timeout(600)
+
+    overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
+    check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
+
+    # ── Ticker Tape ───────────────────────────────────────────────
+    check("ticker tape strip present", page.locator(".tape-strip").count() == 1)
+    check("trending label rides at the tape's start",
+          "Trending on SoftBazaar" in page.locator(".tape-label").inner_text())
+    border = page.evaluate("""() => {
+      const s = getComputedStyle(document.querySelector('.tape-strip'));
+      return { w: s.borderTopWidth, style: s.borderTopStyle };
+    }""")
+    check("tape strip has thin double rules", border["w"] == "3px" and border["style"] == "double", str(border))
+    ticks = page.locator(".tape-track .tick")
+    check("tape holds the trending set twice (20 x 2)", ticks.count() == 40, f"{ticks.count()}")
+    tick_info = ticks.evaluate_all("""els => els.slice(0, 20).map(e => ({
+      href: e.getAttribute('href'),
+      name: (e.querySelector('.tick-name') || {}).textContent || '',
+      tile: e.querySelector('.tile') ? e.querySelector('.tile').getBoundingClientRect().width : 0,
+    }))""")
+    check("every tick links to its title page",
+          all(t["href"] and t["href"].startswith("/software/") for t in tick_info), str(tick_info[:2]))
+    check("every tick prints the app name beside the tile",
+          all(t["name"].strip() for t in tick_info), str([t["name"] for t in tick_info[:3]]))
+    check("tape tiles are the small 38px size",
+          all(36 <= t["tile"] <= 40 for t in tick_info), f"first={tick_info[0]['tile']:.0f}px")
+    dots = page.locator(".tape-track .tick-dot").count()
+    check("tangerine dot separators between ticks", dots == 40, f"{dots}")
+    b1 = ticks.first.bounding_box()
+    page.wait_for_timeout(1200)
+    b2 = ticks.first.bounding_box()
+    moved = (b1["x"] - b2["x"]) if b1 and b2 else 0
+    check("tape is measurably sliding", moved > 10, f"moved {moved:.0f}px in 1.2s")
+    page.locator(".tape-zone").screenshot(path=f"{SHOTS}/sections-tape-1440.png")
+    page.screenshot(path=f"{SHOTS}/sections-home-top-1440.png")
+
+    # ── Pick Rail ─────────────────────────────────────────────────
+    page.locator("#featured").scroll_into_view_if_needed()
+    page.wait_for_timeout(500)
+    picks = page.locator("#featured .pick")
+    count_label = page.locator("#featured .count").inner_text()
+    n_label = int(count_label.split()[0])
+    check("pick rail holds every featured title",
+          picks.count() == n_label and picks.count() >= 10,
+          f"{picks.count()} picks, label '{count_label.strip()}'")
+    btns = page.locator("#featured .pick a.dl-btn")
+    labels = btns.evaluate_all("els => els.map(e => ({ href: e.getAttribute('href'), text: e.textContent.trim() }))")
+    free_ok = all(b["href"].startswith("/get/") and b["text"] == "Download"
+                  for b in labels if b["text"] == "Download")
+    paid = [b for b in labels if b["text"] == "Get from official site"]
+    paid_ok = all(b["href"].startswith("http") and "/get/" not in b["href"] for b in paid)
+    check("free picks download through /get/<slug>", free_ok and len(labels) - len(paid) > 0,
+          f"{len(labels) - len(paid)} free buttons")
+    check("paid picks say Get from official site and link straight out",
+          paid_ok and len(paid) > 0, f"{len(paid)} paid buttons")
+    badges = page.locator("#featured .pick .badge").count()
+    check("every pick carries its licence badge", badges == picks.count(), f"{badges} badges")
+
+    rail = page.locator("#featured .rail")
+    sl0 = rail.evaluate("e => e.scrollLeft")
+    page.click("#featured .rail-arrow[aria-label='Scroll featured forward']")
+    page.wait_for_timeout(1000)
+    sl1 = rail.evaluate("e => e.scrollLeft")
+    check("next arrow pages the rail", sl1 - sl0 > 200, f"{sl0:.0f} -> {sl1:.0f}")
+    page.click("#featured .rail-arrow[aria-label='Scroll featured back']")
+    page.wait_for_timeout(1000)
+    sl2 = rail.evaluate("e => e.scrollLeft")
+    check("prev arrow pages the rail back", sl1 - sl2 > 200, f"{sl1:.0f} -> {sl2:.0f}")
+
+    # Mouse drag scrolls the rail and does not open a card.
+    box = rail.bounding_box()
+    cx, cy = box["x"] + box["width"] / 2, box["y"] + 60
+    page.mouse.move(cx, cy)
+    page.mouse.down()
+    page.mouse.move(cx - 320, cy, steps=12)
+    page.mouse.up()
+    page.wait_for_timeout(400)
+    sl3 = rail.evaluate("e => e.scrollLeft")
+    check("mouse drag scrolls the rail", sl3 - sl2 > 100, f"{sl2:.0f} -> {sl3:.0f}")
+    check("drag did not navigate away", page.url.rstrip("/") == BASE, page.url)
+    page.locator("#featured").screenshot(path=f"{SHOTS}/sections-featured-rail-1440.png")
+
+    # ── Shelves band removal + Categories anchor ──────────────────
+    check("no Browse the shelves heading in the DOM",
+          page.locator("h2", has_text="Browse the shelves").count() == 0)
+    check("no category tiles left on the homepage", page.locator(".cat-tile").count() == 0)
+    anchor = page.evaluate("""() => {
+      const el = document.querySelector('#categories');
+      return el ? { found: true, isRail: el.classList.contains('chip-rail') } : { found: false };
+    }""")
+    check("the #categories anchor exists and is the chip rail",
+          anchor["found"] and anchor["isRail"], str(anchor))
+    page.evaluate("window.scrollTo(0, 900)")
+    page.wait_for_timeout(400)
+    page.click('.header-links a[href="/#categories"]')
+    page.wait_for_timeout(900)
+    rail_top = page.evaluate("document.querySelector('.chip-rail').getBoundingClientRect().top")
+    check("header Categories link lands on the rail (pinned at top)",
+          abs(rail_top) <= 2, f"rail top={rail_top:.1f}px")
+
+    page.screenshot(path=f"{SHOTS}/sections-home-full-1440.png", full_page=True)
+
+    # ── Reduced motion: tape becomes a still, swipeable strip ─────
+    ctx = browser.new_context(viewport={"width": 1440, "height": 900}, reduced_motion="reduce")
+    rm = ctx.new_page()
+    watch(rm)
+    rm.goto(BASE + "/", wait_until="networkidle")
+    rm.wait_for_timeout(400)
+    anim = rm.evaluate("getComputedStyle(document.querySelector('.tape-track')).animationName")
+    check("reduced motion: tape animation is off", anim == "none", anim)
+    ov = rm.evaluate("getComputedStyle(document.querySelector('.tape-marquee')).overflowX")
+    check("reduced motion: tape is a swipeable strip", ov in ("auto", "scroll"), ov)
+    ctx.close()
+
+    # ── Mobile home ───────────────────────────────────────────────
+    mob = browser.new_page(viewport={"width": 390, "height": 844})
+    watch(mob)
+    mob.goto(BASE + "/", wait_until="networkidle")
+    mob.wait_for_timeout(500)
+    mo = mob.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
+    check("home 390 overflow 0px", mo == 0, f"{mo}px")
+    check("mobile tape ticks present", mob.locator(".tape-track .tick").count() == 40)
+    check("mobile pick rail present", mob.locator("#featured .pick").count() == n_label)
+    mob.screenshot(path=f"{SHOTS}/sections-home-390.png")
+
+    check("zero console/page errors across the pass", len(errors) == 0, "; ".join(errors[:4]))
+    browser.close()
+
+failed = [r for r in results if not r[1]]
+print(f"\nE2E-SECTIONS: {len(results) - len(failed)}/{len(results)} passed")
+sys.exit(1 if failed else 0)

@@ -163,8 +163,37 @@ check("chip rail renders outside the header",
 check("anchor targets clear the sticky rail",
   gcss.includes("scroll-margin-top: 74px"));
 check("trending strip has no panel",
-  !srcOf("app/(store)/page.js").includes("wall-panel") && !gcss.includes(".wall-panel") &&
-  srcOf("app/(store)/page.js").includes('className="trend-strip"'));
+  !srcOf("app/(store)/page.js").includes("wall-panel") && !gcss.includes(".wall-panel"));
+
+// ── Release guards (owner section picks T5 + F2 + shelves, 2026-12-02) ──
+// Trending is the Ticker Tape, Featured is the Pick Rail, and the
+// homepage category-tile band is gone — the chip rail is the category
+// index and carries the #categories anchor.
+const homeSrc = srcOf("app/(store)/page.js");
+check("trending renders as the T5 ticker tape",
+  homeSrc.includes('className="tape-strip"') && homeSrc.includes('className="tick"') &&
+  homeSrc.includes('className="tick-name"') && homeSrc.includes('className="tick-dot"'));
+check("ticker tape CSS: double rules, 38px tiles, 46s loop",
+  gcss.includes(".tape-strip") && gcss.includes("3px double") &&
+  gcss.includes(".tape-track") && gcss.includes("46s") &&
+  /\.tick \.tile\.sm \{[^}]*width: 38px/.test(gcss));
+check("old marquee classes are gone",
+  !gcss.includes(".mq-tile") && !gcss.includes(".marquee {") && !homeSrc.includes("mq-tile"));
+check("featured renders as the F2 pick rail",
+  homeSrc.includes("<PickRail") && homeSrc.includes('className="pick"') &&
+  srcOf("components/PickRail.js").includes('"use client"') &&
+  gcss.includes(".rail {") && gcss.includes("scroll-snap-type: x mandatory") &&
+  gcss.includes(".pick {"));
+check("pick rail keeps the shared gateway buttons",
+  homeSrc.includes("downloadHref(entry)") && homeSrc.includes("downloadLabel(entry)"));
+check("no Browse the shelves band on the homepage",
+  !homeSrc.includes("Browse the shelves") && !homeSrc.includes("cat-tile") &&
+  !gcss.includes(".cat-band") && !gcss.includes(".cat-tile"));
+check("old featured panel classes are gone",
+  !gcss.includes(".feat-panel") && !gcss.includes(".feat-row") && !homeSrc.includes("feat-panel"));
+check("chip rail carries the #categories anchor",
+  srcOf("components/ChipRail.js").includes('id="categories"') &&
+  srcOf("components/Header.js").includes('href="/#categories"'));
 
 // ── Release guards (download gateway + direct-file audit, 2026-12-02) ──
 // Free titles download through SoftBazaar's own /get/<slug> gateway; paid

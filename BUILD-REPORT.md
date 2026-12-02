@@ -512,3 +512,66 @@ titles.
   Screenshots `gateway-free-card.png`, `gateway-paid-card.png`,
   `gateway-detail-free.png`, `gateway-detail-paid.png` — reviewed.
 - **Not pushed** — parent verifies live by content after pushing.
+
+---
+
+## Addendum — Owner section picks: Ticker Tape + Pick Rail + shelves band removed (2026-12-02)
+
+- **Backup first:** branch `backup-2026-12-02-pre-sections` at
+  pre-change main (a275674) + archive
+  `~/workspace/vibe-builder-library/backups/softbazaar-pre-sections-2026-12-02.tar.gz`.
+- **Trending → T5 "Ticker Tape"** (ported faithfully from the coded
+  preview the owner picked, `softbazaar-section-previews/dir-t5`): the
+  borderless marquee strip is replaced by one slim full-bleed strip
+  with 3px double rules top and bottom on a translucent white wash.
+  Each tick is a 38px tile with the app's **name printed beside it**,
+  followed by a tangerine dot separator; the loop runs at 46s (was
+  58s). The proven mechanics are unchanged — `getTrending()` data,
+  set ×2 seamless loop, hover/focus pause, ticks link to their detail
+  pages, the duplicate set is aria-hidden and out of the tab order,
+  and under `prefers-reduced-motion` the tape stills into a swipeable
+  strip. The "Trending on SoftBazaar" label rides at the strip's
+  start, with the "Updated weekly" note at the right.
+- **Featured → F2 "Pick Rail"** (preview `dir-f2`): the two-column
+  panel of 18 wide rows is replaced by ONE horizontal scroll-snap
+  rail of rich vertical cards (64px tile, name, two-line tagline,
+  licence badge, action pill), with edge fades and round prev/next
+  arrows in the shelf head that page the rail by 516px. New client
+  shell `components/PickRail.js` owns the arrows and mouse
+  drag-to-scroll (a drag past 6px swallows its ending click, so cards
+  never open mid-drag); touch and trackpad use the rail's native
+  overflow. The cards are server-rendered with the shared tile, badge
+  and gateway helpers — free titles keep "Download" via `/get/<slug>`,
+  paid titles keep "Get from official site". The section heading
+  stays "Featured" with its live count. No vertical scroll cost.
+- **"Browse the shelves" removed:** the homepage category-tile band
+  (15 tiles) is deleted — it duplicated the chip rail. The chip rail
+  now carries `id="categories"`, so the header's Categories link lands
+  on the rail itself (the store's real category index) instead of a
+  dead anchor; `#featured` / `#top-shelves` keep their 74px
+  scroll-margin below the pinned rail. Category pages, the rail's
+  route-derived active chip, and every other surface are untouched,
+  as are the gateway links, paid buttons, badges, sticky rail and
+  sky gradient.
+- **Fix found on the way (client-eye, via the new gate):** the tape
+  tile first rendered at 44px, not 38px — `.tile.sm` ties `.tick .tile`
+  on specificity and sits later in the stylesheet. The tape rule is
+  now `.tick .tile.sm`, and the release gate measures the rendered
+  tile so it cannot drift again.
+- **Tests:** `npm test` **5,583 passed / 0 failed** (9 new section
+  guards; the stale "trend-strip" guard replaced). Production build
+  clean. New Playwright gate `tests/e2e-sections.py`: **28/28** —
+  tape present with names beside tiles and measured sliding (94px in
+  1.2s), 3px double rules, 40 ticks + 40 dots, pick rail holding all
+  18 featured titles with correct button labels (16 gateway / 2 paid),
+  arrows paging both ways, mouse drag scrolling without navigating,
+  no "Browse the shelves" in the DOM, Categories anchor landing on
+  the pinned rail, reduced-motion tape still + swipeable, 0px
+  overflow at 1440 + 390, zero console errors. Legacy suites updated
+  to the new selectors where the design changed under them and all
+  re-run green: e2e **12/12**, e2e-sky **34/34**, e2e-sticky **14/14**,
+  e2e-paid **36/36**, e2e-gateway **21/21**. Screenshots
+  `sections-home-top-1440.png`, `sections-tape-1440.png`,
+  `sections-featured-rail-1440.png`, `sections-home-full-1440.png`,
+  `sections-home-390.png` — reviewed client-eye.
+- **Not pushed** — parent verifies live by content after pushing.

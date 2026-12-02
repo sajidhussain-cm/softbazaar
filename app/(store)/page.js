@@ -3,6 +3,7 @@ import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, isPaidLicense
 import SearchBox from "../../components/SearchBox";
 import AppTile from "../../components/AppTile";
 import CardGrid from "../../components/CardGrid";
+import PickRail from "../../components/PickRail";
 import AdSlot from "../../components/AdSlot";
 import { CATEGORIES } from "../../lib/categories";
 import { getActiveSoftware, getFeatured, getTrending } from "../../lib/software";
@@ -24,20 +25,21 @@ function Shelf({ title, entries, href }) {
   );
 }
 
-// App-Store grammar: one wide row per title — big icon, name, tagline,
-// developer, and the single pill action at the right edge.
-function FeaturedRow({ entry }) {
+// One card of the Featured pick rail (owner pick F2, 2026-12-02): a
+// rich vertical card — icon, name, tagline, licence badge and the
+// gateway action — rendered on the server and laid into the rail by
+// components/PickRail.js, which owns the arrows and drag scrolling.
+function PickCard({ entry }) {
   return (
-    <div className="feat-row">
-      <Link className="feat-main" href={`/software/${entry.slug}`}>
-        <AppTile entry={entry} size="feat" />
-        <span className="feat-text">
-          <span className="feat-name">{entry.name}</span>
-          <span className="feat-tag">{entry.tagline}</span>
-          <span className="feat-dev">{entry.developer}</span>
+    <article className="pick">
+      <Link className="pick-top" href={`/software/${entry.slug}`}>
+        <AppTile entry={entry} size="md" />
+        <span>
+          <span className="pick-name">{entry.name}</span>
+          <span className="pick-tag">{entry.tagline}</span>
         </span>
       </Link>
-      <div className="feat-side">
+      <div className="pick-bottom">
         <LicenseBadge license={entry.license} />
         <a
           className="dl-btn"
@@ -53,26 +55,33 @@ function FeaturedRow({ entry }) {
           <DownloadArrow /> {downloadLabel(entry)}
         </a>
       </div>
-    </div>
+    </article>
   );
 }
 
-// One tile of the trending queue. The set is rendered twice for the
-// seamless loop; the second pass is hidden from assistive tech and out
-// of the tab order — it is pure motion dressing.
-function WallTile({ entry, dup = false }) {
+// One tick of the trending tape (owner pick T5 "Ticker Tape",
+// 2026-12-02): a small tile with the app's name printed beside it,
+// followed by a tangerine dot separator. The set is rendered twice for
+// the seamless loop; the second pass is hidden from assistive tech and
+// out of the tab order — it is pure motion dressing.
+function TapeTick({ entry, dup = false }) {
   return (
-    <Link
-      className="mq-tile"
-      href={`/software/${entry.slug}`}
-      title={entry.name}
-      aria-label={dup ? undefined : entry.name}
-      aria-hidden={dup || undefined}
-      tabIndex={dup ? -1 : undefined}
-    >
-      <AppTile entry={entry} />
-      <span className="tile-name" aria-hidden="true">{entry.name}</span>
-    </Link>
+    <>
+      <Link
+        className="tick"
+        href={`/software/${entry.slug}`}
+        title={entry.name}
+        aria-label={dup ? undefined : entry.name}
+        aria-hidden={dup || undefined}
+        tabIndex={dup ? -1 : undefined}
+      >
+        <AppTile entry={entry} size="sm" />
+        <span className="tick-name">{entry.name}</span>
+      </Link>
+      <span className="tick-dot" aria-hidden="true">
+        •
+      </span>
+    </>
   );
 }
 
@@ -122,9 +131,6 @@ export default async function HomePage() {
   const all = await getActiveSoftware();
   const featured = await getFeatured();
   const trending = await getTrending();
-  const counts = Object.fromEntries(
-    CATEGORIES.map((c) => [c.slug, all.filter((s) => s.category === c.slug).length])
-  );
   const shelves = CATEGORIES.map((c) => ({
     cat: c,
     entries: all.filter((s) => s.category === c.slug),
@@ -157,28 +163,29 @@ export default async function HomePage() {
         </div>
 
         {trending.length ? (
-          <div className="wrap">
-            <section className="trend-strip" aria-label="Trending software">
-              <div className="wall-head">
+          <div className="tape-zone">
+            <div className="wrap">
+              <div className="tape-label">
                 <span className="wall-title">
                   <i className="dot" aria-hidden="true" />
                   Trending on {settings.siteName}
                 </span>
                 <span className="wall-note">Updated weekly</span>
               </div>
-              <div className="marquee">
-                <div className="marquee-track">
-                  {trending.map((e) => (
-                    <WallTile key={e.slug} entry={e} />
-                  ))}
-                  {trending.map((e) => (
-                    <WallTile key={`dup-${e.slug}`} entry={e} dup />
-                  ))}
+            </div>
+            <section className="tape-strip" aria-label="Trending software">
+              <div className="wrap">
+                <div className="tape-marquee">
+                  <div className="tape-track">
+                    {trending.map((e) => (
+                      <TapeTick key={e.slug} entry={e} />
+                    ))}
+                    {trending.map((e) => (
+                      <TapeTick key={`dup-${e.slug}`} entry={e} dup />
+                    ))}
+                  </div>
                 </div>
               </div>
-              <p className="wall-foot">
-                Every icon is a door — tap one to open the title and download it.
-              </p>
             </section>
           </div>
         ) : null}
@@ -189,36 +196,12 @@ export default async function HomePage() {
       </div>
 
       {featured.length ? (
-        <section className="shelf wrap" id="featured">
-          <div className="shelf-head">
-            <h2>Featured</h2>
-            <span className="count">{featured.length} titles</span>
-          </div>
-          <div className="feat-panel">
-            {featured.map((e) => (
-              <FeaturedRow key={e.slug} entry={e} />
-            ))}
-          </div>
-        </section>
-      ) : null}
-
-      <section className="wrap cat-band" id="categories">
-        <div className="shelf-head">
-          <h2>Browse the shelves</h2>
-          <span className="count">{CATEGORIES.length} categories</span>
-        </div>
-        <div className="cat-grid">
-          {CATEGORIES.map((c) => (
-            <Link key={c.slug} className="cat-tile" href={`/category/${c.slug}`}>
-              <span className="cat-name">{c.name}</span>
-              <span className="cat-meta">
-                {counts[c.slug]} {counts[c.slug] === 1 ? "title" : "titles"}
-                <span className="cat-arrow" aria-hidden="true">→</span>
-              </span>
-            </Link>
+        <PickRail count={featured.length}>
+          {featured.map((e) => (
+            <PickCard key={e.slug} entry={e} />
           ))}
-        </div>
-      </section>
+        </PickRail>
+      ) : null}
 
       <div id="top-shelves">
         {shelves.map((s) => (

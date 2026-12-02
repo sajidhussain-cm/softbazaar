@@ -5,8 +5,9 @@ Chromium against the production server on :3100.
 Verifies the owner's approved changes live:
 - header has NO search box; nav links + live count pill are present
 - the hero search (the page's one search) submits to /search
-- the trending wall is ONE sliding row: 2x tiles, links live, and the
-  queue measurably moves; hover pauses it
+- the trending tape is ONE sliding ticker: 2x ticks with the app name
+  printed beside each tile, links live, and the tape measurably moves;
+  hover pauses it
 - the promise band is the LAST homepage section and carries the
   sharpened untouched-file claim
 - AdSense slots render NOTHING while no publisher ID is set
@@ -66,45 +67,48 @@ with sync_playwright() as pw:
     check("FIX B home: the lit chip is All software",
           on_home.count() == 1 and on_home.first.inner_text().strip() == "All software")
 
-    # The trending marquee.
-    tiles = page.locator(".marquee-track .mq-tile")
-    check("marquee holds the trending set twice (20 x 2)", tiles.count() == 40, f"{tiles.count()}")
+    # The trending ticker tape.
+    tiles = page.locator(".tape-track .tick")
+    check("tape holds the trending set twice (20 x 2)", tiles.count() == 40, f"{tiles.count()}")
     hrefs = tiles.evaluate_all("els => els.slice(0, 20).map(e => e.getAttribute('href'))")
-    check("marquee tiles link to title pages",
+    check("tape ticks link to title pages",
           all(h and h.startswith("/software/") for h in hrefs), str(hrefs[:3]))
+    names = tiles.evaluate_all("els => els.slice(0, 20).map(e => (e.querySelector('.tick-name') || {}).textContent || '')")
+    check("every tick prints the app name beside its tile",
+          all(n.strip() for n in names), str(names[:3]))
     box1 = tiles.first.bounding_box()
     page.wait_for_timeout(1200)
     box2 = tiles.first.bounding_box()
     moved = (box1["x"] - box2["x"]) if box1 and box2 else 0
-    check("marquee is measurably sliding", moved > 10, f"moved {moved:.0f}px in 1.2s")
-    # Hover pauses the queue and names the tile. Raw mouse only: the
-    # tiles are a moving target, so locator.hover() never sees them
-    # "stable". Park the pointer at the marquee's centre — whatever
-    # tile is passing under it is the one whose name pill must show,
-    # and the track's transform must freeze while the pointer stays.
-    page.locator(".trend-strip").scroll_into_view_if_needed()
+    check("tape is measurably sliding", moved > 10, f"moved {moved:.0f}px in 1.2s")
+    # Hover pauses the tape. Raw mouse only: the ticks are a moving
+    # target, so locator.hover() never sees them "stable". Park the
+    # pointer at the tape's centre — the track's transform must freeze
+    # while the pointer stays, and the tick passing under it carries
+    # its printed name.
+    page.locator(".tape-strip").scroll_into_view_if_needed()
     page.wait_for_timeout(900)
-    mq = page.locator(".marquee").bounding_box()
+    mq = page.locator(".tape-marquee").bounding_box()
     cx, cy = mq["x"] + mq["width"] / 2, mq["y"] + mq["height"] / 2
     page.mouse.move(cx, cy, steps=10)
     page.wait_for_timeout(500)
     hov = page.evaluate("""([x, y]) => {
       const el = document.elementFromPoint(x, y);
-      const tile = el && el.closest ? el.closest('.mq-tile') : null;
-      const track = document.querySelector('.marquee-track');
+      const tick = el && el.closest ? el.closest('.tick') : null;
+      const track = document.querySelector('.tape-track');
       return {
         play: getComputedStyle(track).animationPlayState,
         transform: getComputedStyle(track).transform,
-        nameOpacity: tile ? getComputedStyle(tile.querySelector('.tile-name')).opacity : null,
+        tickName: tick ? (tick.querySelector('.tick-name') || {}).textContent : null,
       };
     }""", [cx, cy])
-    check("hover pauses the marquee", hov["play"] == "paused", str(hov["play"]))
-    check("hover shows the tile name pill",
-          hov["nameOpacity"] is not None and float(hov["nameOpacity"]) > 0.9,
-          f"opacity {hov['nameOpacity']}")
+    check("hover pauses the tape", hov["play"] == "paused", str(hov["play"]))
+    check("the tick under the pointer shows its printed name",
+          bool(hov["tickName"] and hov["tickName"].strip()),
+          f"name {hov['tickName']}")
     page.wait_for_timeout(900)
-    frozen = page.evaluate("getComputedStyle(document.querySelector('.marquee-track')).transform")
-    check("marquee stays parked while hovered", frozen == hov["transform"], f"{hov['transform']} -> {frozen}")
+    frozen = page.evaluate("getComputedStyle(document.querySelector('.tape-track')).transform")
+    check("tape stays parked while hovered", frozen == hov["transform"], f"{hov['transform']} -> {frozen}")
     page.mouse.move(10, 10)
 
     # Promise band: last section of main, sharpened copy.
@@ -185,7 +189,7 @@ with sync_playwright() as pw:
     overflow_m = mob.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 390 overflow 0px", overflow_m == 0, f"{overflow_m}px")
     check("mobile header has no search input either", mob.locator("header input").count() == 0)
-    check("mobile marquee tiles present", mob.locator(".marquee-track .mq-tile").count() == 40)
+    check("mobile tape ticks present", mob.locator(".tape-track .tick").count() == 40)
     mob.screenshot(path=f"{SHOTS}/sky-home-390.png")
 
     # ── Admin: the AdSense field ──────────────────────────────────

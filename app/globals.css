@@ -148,11 +148,15 @@ img { max-width: 100%; }
 }
 .hero-stats strong { color: var(--ink); font-weight: 700; font-size: 15px; margin-right: 5px }
 
-/* ── Trending strip: borderless moving row ────── */
-/* No panel, no card — the row rides directly on the page's sky wash;
-   only the app tiles keep their own white squares for definition. */
-.trend-strip { margin: 30px 0 42px; text-align: left; }
-.wall-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 2px; }
+/* ── Trending tape (owner pick T5 "Ticker Tape", 2026-12-02) ── */
+/* A slim full-bleed ticker under the hero: small tiles with the app's
+   name printed beside each one, tangerine dot separators, and thin
+   double rules top and bottom. One row, sliding sideways forever —
+   the track holds the trending set twice; translating it -50% loops
+   seamlessly. Hover or keyboard focus pauses the tape so a title can
+   be clicked. */
+.tape-zone { margin: 28px 0 42px; text-align: left; }
+.tape-label { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 9px; }
 .wall-title {
   font-family: var(--font-display); font-weight: 600; font-size: 14.5px;
   color: var(--ink-soft);
@@ -160,50 +164,33 @@ img { max-width: 100%; }
 }
 .wall-title .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--tang); flex: none; }
 .wall-note { font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); }
-.wall-foot { margin: 10px 2px 2px; font-size: 13px; color: var(--ink-faint); }
-
-/* One row, sliding sideways forever. The track holds the trending set
-   twice; translating it -50% loops seamlessly. Hover or keyboard focus
-   pauses the queue so a tile can be clicked. */
-.marquee {
-  overflow: hidden; padding: 6px 4px 12px; margin: 0 -4px;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+.tape-strip {
+  border-top: 3px double var(--line-dark); border-bottom: 3px double var(--line-dark);
+  background: rgba(255, 255, 255, .45); padding: 9px 0;
 }
-.marquee-track {
-  display: flex; width: max-content;
-  animation: mq-scroll 58s linear infinite;
+.tape-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
 }
-.marquee:hover .marquee-track,
-.marquee:focus-within .marquee-track { animation-play-state: paused; }
+.tape-track {
+  display: flex; align-items: center; width: max-content;
+  animation: mq-scroll 46s linear infinite;
+}
+.tape-strip:hover .tape-track,
+.tape-strip:focus-within .tape-track { animation-play-state: paused; }
 @keyframes mq-scroll { to { transform: translateX(-50%); } }
-.mq-tile {
-  position: relative; flex: none; width: 96px; margin-right: 13px;
-  display: flex; align-items: center; justify-content: center;
-  text-decoration: none;
-  transition: transform .22s var(--ease);
+.tick {
+  display: inline-flex; align-items: center; gap: 10px;
+  text-decoration: none; flex: none; padding: 2px 0;
 }
-.mq-tile:hover, .mq-tile:focus-visible { transform: translateY(-4px); z-index: 6; outline: none; }
-.mq-tile .tile {
-  width: 100%; height: auto; aspect-ratio: 1;
-  transition: box-shadow .22s var(--ease);
+.tick .tile.sm { width: 38px; height: 38px; font-size: 14px; border-radius: 11px; }
+.tick-name {
+  font-family: var(--font-display); font-weight: 600; font-size: 14.5px;
+  letter-spacing: -0.01em; white-space: nowrap;
 }
-.mq-tile:hover .tile, .mq-tile:focus-visible .tile {
-  box-shadow: var(--shadow-lift), 0 0 0 2px var(--tang);
-}
-.tile-name {
-  position: absolute; left: 50%; bottom: -9px; z-index: 7;
-  transform: translate(-50%, 4px);
-  background: var(--ink); color: #fff;
-  font-size: 11.5px; font-weight: 600; line-height: 1.3;
-  padding: 5px 11px; border-radius: 999px; white-space: nowrap;
-  opacity: 0; pointer-events: none;
-  transition: opacity .18s, transform .18s;
-  box-shadow: var(--shadow-lift);
-}
-.mq-tile:hover .tile-name, .mq-tile:focus-visible .tile-name {
-  opacity: 1; transform: translate(-50%, 0);
-}
+.tick:hover .tick-name, .tick:focus-visible .tick-name { color: var(--tang-deep); text-decoration: underline; }
+.tick-dot { flex: none; margin: 0 16px; color: var(--tang); font-size: 13px; }
 
 /* ── Icon tiles ───────────────────────────────── */
 .tile {
@@ -226,8 +213,9 @@ img { max-width: 100%; }
 
 /* ── Shelves & cards ──────────────────────────── */
 .shelf { padding: 38px 0 4px; }
-/* Header nav anchors land below the sticky chip rail (~59px), never under it. */
-[id="featured"], [id="categories"], [id="top-shelves"] { scroll-margin-top: 74px; }
+/* Header nav anchors land below the sticky chip rail (~59px), never under it.
+   #categories needs no offset: it IS the chip rail — the anchor pins it flush. */
+[id="featured"], [id="top-shelves"] { scroll-margin-top: 74px; }
 .shelf-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px; }
 .shelf-head h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; font-size: 28px; margin: 0; }
 .shelf-head .count { color: var(--ink-faint); font-size: 14px; font-variant-numeric: tabular-nums; }
@@ -292,41 +280,45 @@ img { max-width: 100%; }
   white-space: normal; text-align: center; line-height: 1.3;
 }
 
-/* ── Featured rows (App-Store grammar) ────────── */
-.feat-panel {
-  background: var(--card); border: 1px solid var(--line); border-radius: 22px;
-  box-shadow: var(--shadow-rest); padding: 6px 22px;
-  display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px;
+/* ── Featured pick rail (owner pick F2, 2026-12-02) ── */
+/* One horizontal scroll-snap rail of rich vertical cards — no
+   vertical scroll cost. Edge fades soften the cut cards; the round
+   arrows in the shelf head page the rail (drag, wheel and touch
+   scroll it natively). */
+.rail-zone { position: relative; }
+.rail {
+  display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
+  padding: 6px 4px 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  cursor: grab;
 }
-.feat-row {
-  display: flex; align-items: center; gap: 14px; padding: 16px 0;
-  border-bottom: 1px solid var(--line); min-width: 0;
-}
-.feat-panel .feat-row:nth-last-child(-n+2) { border-bottom: 0; }
-.feat-main { display: flex; align-items: center; gap: 15px; text-decoration: none; min-width: 0; flex: 1; }
-.feat-text { min-width: 0; display: grid; gap: 1px; }
-.feat-name { font-family: var(--font-display); font-weight: 700; font-size: 17.5px; letter-spacing: -0.01em; line-height: 1.2; }
-.feat-tag {
-  color: var(--ink-soft); font-size: 14px; line-height: 1.4;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
-}
-.feat-dev { color: var(--ink-faint); font-size: 12.5px; font-weight: 500; }
-.feat-side { display: grid; justify-items: end; gap: 8px; flex: none; }
-.feat-side .dl-btn { margin-left: 0; }
-
-/* ── Category tiles ───────────────────────────── */
-.cat-band { padding-top: 38px; }
-.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(215px, 100%), 1fr)); gap: 12px; }
-.cat-tile {
-  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-  padding: 15px 17px; text-decoration: none; display: grid; gap: 2px;
+.rail:active { cursor: grabbing; }
+.rail::-webkit-scrollbar { display: none; }
+.pick {
+  flex: none; width: 238px; scroll-snap-align: start;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px; display: flex; flex-direction: column; gap: 11px;
   box-shadow: var(--shadow-rest);
-  transition: box-shadow 160ms var(--ease), transform 160ms var(--ease), border-color 160ms var(--ease);
 }
-.cat-tile:hover { box-shadow: var(--shadow-lift); transform: translateY(-2px); border-color: var(--line-dark); }
-.cat-name { font-family: var(--font-display); font-weight: 700; font-size: 15.5px; letter-spacing: -0.01em; }
-.cat-meta { color: var(--ink-faint); font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; }
-.cat-arrow { color: var(--tang); font-weight: 700; }
+.pick-top { display: flex; flex-direction: column; gap: 11px; text-decoration: none; }
+.pick-name { font-family: var(--font-display); font-weight: 700; font-size: 17px; letter-spacing: -0.01em; line-height: 1.25; display: block; }
+.pick-tag {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  color: var(--ink-soft); font-size: 14px; line-height: 1.45; margin-top: 4px;
+}
+.pick-bottom { margin-top: auto; display: flex; align-items: center; gap: 10px; }
+.rail-fade { position: absolute; top: 0; bottom: 8px; width: 54px; pointer-events: none; z-index: 3; }
+.rail-fade.l { left: 0; background: linear-gradient(90deg, #fff, rgba(255, 255, 255, 0)); }
+.rail-fade.r { right: 0; background: linear-gradient(-90deg, #fff, rgba(255, 255, 255, 0)); }
+.rail-nav { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+.rail-arrow {
+  width: 38px; height: 38px; border-radius: 50%;
+  border: 1px solid var(--line-dark); background: #fff; color: var(--ink);
+  font-size: 19px; line-height: 1; cursor: pointer; display: grid; place-items: center;
+  box-shadow: var(--shadow-rest); font-family: var(--font-body);
+  transition: border-color 160ms var(--ease), transform 160ms var(--ease);
+}
+.rail-arrow:hover { border-color: var(--ink-soft); }
+.rail-arrow:active { transform: scale(.94); }
 
 /* ── Promise band ─────────────────────────────── */
 .promise { background: var(--ink); color: var(--paper); margin-top: 44px; }
@@ -414,19 +406,14 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
 /* ── Reduced motion ───────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .card, .cat-tile, .dl-btn, .search-box button, .mq-tile { transition: none; }
-  .card:hover, .cat-tile:hover, .mq-tile:hover { transform: none; }
-  /* The trending queue stops sliding and becomes a swipeable strip. */
-  .marquee { overflow-x: auto; }
-  .marquee-track { animation: none; }
+  .card, .dl-btn, .search-box button, .rail-arrow { transition: none; }
+  .card:hover { transform: none; }
+  /* The trending tape stops sliding and becomes a swipeable strip. */
+  .tape-marquee { overflow-x: auto; }
+  .tape-track { animation: none; }
 }
 
 /* ── Responsive ───────────────────────────────── */
-@media (max-width: 1020px) {
-  .feat-panel { grid-template-columns: 1fr; }
-  .feat-panel .feat-row:nth-last-child(-n+2) { border-bottom: 1px solid var(--line); }
-  .feat-panel .feat-row:last-child { border-bottom: 0; }
-}
 @media (max-width: 900px) {
   .detail-cols { grid-template-columns: 1fr; }
   .dl-card { position: static; }
@@ -441,16 +428,13 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
   .hero-inner { padding-top: 36px; }
   .hero h1 { font-size: 36px; }
   .hero-stats { gap: 8px; }
-  .trend-strip { margin: 24px 0 32px; }
-  .mq-tile { width: 76px; margin-right: 10px; }
+  .tape-zone { margin: 24px 0 32px; }
+  .pick { width: 212px; padding: 16px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 12px; }
   .card { padding: 14px; }
   .tile.md { width: 52px; height: 52px; font-size: 19px; }
   .card-top { flex-direction: column; gap: 10px; }
   .card-bottom { flex-wrap: wrap; }
-  .feat-row { padding: 14px 0; }
-  .feat-panel { padding: 4px 16px; }
-  .feat-side .badge { display: none; }
   .detail-hero { flex-direction: column; align-items: flex-start; padding: 22px; gap: 18px; }
   .footer-grid { grid-template-columns: 1fr; padding: 38px 16px 24px; }
   .footer-legal { padding: 15px 16px 20px; }

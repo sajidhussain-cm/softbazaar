@@ -101,13 +101,14 @@ Wikimedia → GitHub → favicon service), stored locally in `public/icons/`.
 - Tile: white surface, hairline border, radius 18% of size, the soft rest
   shadow. The icon sits inside at 82% with `object-fit: contain` — logos
   keep their own colours and shapes; the tile is a frame, not a paint job.
-- Sizes: 64px cards · 76px featured rows · 120px detail · 44px admin.
+- Sizes: 64px cards and featured pick cards · 120px detail · 44px
+  admin · 38px trending-tape ticks.
 - **Fallback:** only when no genuine icon could be obtained — the v1
   monogram (initials on the entry's accent colour), now treated as a
   designed placeholder with the same radius/shadow system, never the norm.
-- Trending row: real icon tiles sliding sideways in one row inside a
-  framed white panel (the set rendered twice for a seamless loop) — the
-  catalogue is the visual.
+- Trending tape: the catalogue in motion — small (38px) real icon
+  tiles, each with the app's name printed beside it, sliding sideways
+  in one slim ticker row (the set rendered twice for a seamless loop).
 
 ## Layout grammar
 
@@ -124,18 +125,25 @@ Wikimedia → GitHub → favicon service), stored locally in `public/icons/`.
   (second line tangerine), one honest sub-line, then **one long
   full-width search bar** spanning the content width, then the stat
   chips (translucent white pills: titles · categories · 100%
-  official). Below the hero copy, the **trending wall panel**: one row
-  of real icons sliding sideways in a seamless loop (set ×2,
-  translateX(−50%), 58s/lap; hover/focus pauses; name pill on hover;
-  reduced motion → static swipeable strip). Membership = `getTrending()`
+  official). Below the hero copy, the **Ticker Tape** (owner pick T5,
+  2026-12-02): one slim full-bleed strip with thin double rules top
+  and bottom — 38px tiles with the app's name printed beside each,
+  tangerine dot separators, sliding sideways in a seamless loop
+  (set ×2, translateX(−50%), 46s/lap; hover/focus pauses; reduced
+  motion → static swipeable strip). A small "Trending on SoftBazaar"
+  label rides at the strip's start. Membership = `getTrending()`
   (Featured titles first — owner-controlled in /admin/software — then
   well-known fillers).
-- **Featured shelf:** App-Store rows — two-column list of wide rows
-  (76px tile, name, tagline, license badge, pill Download at right),
-  hairline-separated inside one bordered panel. This is the shelf that
-  sells the store.
-- **Category tiles band:** all 15 categories as tiles (name + live count +
-  arrow), a directory pattern between Featured and the shelves.
+- **Featured shelf — the Pick Rail** (owner pick F2, 2026-12-02): one
+  horizontal scroll-snap rail of rich vertical cards (64px tile, name,
+  two-line tagline, license badge, pill action) with edge fades and
+  round prev/next arrows in the shelf head; drag, wheel and touch
+  scroll it. No vertical scroll cost. This is the shelf that sells
+  the store.
+- **No category tiles band** (removed 2026-12-02, owner decision): the
+  homepage carries no second category index — the chip rail under the
+  header is the category index, and it carries the `#categories`
+  anchor the header's Categories link targets.
 - **Shelves:** one per category — header (28px title, count, "See all →"),
   grid of cards (4 across desktop ≥1200, 3 tablet, 2 phone).
 - **Card:** white, hairline border, radius 18, rest shadow; 64px icon
