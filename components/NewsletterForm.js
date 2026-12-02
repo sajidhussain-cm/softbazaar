@@ -42,7 +42,7 @@ export default function NewsletterForm({ source = "strip" }) {
   }
 
   return (
-    <form className={`nl-form nl-${source}`} onSubmit={submit}>
+    <form className={`nl-form src-${source}`} onSubmit={submit}>
       <label className="nl-label" htmlFor={`nl-email-${source}`}>
         Your email
       </label>

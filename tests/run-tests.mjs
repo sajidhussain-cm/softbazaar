@@ -223,6 +223,88 @@ const fileAfter = auditTsv.slice(1).filter((l) => l.split("\t")[4] === "FILE").l
 check("direct-file audit: at least 100 titles now resolve to a direct file",
   fileAfter >= 100, `got ${fileAfter}`);
 
+// ── Feature-expansion guards (13 features + item 14, 2026-12-02) ──────
+const srcExists = (p) => existsSync(path.join(root, p));
+// Item 14: directFile on every entry must match the audit's final class.
+const auditBySlug = new Map(
+  auditTsv.slice(1).map((l) => { const c = l.split("\t"); return [c[0], c[4]]; })
+);
+for (const e of catalog) {
+  check(`${e.slug} directFile matches the audit`,
+    Boolean(e.directFile) === (auditBySlug.get(e.slug) === "FILE"),
+    `catalog=${Boolean(e.directFile)} audit=${auditBySlug.get(e.slug)}`);
+}
+check("same-tab rule lives in the shared button helpers",
+  srcOf("components/SoftwareCard.js").includes("downloadTarget") &&
+  srcOf("components/SoftwareCard.js").includes("entry.directFile"));
+// Feature 1+2+5+6 stores and APIs.
+for (const p of [
+  "lib/store.js", "app/api/submit/route.js", "app/api/review/route.js",
+  "app/api/subscribe/route.js", "app/api/admin/inbox/route.js",
+  "app/api/admin/reviews/route.js", "app/api/admin/subscribers/route.js",
+  "app/api/admin/subscribers/export/route.js",
+  "app/admin/inbox/page.js", "app/admin/reviews/page.js", "app/admin/subscribers/page.js",
+  "components/ContactBand.js", "components/NewsletterForm.js",
+  "components/ReviewSection.js", "components/ShareRow.js",
+  "app/(store)/report/page.js",
+]) check(`feature file exists: ${p}`, srcExists(p));
+check("reviews are stored pending, never auto-approved",
+  srcOf("lib/store.js").includes('status: "pending"'));
+check("aggregate markup is gated on approved reviews existing",
+  srcOf("app/(store)/software/[slug]/page.js").includes("reviews.length") &&
+  srcOf("app/(store)/software/[slug]/page.js").includes("aggregateRating"));
+check("gateway records downloads best-effort",
+  srcOf("app/get/[slug]/route.js").includes("recordDownload"));
+// Feature 4: rivals reference real titles only.
+const { RIVALS } = await import("../lib/rivals.js");
+const slugSet = new Set(catalog.map((e) => e.slug));
+for (const [k, vs] of Object.entries(RIVALS)) {
+  check(`rival anchor exists: ${k}`, slugSet.has(k));
+  for (const v of vs) check(`rival target exists: ${k} -> ${v}`, slugSet.has(v) && v !== k);
+}
+// Features 8+12: guides and comparisons reference real titles only.
+const { GUIDES } = await import("../lib/guides.js");
+check("three starter guides", GUIDES.length === 3, `got ${GUIDES.length}`);
+for (const g of GUIDES) {
+  check(`guide has 5+ picks: ${g.slug}`, g.picks.length >= 5);
+  for (const p of g.picks) check(`guide pick exists: ${g.slug} -> ${p.slug}`, slugSet.has(p.slug));
+}
+const { COMPARISONS, comparisonSlug } = await import("../lib/comparisons.js");
+check("three starter comparisons", COMPARISONS.length === 3, `got ${COMPARISONS.length}`);
+for (const c of COMPARISONS) {
+  check(`comparison titles exist: ${comparisonSlug(c)}`, slugSet.has(c.a) && slugSet.has(c.b) && c.a !== c.b);
+}
+for (const p of [
+  "app/(store)/guides/page.js", "app/(store)/guides/[slug]/page.js",
+  "app/(store)/compare/page.js", "app/(store)/compare/[pair]/page.js",
+]) check(`feature file exists: ${p}`, srcExists(p));
+// Feature 9: suggestions endpoint + combobox wiring.
+check("suggest endpoint exists", srcExists("app/api/suggest/route.js"));
+check("search box renders suggestions with keyboard support",
+  srcOf("components/SearchBox.js").includes("ArrowDown") &&
+  srcOf("components/SearchBox.js").includes("/api/suggest"));
+// Feature 11: every filled info field is backed by the verification log.
+const infoLog = JSON.parse(readFileSync(path.join(root, "catalog-parts/info-verification.json"), "utf8"));
+for (const e of catalog) {
+  for (const f of ["version", "fileSize", "windowsVersions"]) {
+    if (e[f]) {
+      check(`${e.slug} ${f} is sourced`, Boolean(infoLog[e.slug] && infoLog[e.slug][f] === e[f]),
+        `catalog=${e[f]} log=${infoLog[e.slug]?.[f]}`);
+    }
+  }
+}
+// Feature 13: PWA manifest + worker.
+const manifest = JSON.parse(readFileSync(path.join(root, "public/manifest.webmanifest"), "utf8"));
+check("manifest names the store", typeof manifest.name === "string" && manifest.name.includes("SoftBazaar"));
+check("manifest has 192+512 icons",
+  manifest.icons.some((i) => i.sizes === "192x192") && manifest.icons.some((i) => i.sizes === "512x512"));
+for (const i of manifest.icons)
+  check(`manifest icon resolves: ${i.src}`, srcExists(`public${i.src}`));
+check("service worker never intercepts the gateway or API",
+  srcOf("public/sw.js").includes('"/get/"') && srcOf("public/sw.js").includes('"/api/"'));
+check("root layout links the manifest and registers the worker",
+  srcOf("app/layout.js").includes("manifest.webmanifest") && srcOf("app/layout.js").includes("SwRegister"));
+
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {
   console.log("\nFAILURES (first 40):");

@@ -575,3 +575,92 @@ titles.
   `sections-featured-rail-1440.png`, `sections-home-full-1440.png`,
   `sections-home-390.png` — reviewed client-eye.
 - **Not pushed** — parent verifies live by content after pushing.
+
+## Feature expansion + item 14 (2026-12-02)
+
+The owner's approved 13 features plus the same-tab download fix, built
+in phases A–F on top of the sections release (backup branch
+`backup-2026-12-02-pre-features`).
+
+- **Visitor stores** (`lib/store.js`): submissions, reviews, download
+  counts and subscribers as JSON files under `data/` — the same
+  persistence class as the existing settings/catalog overrides
+  (ephemeral on Vercel; resets on redeploy until a database is wired).
+  Public APIs validate server-side (honeypot, length caps, email
+  shape); admin APIs sit behind the existing session cookie.
+- **Contact band** above the promise band with a purpose selector
+  (request / report / general review), success in place; **/report**
+  page pre-fills the band per title; admin **Inbox** lists everything.
+- **Reviews**: per-title star + comment form, stored PENDING, admin
+  **Reviews** queue approves/rejects; approved reviews render with the
+  average; JSON-LD aggregateRating exists ONLY when ≥1 approved
+  review exists. No seeded reviews anywhere.
+- **Download counting** at the gateway (best-effort try/catch around
+  the count; the 302 can never be broken by it); the admin dashboard
+  shows the top-downloads table. Paid titles are not counted (they
+  link straight out) — the table says so. Trending stays
+  Featured-driven; counts power it later.
+- **Alternatives**: a hand-mapped rivals table (lib/rivals.js, every
+  slug test-verified) merged ahead of same-category titles.
+- **Newsletter**: slim ink strip on the home page + the form on the
+  Contact page; admin **Subscribers** view with CSV export. There is
+  no sending integration (no account exists) — the copy says the
+  letter is weekly and the list is the asset; nothing claims mail is
+  sent today.
+- **Newly Added** shelf: last 12 catalog entries (catalog order is
+  addition order), so the 22 paid titles lead it today.
+- **Guides** (/guides): three original guides (video editors, PDF
+  tools, antivirus) whose picks and notes are grounded in each
+  title's own catalog record. **Comparisons** (/compare): Chrome vs
+  Firefox, VLC vs Kodi, LibreOffice vs Microsoft 365 — fact tables
+  render live from catalog data, verdicts are original writing.
+- **Search suggestions**: /api/suggest serves a slim index; the
+  search box (hero + search page) shows name matches before category
+  matches, full keyboard support, click opens the title.
+- **Share row** on detail pages: WhatsApp share + copy link.
+- **Fuller info**: version / fileSize / windowsVersions fields added
+  to the schema, the detail page (rows render only when filled) and
+  the admin form. A verification pass filled 54 versions, 47 sizes
+  and 6 Windows ranges — every value from the maker's own URL, the
+  maker's server headers, the maker's GitHub release metadata, or a
+  plainly-worded official page; all sources recorded in
+  catalog-parts/info-verification.json and guarded by tests. The
+  remaining titles stay blank on purpose.
+- **PWA**: manifest (192/512/maskable icons generated from the brand
+  mark, sky theme colour), Apple web-app meta, and a conservative
+  service worker — cache-first for icons/static, network-first for
+  pages, and it never intercepts /get/, /api/ or /admin.
+- **Item 14 — same-tab downloads**: the gateway audit's final
+  classification is persisted on every entry as `directFile`
+  (121 FILE / 84 PAGE, test-guarded against the TSV). Free FILE
+  titles' buttons now navigate in the same tab to /get/<slug> — the
+  file downloads in the background and the visitor never leaves the
+  page. Free PAGE titles keep target="_blank" (same-tab would close
+  the store); paid buttons are unchanged. A misplacement bug in the
+  first data pass (58 flags shifted by one entry) was caught by
+  verification against the TSV, fixed, and is now a permanent test
+  guard.
+- **Fix found on the way:** the Newly Added shelf put the long paid
+  buttons into the narrow 390px home grid for the first time and they
+  pushed 21px past the card edge; card buttons now take the full row
+  and wrap their label at ≤640px.
+- **Tests:** `npm test` **6,076 passed / 0 failed** (new guards:
+  directFile↔audit for all 205 entries, rivals/guides/comparisons
+  reference only real slugs, every filled info field matches its
+  source log, manifest + worker shape, store/API file presence,
+  pending-by-default reviews, aggregate gating). Production build
+  clean. New Playwright gate `tests/e2e-features.py`: **52/52** —
+  band request + report + review + newsletter submitted through the
+  real UI and found in the admin Inbox / Reviews queue / Subscribers
+  (+ CSV), review approved and republished with aggregate markup,
+  gateway counting verified before/after, item-14 button targets
+  asserted for FILE, PAGE and paid titles, alternatives, verified
+  info rows, guides + comparisons, suggestion click + keyboard
+  flows, manifest + service-worker registration, 0px overflow at
+  1440 + 390 on all new surfaces, zero console errors. Legacy suites
+  re-run green: e2e **12/12** (its "Similar software" check updated
+  to the owner-approved "Alternatives to" heading), e2e-sky **34/34**,
+  e2e-paid **36/36**, e2e-sticky **14/14**, e2e-gateway **21/21**,
+  e2e-sections **28/28**. Screenshots `features-*.png` — reviewed
+  client-eye.
+- **Not pushed** — parent verifies live by content after pushing.

@@ -212,10 +212,36 @@ stills the row into a swipeable strip.
 ## Hard rules
 
 - 0px horizontal overflow at 1440px and 390px.
-- Every Download button links directly to the developer's official file
-  (`target="_blank" rel="noopener"`).
-- No invented data: no versions, sizes, ratings, stars, or download
-  counts on any surface. Counts shown are live catalog counts only.
+- Download buttons route free titles through the /get/ gateway and
+  paid titles to the maker's page; the tab behaviour is data-driven
+  (see Feature-expansion surfaces).
+- No invented data: versions, sizes and Windows ranges only where
+  the maker states them (logged); ratings only from approved visitor
+  reviews; download counts only the gateway's own record. Counts
+  shown are live catalog counts only.
 - Icons are local files with fixed dimensions — no layout shift, no
   hotlinking.
 - Focus visible everywhere.
+
+## Feature-expansion surfaces (2026-12-02)
+
+- The contact band sits above the promise band (which stays last
+  before the footer) on a flat white panel; the newsletter strip is
+  an ink panel in the footer family. Forms use the store's field
+  language (16px radius, line-dark borders, tangerine submit).
+- Reviews render as plain ruled rows with text stars in tangerine —
+  no avatar circles, no stock-photo dressing; the average sits in
+  the section head.
+- Guides and comparisons reuse the store's article measure (760px),
+  AppTile, badges and buttons — no separate blog theme.
+- The suggestion dropdown is a white card under the search pill with
+  the same 40px tile as the shelves; the active row takes the sky
+  wash.
+- Download buttons follow the data, not a blanket rule: a free title
+  whose maker serves a genuine file (catalog `directFile`, from the
+  gateway audit) navigates in the SAME tab through /get/<slug>;
+  page-type free titles and all paid titles keep the new tab.
+- Versions, sizes and Windows ranges appear on a detail page only
+  when the maker's own page or server states them (sources logged);
+  ratings appear only from approved visitor reviews. Absence is a
+  blank, never a guess.

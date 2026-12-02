@@ -565,6 +565,11 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
   .tile.md { width: 52px; height: 52px; font-size: 19px; }
   .card-top { flex-direction: column; gap: 10px; }
   .card-bottom { flex-wrap: wrap; }
+  /* In the narrow two-column grid the honest paid label ("Get from
+     official site") is wider than the column even on its own row —
+     let card buttons take the full row and wrap their label instead
+     of pushing past the card edge. */
+  .card-bottom .dl-btn { margin-left: 0; width: 100%; justify-content: center; white-space: normal; text-align: center; line-height: 1.25; }
   .detail-hero { flex-direction: column; align-items: flex-start; padding: 22px; gap: 18px; }
   .footer-grid { grid-template-columns: 1fr; padding: 38px 16px 24px; }
   .footer-legal { padding: 15px 16px 20px; }
