@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
-import SoftwareCard, { LicenseBadge, DownloadArrow, isPaidLicense } from "../../../../components/SoftwareCard";
+import SoftwareCard, { LicenseBadge, DownloadArrow, isPaidLicense, downloadHref } from "../../../../components/SoftwareCard";
 import { categoryBySlug } from "../../../../lib/categories";
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
 
@@ -72,8 +72,11 @@ export default async function SoftwarePage({ params }) {
           ) : null}
         </div>
         <aside className="dl-card" aria-label={`Download ${entry.name}`}>
-          <a className="dl-btn big" href={entry.downloadUrl} target="_blank" rel="noopener">
-            <DownloadArrow /> Download {entry.name}
+          <a className="dl-btn big" href={downloadHref(entry)} target="_blank" rel="noopener">
+            <DownloadArrow />{" "}
+            {isPaidLicense(entry.license)
+              ? `Get ${entry.name} from the official site`
+              : `Download ${entry.name}`}
           </a>
           <p className="honest">
             Official download from the developer — always the latest safe version.

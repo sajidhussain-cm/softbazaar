@@ -442,3 +442,73 @@ branch `backup-2026-12-02-pre-sticky` at b83a906 + archive
   `sticky-trending-strip.png` — reviewed: the scrolled view shows only
   the slim rail pinned over the Featured shelf; the strip reads light,
   tiles floating on the wash.
+
+---
+
+## Addendum — Download gateway + direct-file audit (2026-12-02)
+
+Owner's complaint: clicking Download appeared to send visitors away to
+other websites; he wanted downloads to happen "from our website". We do
+not host or mirror any file (makers' terms; paid software is
+account-bound), so this release delivers the honest maximum: our own
+download gateway in front of the makers' files, direct-file URLs
+wherever a genuine one exists, and plainly honest buttons for paid
+titles.
+
+- **Backup first:** branch `backup-2026-12-02-pre-gateway` at c3caffe +
+  archive `backups/softbazaar-pre-gateway-2026-12-02.tar.gz`.
+- **Gateway:** new route `app/get/[slug]/route.js` — resolves the slug
+  through the same catalog data layer as the pages
+  (`getSoftwareBySlug`, active entries only) and answers **302** to the
+  entry's official `downloadUrl`; unknown/inactive slug → **404**.
+  A shared `downloadHref()` / `downloadLabel()` pair in
+  `components/SoftwareCard.js` now drives every action button: free
+  titles (cards, Featured rows, detail pages) point at `/get/<slug>`
+  with the label "Download"; the file itself is still served by the
+  developer's own servers.
+- **Direct-file audit (all 205 URLs):** every catalog URL classified
+  FILE vs PAGE with `curl -sIL` (file content-type / content-disposition
+  / file-extension path). Before: **3 FILE / 202 PAGE**. For each free
+  PAGE title the maker's genuine direct file was researched — official
+  "latest" redirect endpoints (Mozilla, Google, Microsoft, Discord,
+  Zoom, Steam, Plex and JetBrains APIs, Signal's latest.yml), the
+  maker's official GitHub release assets (47 titles), KDE/Apache/GIMP
+  mirror listings, and vendor CDNs — and swapped in **only** after the
+  candidate itself verified as a file (HTTP 200 + file headers).
+  **118 free titles swapped; after: 121 FILE / 84 PAGE** (the 84 =
+  62 free titles whose makers publish no genuine direct file + all 22
+  paid titles, which are never swapped — their account/trial flow is the
+  download path by design). Full record, with a per-title reason for
+  every title left on a page, in `catalog-parts/download-audit.tsv`;
+  swapped slugs were also re-logged in `catalog-parts/verification.json`.
+  The two titles the owner had flagged check out as expected:
+  **Lightworks** (installer issued only after a free lwks.com account —
+  no public direct file exists) and **Cobian Reflector** (Cobian
+  publishes no direct file URL; final version 2.7.20, 2024) keep their
+  page URLs, with the reason recorded.
+- **Honest paid buttons:** paid entries (cards + detail) now read
+  **"Get from official site"** / "Get <name> from the official site" and
+  link straight to the maker's page — no gateway, no disguise. Detail
+  pages keep their paid note. The promise band's wording was adjusted
+  by one clause so it stays literally true under the gateway ("Every
+  Download button brings you the developer's own file, straight from
+  their servers and untouched"); the detail-page line "Official
+  download from the developer" is unchanged and still true.
+- **Fixes found on the way (client-eye):** the longer honest labels
+  overflowed twice — the paid detail button at 390px (52px page
+  overflow; `.dl-btn.big` now wraps) and the paid card button beside
+  the wide trial badge (`.card-bottom` now wraps, button drops to its
+  own right-aligned line). Both caught by re-running the legacy suites
+  + screenshot review, both fixed and re-verified.
+- **Tests:** `npm test` **5,575 passed / 0 failed** (8 new gateway/audit
+  guards). Production build clean. New Playwright gate
+  `tests/e2e-gateway.py`: **21/21** — gateway 302 + exact VideoLAN
+  Location, 404 for unknown slug, gateway serving Chrome's audited
+  MSI, free card/featured/detail hrefs under `/get/`, paid card +
+  detail labels and direct microsoft.com hrefs, 0px overflow at
+  1440 + 390, zero console errors. Legacy suites all green after the
+  fixes: e2e **12/12** (one assertion updated to the new gateway
+  contract), e2e-paid **36/36**, e2e-sky **33/33**, e2e-sticky **14/14**.
+  Screenshots `gateway-free-card.png`, `gateway-paid-card.png`,
+  `gateway-detail-free.png`, `gateway-detail-paid.png` — reviewed.
+- **Not pushed** — parent verifies live by content after pushing.

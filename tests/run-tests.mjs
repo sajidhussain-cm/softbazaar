@@ -166,6 +166,34 @@ check("trending strip has no panel",
   !srcOf("app/(store)/page.js").includes("wall-panel") && !gcss.includes(".wall-panel") &&
   srcOf("app/(store)/page.js").includes('className="trend-strip"'));
 
+// ── Release guards (download gateway + direct-file audit, 2026-12-02) ──
+// Free titles download through SoftBazaar's own /get/<slug> gateway; paid
+// titles keep honest "Get from official site" buttons. The audit TSV is
+// the record of the direct-file pass over every catalog URL.
+check("gateway route exists and resolves via the catalog data layer",
+  existsSync(path.join(root, "app/get/[slug]/route.js")) &&
+  srcOf("app/get/[slug]/route.js").includes("getSoftwareBySlug"));
+check("gateway redirects 302 to the entry's official URL and 404s unknown slugs",
+  srcOf("app/get/[slug]/route.js").includes("NextResponse.redirect(entry.downloadUrl") &&
+  srcOf("app/get/[slug]/route.js").includes("status: 302") &&
+  srcOf("app/get/[slug]/route.js").includes("status: 404"));
+check("card buttons route free titles through the gateway",
+  srcOf("components/SoftwareCard.js").includes("`/get/${entry.slug}`") &&
+  !srcOf("components/SoftwareCard.js").includes("href={entry.downloadUrl}"));
+check("paid buttons are honestly labelled on cards",
+  srcOf("components/SoftwareCard.js").includes('"Get from official site"'));
+check("detail page button uses the shared gateway helper",
+  srcOf("app/(store)/software/[slug]/page.js").includes("downloadHref(entry)") &&
+  srcOf("app/(store)/software/[slug]/page.js").includes("from the official site"));
+check("home featured rows use the shared gateway helper",
+  srcOf("app/(store)/page.js").includes("downloadHref(entry)"));
+const auditTsv = readFileSync(path.join(root, "catalog-parts/download-audit.tsv"), "utf8").trim().split("\n");
+check("download audit covers every catalog entry", auditTsv.length === catalog.length + 1,
+  `${auditTsv.length - 1} rows for ${catalog.length} entries`);
+const fileAfter = auditTsv.slice(1).filter((l) => l.split("\t")[4] === "FILE").length;
+check("direct-file audit: at least 100 titles now resolve to a direct file",
+  fileAfter >= 100, `got ${fileAfter}`);
+
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {
   console.log("\nFAILURES (first 40):");

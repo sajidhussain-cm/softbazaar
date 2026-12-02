@@ -22,6 +22,19 @@ export function LicenseBadge({ license }) {
   return <span className={cls}>{license}</span>;
 }
 
+// Where a title's action button points, and what it says. Free titles go
+// through SoftBazaar's own download gateway (/get/<slug>), which redirects
+// to the maker's official file — the download starts here, the file still
+// comes from the developer. Paid titles are never dressed up as downloads:
+// their button links straight to the maker's official page and says so.
+export function downloadHref(entry) {
+  return isPaidLicense(entry.license) ? entry.downloadUrl : `/get/${entry.slug}`;
+}
+
+export function downloadLabel(entry) {
+  return isPaidLicense(entry.license) ? "Get from official site" : "Download";
+}
+
 export function DownloadArrow() {
   return (
     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -50,12 +63,16 @@ export default function SoftwareCard({ entry }) {
         <LicenseBadge license={entry.license} />
         <a
           className="dl-btn"
-          href={entry.downloadUrl}
+          href={downloadHref(entry)}
           target="_blank"
           rel="noopener"
-          aria-label={`Download ${entry.name} from the developer`}
+          aria-label={
+            isPaidLicense(entry.license)
+              ? `Get ${entry.name} from the official site`
+              : `Download ${entry.name} from the developer`
+          }
         >
-          <DownloadArrow /> Download
+          <DownloadArrow /> {downloadLabel(entry)}
         </a>
       </div>
     </article>

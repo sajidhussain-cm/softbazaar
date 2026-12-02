@@ -253,7 +253,13 @@ img { max-width: 100%; }
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   color: var(--ink-soft); font-size: 14px; line-height: 1.45; margin-top: 4px;
 }
-.card-bottom { margin-top: auto; display: flex; align-items: center; gap: 10px; padding-top: 2px; }
+.card-bottom {
+  margin-top: auto; display: flex; align-items: center; gap: 10px; padding-top: 2px;
+  /* A wide trial badge + the long "Get from official site" button do not
+     fit one row at card width; the button wraps to its own right-aligned
+     line instead of clipping. Free rows are unaffected (they fit). */
+  flex-wrap: wrap;
+}
 .badge {
   font-size: 11px; font-weight: 700; letter-spacing: 0.045em; text-transform: uppercase;
   padding: 4px 9px; border-radius: 999px; background: var(--paper-deep); color: var(--ink-soft);
@@ -281,6 +287,9 @@ img { max-width: 100%; }
 .dl-btn.big {
   font-size: 16.5px; padding: 15px 26px; margin-left: 0;
   display: flex; justify-content: center; width: 100%;
+  /* Honest paid labels ("Get X from the official site") are long; the
+     full-width detail button wraps them instead of overflowing. */
+  white-space: normal; text-align: center; line-height: 1.3;
 }
 
 /* ── Featured rows (App-Store grammar) ────────── */

@@ -1,26 +1,26 @@
 {
  "brave-browser": {
-  "url": "https://brave.com/download/",
+  "url": "https://laptop-updates.brave.com/latest/winx64",
   "status": 200,
-  "finalUrl": "https://brave.com/download/",
+  "finalUrl": "https://referrals.brave.com/latest/BraveBrowserSetup.exe",
   "pass": true
  },
  "chromium": {
-  "url": "https://www.chromium.org/getting-involved/download-chromium/",
+  "url": "https://download-chromium.appspot.com/dl/Win_x64?type=snapshots",
   "status": 200,
-  "finalUrl": "https://www.chromium.org/getting-involved/download-chromium/",
+  "finalUrl": "https://commondatastorage.googleapis.com/chromium-browser-snapshots/Win_x64/1759382/chrome-win.zip",
   "pass": true
  },
  "floorp": {
-  "url": "https://floorp.app/en/download",
+  "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-windows-x86_64.installer.exe",
   "status": 200,
-  "finalUrl": "https://floorp.app/en/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/437505831/857c2fbd-87c4-41cb-ab1f-b27f41436236?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A38%3A47Z&rscd=attachment%3B+filename%3Dfloorp-windows-x86_64.installer.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A38%3A26Z&ske=2026-12-02T00%3A38%3A47Z&sks=b&skv=2018-11-09&sig=Kaz%2FGSghqzUgTXArp91maiHqQurv7o2hMIkHn71ESZQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM0NywibmJmIjoxNzk2MTY5NzQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.J1Wl8QkThclw6qucTX-L-FYZKwEMaBc-g2o6DHwRMGk&response-content-disposition=attachment%3B%20filename%3Dfloorp-windows-x86_64.installer.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "google-chrome": {
-  "url": "https://www.google.com/chrome/",
+  "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
   "status": 200,
-  "finalUrl": "https://www.google.com/chrome/",
+  "finalUrl": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
   "pass": true
  },
  "librewolf": {
@@ -36,9 +36,9 @@
   "pass": true
  },
  "mozilla-firefox": {
-  "url": "https://www.mozilla.org/en-US/firefox/download/thanks/",
+  "url": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
   "status": 200,
-  "finalUrl": "https://www.mozilla.org/en-US/firefox/download/thanks/",
+  "finalUrl": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/en-US/Firefox%20Setup%20161.0.exe",
   "pass": true
  },
  "opera": {
@@ -66,9 +66,9 @@
   "pass": true
  },
  "zen-browser": {
-  "url": "https://zen-browser.app/download",
+  "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer.exe",
   "status": 200,
-  "finalUrl": "https://zen-browser.app/download/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/778556932/c5a1bfb4-38cd-44db-b111-ed6ef3be27a1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A54%3A06Z&rscd=attachment%3B+filename%3Dzen.installer.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A43Z&ske=2026-12-02T00%3A54%3A06Z&sks=b&skv=2018-11-09&sig=6orIucJlyax%2F4u%2FR2mxhSkb1LMT3NUfTUetvoj9nIUM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM2OSwibmJmIjoxNzk2MTY5NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8zt13Ap8l56iVPVXfQStVtvk67tLqCpuXxrKvDdJFIc&response-content-disposition=attachment%3B%20filename%3Dzen.installer.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "aimp": {
@@ -78,9 +78,9 @@
   "pass": true
  },
  "foobar2000": {
-  "url": "https://www.foobar2000.org/download",
+  "url": "https://www.foobar2000.org/downloads/foobar2000-x64_v2.26.3.exe",
   "status": 200,
-  "finalUrl": "https://www.foobar2000.org/windows",
+  "finalUrl": "https://www.foobar2000.org/downloads/foobar2000-x64_v2.26.3.exe",
   "pass": true
  },
  "kmplayer": {
@@ -90,28 +90,27 @@
   "pass": true
  },
  "kodi": {
-  "url": "https://mirrors.kodi.tv/releases/windows/win64/",
+  "url": "https://mirrors.kodi.tv/releases/windows/win64/kodi-21.3-Omega-x64.exe",
   "status": 200,
-  "finalUrl": "https://mirrors.kodi.tv/releases/windows/win64/",
-  "pass": true,
-  "fixed": true
+  "finalUrl": "https://mirror.math.princeton.edu/pub/xbmc/releases/windows/win64/kodi-21.3-Omega-x64.exe",
+  "pass": true
  },
  "mpc-be": {
-  "url": "https://github.com/Aleksoid1978/MPC-BE/releases",
+  "url": "https://github.com/Aleksoid1978/MPC-BE/releases/download/1.9.3/MPC-BE.1.9.3.x64-installer.zip",
   "status": 200,
-  "finalUrl": "https://github.com/Aleksoid1978/MPC-BE/releases",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/453620090/e977344d-e1d6-42ca-91c4-74f4b44339c7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A54%3A27Z&rscd=attachment%3B+filename%3DMPC-BE.1.9.3.x64-installer.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A54%3A25Z&ske=2026-12-02T00%3A54%3A27Z&sks=b&skv=2018-11-09&sig=cO2DCbyNUti1a2kl4Ha7Hq3YSsydul5iOPUu6Q%2B9NPc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1NSwibmJmIjoxNzk2MTY5NzU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Z2V-ktAmrnBInRWQh8A-Xq_K_-bMXM9OU7-TQXEh62c&response-content-disposition=attachment%3B%20filename%3DMPC-BE.1.9.3.x64-installer.zip&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "mpc-hc": {
-  "url": "https://github.com/clsid2/mpc-hc/releases",
+  "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe",
   "status": 200,
-  "finalUrl": "https://github.com/clsid2/mpc-hc/releases",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/91570348/0f4cf26c-dd99-4632-9c6b-0497e5c047c0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A54%3A03Z&rscd=attachment%3B+filename%3DMPC-HC.2.8.5.x64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A22Z&ske=2026-12-02T00%3A54%3A03Z&sks=b&skv=2018-11-09&sig=4qJ1Cf4dofL8mluJY3bm7EVZc%2FBEVLoDCC97Df20I8g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1NiwibmJmIjoxNzk2MTY5NzU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ksw0L8U65k7bU3Mmbr_k5Hv6CVeocQv5SkhnoEJ7ZNg&response-content-disposition=attachment%3B%20filename%3DMPC-HC.2.8.5.x64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "mpv": {
-  "url": "https://mpv.io/installation/",
+  "url": "https://github.com/shinchiro/mpv-winbuild-cmake/releases/download/20261111/mpv-x86_64-20261111-git-bcde6b93cc.7z",
   "status": 200,
-  "finalUrl": "https://mpv.io/installation/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/141023757/c3df24ff-dfca-48fa-9663-a123d718611d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A36Z&rscd=attachment%3B+filename%3Dmpv-x86_64-20261111-git-bcde6b93cc.7z&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A23Z&ske=2026-12-02T00%3A53%3A36Z&sks=b&skv=2018-11-09&sig=FX%2B9pRyWbpBHNzO7pXhPrb%2F%2FKqu2%2FatqJ529P6Bssz8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1NiwibmJmIjoxNzk2MTY5NzU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ksw0L8U65k7bU3Mmbr_k5Hv6CVeocQv5SkhnoEJ7ZNg&response-content-disposition=attachment%3B%20filename%3Dmpv-x86_64-20261111-git-bcde6b93cc.7z&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "musicbee": {
@@ -121,15 +120,15 @@
   "pass": true
  },
  "plex": {
-  "url": "https://www.plex.tv/media-server-downloads/",
+  "url": "https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/windows/PlexMediaServer-1.43.6.11212-fa660d0cd-x86_64.exe",
   "status": 200,
-  "finalUrl": "https://www.plex.tv/media-server-downloads/",
+  "finalUrl": "https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/windows/PlexMediaServer-1.43.6.11212-fa660d0cd-x86_64.exe",
   "pass": true
  },
  "qmplay2": {
-  "url": "https://github.com/zaps166/QMPlay2/releases",
+  "url": "https://github.com/zaps166/QMPlay2/releases/download/26.08.02/QMPlay2-Win64-26.08.02.exe",
   "status": 200,
-  "finalUrl": "https://github.com/zaps166/QMPlay2/releases",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/24413103/e582657e-057c-452d-975d-70b0506a358a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A35Z&rscd=attachment%3B+filename%3DQMPlay2-Win64-26.08.02.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A34Z&ske=2026-12-02T00%3A53%3A35Z&sks=b&skv=2018-11-09&sig=Lf79qtuCF7r69XGtmn67%2BQo9G0PHnaGksTStUOLNb1M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU2MSwibmJmIjoxNzk2MTY5NzYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._IdY6a62BlU3TI8M0X-muNe_FUWaeobeGM8nO50MGbU&response-content-disposition=attachment%3B%20filename%3DQMPlay2-Win64-26.08.02.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "smplayer": {
@@ -164,9 +163,9 @@
   "pass": true
  },
  "kdenlive": {
-  "url": "https://kdenlive.org/en/download/",
+  "url": "https://download.kde.org/stable/kdenlive/26.08/windows/kdenlive-26.08.0.exe",
   "status": 200,
-  "finalUrl": "https://kdenlive.org/en/download/",
+  "finalUrl": "https://mirror.lyrahosting.com/pub/kde/stable/kdenlive/26.08/windows/kdenlive-26.08.0.exe",
   "pass": true
  },
  "lightworks": {
@@ -177,9 +176,9 @@
   "fixed": true
  },
  "losslesscut": {
-  "url": "https://github.com/mifi/lossless-cut/releases",
+  "url": "https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-win-x64.7z",
   "status": 200,
-  "finalUrl": "https://github.com/mifi/lossless-cut/releases",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/72343657/56ac4db0-9d8a-49f3-9344-7f9c37230512?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A43Z&rscd=attachment%3B+filename%3DLosslessCut-win-x64.7z&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A18Z&ske=2026-12-02T00%3A53%3A43Z&sks=b&skv=2018-11-09&sig=TY%2BYrBvJIP7p%2FR7OTTRh420%2FCalx140GP5Ggns2AT%2FM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1MSwibmJmIjoxNzk2MTY5NzUxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AzF0ToEHVy-bb6UWjrVNZ-BlvynI7UWzd8FSSq1TsrY&response-content-disposition=attachment%3B%20filename%3DLosslessCut-win-x64.7z&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "olive-video-editor": {
@@ -189,21 +188,21 @@
   "pass": true
  },
  "openshot-video-editor": {
-  "url": "https://www.openshot.org/download/",
+  "url": "https://github.com/OpenShot/openshot-qt/releases/download/v4.1.1/OpenShot-v4.1.1-x86.exe",
   "status": 200,
-  "finalUrl": "https://www.openshot.org/download/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/36648301/600f91eb-fe6d-49cf-828c-e417b3372506?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A56%3A43Z&rscd=attachment%3B+filename%3DOpenShot-v4.1.1-x86.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A16Z&ske=2026-12-02T00%3A56%3A43Z&sks=b&skv=2018-11-09&sig=2ZtJLbEEhkJo1XdDNtT%2FTlAKOHyoOPbCcQ6HE%2BSFr04%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1OSwibmJmIjoxNzk2MTY5NzU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0vNzU0ebhX7f-eIjfAxfe_AS7WoD81YcFcvWA3AvJrU&response-content-disposition=attachment%3B%20filename%3DOpenShot-v4.1.1-x86.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "shotcut": {
-  "url": "https://shotcut.org/download/",
+  "url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.exe",
   "status": 200,
-  "finalUrl": "https://shotcut.org/download/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/4118776/e9bb9f20-fe6c-480f-8893-d4422346afd1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A43%3A21Z&rscd=attachment%3B+filename%3Dshotcut-win64-26.11.15.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A42%3A34Z&ske=2026-12-02T00%3A43%3A21Z&sks=b&skv=2018-11-09&sig=Qi3xqRx%2FZ75iSuwMsmQ%2BmiExdS1qSg%2FSkjvdAyFzPf0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM2MywibmJmIjoxNzk2MTY5NzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HcCtpIWGl-_VxFcqvZMHE5BPdJBo-1qXGSG2jPd5tZo&response-content-disposition=attachment%3B%20filename%3Dshotcut-win64-26.11.15.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "vidcutter": {
-  "url": "https://github.com/ozmartian/vidcutter/releases",
+  "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe",
   "status": 200,
-  "finalUrl": "https://github.com/ozmartian/vidcutter/releases",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/67065438/0eaf0980-ceca-11eb-9ece-941a55b2487c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A57%3A43Z&rscd=attachment%3B+filename%3DVidCutter-6.0.5.1-setup-win64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A57Z&ske=2026-12-02T00%3A57%3A43Z&sks=b&skv=2018-11-09&sig=2s3Rfb10ZuFcKdU1vB6Lb5Az%2BSZPfhPr9Aj8UsYxQz4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM2NywibmJmIjoxNzk2MTY5NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.40PR0Z0LVx4GZOwElUDEKhHbm-OI807tVWonlcC2q2M&response-content-disposition=attachment%3B%20filename%3DVidCutter-6.0.5.1-setup-win64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "vsdc-free-video-editor": {
@@ -219,21 +218,21 @@
   "pass": true
  },
  "darktable": {
-  "url": "https://www.darktable.org/install/",
+  "url": "https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-win64.exe",
   "status": 200,
-  "finalUrl": "https://www.darktable.org/install/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/3791835/591e9b14-8de2-44c8-be9b-12e33ed3bb07?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A37Z&rscd=attachment%3B+filename%3Ddarktable-5.6.2-win64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A23Z&ske=2026-12-02T00%3A53%3A37Z&sks=b&skv=2018-11-09&sig=Xww4mTjwO0ea52cgh%2BpzpJ3a6axCPPHlDcsevV1Xop8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM0MywibmJmIjoxNzk2MTY5NzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PoZo0N0o46cUt2bqR7MieymlMVoIlQMbxPdJiD9xs7k&response-content-disposition=attachment%3B%20filename%3Ddarktable-5.6.2-win64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "figma": {
-  "url": "https://www.figma.com/downloads/",
+  "url": "https://desktop.figma.com/win/FigmaSetup.exe",
   "status": 200,
-  "finalUrl": "https://www.figma.com/downloads/",
+  "finalUrl": "https://desktop.figma.com/win/FigmaSetup.exe",
   "pass": true
  },
  "gimp": {
-  "url": "https://www.gimp.org/downloads/",
+  "url": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
   "status": 200,
-  "finalUrl": "https://www.gimp.org/downloads/",
+  "finalUrl": "https://southfront.mm.fcix.net/gimp/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
   "pass": true
  },
  "inkscape": {
@@ -243,33 +242,33 @@
   "pass": true
  },
  "irfanview": {
-  "url": "https://www.irfanview.com/main_download_engl.htm",
+  "url": "https://www.irfanview.info/files/iview476_x64_setup.exe",
   "status": 200,
-  "finalUrl": "https://www.irfanview.com/main_download_engl.htm",
+  "finalUrl": "https://www.irfanview.info/files/iview476_x64_setup.exe",
   "pass": true
  },
  "krita": {
-  "url": "https://krita.org/en/download/",
+  "url": "https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe",
   "status": 200,
-  "finalUrl": "https://krita.org/en/download/",
+  "finalUrl": "https://mirror.math.princeton.edu/pub/kde/ftp/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe",
   "pass": true
  },
  "mypaint": {
-  "url": "https://github.com/mypaint/mypaint/releases",
+  "url": "https://github.com/mypaint/mypaint/releases/download/v2.0.1/mypaint-w64-2.0.1-installer.exe",
   "status": 200,
-  "finalUrl": "https://github.com/mypaint/mypaint/releases",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/20728281/2864ac80-a1f4-11ea-8222-e3e94f7e026f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A42%3A51Z&rscd=attachment%3B+filename%3Dmypaint-w64-2.0.1-installer.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A42%3A27Z&ske=2026-12-02T00%3A42%3A51Z&sks=b&skv=2018-11-09&sig=9N3nv7tZ2lmptZdOLxXd9O%2FtrbOFmqJe2l9wxtJmD3s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1NywibmJmIjoxNzk2MTY5NzU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.srlQYJ6Uii2VvnWcS2PzB6hhn8yT-Ff_KN-mJNTFsA0&response-content-disposition=attachment%3B%20filename%3Dmypaint-w64-2.0.1-installer.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "paint-net": {
-  "url": "https://www.getpaint.net/download.html",
+  "url": "https://www.dotpdn.com/files/paint.net.5.2.install.anycpu.web.zip",
   "status": 200,
-  "finalUrl": "https://paint.net/download.html",
+  "finalUrl": "https://www.dotpdn.com/files/paint.net.5.2.install.anycpu.web.zip",
   "pass": true
  },
  "pinta": {
-  "url": "https://www.pinta-project.com/releases/",
+  "url": "https://github.com/PintaProject/Pinta/releases/download/3.1.2/Pinta-x86_64.exe",
   "status": 200,
-  "finalUrl": "https://www.pinta-project.com/releases/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/2358713/f4ced0f0-8df1-42c9-bbdb-bbab4485b165?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A55%3A55Z&rscd=attachment%3B+filename%3DPinta-x86_64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A55%3A49Z&ske=2026-12-02T00%3A55%3A55Z&sks=b&skv=2018-11-09&sig=jklSPQA07M06qXijwLp3WrCKPzbAwfJoFSc37RZbCQk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU2MCwibmJmIjoxNzk2MTY5NzYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iUlAwd7UDis6dED4PBTrjbBMiIQQy_-tCeYL1H2scLE&response-content-disposition=attachment%3B%20filename%3DPinta-x86_64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "rawtherapee": {
@@ -285,11 +284,10 @@
   "pass": true
  },
  "anytype": {
-  "url": "https://download.anytype.io/",
+  "url": "https://github.com/anyproto/anytype-ts/releases/download/v0.57.7/Anytype.Setup.0.57.7.exe",
   "status": 200,
-  "finalUrl": "https://download.anytype.io/",
-  "pass": true,
-  "fixed": true
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/643874750/a7503bd3-ca11-41cf-8c6e-28e9e367c858?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A24Z&rscd=attachment%3B+filename%3DAnytype.Setup.0.57.7.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A21Z&ske=2026-12-02T00%3A53%3A24Z&sks=b&skv=2018-11-09&sig=xTcVcuYwRdS8r071jmsrOmltqa9AkbQJCNQqImUEpqE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM0MCwibmJmIjoxNzk2MTY5NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.goAVupVppMpMGsMcDbHjOrIjDiFxBAG5b640p8z6CSY&response-content-disposition=attachment%3B%20filename%3DAnytype.Setup.0.57.7.exe&response-content-type=application%2Foctet-stream",
+  "pass": true
  },
  "apache-openoffice": {
   "url": "https://www.openoffice.org/download/",
@@ -310,27 +308,27 @@
   "pass": true
  },
  "focuswriter": {
-  "url": "https://gottcode.org/focuswriter/",
+  "url": "https://gottcode.org/focuswriter/download/?os=windows",
   "status": 200,
-  "finalUrl": "https://gottcode.org/focuswriter/",
+  "finalUrl": "https://gottcode.org/focuswriter/FocusWriter_1.9.1.exe",
   "pass": true
  },
  "freeoffice": {
-  "url": "https://www.freeoffice.com/en/download",
+  "url": "https://www.softmaker.net/down/freeoffice2024.msi",
   "status": 200,
-  "finalUrl": "https://www.freeoffice.com/en/download",
+  "finalUrl": "https://www.softmaker.net/down/freeoffice2024.msi",
   "pass": true
  },
  "libreoffice": {
-  "url": "https://www.libreoffice.org/download/",
+  "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
   "status": 200,
-  "finalUrl": "https://www.libreoffice.org/download/",
+  "finalUrl": "https://mirror.stadtwerke-soest.de/tdf/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
   "pass": true
  },
  "logseq": {
-  "url": "https://logseq.com/",
+  "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2-nsis.exe",
   "status": 200,
-  "finalUrl": "https://logseq.com/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/266231149/f84b1ab6-2c01-43da-ab74-7d1e67d2ff23?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A54%3A10Z&rscd=attachment%3B+filename%3DLogseq-win-x64-2.0.2-nsis.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A49Z&ske=2026-12-02T00%3A54%3A10Z&sks=b&skv=2018-11-09&sig=ekIZWjZKJVeXqN2KzTYdzYBO1G9i5okwAIU8LgBrqKw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1MSwibmJmIjoxNzk2MTY5NzUxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AzF0ToEHVy-bb6UWjrVNZ-BlvynI7UWzd8FSSq1TsrY&response-content-disposition=attachment%3B%20filename%3DLogseq-win-x64-2.0.2-nsis.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "microsoft-onenote": {
@@ -340,27 +338,27 @@
   "pass": true
  },
  "notepad-plus-plus": {
-  "url": "https://notepad-plus-plus.org/downloads/",
+  "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
   "status": 200,
-  "finalUrl": "https://notepad-plus-plus.org/downloads/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/33014811/bc004afb-3440-48a0-bfc3-787476856f1f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A57%3A08Z&rscd=attachment%3B+filename%3Dnpp.8.9.9.1.Installer.x64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A15Z&ske=2026-12-02T00%3A57%3A08Z&sks=b&skv=2018-11-09&sig=tjtvX5y3lfGCg%2Bs%2F8%2BrMVc8%2BKmP6hH8SM0xciIL%2FXzY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE2OTkzNywibmJmIjoxNzk2MTY5NjM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.87Uz16tJwUWNA_jrhbr64IkcXq58CsADWzk1TXHbC5k&response-content-disposition=attachment%3B%20filename%3Dnpp.8.9.9.1.Installer.x64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "obsidian": {
-  "url": "https://obsidian.md/download",
+  "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe",
   "status": 200,
-  "finalUrl": "https://obsidian.md/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/262342594/79da825d-2577-42ac-ad59-9d8e7ea18ecf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A59%3A49Z&rscd=attachment%3B+filename%3DObsidian-1.15.1.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A59%3A40Z&ske=2026-12-02T00%3A59%3A49Z&sks=b&skv=2018-11-09&sig=ET8kwYxZSrr1%2BftUFh44xbTNyQ63RjfsHvf2z868pEs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1OCwibmJmIjoxNzk2MTY5NzU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3SSmuAEqzp_8oe07ZD_RHSGA0Y6nSjcwllxEFGo2s9c&response-content-disposition=attachment%3B%20filename%3DObsidian-1.15.1.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "onlyoffice": {
-  "url": "https://www.onlyoffice.com/download-desktop.aspx",
+  "url": "https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors_x64.exe",
   "status": 200,
-  "finalUrl": "https://www.onlyoffice.com/download-desktop",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/69867298/6f76a93d-bc29-4751-8fc0-e5a4869825ae?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A57%3A07Z&rscd=attachment%3B+filename%3DDesktopEditors_x64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A43Z&ske=2026-12-02T00%3A57%3A07Z&sks=b&skv=2018-11-09&sig=CQf2ToJHM0GronWc2TaMlTtc5iSMnce05Es4Dcmn56Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1OSwibmJmIjoxNzk2MTY5NzU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0vNzU0ebhX7f-eIjfAxfe_AS7WoD81YcFcvWA3AvJrU&response-content-disposition=attachment%3B%20filename%3DDesktopEditors_x64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "standard-notes": {
-  "url": "https://standardnotes.com/download",
+  "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win.exe",
   "status": 200,
-  "finalUrl": "https://standardnotes.com/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/75675698/e3e3e3df-ddb0-48ce-a62c-fe8f76139fc6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A41%3A44Z&rscd=attachment%3B+filename%3Dstandard-notes-3.203.0-win.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A41%3A07Z&ske=2026-12-02T00%3A41%3A44Z&sks=b&skv=2018-11-09&sig=2y5AQq%2B6wPISDLTnunss%2BVSLkN9o%2BQYFPbMX8msJxqU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM2MywibmJmIjoxNzk2MTY5NzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HcCtpIWGl-_VxFcqvZMHE5BPdJBo-1qXGSG2jPd5tZo&response-content-disposition=attachment%3B%20filename%3Dstandard-notes-3.203.0-win.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "wps-office": {
@@ -412,9 +410,9 @@
   "pass": true
  },
  "pdfsam-basic": {
-  "url": "https://pdfsam.org/download-pdfsam-basic/",
+  "url": "https://github.com/torakiki/pdfsam/releases/download/v6.0.11/pdfsam-basic-6.0.11-windows-x64.msi",
   "status": 200,
-  "finalUrl": "https://pdfsam.org/download-pdfsam-basic/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/13062062/d5ab2f74-c355-4b7e-a594-ae41c4d58979?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A45%3A00Z&rscd=attachment%3B+filename%3Dpdfsam-basic-6.0.11-windows-x64.msi&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A44%3A18Z&ske=2026-12-02T00%3A45%3A00Z&sks=b&skv=2018-11-09&sig=%2BIcjgirrgbm2I1gVWxA2wbyvw1vx196C%2FjRJ3cxGsEc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1OSwibmJmIjoxNzk2MTY5NzU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.46kmou9HVGZBOAKfb2o9HcCZRP2qFq1Klrt0BmgexIg&response-content-disposition=attachment%3B%20filename%3Dpdfsam-basic-6.0.11-windows-x64.msi&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "sejda-pdf-desktop": {
@@ -424,15 +422,15 @@
   "pass": true
  },
  "stirling-pdf": {
-  "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases",
+  "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-windows-x86_64.msi",
   "status": 200,
-  "finalUrl": "https://github.com/Stirling-Tools/Stirling-PDF/releases",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/594155488/4594d973-68ed-4b93-a910-64d3f24b794f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A50%3A32Z&rscd=attachment%3B+filename%3DStirling-PDF-windows-x86_64.msi&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A49%3A45Z&ske=2026-12-02T00%3A50%3A32Z&sks=b&skv=2018-11-09&sig=h%2Fa4TD%2FGgzX2SVVvudPtk4BWbuBcBx11RvUA6PHzFKQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM2NCwibmJmIjoxNzk2MTY5NzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rPJsWEOtKGLap4DDFPrgJWqr9X0WwhlpVptEVVzgCZY&response-content-disposition=attachment%3B%20filename%3DStirling-PDF-windows-x86_64.msi&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "sumatrapdf": {
-  "url": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
+  "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
   "status": 200,
-  "finalUrl": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
+  "finalUrl": "https://files.sumatrapdfreader.org/software/sumatrapdf/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
   "pass": true
  },
  "xodo": {
@@ -442,9 +440,9 @@
   "pass": true
  },
  "audacity": {
-  "url": "https://www.audacityteam.org/download/",
+  "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
   "status": 200,
-  "finalUrl": "https://www.audacityteam.org/download/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/32921736/f3c31e53-bc56-46db-b173-a13652ebb68e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A54%3A25Z&rscd=attachment%3B+filename%3Daudacity-win-4.0.2-x86_64.msi&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A48Z&ske=2026-12-02T00%3A54%3A25Z&sks=b&skv=2018-11-09&sig=smI3Zfr71rkLEaO7taA8nJ12fRjK4m6AQSkVtcpAeT8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU0MCwibmJmIjoxNzk2MTY5NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5ShrRH37cmz7BDQy5ArvyXYMhgb4BmrASnWJsm09w84&response-content-disposition=attachment%3B%20filename%3Daudacity-win-4.0.2-x86_64.msi&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "cakewalk-by-bandlab": {
@@ -454,15 +452,15 @@
   "pass": true
  },
  "itunes": {
-  "url": "https://www.apple.com/itunes/",
+  "url": "https://www.apple.com/itunes/download/win64",
   "status": 200,
-  "finalUrl": "https://www.apple.com/itunes/",
+  "finalUrl": "https://secure-appldnld.apple.com/itunes12/142-28289-20261026-6acff6c8-72eb-4045-84eb-fd35239ac645/iTunes64Setup.exe",
   "pass": true
  },
  "lmms": {
-  "url": "https://lmms.io/download",
+  "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win64.exe",
   "status": 200,
-  "finalUrl": "https://lmms.io/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/15778896/bceaac00-be3d-11ea-9a55-0b2b3f3add6d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A16Z&rscd=attachment%3B+filename%3Dlmms-1.2.2-win64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A52%3A54Z&ske=2026-12-02T00%3A53%3A16Z&sks=b&skv=2018-11-09&sig=Zw0WSNq4agL%2FnhCFPyt7hQnjziE6ltMK5x729XXo118%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1MSwibmJmIjoxNzk2MTY5NzUxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jpkQeBJtxX50EeqrmG1mNdFn3IVvCgPzPzGzvnkXZJs&response-content-disposition=attachment%3B%20filename%3Dlmms-1.2.2-win64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "mediamonkey": {
@@ -472,27 +470,27 @@
   "pass": true
  },
  "mixxx": {
-  "url": "https://mixxx.org/download/",
+  "url": "https://downloads.mixxx.org/releases/2.5.6/mixxx-2.5.6-win64.msi",
   "status": 200,
-  "finalUrl": "https://mixxx.org/download/",
+  "finalUrl": "https://downloads.mixxx.org/releases/2.5.6/mixxx-2.5.6-win64.msi",
   "pass": true
  },
  "musescore": {
-  "url": "https://musescore.org/en/download",
+  "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.7/MuseScore-Studio-4.7.7.261109195-x86_64.msi",
   "status": 200,
-  "finalUrl": "https://musescore.org/en/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/4454793/8fd07831-0c5c-4ded-bf60-4f840d1fad18?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A54Z&rscd=attachment%3B+filename%3DMuseScore-Studio-4.7.7.261109195-x86_64.msi&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A35Z&ske=2026-12-02T00%3A53%3A54Z&sks=b&skv=2018-11-09&sig=kBVE5shKvGQfKHiTkLKzURQoZuxOTLl%2FsYFr01acbLo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1NiwibmJmIjoxNzk2MTY5NzU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wIKqD3v7h3TmQzhUTboJM0_wjVqGkmjs2c7amxLACYU&response-content-disposition=attachment%3B%20filename%3DMuseScore-Studio-4.7.7.261109195-x86_64.msi&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "ocenaudio": {
-  "url": "https://www.ocenaudio.com/download",
+  "url": "https://www.ocenaudio.com/start_download/ocenaudio_windows64.exe",
   "status": 200,
-  "finalUrl": "https://www.ocenaudio.com/download",
+  "finalUrl": "https://www.ocenaudio.com/start_download/ocenaudio_windows64.exe",
   "pass": true
  },
  "spotify": {
-  "url": "https://www.spotify.com/download",
+  "url": "https://download.scdn.co/SpotifySetup.exe",
   "status": 200,
-  "finalUrl": "https://www.spotify.com/us/download/windows/",
+  "finalUrl": "https://download.scdn.co/SpotifySetup.exe",
   "pass": true
  },
  "tenacity": {
@@ -502,15 +500,15 @@
   "pass": true
  },
  "adwcleaner": {
-  "url": "https://www.malwarebytes.com/adwcleaner",
+  "url": "https://downloads.malwarebytes.com/file/adwcleaner",
   "status": 200,
-  "finalUrl": "https://www.malwarebytes.com/adwcleaner",
+  "finalUrl": "https://adwcleaner.malwarebytes.com/adwcleaner?channel=release",
   "pass": true
  },
  "avast-free-antivirus": {
-  "url": "https://www.avast.com/free-antivirus-download",
+  "url": "https://files.avast.com/iavs9x/avast_free_antivirus_setup_online.exe",
   "status": 200,
-  "finalUrl": "https://www.avast.com/free-antivirus-download",
+  "finalUrl": "https://s-iavs9x.avcdn.net/iavs9x/avast_free_antivirus_setup_online.exe",
   "pass": true
  },
  "avg-antivirus-free": {
@@ -526,33 +524,33 @@
   "pass": true
  },
  "bitwarden": {
-  "url": "https://bitwarden.com/download/",
+  "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.10.4/Bitwarden-Installer-2026.10.4.exe",
   "status": 200,
-  "finalUrl": "https://bitwarden.com/download/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/53538899/39c243c3-dafc-470b-aae2-1d1aac9ad706?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A54%3A11Z&rscd=attachment%3B+filename%3DBitwarden-Installer-2026.10.4.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A29Z&ske=2026-12-02T00%3A54%3A11Z&sks=b&skv=2018-11-09&sig=ostRnPQQKgQ85vYLhkNEggMut21T6EpwyRpvXjG1eBo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MDA0MCwibmJmIjoxNzk2MTY5NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.a9JyigBWefpidyt2D18oX---xCTrovWRNo9IXZFn9A0&response-content-disposition=attachment%3B%20filename%3DBitwarden-Installer-2026.10.4.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "clamwin": {
-  "url": "https://clamwin.com/content/view/18/46/",
+  "url": "https://downloads.sourceforge.net/clamwin/clamwin-0.103.2.1-setup.exe",
   "status": 200,
-  "finalUrl": "https://clamwin.com/content/view/18/46/",
+  "finalUrl": "https://downloads.sourceforge.net/clamwin/clamwin-0.103.2.1-setup.exe",
   "pass": true
  },
  "keepass": {
-  "url": "https://keepass.info/download.html",
+  "url": "https://downloads.sourceforge.net/project/keepass/KeePass%202.x/2.62/KeePass-2.62-Setup.exe",
   "status": 200,
-  "finalUrl": "https://keepass.info/download.html",
+  "finalUrl": "https://downloads.sourceforge.net/project/keepass/KeePass%202.x/2.62/KeePass-2.62-Setup.exe",
   "pass": true
  },
  "keepassxc": {
-  "url": "https://keepassxc.org/download/",
+  "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
   "status": 200,
-  "finalUrl": "https://keepassxc.org/download/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/52729242/55aded49-5d35-4c6a-bceb-c058e5dbb503?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A42%3A20Z&rscd=attachment%3B+filename%3DKeePassXC-2.8.0-x64.msi&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A41%3A49Z&ske=2026-12-02T00%3A42%3A20Z&sks=b&skv=2018-11-09&sig=GHCqCD2At0R7QW5RAzyx6wNTCvjTYdrx7XxiBsLot%2FQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1MCwibmJmIjoxNzk2MTY5NzUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uojEjSRnObR1bHjsdw0h43GNNkpOApPNjeRmhTwQc54&response-content-disposition=attachment%3B%20filename%3DKeePassXC-2.8.0-x64.msi&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "malwarebytes-free": {
-  "url": "https://www.malwarebytes.com/mwb-download",
+  "url": "https://downloads.malwarebytes.com/file/mb-windows",
   "status": 200,
-  "finalUrl": "https://www.malwarebytes.com/mwb-download",
+  "finalUrl": "https://data-cdn.mbamupdates.com/web/mb5-setup-consumer/MBSetup.exe",
   "pass": true
  },
  "proton-pass": {
@@ -562,33 +560,33 @@
   "pass": true
  },
  "superantispyware-free": {
-  "url": "https://www.superantispyware.com/download.html",
+  "url": "https://www.superantispyware.com/downloads/SUPERAntiSpyware.exe",
   "status": 200,
-  "finalUrl": "https://www.superantispyware.com/antispyware-download-options",
+  "finalUrl": "https://secure.superantispyware.com/SUPERAntiSpyware.exe",
   "pass": true
  },
  "veracrypt": {
-  "url": "https://www.veracrypt.io/en/Downloads.html",
+  "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Setup.1.26.31.exe",
   "status": 200,
-  "finalUrl": "https://veracrypt.io//en/Downloads.html",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/26376490/0f38f35b-5da1-4064-be0f-9e10870108cf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A54%3A21Z&rscd=attachment%3B+filename%3DVeraCrypt.Setup.1.26.31.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A36Z&ske=2026-12-02T00%3A54%3A21Z&sks=b&skv=2018-11-09&sig=9wtTE%2Fu1jF3bVlCiCLPoLKnJfAuEAofP%2BwGXgDs16Og%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU2NywibmJmIjoxNzk2MTY5NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HoVTtAtVpLHy7xh31E5xlIYVZkJjKPJnBeOZ4GdhBWw&response-content-disposition=attachment%3B%20filename%3DVeraCrypt.Setup.1.26.31.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "7-zip": {
-  "url": "https://www.7-zip.org/download.html",
+  "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
   "status": 200,
-  "finalUrl": "https://www.7-zip.org/download.html",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/466446150/778c0d45-3017-489d-877b-311948cb21f3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A55%3A26Z&rscd=attachment%3B+filename%3D7z2606-x64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A54%3A45Z&ske=2026-12-02T00%3A55%3A26Z&sks=b&skv=2018-11-09&sig=EoUwG%2FGkFwYH1558woru%2F7yIqkKpUp4TD5iHxhh2OJA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MDA0MCwibmJmIjoxNzk2MTY5NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.a9JyigBWefpidyt2D18oX---xCTrovWRNo9IXZFn9A0&response-content-disposition=attachment%3B%20filename%3D7z2606-x64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "balena-etcher": {
-  "url": "https://etcher.balena.io/",
+  "url": "https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9.Setup.exe",
   "status": 200,
-  "finalUrl": "https://etcher.balena.io/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/45055693/6f9f26c7-fa86-4262-9d11-0685e13f2df3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A00Z&rscd=attachment%3B+filename%3DbalenaEtcher-2.1.9.Setup.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A52%3A12Z&ske=2026-12-02T00%3A53%3A00Z&sks=b&skv=2018-11-09&sig=e1BWxnfXoMUJfRvNpm22h6ux7Plzgaitci1%2Fq2xWdYE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM0MCwibmJmIjoxNzk2MTY5NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.goAVupVppMpMGsMcDbHjOrIjDiFxBAG5b640p8z6CSY&response-content-disposition=attachment%3B%20filename%3DbalenaEtcher-2.1.9.Setup.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "bleachbit": {
-  "url": "https://www.bleachbit.org/download",
+  "url": "https://github.com/bleachbit/bleachbit/releases/download/v6.0.6/BleachBit-6.0.6-setup-English.exe",
   "status": 200,
-  "finalUrl": "https://www.bleachbit.org/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/17578592/0b120bdd-33d2-400b-b563-1a7559057823?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A57%3A03Z&rscd=attachment%3B+filename%3DBleachBit-6.0.6-setup-English.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A05Z&ske=2026-12-02T00%3A57%3A03Z&sks=b&skv=2018-11-09&sig=FWOAudIwARwGIvD0AwIAeGBuZ8JZ3oNI1btGhPzlvA0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU0MSwibmJmIjoxNzk2MTY5NzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZgNwKFEu8sy64zCauQbU048Zzuidu0pyPN41fB5nJbA&response-content-disposition=attachment%3B%20filename%3DBleachBit-6.0.6-setup-English.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "ccleaner-free": {
@@ -604,9 +602,9 @@
   "pass": true
  },
  "everything-voidtools": {
-  "url": "https://www.voidtools.com/downloads/",
+  "url": "https://www.voidtools.com/Everything-1.4.1.1032.x64-Setup.exe",
   "status": 200,
-  "finalUrl": "https://www.voidtools.com/downloads/",
+  "finalUrl": "https://www.voidtools.com/Everything-1.4.1.1032.x64-Setup.exe",
   "pass": true
  },
  "hwmonitor": {
@@ -616,15 +614,15 @@
   "pass": true
  },
  "microsoft-powertoys": {
-  "url": "https://github.com/microsoft/PowerToys/releases",
+  "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe",
   "status": 200,
-  "finalUrl": "https://github.com/microsoft/PowerToys/releases",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/184456251/43fabf03-455b-4977-949f-80d4d3e86137?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A56%3A37Z&rscd=attachment%3B+filename%3DPowerToysUserSetup-0.102.3290.0-x64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A10Z&ske=2026-12-02T00%3A56%3A37Z&sks=b&skv=2018-11-09&sig=1IT0%2F2VQvqKXFCiavGPAvkPfLUeKRsT1tg37DgGiRH4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1NCwibmJmIjoxNzk2MTY5NzU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sUk-Qp_Q0kYFRADL3-aTMm5E_ayBRZdhq2b_r2S5HI4&response-content-disposition=attachment%3B%20filename%3DPowerToysUserSetup-0.102.3290.0-x64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "peazip": {
-  "url": "https://peazip.github.io/",
+  "url": "https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip-11.4.0.WIN64.exe",
   "status": 200,
-  "finalUrl": "https://peazip.github.io/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/1076980/71388277-e1db-427c-8146-2e3388f547cf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A56%3A52Z&rscd=attachment%3B+filename%3Dpeazip-11.4.0.WIN64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A11Z&ske=2026-12-02T00%3A56%3A52Z&sks=b&skv=2018-11-09&sig=dp9lWb%2FWwpWUArTtd%2BZ5bHnhCROBcuVME1y8Y%2B71fnQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU2MCwibmJmIjoxNzk2MTY5NzYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iUlAwd7UDis6dED4PBTrjbBMiIQQy_-tCeYL1H2scLE&response-content-disposition=attachment%3B%20filename%3Dpeazip-11.4.0.WIN64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "recuva": {
@@ -640,27 +638,27 @@
   "pass": true
  },
  "rufus": {
-  "url": "https://rufus.ie/",
+  "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
   "status": 200,
-  "finalUrl": "https://rufus.ie/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/2810292/d1103668-30f9-45bc-9882-a97d17b757b0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A26Z&rscd=attachment%3B+filename%3Drufus-4.16.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A24Z&ske=2026-12-02T00%3A53%3A26Z&sks=b&skv=2018-11-09&sig=g4yrMR2ilYy0k1BEWr6%2Fy91icVSxKZlpxrqZa%2FkqYQo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MDA2MiwibmJmIjoxNzk2MTY5NzYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VsD9xF0DjICCdSyapoH0WXUBAJU_bqPwX7IPYUwEjL4&response-content-disposition=attachment%3B%20filename%3Drufus-4.16.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "treesize-free": {
-  "url": "https://www.jam-software.com/treesize_free",
+  "url": "https://www.jam-software.com/treesize_free/TreeSizeFreeSetup.exe",
   "status": 200,
-  "finalUrl": "https://www.jam-software.com/treesize",
+  "finalUrl": "https://downloads.jam-software.de/treesize_free/TreeSizeFreeSetup.exe",
   "pass": true
  },
  "ventoy": {
-  "url": "https://www.ventoy.net/en/download.html",
+  "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
   "status": 200,
-  "finalUrl": "https://www.ventoy.net/en/download.html",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/246335987/05386eb0-c1f1-4c46-a9f9-ef62d9dfa65f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A51%3A30Z&rscd=attachment%3B+filename%3Dventoy-1.1.18-windows.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A51%3A01Z&ske=2026-12-02T00%3A51%3A30Z&sks=b&skv=2018-11-09&sig=rUhtkDznmaKqBvHDINyc7NCRRPcSEBdS7bexBxrJCPc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU2NiwibmJmIjoxNzk2MTY5NzY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ll3G0nV7XqoAN2c-6CI3wa449XOPyBjO4sUlDiZ_Jx8&response-content-disposition=attachment%3B%20filename%3Dventoy-1.1.18-windows.zip&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "windirstat": {
-  "url": "https://windirstat.net/download.html",
+  "url": "https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x64.msi",
   "status": 200,
-  "finalUrl": "https://windirstat.net/download.html",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/55435293/2d402f04-8427-4062-a22f-84a2f1321de7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A57%3A05Z&rscd=attachment%3B+filename%3DWinDirStat-x64.msi&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A29Z&ske=2026-12-02T00%3A57%3A05Z&sks=b&skv=2018-11-09&sig=6sCXcPHFsKJlKyA7o1FSRnblXB2ZXfi%2FJf7JcWgZ0vk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MDA2NywibmJmIjoxNzk2MTY5NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.h1y4jmzNoH953Wo-7KSDorUBNM9EyB1uYGKLUAgxJ-c&response-content-disposition=attachment%3B%20filename%3DWinDirStat-x64.msi&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "advanced-ip-scanner": {
@@ -682,9 +680,9 @@
   "pass": true
  },
  "free-download-manager": {
-  "url": "https://www.freedownloadmanager.org/download.htm",
+  "url": "https://dn3.freedownloadmanager.org/6/latest/fdm_x64_setup.exe",
   "status": 200,
-  "finalUrl": "https://www.freedownloadmanager.org/download.htm",
+  "finalUrl": "https://dn3.freedownloadmanager.org/6/latest/fdm_x64_setup.exe",
   "pass": true
  },
  "jdownloader-2": {
@@ -694,27 +692,27 @@
   "pass": true
  },
  "motrix": {
-  "url": "https://motrix.app/download",
+  "url": "https://github.com/agalwood/Motrix/releases/download/v2.5.1/Motrix-Setup-2.5.1.exe",
   "status": 200,
-  "finalUrl": "https://motrix.app/download/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/162279822/5227a00d-9f36-415b-91eb-70ffec9f96da?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A42%3A03Z&rscd=attachment%3B+filename%3DMotrix-Setup-2.5.1.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A41%3A18Z&ske=2026-12-02T00%3A42%3A03Z&sks=b&skv=2018-11-09&sig=pl1ofWim6A2MGKca1kG4C1v3niV6HqA3g0VepEyn%2FBY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1NCwibmJmIjoxNzk2MTY5NzU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sUk-Qp_Q0kYFRADL3-aTMm5E_ayBRZdhq2b_r2S5HI4&response-content-disposition=attachment%3B%20filename%3DMotrix-Setup-2.5.1.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "putty": {
-  "url": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
+  "url": "https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi",
   "status": 200,
-  "finalUrl": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
+  "finalUrl": "https://the.earth.li/~sgtatham/putty/0.85/w64/putty-64bit-0.85-installer.msi",
   "pass": true
  },
  "qbittorrent": {
-  "url": "https://www.qbittorrent.org/download",
+  "url": "https://downloads.sourceforge.net/project/qbittorrent/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe",
   "status": 200,
-  "finalUrl": "https://www.qbittorrent.org/download",
+  "finalUrl": "https://downloads.sourceforge.net/project/qbittorrent/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe",
   "pass": true
  },
  "transmission": {
-  "url": "https://transmissionbt.com/download",
+  "url": "https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4-x64.msi",
   "status": 200,
-  "finalUrl": "https://transmissionbt.com/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/35129809/e139cb96-819a-42a2-8dfd-e20b380b8b32?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A48%3A31Z&rscd=attachment%3B+filename%3Dtransmission-4.1.4-x64.msi&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A47%3A46Z&ske=2026-12-02T00%3A48%3A31Z&sks=b&skv=2018-11-09&sig=bn8jxxt1NfwvXnymC%2FQvpCGuA1BJrAFXkUKJJcfSQ3A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU2NSwibmJmIjoxNzk2MTY5NzY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2okWn-YS3aX5Z4aRhPBeqxzJ68mDlhRHfeJpZnDAAAw&response-content-disposition=attachment%3B%20filename%3Dtransmission-4.1.4-x64.msi&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "winscp": {
@@ -724,99 +722,99 @@
   "pass": true
  },
  "wireshark": {
-  "url": "https://www.wireshark.org/download.html",
+  "url": "https://2.na.dl.wireshark.org/win64/Wireshark-4.4.20-x64.exe",
   "status": 200,
-  "finalUrl": "https://www.wireshark.org/download.html",
+  "finalUrl": "https://2.na.dl.wireshark.org/win64/Wireshark-4.4.20-x64.exe",
   "pass": true
  },
  "xtreme-download-manager": {
-  "url": "https://xtremedownloadmanager.com/",
+  "url": "https://github.com/subhra74/xdm/releases/download/9.0.12/xdmsetup-9.0.12.msi",
   "status": 200,
-  "finalUrl": "https://xtremedownloadmanager.com/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/122837111/a001ff2e-eca0-440b-8d85-00c5491a4058?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A54%3A28Z&rscd=attachment%3B+filename%3Dxdmsetup-9.0.12.msi&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A54%3A17Z&ske=2026-12-02T00%3A54%3A28Z&sks=b&skv=2018-11-09&sig=yZNml5hKtcZdnFPg4hqnFR78Hpmb7pbfMeTVB6EoHqU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU2OSwibmJmIjoxNzk2MTY5NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AoI7sgM4P6n9rkhlHCRrT4LkfTD7hLym24020RrZHnM&response-content-disposition=attachment%3B%20filename%3Dxdmsetup-9.0.12.msi&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "discord": {
-  "url": "https://discord.com/download",
+  "url": "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x64",
   "status": 200,
-  "finalUrl": "https://discord.com/download",
+  "finalUrl": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9270/DiscordSetup.exe",
   "pass": true
  },
  "element": {
-  "url": "https://element.io/download",
+  "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe",
   "status": 200,
-  "finalUrl": "https://element.io/download",
+  "finalUrl": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe",
   "pass": true
  },
  "em-client": {
-  "url": "https://www.emclient.com/download",
+  "url": "https://www.emclient.com/dist/latest/setup.msi",
   "status": 200,
-  "finalUrl": "https://www.emclient.com/download",
+  "finalUrl": "https://licensing.emclient.com/api/update/emclient.appinstaller?version=11.0.1725.0",
   "pass": true
  },
  "ferdium": {
-  "url": "https://ferdium.org/download",
+  "url": "https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-win-AutoSetup-7.2.3-x64.exe",
   "status": 200,
-  "finalUrl": "https://ferdium.org/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/481432086/4a490bf3-2a6d-46de-867f-9f28cb018368?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A56%3A39Z&rscd=attachment%3B+filename%3DFerdium-win-AutoSetup-7.2.3-x64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A55%3A49Z&ske=2026-12-02T00%3A56%3A39Z&sks=b&skv=2018-11-09&sig=%2B1dJUwn%2FHoc%2FtgLHW3HV366NC9nqT3WwGb1H1uEHL1E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM0NywibmJmIjoxNzk2MTY5NzQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.J1Wl8QkThclw6qucTX-L-FYZKwEMaBc-g2o6DHwRMGk&response-content-disposition=attachment%3B%20filename%3DFerdium-win-AutoSetup-7.2.3-x64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "mailspring": {
-  "url": "https://getmailspring.com/download",
+  "url": "https://updates.getmailspring.com/download?platform=win32",
   "status": 200,
-  "finalUrl": "https://www.getmailspring.com/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/70777180/b2e853dc-135a-4114-aa66-178de9f6bc23?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A48%3A37Z&rscd=attachment%3B+filename%3DMailspringSetup.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A48%3A30Z&ske=2026-12-02T00%3A48%3A37Z&sks=b&skv=2018-11-09&sig=GnQ%2Fh8gkMwaOmBqOMaFfcvq7xHCfgY8EO7TZ14YZT1U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1MywibmJmIjoxNzk2MTY5NzUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lZL0e1dZ1yGqdfGT9TXLWZgNJVKs6MOyboAjdsXrv94&response-content-disposition=attachment%3B%20filename%3DMailspringSetup.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "microsoft-teams": {
-  "url": "https://www.microsoft.com/en-us/microsoft-teams/download-app",
+  "url": "https://teams.microsoft.com/downloads/desktopurl?env=production&plat=windows&arch=x64&managedInstaller=true&download=true",
   "status": 200,
-  "finalUrl": "https://www.microsoft.com/en-us/microsoft-teams/download-app",
+  "finalUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
   "pass": true
  },
  "mozilla-thunderbird": {
-  "url": "https://www.thunderbird.net/en-US/download/",
+  "url": "https://download.mozilla.org/?product=thunderbird-latest-ssl&os=win64&lang=en-US",
   "status": 200,
-  "finalUrl": "https://www.thunderbird.net/en-US/download/",
+  "finalUrl": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/win64/en-US/Thunderbird%20Setup%20161.0.exe",
   "pass": true
  },
  "pidgin": {
-  "url": "https://pidgin.im/install/",
+  "url": "https://downloads.sourceforge.net/project/pidgin/Pidgin/2.14.14/pidgin-2.14.14.exe",
   "status": 200,
-  "finalUrl": "https://pidgin.im/install/",
+  "finalUrl": "https://downloads.sourceforge.net/project/pidgin/Pidgin/2.14.14/pidgin-2.14.14.exe",
   "pass": true
  },
  "signal-desktop": {
-  "url": "https://signal.org/download/",
+  "url": "https://updates.signal.org/desktop/signal-desktop-win-x64-8.36.0.exe",
   "status": 200,
-  "finalUrl": "https://signal.org/download/",
+  "finalUrl": "https://updates.signal.org/desktop/signal-desktop-win-x64-8.36.0.exe",
   "pass": true
  },
  "slack": {
-  "url": "https://slack.com/downloads",
+  "url": "https://slack.com/ssb/download-win64",
   "status": 200,
-  "finalUrl": "https://slack.com/downloads/windows",
+  "finalUrl": "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.53.292/SlackSetup.exe",
   "pass": true
  },
  "telegram-desktop": {
-  "url": "https://desktop.telegram.org/",
+  "url": "https://telegram.org/dl/desktop/win64",
   "status": 200,
-  "finalUrl": "https://desktop.telegram.org/",
+  "finalUrl": "https://td.telegram.org/win-x64/td-setup-win-x64-7.4.7.exe",
   "pass": true
  },
  "zoom": {
-  "url": "https://zoom.us/download",
+  "url": "https://zoom.us/client/latest/ZoomInstaller.exe",
   "status": 200,
-  "finalUrl": "https://zoom.us/download",
+  "finalUrl": "https://cdn.zoom.us/prod/6.6.11.23272/ZoomInstaller.exe",
   "pass": true
  },
  "battle-net": {
-  "url": "https://www.battle.net/download",
+  "url": "https://www.battle.net/download/getInstallerForGame?os=win&gameProgram=BATTLENET_APP&version=Live",
   "status": 200,
-  "finalUrl": "https://download.battle.net/en-us/desktop",
+  "finalUrl": "https://downloader.battle.net/download/installer/win/1.0.69/Battle.net-Setup.exe",
   "pass": true
  },
  "ea-app": {
-  "url": "https://www.ea.com/ea-app",
+  "url": "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller.exe",
   "status": 200,
-  "finalUrl": "https://www.ea.com/ea-app",
+  "finalUrl": "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller.exe",
   "pass": true
  },
  "epic-games-launcher": {
@@ -833,45 +831,45 @@
   "pass": true
  },
  "mame": {
-  "url": "https://www.mamedev.org/release.html",
+  "url": "https://github.com/mamedev/mame/releases/download/mame0289/mame0289b_x64.exe",
   "status": 200,
-  "finalUrl": "https://www.mamedev.org/release.html",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/14303048/91d1b0f7-a689-4adc-9d6e-e8c6ec0197cd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T01%3A01%3A38Z&rscd=attachment%3B+filename%3Dmame0289b_x64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-02T00%3A00%3A56Z&ske=2026-12-02T01%3A01%3A38Z&sks=b&skv=2018-11-09&sig=Zc6ZgpDLII8DK6FmLKgXPr2j68wrVZlqMczSgoB1sl0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1MywibmJmIjoxNzk2MTY5NzUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JAd4wSlo2Ga_rtAW2s0sBSII1047eJ0QcFHCHg4gi0Y&response-content-disposition=attachment%3B%20filename%3Dmame0289b_x64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "pcsx2": {
-  "url": "https://pcsx2.net/downloads/",
+  "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.8.2/pcsx2-v2.8.2-windows-x64-Qt.7z",
   "status": 200,
-  "finalUrl": "https://pcsx2.net/downloads/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/15379620/2ff4935a-202b-4d16-9a00-2310ba2e332f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A56%3A13Z&rscd=attachment%3B+filename%3Dpcsx2-v2.8.2-windows-x64-Qt.7z&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A55%3A19Z&ske=2026-12-02T00%3A56%3A13Z&sks=b&skv=2018-11-09&sig=lq20WXPgVa%2BQ6BmaEWS3SCGGs2t3LXcu1m9hQ4RdvXo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1OSwibmJmIjoxNzk2MTY5NzU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.46kmou9HVGZBOAKfb2o9HcCZRP2qFq1Klrt0BmgexIg&response-content-disposition=attachment%3B%20filename%3Dpcsx2-v2.8.2-windows-x64-Qt.7z&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "playnite": {
-  "url": "https://playnite.link/",
+  "url": "https://github.com/JosefNemec/Playnite/releases/download/10.66/Playnite1066.exe",
   "status": 200,
-  "finalUrl": "https://playnite.link/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/86182490/b75b23d9-4f5a-4177-87f7-17cfbc0f4b40?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A47%3A57Z&rscd=attachment%3B+filename%3DPlaynite1066.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A47%3A56Z&ske=2026-12-02T00%3A47%3A57Z&sks=b&skv=2018-11-09&sig=9e4IPdOkM2IQ1hcLtGNAdLDP8M%2FoxR0tRyiychzpf6g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM2MCwibmJmIjoxNzk2MTY5NzYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.x9zD8rrrWwQV5dWrqYMH6iCH8xAT-SJY3cj4oOsqxJM&response-content-disposition=attachment%3B%20filename%3DPlaynite1066.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "ppsspp": {
-  "url": "https://www.ppsspp.org/download/",
+  "url": "https://www.ppsspp.org/files/1_20_4/ppsspp_win.zip",
   "status": 200,
-  "finalUrl": "https://www.ppsspp.org/download/",
+  "finalUrl": "https://www.ppsspp.org/files/1_20_4/ppsspp_win.zip",
   "pass": true
  },
  "retroarch": {
-  "url": "https://www.retroarch.com/?page=platforms",
+  "url": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch-Win64-setup.exe",
   "status": 200,
-  "finalUrl": "https://www.retroarch.com/platforms.html",
+  "finalUrl": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch-Win64-setup.exe",
   "pass": true
  },
  "steam": {
-  "url": "https://store.steampowered.com/about/",
+  "url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
   "status": 200,
-  "finalUrl": "https://store.steampowered.com/about/",
+  "finalUrl": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
   "pass": true
  },
  "ubisoft-connect": {
-  "url": "https://www.ubisoft.com/en-us/ubisoft-connect/download",
+  "url": "https://static3.cdn.ubi.com/orbit/launcher_installer/UbisoftConnectInstaller.exe",
   "status": 200,
-  "finalUrl": "https://www.ubisoft.com/en-us/ubisoft-connect/download",
+  "finalUrl": "https://static3.cdn.ubi.com/orbit/launcher_installer/UbisoftConnectInstaller.exe",
   "pass": true
  },
  "android-studio": {
@@ -887,99 +885,99 @@
   "pass": true
  },
  "code-blocks": {
-  "url": "https://www.codeblocks.org/downloads/",
+  "url": "https://downloads.sourceforge.net/project/codeblocks/Binaries/25.03/Windows/codeblocks-25.03mingw-setup.exe",
   "status": 200,
-  "finalUrl": "https://www.codeblocks.org/downloads/",
+  "finalUrl": "https://downloads.sourceforge.net/project/codeblocks/Binaries/25.03/Windows/codeblocks-25.03mingw-setup.exe",
   "pass": true
  },
  "dbeaver-community": {
-  "url": "https://dbeaver.io/download/",
+  "url": "https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe",
   "status": 200,
-  "finalUrl": "https://dbeaver.io/download/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/44662669/75dc4cdd-f071-4c6d-8e52-716e0df8355c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A48%3A49Z&rscd=attachment%3B+filename%3Ddbeaver-ce-26.3.0-windows-x86_64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A48%3A05Z&ske=2026-12-02T00%3A48%3A49Z&sks=b&skv=2018-11-09&sig=N8GVjcH1bCXE2RDaLpiH0cgtRbatZ3lZ3ZlffeugtKE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM0NSwibmJmIjoxNzk2MTY5NzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DbNQBk76hB7C531kgVTIrPRwnFG7h0MLQEORwT-mmWE&response-content-disposition=attachment%3B%20filename%3Ddbeaver-ce-26.3.0-windows-x86_64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "eclipse-ide": {
-  "url": "https://www.eclipse.org/downloads/",
+  "url": "https://www.eclipse.org/downloads/download.php?file=/oomph/epp/2025-12/R/eclipse-inst-jre-win64.exe&mirror_id=1",
   "status": 200,
-  "finalUrl": "https://www.eclipse.org/downloads/",
+  "finalUrl": "https://download.eclipse.org/oomph/epp/2025-12/R/eclipse-inst-jre-win64.exe",
   "pass": true
  },
  "git": {
-  "url": "https://git-scm.com/downloads",
+  "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
   "status": 200,
-  "finalUrl": "https://git-scm.com/downloads/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/23216272/4f173b0b-ac0c-435c-b212-526f4b8be48f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A59%3A36Z&rscd=attachment%3B+filename%3DGit-2.56.1.2-64-bit.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A59%3A03Z&ske=2026-12-02T00%3A59%3A36Z&sks=b&skv=2018-11-09&sig=n3I6USztap80FXazh8ZtTatYyo0QWYPy7ZRtmhfB%2FHY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTQ3MSwibmJmIjoxNzk2MTY5NjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.m_fc6mVZTPguw-xv0-PKsFdn46PQmCK0m7LmmgxWX8g&response-content-disposition=attachment%3B%20filename%3DGit-2.56.1.2-64-bit.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "intellij-idea-community": {
-  "url": "https://www.jetbrains.com/idea/download/",
+  "url": "https://download.jetbrains.com/idea/idea-2025.3.exe",
   "status": 200,
-  "finalUrl": "https://www.jetbrains.com/idea/download/",
+  "finalUrl": "https://download-cdn.jetbrains.com/idea/idea-2025.3.exe?Signature=JYhSd2qEm1E7sRmbQQG6fsR5ytAAD0LFVVdQW3HQPrIljb2nwSOCBxbnm-YTYlfqdSWUQb0Iv4NV-lZaNM2Da95kqZSfY4WTdQk2R4APDWBsAO~-NKgwN~FkQQ8tVyNtQY3ySsZEumVedHIqXN226kJZYGpHR0LSHTdmmAh9OZrPOcyrRm2AYxsEOBq8hSgLO5rMUSZGrzvkFQ3T8OaGK0GkR5~O6cKi5C7FFBJYrGGGF29bRzOb3iGZ0jbeVPt05EQ0wmTWjz5GLH-HnXWeuFECTwzCrDKnN-50eP3Ya6rOxk24LRDuzLABGy9hKUivHOVN1QnTANaBtGqUvB2ZCw__&Key-Pair-Id=K2PI9GMSMWJY0&Expires=1796256150",
   "pass": true
  },
  "nodejs": {
-  "url": "https://nodejs.org/en/download",
+  "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
   "status": 200,
-  "finalUrl": "https://nodejs.org/en/download",
+  "finalUrl": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
   "pass": true
  },
  "postman": {
-  "url": "https://www.postman.com/downloads/",
+  "url": "https://dl.pstmn.io/download/latest/win64",
   "status": 200,
-  "finalUrl": "https://www.postman.com/downloads/",
+  "finalUrl": "https://dl.pstmn.io/download/latest/win64",
   "pass": true
  },
  "python": {
-  "url": "https://www.python.org/downloads/",
+  "url": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe",
   "status": 200,
-  "finalUrl": "https://www.python.org/downloads/",
+  "finalUrl": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe",
   "pass": true
  },
  "visual-studio-code": {
-  "url": "https://code.visualstudio.com/Download",
+  "url": "https://update.code.visualstudio.com/latest/win32-x64-user/stable",
   "status": 200,
-  "finalUrl": "https://code.visualstudio.com/Download",
+  "finalUrl": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/VSCodeUserSetup-x64-1.148.0.exe",
   "pass": true
  },
  "visual-studio-community": {
-  "url": "https://visualstudio.microsoft.com/downloads/",
+  "url": "https://aka.ms/vs/17/release/vs_community.exe",
   "status": 200,
-  "finalUrl": "https://visualstudio.microsoft.com/downloads/",
+  "finalUrl": "https://download.visualstudio.microsoft.com/download/pr/95995f57-8355-4ff5-8d90-a7e1669fb3b3/051dffb68c39b9a4f15b830fdae8d08dd5620369e923262c46f27e07a428a68c/vs_Community.exe",
   "pass": true
  },
  "vscodium": {
-  "url": "https://vscodium.com/",
+  "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
   "status": 200,
-  "finalUrl": "https://vscodium.com/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/144590939/93ae20e9-e9ce-4501-bc63-b67ff3b845fc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A56%3A58Z&rscd=attachment%3B+filename%3DVSCodiumUserSetup-x64-1.143.17232.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A15Z&ske=2026-12-02T00%3A56%3A58Z&sks=b&skv=2018-11-09&sig=y9xbUsNtEMzjgmPV8uC6LY5JGzffuTdCWtTMlDsTw98%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM2NywibmJmIjoxNzk2MTY5NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.40PR0Z0LVx4GZOwElUDEKhHbm-OI807tVWonlcC2q2M&response-content-disposition=attachment%3B%20filename%3DVSCodiumUserSetup-x64-1.143.17232.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "winmerge": {
-  "url": "https://winmerge.org/downloads/",
+  "url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-Setup.exe",
   "status": 200,
-  "finalUrl": "https://winmerge.org/downloads/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/26494018/c712617f-1007-457f-ada3-121e45f34df1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A48%3A21Z&rscd=attachment%3B+filename%3DWinMerge-2.16.60.2-x64-Setup.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A47%3A52Z&ske=2026-12-02T00%3A48%3A21Z&sks=b&skv=2018-11-09&sig=BeqjPwu7ArvXPNZq9odi0h0WoGXq76tiePhA%2Fhzz%2F3g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU1OSwibmJmIjoxNzk2MTY5NzU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.46kmou9HVGZBOAKfb2o9HcCZRP2qFq1Klrt0BmgexIg&response-content-disposition=attachment%3B%20filename%3DWinMerge-2.16.60.2-x64-Setup.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "xampp": {
-  "url": "https://www.apachefriends.org/download.html",
+  "url": "https://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.5.13/xampp-windows-x64-8.5.13-0-VS17-installer.exe",
   "status": 200,
-  "finalUrl": "https://www.apachefriends.org/download.html",
+  "finalUrl": "https://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.5.13/xampp-windows-x64-8.5.13-0-VS17-installer.exe",
   "pass": true
  },
  "bandicam": {
-  "url": "https://www.bandicam.com/downloads/",
+  "url": "https://dl.bandicam.com/BDCamSetup.exe",
   "status": 200,
-  "finalUrl": "https://www.bandicam.com/downloads/",
+  "finalUrl": "https://dl.bandicam.com/BDCamSetup.exe",
   "pass": true
  },
  "camstudio": {
-  "url": "https://camstudio.org/",
+  "url": "https://camstudio.org/assets/current-version/CamStudio-x64.exe",
   "status": 200,
-  "finalUrl": "https://camstudio.org/",
+  "finalUrl": "https://camstudio.org/assets/current-version/CamStudio-x64.exe",
   "pass": true
  },
  "debut-video-capture": {
-  "url": "https://www.nchsoftware.com/capture/index.html",
+  "url": "https://www.nchsoftware.com/capture/debutsetup.exe",
   "status": 200,
-  "finalUrl": "https://www.nchsoftware.com/capture/index.html",
+  "finalUrl": "https://www.nchsoftware.com/capture/debutsetup.exe",
   "pass": true
  },
  "flashback-express": {
@@ -1007,9 +1005,9 @@
   "pass": true
  },
  "obs-studio": {
-  "url": "https://obsproject.com/download",
+  "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
   "status": 200,
-  "finalUrl": "https://obsproject.com/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/13233158/2c90cbe3-bd3d-4cb8-8e5c-f4c070f8e2e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A53%3A46Z&rscd=attachment%3B+filename%3DOBS-Studio-33.0.3-Windows-x64-Installer.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A53%3A29Z&ske=2026-12-02T00%3A53%3A46Z&sks=b&skv=2018-11-09&sig=qa8%2B5T0N76nxZeJWEV1eM605aJ9vrvTnALHn84IZVoI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1NywibmJmIjoxNzk2MTY5NzU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Kl4iLUwcSptqmmbmc-HUGzfmG-1SgAgdANXcb75a6jI&response-content-disposition=attachment%3B%20filename%3DOBS-Studio-33.0.3-Windows-x64-Installer.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "screenpal": {
@@ -1019,9 +1017,9 @@
   "pass": true
  },
  "sharex": {
-  "url": "https://getsharex.com/downloads",
+  "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
   "status": 200,
-  "finalUrl": "https://getsharex.com/downloads",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/13428264/f9958489-9185-44e5-b1ab-52cb1af829ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A55%3A37Z&rscd=attachment%3B+filename%3DShareX-22.5.0-setup-x64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A55%3A10Z&ske=2026-12-02T00%3A55%3A37Z&sks=b&skv=2018-11-09&sig=dOYuKzrCpOAlsqIlEXv%2FjjbNGIdcY0zTBnaOlvYrDgU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzI5MiwibmJmIjoxNzk2MTY5NjkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Q7DKUXgjbOB-fXCD3QIiKBks9JI86y9GklVLzLx7NkQ&response-content-disposition=attachment%3B%20filename%3DShareX-22.5.0-setup-x64.exe&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "streamlabs-desktop": {
@@ -1031,9 +1029,9 @@
   "pass": true
  },
  "aomei-backupper-standard": {
-  "url": "https://www.ubackup.com/download.html",
+  "url": "https://go.ubackup.com/dl/adb/AOMEIBackupperStd.exe",
   "status": 200,
-  "finalUrl": "https://www.ubackup.com/download.html",
+  "finalUrl": "https://dl.ubackup.com/adb/AOMEIBackupperStd.exe?cfv=09277725u.0&deid=a8d7f4ee-c044-4a36-ba8a-71692f84a960",
   "pass": true
  },
  "cobian-reflector": {
@@ -1044,39 +1042,39 @@
   "fixed": true
  },
  "dropbox": {
-  "url": "https://www.dropbox.com/downloading",
+  "url": "https://www.dropbox.com/download?plat=win&type=full",
   "status": 200,
-  "finalUrl": "https://www.dropbox.com/install?auto_show_streamline_sign_in_modal=true",
+  "finalUrl": "https://edge.dropboxstatic.com/dbx-releng/client/omaha4/Dropbox%20281.4.5455%20Offline%20Installer.x64.exe",
   "pass": true
  },
  "duplicati": {
-  "url": "https://duplicati.com/download",
+  "url": "https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi",
   "status": 200,
-  "finalUrl": "https://duplicati.com/download",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/22636263/f6739c12-8032-4bad-8cc9-3a4855f88047?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A49%3A32Z&rscd=attachment%3B+filename%3Dduplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A48%3A57Z&ske=2026-12-02T00%3A49%3A32Z&sks=b&skv=2018-11-09&sig=G1cVb27%2BnnmeGu0In3fX05VTkuRyWW0HVTTy3Z%2BOfM4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM0NSwibmJmIjoxNzk2MTY5NzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DbNQBk76hB7C531kgVTIrPRwnFG7h0MLQEORwT-mmWE&response-content-disposition=attachment%3B%20filename%3Dduplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "freefilesync": {
-  "url": "https://freefilesync.org/download.php",
+  "url": "https://freefilesync.org/download/FreeFileSync_14.13_Windows_Setup.exe",
   "status": 200,
-  "finalUrl": "https://freefilesync.org/download.php",
+  "finalUrl": "https://freefilesync.org/get_file.static.php?hash=75dae8a3ebb54cf97b32455f577d0855",
   "pass": true
  },
  "google-drive-for-desktop": {
-  "url": "https://www.google.com/drive/download/",
+  "url": "https://dl.google.com/drive-file-stream/GoogleDriveSetup.exe",
   "status": 200,
-  "finalUrl": "https://workspace.google.com/products/drive/#download",
+  "finalUrl": "https://dl.google.com/drive-file-stream/GoogleDriveSetup.exe",
   "pass": true
  },
  "mega-desktop-app": {
-  "url": "https://mega.nz/desktop",
+  "url": "https://mega.nz/MEGAsyncSetup64.exe",
   "status": 200,
-  "finalUrl": "https://mega.io/desktop",
+  "finalUrl": "https://mega.nz/MEGAsyncSetup64.exe",
   "pass": true
  },
  "microsoft-onedrive": {
-  "url": "https://www.microsoft.com/en-us/microsoft-365/onedrive/download",
+  "url": "https://go.microsoft.com/fwlink/?linkid=844652",
   "status": 200,
-  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/onedrive/download",
+  "finalUrl": "https://oneclient.sfx.ms/Win/Installers/26.212.1029.0006/amd64/OneDriveSetup.exe",
   "pass": true
  },
  "pcloud-drive": {
@@ -1092,9 +1090,9 @@
   "pass": true
  },
  "syncthing": {
-  "url": "https://syncthing.net/downloads/",
+  "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-amd64-v2.1.7.zip",
   "status": 200,
-  "finalUrl": "https://syncthing.net/downloads/",
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/14712850/54671e04-713b-475f-bd14-381474489fc6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A44%3A19Z&rscd=attachment%3B+filename%3Dsyncthing-windows-amd64-v2.1.7.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A44%3A07Z&ske=2026-12-02T00%3A44%3A19Z&sks=b&skv=2018-11-09&sig=EBsq3S5YTrFqvhtMfGTLEvh5%2BHj9%2Fgr5PGqi0ETWl0M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MTU2NCwibmJmIjoxNzk2MTY5NzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tCdKEHccRcoLHqM9ksjp5TLW-dONT907VAGZe0Luwww&response-content-disposition=attachment%3B%20filename%3Dsyncthing-windows-amd64-v2.1.7.zip&response-content-type=application%2Foctet-stream",
   "pass": true
  },
  "vlc-media-player": {

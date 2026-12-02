@@ -48,8 +48,8 @@ with sync_playwright() as pw:
     page.goto(BASE + "/software/mozilla-firefox", wait_until="networkidle")
     check("detail page has the honest line", "Official download from the developer" in page.content())
     dl = page.locator("a.dl-btn.big")
-    check("detail download button is the official URL",
-          (dl.get_attribute("href") or "").startswith("https://www.mozilla.org/"),
+    check("detail download button goes through the SoftBazaar gateway",
+          (dl.get_attribute("href") or "") == "/get/mozilla-firefox",
           dl.get_attribute("href") or "")
     check("detail page shows similar software", "Similar software" in page.content())
     page.screenshot(path=f"{SHOTS}/detail-firefox-1440.png")

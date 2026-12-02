@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LicenseBadge, DownloadArrow } from "../../components/SoftwareCard";
+import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, isPaidLicense } from "../../components/SoftwareCard";
 import SearchBox from "../../components/SearchBox";
 import AppTile from "../../components/AppTile";
 import CardGrid from "../../components/CardGrid";
@@ -41,12 +41,16 @@ function FeaturedRow({ entry }) {
         <LicenseBadge license={entry.license} />
         <a
           className="dl-btn"
-          href={entry.downloadUrl}
+          href={downloadHref(entry)}
           target="_blank"
           rel="noopener"
-          aria-label={`Download ${entry.name} from the developer`}
+          aria-label={
+            isPaidLicense(entry.license)
+              ? `Get ${entry.name} from the official site`
+              : `Download ${entry.name} from the developer`
+          }
         >
-          <DownloadArrow /> Download
+          <DownloadArrow /> {downloadLabel(entry)}
         </a>
       </div>
     </div>
@@ -85,8 +89,8 @@ function PromiseBand({ siteName }) {
             <h3>Official sources only</h3>
             <p>
               {siteName} never hosts, repackages or bundles files. Every
-              Download button goes straight to the developer&apos;s own
-              servers and brings you their file untouched — exactly as
+              Download button brings you the developer&apos;s own file,
+              straight from their servers and untouched — exactly as
               safe as downloading from the developer&apos;s own website.
             </p>
           </div>
