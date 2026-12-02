@@ -1,4 +1,6 @@
 import { getSettings } from "../../../lib/settings";
+import ContactBand from "../../../components/ContactBand";
+import NewsletterForm from "../../../components/NewsletterForm";
 
 export const metadata = {
   title: "Contact",
@@ -41,6 +43,16 @@ export default async function ContactPage() {
           If your software is listed here and you would like the entry changed
           or removed, write to us and we will act on it promptly.
         </p>
+        <h2>The weekly shelf letter</h2>
+        <p>
+          Prefer to hear about new titles by email? Join the weekly letter —
+          one short email a week with the best new additions, and nothing
+          else.
+        </p>
+        <NewsletterForm source="contact" />
+      </div>
+      <div style={{ marginTop: 36 }}>
+        <ContactBand compact heading="Send a message instead" />
       </div>
     </div>
   );

@@ -5,6 +5,9 @@ import AppTile from "../../components/AppTile";
 import CardGrid from "../../components/CardGrid";
 import PickRail from "../../components/PickRail";
 import AdSlot from "../../components/AdSlot";
+import ContactBand from "../../components/ContactBand";
+import NewsletterForm from "../../components/NewsletterForm";
+import SoftwareCard from "../../components/SoftwareCard";
 import { CATEGORIES } from "../../lib/categories";
 import { getActiveSoftware, getFeatured, getTrending } from "../../lib/software";
 import { getSettings } from "../../lib/settings";
@@ -126,11 +129,53 @@ function PromiseBand({ siteName }) {
   );
 }
 
+// The newest shelf: catalog order is addition order (new titles are
+// appended — most recently the 22 paid names), so the last entries of
+// the active list are the newest arrivals.
+function NewlyAdded({ entries }) {
+  if (!entries.length) return null;
+  return (
+    <section className="shelf wrap">
+      <div className="shelf-head">
+        <h2>Newly added</h2>
+        <span className="count">Fresh on the shelves</span>
+      </div>
+      <div className="grid">
+        {entries.map((e) => (
+          <SoftwareCard key={e.slug} entry={e} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+// The newsletter strip: one honest line about the letter and the
+// signup form. The list is the asset — addresses are stored for the
+// owner; no mail is sent by the site itself.
+function NewsletterStrip() {
+  return (
+    <section className="nl-strip wrap" aria-label="Newsletter signup">
+      <div className="nl-inner">
+        <div>
+          <h2>The weekly shelf letter</h2>
+          <p>
+            One short email a week: the best new titles shelved here, and
+            nothing else. No spam, no selling your address — leave any
+            time with one click in the letter itself.
+          </p>
+        </div>
+        <NewsletterForm source="strip" />
+      </div>
+    </section>
+  );
+}
+
 export default async function HomePage() {
   const settings = await getSettings();
   const all = await getActiveSoftware();
   const featured = await getFeatured();
   const trending = await getTrending();
+  const newlyAdded = [...all].slice(-12).reverse();
   const shelves = CATEGORIES.map((c) => ({
     cat: c,
     entries: all.filter((s) => s.category === c.slug),
@@ -213,6 +258,12 @@ export default async function HomePage() {
           />
         ))}
       </div>
+
+      <NewlyAdded entries={newlyAdded} />
+
+      <ContactBand />
+
+      <NewsletterStrip />
 
       <PromiseBand siteName={settings.siteName} />
     </>

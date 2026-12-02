@@ -3,8 +3,13 @@ import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
 import SoftwareCard, { LicenseBadge, DownloadArrow, isPaidLicense, downloadHref } from "../../../../components/SoftwareCard";
+import ReviewSection from "../../../../components/ReviewSection";
+import ShareRow from "../../../../components/ShareRow";
 import { categoryBySlug } from "../../../../lib/categories";
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
+import { getApprovedReviews } from "../../../../lib/store";
+import { rivalsFor } from "../../../../lib/rivals";
+import { SITE_URL } from "../../../../lib/site";
 
 export async function generateMetadata({ params }) {
   const entry = await getSoftwareBySlug(params.slug);
@@ -25,12 +30,45 @@ export default async function SoftwarePage({ params }) {
   if (!entry) notFound();
   const cat = categoryBySlug(entry.category);
   const all = await getActiveSoftware();
-  const similar = all
-    .filter((s) => s.category === entry.category && s.slug !== entry.slug)
-    .slice(0, 4);
+  const bySlug = new Map(all.map((s) => [s.slug, s]));
+  // Alternatives: hand-mapped genuine rivals first, then the rest of the
+  // category — real catalog titles only, never the title itself.
+  const rivalSlugs = rivalsFor(entry.slug).filter((s) => bySlug.has(s));
+  const seen = new Set([entry.slug, ...rivalSlugs]);
+  const alternatives = [
+    ...rivalSlugs.map((s) => bySlug.get(s)),
+    ...all.filter((s) => s.category === entry.category && !seen.has(s.slug)),
+  ].slice(0, 8);
+  const reviews = await getApprovedReviews(entry.slug);
+  const average = reviews.length
+    ? reviews.reduce((a, r) => a + r.rating, 0) / reviews.length
+    : 0;
+  const pageUrl = `${SITE_URL}/software/${entry.slug}`;
+  // Aggregate rating markup is emitted ONLY when at least one approved,
+  // genuinely submitted review exists — never seeded, never estimated.
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: entry.name,
+    applicationCategory: cat ? cat.name : undefined,
+    operatingSystem: entry.platforms.join(", "),
+    ...(reviews.length
+      ? {
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: Number(average.toFixed(1)),
+            reviewCount: reviews.length,
+          },
+        }
+      : {}),
+  };
 
   return (
     <div className="wrap">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <p className="crumb">
         <Link href="/">Home</Link>
         {cat ? (
@@ -98,6 +136,24 @@ export default async function SoftwarePage({ params }) {
               <dt>License</dt>
               <dd>{entry.license}</dd>
             </div>
+            {entry.version ? (
+              <div>
+                <dt>Version</dt>
+                <dd>{entry.version}</dd>
+              </div>
+            ) : null}
+            {entry.fileSize ? (
+              <div>
+                <dt>Download size</dt>
+                <dd>{entry.fileSize}</dd>
+              </div>
+            ) : null}
+            {entry.windowsVersions ? (
+              <div>
+                <dt>Windows</dt>
+                <dd>{entry.windowsVersions}</dd>
+              </div>
+            ) : null}
             <div>
               <dt>Platforms</dt>
               <dd>{entry.platforms.join(", ")}</dd>
@@ -122,17 +178,30 @@ export default async function SoftwarePage({ params }) {
             </div>
           </dl>
           <AdSlot variant="sidebar" />
+          <p className="report-line">
+            Something wrong with this listing?{" "}
+            <Link href={`/report?software=${entry.slug}`}>Report an issue</Link>
+          </p>
         </aside>
       </div>
 
-      {similar.length ? (
+      <ShareRow name={entry.name} url={pageUrl} />
+
+      <ReviewSection
+        slug={entry.slug}
+        softwareName={entry.name}
+        reviews={reviews}
+        average={average}
+      />
+
+      {alternatives.length ? (
         <section className="shelf">
           <div className="shelf-head">
-            <h2>Similar software</h2>
+            <h2>Alternatives to {entry.name}</h2>
             {cat ? <Link href={`/category/${cat.slug}`}>See all {cat.name}</Link> : null}
           </div>
           <div className="grid">
-            {similar.map((e) => (
+            {alternatives.map((e) => (
               <SoftwareCard key={e.slug} entry={e} />
             ))}
           </div>
