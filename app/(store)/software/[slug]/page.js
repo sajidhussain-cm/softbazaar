@@ -2,7 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
-import SoftwareCard, { LicenseBadge, DownloadArrow, isPaidLicense, downloadHref, downloadTarget, downloadRel } from "../../../../components/SoftwareCard";
+import SoftwareCard, { LicenseBadge, isPaidLicense, entryButtonProps } from "../../../../components/SoftwareCard";
+import DownloadButton from "../../../../components/DownloadButton";
 import ReviewSection from "../../../../components/ReviewSection";
 import ShareRow from "../../../../components/ShareRow";
 import { categoryBySlug } from "../../../../lib/categories";
@@ -26,7 +27,10 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function SoftwarePage({ params }) {
-  const entry = await getSoftwareBySlug(params.slug);
+  const [entry, reviews] = await Promise.all([
+    getSoftwareBySlug(params.slug),
+    getApprovedReviews(params.slug),
+  ]);
   if (!entry) notFound();
   const cat = categoryBySlug(entry.category);
   const all = await getActiveSoftware();
@@ -39,7 +43,6 @@ export default async function SoftwarePage({ params }) {
     ...rivalSlugs.map((s) => bySlug.get(s)),
     ...all.filter((s) => s.category === entry.category && !seen.has(s.slug)),
   ].slice(0, 8);
-  const reviews = await getApprovedReviews(entry.slug);
   const average = reviews.length
     ? reviews.reduce((a, r) => a + r.rating, 0) / reviews.length
     : 0;
@@ -110,12 +113,7 @@ export default async function SoftwarePage({ params }) {
           ) : null}
         </div>
         <aside className="dl-card" aria-label={`Download ${entry.name}`}>
-          <a className="dl-btn big" href={downloadHref(entry)} target={downloadTarget(entry)} rel={downloadRel(entry)}>
-            <DownloadArrow />{" "}
-            {isPaidLicense(entry.license)
-              ? `Get ${entry.name} from the official site`
-              : `Download ${entry.name}`}
-          </a>
+          <DownloadButton {...entryButtonProps(entry)} big />
           <p className="honest">
             Official download from the developer — always the latest safe version.
           </p>
@@ -169,11 +167,28 @@ export default async function SoftwarePage({ params }) {
             <div>
               <dt>Price</dt>
               <dd>
-                {entry.license === "Paid"
-                  ? "Paid"
-                  : entry.license === "Paid · Free Trial"
-                    ? "Paid — free trial available"
-                    : "Free"}
+                {entry.price ? (
+                  <>
+                    {entry.price}
+                    <span className="price-note">
+                      {" "}
+                      — checked Dec 2026 on{" "}
+                      {entry.priceUrl ? (
+                        <a href={entry.priceUrl} target="_blank" rel="noopener">
+                          the developer&rsquo;s pricing page
+                        </a>
+                      ) : (
+                        "the developer's pricing page"
+                      )}
+                    </span>
+                  </>
+                ) : entry.license === "Paid" ? (
+                  "Paid"
+                ) : entry.license === "Paid · Free Trial" ? (
+                  "Paid — free trial available"
+                ) : (
+                  "Free"
+                )}
               </dd>
             </div>
           </dl>

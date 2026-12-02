@@ -25,7 +25,7 @@ export default async function ReportPage({ searchParams }) {
       <ContactBand
         compact
         defaultType="report"
-        defaultSoftware={entry ? entry.slug : ""}
+        defaultSoftware={entry ? entry.name : ""}
         heading={
           entry
             ? `Report an issue with ${entry.name}`

@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, downloadTarget, downloadRel, isPaidLicense } from "../../components/SoftwareCard";
+import { LicenseBadge, entryButtonProps, isPaidLicense } from "../../components/SoftwareCard";
+import DownloadButton from "../../components/DownloadButton";
 import SearchBox from "../../components/SearchBox";
 import AppTile from "../../components/AppTile";
 import CardGrid from "../../components/CardGrid";
@@ -14,13 +15,16 @@ import { getSettings } from "../../lib/settings";
 
 export const metadata = { alternates: { canonical: "/" } };
 
-function Shelf({ title, entries, href }) {
+function Shelf({ title, entries, href, total }) {
   if (!entries.length) return null;
+  // The count is the CATEGORY TOTAL, never the number of cards on
+  // show (retest N3: shelves labelled "8 titles" over 12-title shelves).
+  const n = typeof total === "number" ? total : entries.length;
   return (
     <section className="shelf wrap">
       <div className="shelf-head">
         <h2>{title}</h2>
-        <span className="count">{entries.length} {entries.length === 1 ? "title" : "titles"}</span>
+        <span className="count">{n} {n === 1 ? "title" : "titles"}</span>
         {href ? <Link href={href}>See all →</Link> : null}
       </div>
       <CardGrid entries={entries} />
@@ -44,19 +48,8 @@ function PickCard({ entry }) {
       </Link>
       <div className="pick-bottom">
         <LicenseBadge license={entry.license} />
-        <a
-          className="dl-btn"
-          href={downloadHref(entry)}
-          target={downloadTarget(entry)}
-          rel={downloadRel(entry)}
-          aria-label={
-            isPaidLicense(entry.license)
-              ? `Get ${entry.name} from the official site`
-              : `Download ${entry.name} from the developer`
-          }
-        >
-          <DownloadArrow /> {downloadLabel(entry)}
-        </a>
+        {entry.price ? <span className="card-price">{entry.price}</span> : null}
+        <DownloadButton {...entryButtonProps(entry)} />
       </div>
     </article>
   );
@@ -129,20 +122,56 @@ function PromiseBand({ siteName }) {
   );
 }
 
-// The newest shelf: catalog order is addition order (new titles are
-// appended — most recently the 22 paid names), so the last entries of
-// the active list are the newest arrivals.
+// The newest shelf (retest #12): ordered by the date each title
+// entered the catalog (the `added` field — catalog order breaks ties,
+// newest appends last), every card badged "Added <date>". The newest
+// batch on the shelves right now is the paid expansion, so an honest
+// mix is enforced: if the latest dozen would be nearly all paid, the
+// newest FREE arrivals take some of the slots, so the shelf shows
+// what is fresh across the whole store, not one batch.
+function addedLabel(entry) {
+  if (!entry.added) return null;
+  const d = new Date(`${entry.added}T00:00:00`);
+  if (Number.isNaN(d.getTime())) return null;
+  return `Added ${d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}`;
+}
+
+function pickNewlyAdded(all, count = 12) {
+  const byNewest = all
+    .map((e, i) => ({ e, i }))
+    .sort((x, y) =>
+      String(y.e.added || "").localeCompare(String(x.e.added || "")) || y.i - x.i
+    )
+    .map(({ e }) => e);
+  const picked = byNewest.slice(0, count);
+  const freeIn = picked.filter((e) => !isPaidLicense(e.license)).length;
+  if (freeIn < 4) {
+    const pickedSlugs = new Set(picked.map((e) => e.slug));
+    const newestFree = byNewest.filter(
+      (e) => !isPaidLicense(e.license) && !pickedSlugs.has(e.slug)
+    );
+    let need = 4 - freeIn;
+    for (let i = picked.length - 1; i >= 0 && need > 0; i--) {
+      if (isPaidLicense(picked[i].license)) {
+        picked[i] = newestFree.shift();
+        need--;
+      }
+    }
+  }
+  return picked;
+}
+
 function NewlyAdded({ entries }) {
   if (!entries.length) return null;
   return (
     <section className="shelf wrap">
       <div className="shelf-head">
         <h2>Newly added</h2>
-        <span className="count">Fresh on the shelves</span>
+        <span className="count">Fresh on the shelves — free &amp; paid</span>
       </div>
       <div className="grid">
         {entries.map((e) => (
-          <SoftwareCard key={e.slug} entry={e} />
+          <SoftwareCard key={e.slug} entry={e} addedLabel={addedLabel(e)} />
         ))}
       </div>
     </section>
@@ -175,7 +204,7 @@ export default async function HomePage() {
   const all = await getActiveSoftware();
   const featured = await getFeatured();
   const trending = await getTrending();
-  const newlyAdded = [...all].slice(-12).reverse();
+  const newlyAdded = pickNewlyAdded(all);
   const shelves = CATEGORIES.map((c) => ({
     cat: c,
     entries: all.filter((s) => s.category === c.slug),
@@ -254,6 +283,7 @@ export default async function HomePage() {
             key={s.cat.slug}
             title={s.cat.name}
             entries={s.entries.slice(0, 8)}
+            total={s.entries.length}
             href={`/category/${s.cat.slug}`}
           />
         ))}

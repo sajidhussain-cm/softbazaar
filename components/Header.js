@@ -18,14 +18,15 @@ export default function Header({ siteName, totalCount = 0 }) {
           </span>
         </Link>
         <nav className="header-links" aria-label="Site">
+          <Link href="/all">All software</Link>
           <Link href="/#categories">Categories</Link>
           <Link href="/#featured">Featured</Link>
           <Link href="/#top-shelves">Top shelves</Link>
           <Link href="/about">About</Link>
         </nav>
-        <span className="header-pill">
+        <Link className="header-pill" href="/all" aria-label={`Browse all ${totalCount} titles`}>
           <strong>{totalCount}</strong>&nbsp;titles
-        </span>
+        </Link>
       </div>
     </header>
   );

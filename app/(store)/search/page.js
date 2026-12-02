@@ -1,6 +1,7 @@
 import SoftwareCard from "../../../components/SoftwareCard";
 import SearchBox from "../../../components/SearchBox";
 import { getActiveSoftware, searchSoftware } from "../../../lib/software";
+import { categoryBySlug } from "../../../lib/categories";
 
 export const metadata = {
   title: "Search",
@@ -11,7 +12,9 @@ export const metadata = {
 export default async function SearchPage({ searchParams }) {
   const q = (searchParams?.q || "").trim();
   const all = await getActiveSoftware();
-  const results = q ? searchSoftware(all, q) : [];
+  const results = q
+    ? searchSoftware(all, q, (slug) => categoryBySlug(slug)?.name || slug)
+    : [];
 
   return (
     <div className="wrap">

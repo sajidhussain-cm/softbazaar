@@ -16,6 +16,7 @@ export default async function sitemap() {
   });
   return [
     entry("/", 1.0, "weekly"),
+    entry("/all", 0.9, "weekly"),
     ...CATEGORIES.map((c) => entry(`/category/${c.slug}`, 0.8, "weekly")),
     ...software.map((s) => entry(`/software/${s.slug}`, 0.7)),
     entry("/guides", 0.6, "weekly"),

@@ -161,7 +161,7 @@ check("chip rail renders outside the header",
   srcOf("app/(store)/layout.js").includes("<ChipRail />") &&
   !srcOf("components/Header.js").includes("ChipRail"));
 check("anchor targets clear the sticky rail",
-  gcss.includes("scroll-margin-top: 74px"));
+  /main \[id\] \{[^}]*scroll-margin-top: 84px/.test(gcss));
 check("trending strip has no panel",
   !srcOf("app/(store)/page.js").includes("wall-panel") && !gcss.includes(".wall-panel"));
 
@@ -185,7 +185,8 @@ check("featured renders as the F2 pick rail",
   gcss.includes(".rail {") && gcss.includes("scroll-snap-type: x mandatory") &&
   gcss.includes(".pick {"));
 check("pick rail keeps the shared gateway buttons",
-  homeSrc.includes("downloadHref(entry)") && homeSrc.includes("downloadLabel(entry)"));
+  homeSrc.includes("entryButtonProps(entry)") &&
+  srcOf("components/SoftwareCard.js").includes("export function entryButtonProps"));
 check("no Browse the shelves band on the homepage",
   !homeSrc.includes("Browse the shelves") && !homeSrc.includes("cat-tile") &&
   !gcss.includes(".cat-band") && !gcss.includes(".cat-tile"));
@@ -212,10 +213,10 @@ check("card buttons route free titles through the gateway",
 check("paid buttons are honestly labelled on cards",
   srcOf("components/SoftwareCard.js").includes('"Get from official site"'));
 check("detail page button uses the shared gateway helper",
-  srcOf("app/(store)/software/[slug]/page.js").includes("downloadHref(entry)") &&
-  srcOf("app/(store)/software/[slug]/page.js").includes("from the official site"));
+  srcOf("app/(store)/software/[slug]/page.js").includes("entryButtonProps(entry)") &&
+  srcOf("components/DownloadButton.js").includes("from the official site"));
 check("home featured rows use the shared gateway helper",
-  srcOf("app/(store)/page.js").includes("downloadHref(entry)"));
+  srcOf("app/(store)/page.js").includes("entryButtonProps(entry)"));
 const auditTsv = readFileSync(path.join(root, "catalog-parts/download-audit.tsv"), "utf8").trim().split("\n");
 check("download audit covers every catalog entry", auditTsv.length === catalog.length + 1,
   `${auditTsv.length - 1} rows for ${catalog.length} entries`);
@@ -359,6 +360,67 @@ check("root layout links the manifest and registers the worker",
   const pkgJson = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8"));
   check("pg driver is a dependency", Boolean(pkgJson.dependencies && pkgJson.dependencies.pg));
 }
+
+// ── Retest-fix guards (2026-12-02) ────────────────────────────────
+// Ranked search, the /all catalogue, branded 404s, the compare tool,
+// honest price fields and the download-feedback button.
+{
+  const { searchSoftware } = await import(path.join(root, "lib/search.js"));
+  const { categoryBySlug } = await import(path.join(root, "lib/categories.js"));
+  const nameOf = (slug) => categoryBySlug(slug)?.name || slug;
+  const ve = searchSoftware(catalog, "video editor", nameOf);
+  const veCats = new Set(ve.map((e) => e.category));
+  check("search 'video editor' returns the whole Video Editing shelf",
+    ve.length >= 12 && veCats.size === 1 && veCats.has("video-editing"),
+    `${ve.length} results`);
+  const br = searchSoftware(catalog, "browser", nameOf);
+  check("search 'browser' leads with real browsers and trims the noise tail",
+    br.length <= 16 && br.slice(0, 5).every((e) => e.category === "browsers"),
+    `${br.length} results`);
+  const av = searchSoftware(catalog, "antivirus", nameOf);
+  check("search 'antivirus' leads with the Security & Antivirus shelf",
+    av.length >= 8 && av[0].category === "security-antivirus");
+  const pe = searchSoftware(catalog, "photo editor", nameOf);
+  check("search 'photo editor' returns the Photo & Design shelf",
+    pe.length >= 10 && pe.every((e) => e.category === "photo-design"));
+  check("search empty query stays empty", searchSoftware(catalog, "  ", nameOf).length === 0);
+}
+check("/all catalogue page exists with the shared browser",
+  existsSync(path.join(root, "app/(store)/all/page.js")) &&
+  srcOf("app/(store)/all/page.js").includes("CatalogBrowser"));
+check("category pages carry the shared browser (sort/filter/count)",
+  srcOf("app/(store)/category/[slug]/page.js").includes("CatalogBrowser"));
+check("branded 404s exist at root and in the store group",
+  existsSync(path.join(root, "app/not-found.js")) &&
+  existsSync(path.join(root, "app/(store)/not-found.js")) &&
+  srcOf("components/NotFoundContent.js").includes("This shelf is empty"));
+check("navigation feedback exists without a soft-404 loading boundary",
+  !existsSync(path.join(root, "app/(store)/loading.js")) &&
+  existsSync(path.join(root, "app/(store)/all/loading.js")) &&
+  existsSync(path.join(root, "components/NavProgress.js")) &&
+  srcOf("app/(store)/layout.js").includes("NavProgress"));
+check("compare-any-two tool is wired into /compare",
+  srcOf("app/(store)/compare/page.js").includes("ComparePicker") &&
+  existsSync(path.join(root, "components/ComparePicker.js")));
+check("download button carries click feedback + fallback link",
+  srcOf("components/DownloadButton.js").includes("use this direct link") &&
+  srcOf("components/DownloadButton.js").includes("official download page"));
+check("header pill links to /all",
+  srcOf("components/Header.js").includes('className="header-pill" href="/all"'));
+check("sitemap includes /all",
+  srcOf("app/sitemap.js").includes('entry("/all"'));
+check("every paid price carries its official pricing page",
+  catalog.filter((e) => e.price).every((e) => e.priceUrl && /^https:\/\//.test(e.priceUrl)));
+check("every entry carries an added date",
+  catalog.every((e) => /^\d{4}-\d{2}-\d{2}$/.test(e.added || "")));
+check("battle.net renders the real icon, not the monogram",
+  JSON.parse(readFileSync(path.join(root, "catalog-parts/icon-manifest.json"), "utf8"))["battle-net"]?.file === "/icons/battle-net.png" &&
+  existsSync(path.join(root, "public/icons/battle-net.png")));
+check("document reads carry the TTL cache (perf fix)",
+  srcOf("lib/db.js").includes("DOC_TTL_MS"));
+check("function region pinned near the database",
+  existsSync(path.join(root, "vercel.json")) &&
+  readFileSync(path.join(root, "vercel.json"), "utf8").includes("\"bom1\""));
 
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {

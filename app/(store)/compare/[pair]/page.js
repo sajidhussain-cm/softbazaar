@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
-import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, downloadTarget, downloadRel, isPaidLicense } from "../../../../components/SoftwareCard";
-import { comparisonBySlug, comparisonSlug } from "../../../../lib/comparisons";
-import { getSoftwareBySlug } from "../../../../lib/software";
+import { LicenseBadge, entryButtonProps } from "../../../../components/SoftwareCard";
+import DownloadButton from "../../../../components/DownloadButton";
+import { COMPARISONS, comparisonBySlug, comparisonSlug } from "../../../../lib/comparisons";
+import { GUIDES } from "../../../../lib/guides";
+import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
+import { Byline, readingMinutes } from "../../guides/[slug]/page";
 
 export async function generateMetadata({ params }) {
   const c = comparisonBySlug(params.pair);
@@ -19,6 +22,7 @@ export async function generateMetadata({ params }) {
 }
 
 function priceLabel(entry) {
+  if (entry.price) return entry.price;
   if (entry.license === "Paid") return "Paid";
   if (entry.license === "Paid · Free Trial") return "Paid — free trial available";
   return "Free";
@@ -30,6 +34,9 @@ export default async function ComparePage({ params }) {
   const a = await getSoftwareBySlug(c.a);
   const b = await getSoftwareBySlug(c.b);
   if (!a || !b) notFound();
+  const all = await getActiveSoftware();
+  const names = new Map(all.map((e) => [e.slug, e.name]));
+  const nameOf = (slug) => names.get(slug) || slug;
 
   const rows = [
     ["License", a.license, b.license],
@@ -61,6 +68,10 @@ export default async function ComparePage({ params }) {
       <div className="page-head">
         <h1>{a.name} vs {b.name}</h1>
         <p>{c.intro}</p>
+        <Byline
+          date={c.date}
+          minutes={readingMinutes([c.intro, ...c.verdict].join(" "))}
+        />
       </div>
 
       <div className="vs-heads">
@@ -102,14 +113,10 @@ export default async function ComparePage({ params }) {
             <tr>
               <th scope="row">Get it</th>
               <td>
-                <a className="dl-btn" href={downloadHref(a)} target={downloadTarget(a)} rel={downloadRel(a)}>
-                  <DownloadArrow /> {isPaidLicense(a.license) ? `Get ${a.name} from the official site` : `Download ${a.name}`}
-                </a>
+                <DownloadButton {...entryButtonProps(a)} />
               </td>
               <td>
-                <a className="dl-btn" href={downloadHref(b)} target={downloadTarget(b)} rel={downloadRel(b)}>
-                  <DownloadArrow /> {isPaidLicense(b.license) ? `Get ${b.name} from the official site` : `Download ${b.name}`}
-                </a>
+                <DownloadButton {...entryButtonProps(b)} />
               </td>
             </tr>
           </tbody>
@@ -126,6 +133,44 @@ export default async function ComparePage({ params }) {
           <Link href={`/software/${b.slug}`}>{b.name}</Link>
         </p>
       </div>
+      <RelatedComparisons current={c} a={a} b={b} nameOf={nameOf} />
     </div>
+  );
+}
+
+// Related reading (retest #16/N6): the other head-to-heads, plus any
+// guide that picks either of these two titles.
+function RelatedComparisons({ current, a, b, nameOf }) {
+  const others = COMPARISONS.filter((x) => x !== current);
+  const guides = GUIDES.filter((g) =>
+    g.picks.some((p) => p.slug === a.slug || p.slug === b.slug)
+  );
+  if (!others.length && !guides.length) return null;
+  return (
+    <section className="related">
+      <h2>Keep reading</h2>
+      <div className="guide-grid">
+        {others.map((x) => (
+          <Link
+            key={comparisonSlug(x)}
+            className="guide-card"
+            href={`/compare/${comparisonSlug(x)}`}
+          >
+            <span className="guide-kicker">Head to head</span>
+            <h3>
+              {nameOf(x.a)} vs {nameOf(x.b)}
+            </h3>
+            <p>{x.intro.split(". ")[0]}.</p>
+          </Link>
+        ))}
+        {guides.map((g) => (
+          <Link key={g.slug} className="guide-card" href={`/guides/${g.slug}`}>
+            <span className="guide-kicker">{g.kicker}</span>
+            <h3>{g.title}</h3>
+            <p>{g.description}</p>
+          </Link>
+        ))}
+      </div>
+    </section>
   );
 }

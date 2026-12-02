@@ -1,4 +1,4 @@
-import { tileInitials } from "../lib/software";
+import { tileInitials } from "../lib/initials";
 
 // The app tile — v2. When the entry has a real product icon (fetched by
 // tests/fetch-icons.py into public/icons/ and recorded in

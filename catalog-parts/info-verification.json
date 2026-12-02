@@ -1,431 +1,590 @@
 {
- "7-zip": {
-  "checkedAt": "2026-12-02",
-  "version": "26.06",
-  "versionSource": "maker's own download URL: https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
-  "fileSize": "1.7 MB",
-  "fileSizeBytes": 1659704,
-  "fileSizeSource": "GitHub release asset metadata (ip7z/7zip@26.06)",
-  "windowsVersions": "Windows 11, 10, 8, 7, Vista and XP",
-  "windowsVersionsSource": "https://www.7-zip.org/ \u2014 homepage lists \"Windows 11 / 10 / 8 / 7 / Vista / XP / ...\""
- },
- "anytype": {
-  "checkedAt": "2026-12-02",
-  "version": "0.57.7",
-  "versionSource": "maker's own download URL: https://github.com/anyproto/anytype-ts/releases/download/v0.57.7/Anytype.Setup.0.57.7.exe",
-  "fileSize": "252 MB",
-  "fileSizeBytes": 251639976,
-  "fileSizeSource": "GitHub release asset metadata (anyproto/anytype-ts@v0.57.7)"
- },
- "balena-etcher": {
-  "checkedAt": "2026-12-02",
-  "version": "2.1.9",
-  "versionSource": "maker's own download URL: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9.Setup.exe",
-  "fileSize": "274 MB",
-  "fileSizeBytes": 274253464,
-  "fileSizeSource": "GitHub release asset metadata (balena-io/etcher@v2.1.9)"
- },
- "bleachbit": {
-  "checkedAt": "2026-12-02",
-  "version": "6.0.6",
-  "versionSource": "maker's own download URL: https://github.com/bleachbit/bleachbit/releases/download/v6.0.6/BleachBit-6.0.6-setup-English.exe",
-  "fileSize": "14.5 MB",
-  "fileSizeBytes": 14515616,
-  "fileSizeSource": "GitHub release asset metadata (bleachbit/bleachbit@v6.0.6)"
- },
- "clamwin": {
-  "checkedAt": "2026-12-02",
-  "version": "0.103.2.1",
-  "versionSource": "maker's own download URL: https://downloads.sourceforge.net/clamwin/clamwin-0.103.2.1-setup.exe"
- },
- "darktable": {
-  "checkedAt": "2026-12-02",
-  "version": "5.6.2",
-  "versionSource": "maker's own download URL: https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-win64.exe",
-  "fileSize": "139 MB",
-  "fileSizeBytes": 138844821,
-  "fileSizeSource": "GitHub release asset metadata (darktable-org/darktable@release-5.6.2)"
- },
- "duplicati": {
-  "checkedAt": "2026-12-02",
-  "version": "2.4.1.2",
-  "versionSource": "maker's own download URL: https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi",
-  "fileSize": "110 MB",
-  "fileSizeBytes": 110197248,
-  "fileSizeSource": "GitHub release asset metadata (duplicati/duplicati@v2.4.1.2_stable_2026-11-30)"
- },
- "ferdium": {
-  "checkedAt": "2026-12-02",
-  "version": "7.2.3",
-  "versionSource": "maker's own download URL: https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-win-AutoSetup-7.2.3-x64.exe",
-  "fileSize": "136 MB",
-  "fileSizeBytes": 135558756,
-  "fileSizeSource": "GitHub release asset metadata (ferdium/ferdium-app@v7.2.3)"
- },
- "floorp": {
-  "checkedAt": "2026-12-02",
-  "version": "12.21.4",
-  "versionSource": "maker's own download URL: https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-windows-x86_64.installer.exe",
-  "fileSize": "119 MB",
-  "fileSizeBytes": 118712304,
-  "fileSizeSource": "GitHub release asset metadata (Floorp-Projects/Floorp@v12.21.4)"
- },
- "freefilesync": {
-  "checkedAt": "2026-12-02",
-  "version": "14.13",
-  "versionSource": "maker's own download URL: https://freefilesync.org/download/FreeFileSync_14.13_Windows_Setup.exe",
-  "fileSize": "22.2 MB",
-  "fileSizeBytes": 22175208,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
- },
- "gimp": {
-  "checkedAt": "2026-12-02",
-  "version": "3.2.8",
-  "versionSource": "maker's own download URL: https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
-  "fileSize": "186 MB",
-  "fileSizeBytes": 185816224,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)",
-  "windowsVersions": "Windows 10 (1903) or newer",
-  "windowsVersionsSource": "https://www.gimp.org/downloads/ \u2014 \"Windows 10 1903 or newer\""
- },
- "git": {
-  "checkedAt": "2026-12-02",
-  "version": "2.56.1",
-  "versionSource": "maker's own download URL: https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
-  "fileSize": "75.2 MB",
-  "fileSizeBytes": 75244576,
-  "fileSizeSource": "GitHub release asset metadata (git-for-windows/git@v2.56.1.windows.2)"
- },
- "google-chrome": {
-  "checkedAt": "2026-12-02",
-  "windowsVersions": "Windows 10 and up",
-  "windowsVersionsSource": "https://support.google.com/chrome/answer/95346 \u2014 \"Windows 10 and up\""
- },
- "intellij-idea-community": {
-  "checkedAt": "2026-12-02",
-  "version": "2025.3",
-  "versionSource": "maker's own download URL: https://download.jetbrains.com/idea/idea-2025.3.exe"
- },
- "keepass": {
-  "checkedAt": "2026-12-02",
-  "version": "2.62",
-  "versionSource": "maker's own download URL: https://downloads.sourceforge.net/project/keepass/KeePass%202.x/2.62/KeePass-2.62-Setup.exe"
- },
- "keepassxc": {
-  "checkedAt": "2026-12-02",
-  "version": "2.8.0",
-  "versionSource": "maker's own download URL: https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
-  "fileSize": "69.4 MB",
-  "fileSizeBytes": 69419008,
-  "fileSizeSource": "GitHub release asset metadata (keepassxreboot/keepassxc@2.8.0)"
- },
- "krita": {
-  "checkedAt": "2026-12-02",
-  "version": "6.0.5",
-  "versionSource": "maker's own download URL: https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe",
-  "fileSize": "180 MB",
-  "fileSizeBytes": 180050976,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
- },
- "libreoffice": {
-  "checkedAt": "2026-12-02",
-  "version": "26.8.3",
-  "versionSource": "maker's own download URL: https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
-  "fileSize": "376 MB",
-  "fileSizeBytes": 376311808,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
- },
- "lmms": {
-  "checkedAt": "2026-12-02",
-  "version": "1.2.2",
-  "versionSource": "maker's own download URL: https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win64.exe",
-  "fileSize": "36.8 MB",
-  "fileSizeBytes": 36829951,
-  "fileSizeSource": "GitHub release asset metadata (LMMS/lmms@v1.2.2)"
- },
- "logseq": {
-  "checkedAt": "2026-12-02",
-  "version": "2.0.2",
-  "versionSource": "maker's own download URL: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2-nsis.exe",
-  "fileSize": "153 MB",
-  "fileSizeBytes": 152653328,
-  "fileSizeSource": "GitHub release asset metadata (logseq/logseq@2.0.2)"
- },
- "mozilla-firefox": {
-  "checkedAt": "2026-12-02",
-  "windowsVersions": "Windows 10 or later",
-  "windowsVersionsSource": "https://www.mozilla.org/en-US/firefox/system-requirements/ \u2014 \"Windows 10 or later\""
- },
- "mpc-be": {
-  "checkedAt": "2026-12-02",
-  "version": "1.9.3",
-  "versionSource": "maker's own download URL: https://github.com/Aleksoid1978/MPC-BE/releases/download/1.9.3/MPC-BE.1.9.3.x64-installer.zip",
-  "fileSize": "20.2 MB",
-  "fileSizeBytes": 20202037,
-  "fileSizeSource": "GitHub release asset metadata (Aleksoid1978/MPC-BE@1.9.3)"
- },
- "mpc-hc": {
-  "checkedAt": "2026-12-02",
-  "version": "2.8.5",
-  "versionSource": "maker's own download URL: https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe",
-  "fileSize": "23.2 MB",
-  "fileSizeBytes": 23200143,
-  "fileSizeSource": "GitHub release asset metadata (clsid2/mpc-hc@2.8.5)"
- },
- "musescore": {
-  "checkedAt": "2026-12-02",
-  "version": "4.7.7",
-  "versionSource": "maker's own download URL: https://github.com/musescore/MuseScore/releases/download/v4.7.7/MuseScore-Studio-4.7.7.261109195-x86_64.msi",
-  "fileSize": "135 MB",
-  "fileSizeBytes": 135069696,
-  "fileSizeSource": "GitHub release asset metadata (musescore/MuseScore@v4.7.7)"
- },
- "mypaint": {
-  "checkedAt": "2026-12-02",
-  "version": "2.0.1",
-  "versionSource": "maker's own download URL: https://github.com/mypaint/mypaint/releases/download/v2.0.1/mypaint-w64-2.0.1-installer.exe",
-  "fileSize": "38.8 MB",
-  "fileSizeBytes": 38782051,
-  "fileSizeSource": "GitHub release asset metadata (mypaint/mypaint@v2.0.1)"
- },
- "nodejs": {
-  "checkedAt": "2026-12-02",
-  "version": "26.14.0",
-  "versionSource": "maker's own download URL: https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
-  "fileSize": "36.5 MB",
-  "fileSizeBytes": 36524032,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
- },
- "notepad-plus-plus": {
-  "checkedAt": "2026-12-02",
-  "version": "8.9.9.1",
-  "versionSource": "maker's own download URL: https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
-  "fileSize": "7.0 MB",
-  "fileSizeBytes": 7048536,
-  "fileSizeSource": "GitHub release asset metadata (notepad-plus-plus/notepad-plus-plus@v8.9.9.1)"
- },
- "obsidian": {
-  "checkedAt": "2026-12-02",
-  "version": "1.15.1",
-  "versionSource": "maker's own download URL: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe",
-  "fileSize": "339 MB",
-  "fileSizeBytes": 339406872,
-  "fileSizeSource": "GitHub release asset metadata (obsidianmd/obsidian-releases@v1.15.1)"
- },
- "onlyoffice": {
-  "checkedAt": "2026-12-02",
-  "version": "10.0.0",
-  "versionSource": "maker's own download URL: https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors_x64.exe",
-  "fileSize": "300 MB",
-  "fileSizeBytes": 299860896,
-  "fileSizeSource": "GitHub release asset metadata (ONLYOFFICE/DesktopEditors@v10.0.0)"
- },
- "paint-net": {
-  "checkedAt": "2026-12-02",
-  "version": "5.2",
-  "versionSource": "maker's own download URL: https://www.dotpdn.com/files/paint.net.5.2.install.anycpu.web.zip"
- },
- "pcsx2": {
-  "checkedAt": "2026-12-02",
-  "version": "2.8.2",
-  "versionSource": "maker's own download URL: https://github.com/PCSX2/pcsx2/releases/download/v2.8.2/pcsx2-v2.8.2-windows-x64-Qt.7z",
-  "fileSize": "25.7 MB",
-  "fileSizeBytes": 25670075,
-  "fileSizeSource": "GitHub release asset metadata (PCSX2/pcsx2@v2.8.2)"
- },
- "pdfsam-basic": {
-  "checkedAt": "2026-12-02",
-  "version": "6.0.11",
-  "versionSource": "maker's own download URL: https://github.com/torakiki/pdfsam/releases/download/v6.0.11/pdfsam-basic-6.0.11-windows-x64.msi",
-  "fileSize": "96.9 MB",
-  "fileSizeBytes": 96948224,
-  "fileSizeSource": "GitHub release asset metadata (torakiki/pdfsam@v6.0.11)"
- },
- "peazip": {
-  "checkedAt": "2026-12-02",
-  "version": "11.4.0",
-  "versionSource": "maker's own download URL: https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip-11.4.0.WIN64.exe",
-  "fileSize": "11.4 MB",
-  "fileSizeBytes": 11426050,
-  "fileSizeSource": "GitHub release asset metadata (peazip/PeaZip@11.4.0)"
- },
- "pidgin": {
-  "checkedAt": "2026-12-02",
-  "version": "2.14.14",
-  "versionSource": "maker's own download URL: https://downloads.sourceforge.net/project/pidgin/Pidgin/2.14.14/pidgin-2.14.14.exe"
- },
- "pinta": {
-  "checkedAt": "2026-12-02",
-  "version": "3.1.2",
-  "versionSource": "maker's own download URL: https://github.com/PintaProject/Pinta/releases/download/3.1.2/Pinta-x86_64.exe",
-  "fileSize": "60.7 MB",
-  "fileSizeBytes": 60723896,
-  "fileSizeSource": "GitHub release asset metadata (PintaProject/Pinta@3.1.2)"
- },
- "playnite": {
-  "checkedAt": "2026-12-02",
-  "version": "10.66",
-  "versionSource": "maker's own download URL: https://github.com/JosefNemec/Playnite/releases/download/10.66/Playnite1066.exe",
-  "fileSize": "159 MB",
-  "fileSizeBytes": 158570769,
-  "fileSizeSource": "GitHub release asset metadata (JosefNemec/Playnite@10.66)"
- },
- "putty": {
-  "checkedAt": "2026-12-02",
-  "version": "0.85",
-  "versionSource": "maker's own download URL: https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi",
-  "fileSize": "3.8 MB",
-  "fileSizeBytes": 3846144,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
- },
- "python": {
-  "checkedAt": "2026-12-02",
-  "version": "3.15.2",
-  "versionSource": "maker's own download URL: https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe",
-  "fileSize": "37.7 MB",
-  "fileSizeBytes": 37694360,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
- },
- "qbittorrent": {
-  "checkedAt": "2026-12-02",
-  "version": "5.3.1",
-  "versionSource": "maker's own download URL: https://downloads.sourceforge.net/project/qbittorrent/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe"
- },
- "qmplay2": {
-  "checkedAt": "2026-12-02",
-  "version": "26.08.02",
-  "versionSource": "maker's own download URL: https://github.com/zaps166/QMPlay2/releases/download/26.08.02/QMPlay2-Win64-26.08.02.exe",
-  "fileSize": "30.0 MB",
-  "fileSizeBytes": 30046635,
-  "fileSizeSource": "GitHub release asset metadata (zaps166/QMPlay2@26.08.02)"
- },
- "retroarch": {
-  "checkedAt": "2026-12-02",
-  "version": "1.22.2",
-  "versionSource": "maker's own download URL: https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch-Win64-setup.exe",
-  "fileSize": "209 MB",
-  "fileSizeBytes": 209037907,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
- },
- "shotcut": {
-  "checkedAt": "2026-12-02",
-  "version": "26.11.15",
-  "versionSource": "maker's own download URL: https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.exe",
-  "fileSize": "143 MB",
-  "fileSizeBytes": 142844768,
-  "fileSizeSource": "GitHub release asset metadata (mltframework/shotcut@v26.11.15)"
- },
- "signal-desktop": {
-  "checkedAt": "2026-12-02",
-  "version": "8.36.0",
-  "versionSource": "maker's own download URL: https://updates.signal.org/desktop/signal-desktop-win-x64-8.36.0.exe",
-  "fileSize": "144 MB",
-  "fileSizeBytes": 143904144,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
- },
- "standard-notes": {
-  "checkedAt": "2026-12-02",
-  "version": "3.203.0",
-  "versionSource": "maker's own download URL: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win.exe",
-  "fileSize": "242 MB",
-  "fileSizeBytes": 241504256,
-  "fileSizeSource": "GitHub release asset metadata (standardnotes/app@@standardnotes/desktop@3.203.0)"
- },
- "stirling-pdf": {
-  "checkedAt": "2026-12-02",
-  "version": "3.5.0",
-  "versionSource": "maker's own download URL: https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-windows-x86_64.msi",
-  "fileSize": "235 MB",
-  "fileSizeBytes": 234663936,
-  "fileSizeSource": "GitHub release asset metadata (Stirling-Tools/Stirling-PDF@v3.5.0)"
- },
- "sumatrapdf": {
-  "checkedAt": "2026-12-02",
-  "version": "3.6.1",
-  "versionSource": "maker's own download URL: https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
-  "fileSize": "11.1 MB",
-  "fileSizeBytes": 11075960,
-  "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)",
-  "windowsVersions": "Windows 7 to 11",
-  "windowsVersionsSource": "https://www.sumatrapdfreader.org/download-free-pdf-viewer.html \u2014 \"Windows 7-11\""
- },
- "transmission": {
-  "checkedAt": "2026-12-02",
-  "version": "4.1.4",
-  "versionSource": "maker's own download URL: https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4-x64.msi",
-  "fileSize": "23.5 MB",
-  "fileSizeBytes": 23457792,
-  "fileSizeSource": "GitHub release asset metadata (transmission/transmission@4.1.4)"
- },
- "ventoy": {
-  "checkedAt": "2026-12-02",
-  "version": "1.1.18",
-  "versionSource": "maker's own download URL: https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
-  "fileSize": "16.7 MB",
-  "fileSizeBytes": 16680699,
-  "fileSizeSource": "GitHub release asset metadata (ventoy/Ventoy@v1.1.18)"
- },
- "veracrypt": {
-  "checkedAt": "2026-12-02",
-  "version": "1.26.31",
-  "versionSource": "maker's own download URL: https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Setup.1.26.31.exe",
-  "fileSize": "44.5 MB",
-  "fileSizeBytes": 44541680,
-  "fileSizeSource": "GitHub release asset metadata (veracrypt/VeraCrypt@VeraCrypt_1.26.31)"
- },
- "vidcutter": {
-  "checkedAt": "2026-12-02",
-  "version": "6.0.5.1",
-  "versionSource": "maker's own download URL: https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe",
-  "fileSize": "184 MB",
-  "fileSizeBytes": 183704872,
-  "fileSizeSource": "GitHub release asset metadata (ozmartian/vidcutter@6.0.5.1)"
- },
- "vlc-media-player": {
-  "checkedAt": "2026-12-02",
-  "version": "3.0.24",
-  "versionSource": "maker's own download URL: https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
-  "fileSize": "43 MB",
-  "fileSizeBytes": null,
-  "fileSizeSource": "VideoLAN download page states \"Version 3.0.24 - Windows - 43 MB\"",
-  "windowsVersions": "Windows XP SP3 to Windows 11",
-  "windowsVersionsSource": "https://www.videolan.org/vlc/download-windows.html \u2014 \"VLC runs on all versions of Windows, from Windows XP SP3 to the last version of Windows 11.\""
- },
- "vscodium": {
-  "checkedAt": "2026-12-02",
-  "version": "1.143.17232",
-  "versionSource": "maker's own download URL: https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
-  "fileSize": "164 MB",
-  "fileSizeBytes": 164378936,
-  "fileSizeSource": "GitHub release asset metadata (VSCodium/vscodium@1.143.17232)"
- },
- "windirstat": {
-  "checkedAt": "2026-12-02",
-  "version": "2.9.3",
-  "versionSource": "maker's own download URL: https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x64.msi",
-  "fileSize": "2.5 MB",
-  "fileSizeBytes": 2486272,
-  "fileSizeSource": "GitHub release asset metadata (windirstat/windirstat@release/v2.9.3)"
- },
- "winmerge": {
-  "checkedAt": "2026-12-02",
-  "version": "2.16.60.2",
-  "versionSource": "maker's own download URL: https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-Setup.exe",
-  "fileSize": "18.7 MB",
-  "fileSizeBytes": 18728120,
-  "fileSizeSource": "GitHub release asset metadata (WinMerge/winmerge@v2.16.60.2)"
- },
- "xampp": {
-  "checkedAt": "2026-12-02",
-  "version": "8.5.13",
-  "versionSource": "maker's own download URL: https://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.5.13/xampp-windows-x64-8.5.13-0-VS17-installer.exe"
- },
- "xtreme-download-manager": {
-  "checkedAt": "2026-12-02",
-  "version": "9.0.12",
-  "versionSource": "maker's own download URL: https://github.com/subhra74/xdm/releases/download/9.0.12/xdmsetup-9.0.12.msi",
-  "fileSize": "66.9 MB",
-  "fileSizeBytes": 66898479,
-  "fileSizeSource": "GitHub release asset metadata (subhra74/xdm@9.0.12)"
- }
+  "7-zip": {
+    "checkedAt": "2026-12-02",
+    "version": "26.06",
+    "versionSource": "maker's own download URL: https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
+    "fileSize": "1.7 MB",
+    "fileSizeBytes": 1659704,
+    "fileSizeSource": "GitHub release asset metadata (ip7z/7zip@26.06)",
+    "windowsVersions": "Windows 11, 10, 8, 7, Vista and XP",
+    "windowsVersionsSource": "https://www.7-zip.org/ \u2014 homepage lists \"Windows 11 / 10 / 8 / 7 / Vista / XP / ...\""
+  },
+  "anytype": {
+    "checkedAt": "2026-12-02",
+    "version": "0.57.7",
+    "versionSource": "maker's own download URL: https://github.com/anyproto/anytype-ts/releases/download/v0.57.7/Anytype.Setup.0.57.7.exe",
+    "fileSize": "252 MB",
+    "fileSizeBytes": 251639976,
+    "fileSizeSource": "GitHub release asset metadata (anyproto/anytype-ts@v0.57.7)"
+  },
+  "balena-etcher": {
+    "checkedAt": "2026-12-02",
+    "version": "2.1.9",
+    "versionSource": "maker's own download URL: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9.Setup.exe",
+    "fileSize": "274 MB",
+    "fileSizeBytes": 274253464,
+    "fileSizeSource": "GitHub release asset metadata (balena-io/etcher@v2.1.9)"
+  },
+  "bleachbit": {
+    "checkedAt": "2026-12-02",
+    "version": "6.0.6",
+    "versionSource": "maker's own download URL: https://github.com/bleachbit/bleachbit/releases/download/v6.0.6/BleachBit-6.0.6-setup-English.exe",
+    "fileSize": "14.5 MB",
+    "fileSizeBytes": 14515616,
+    "fileSizeSource": "GitHub release asset metadata (bleachbit/bleachbit@v6.0.6)"
+  },
+  "clamwin": {
+    "checkedAt": "2026-12-02",
+    "version": "0.103.2.1",
+    "versionSource": "maker's own download URL: https://downloads.sourceforge.net/clamwin/clamwin-0.103.2.1-setup.exe"
+  },
+  "darktable": {
+    "checkedAt": "2026-12-02",
+    "version": "5.6.2",
+    "versionSource": "maker's own download URL: https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-win64.exe",
+    "fileSize": "139 MB",
+    "fileSizeBytes": 138844821,
+    "fileSizeSource": "GitHub release asset metadata (darktable-org/darktable@release-5.6.2)"
+  },
+  "duplicati": {
+    "checkedAt": "2026-12-02",
+    "version": "2.4.1.2",
+    "versionSource": "maker's own download URL: https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi",
+    "fileSize": "110 MB",
+    "fileSizeBytes": 110197248,
+    "fileSizeSource": "GitHub release asset metadata (duplicati/duplicati@v2.4.1.2_stable_2026-11-30)"
+  },
+  "ferdium": {
+    "checkedAt": "2026-12-02",
+    "version": "7.2.3",
+    "versionSource": "maker's own download URL: https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-win-AutoSetup-7.2.3-x64.exe",
+    "fileSize": "136 MB",
+    "fileSizeBytes": 135558756,
+    "fileSizeSource": "GitHub release asset metadata (ferdium/ferdium-app@v7.2.3)"
+  },
+  "floorp": {
+    "checkedAt": "2026-12-02",
+    "version": "12.21.4",
+    "versionSource": "maker's own download URL: https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-windows-x86_64.installer.exe",
+    "fileSize": "119 MB",
+    "fileSizeBytes": 118712304,
+    "fileSizeSource": "GitHub release asset metadata (Floorp-Projects/Floorp@v12.21.4)"
+  },
+  "freefilesync": {
+    "checkedAt": "2026-12-02",
+    "version": "14.13",
+    "versionSource": "maker's own download URL: https://freefilesync.org/download/FreeFileSync_14.13_Windows_Setup.exe",
+    "fileSize": "22.2 MB",
+    "fileSizeBytes": 22175208,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
+  },
+  "gimp": {
+    "checkedAt": "2026-12-02",
+    "version": "3.2.8",
+    "versionSource": "maker's own download URL: https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
+    "fileSize": "186 MB",
+    "fileSizeBytes": 185816224,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)",
+    "windowsVersions": "Windows 10 (1903) or newer",
+    "windowsVersionsSource": "https://www.gimp.org/downloads/ \u2014 \"Windows 10 1903 or newer\""
+  },
+  "git": {
+    "checkedAt": "2026-12-02",
+    "version": "2.56.1",
+    "versionSource": "maker's own download URL: https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
+    "fileSize": "75.2 MB",
+    "fileSizeBytes": 75244576,
+    "fileSizeSource": "GitHub release asset metadata (git-for-windows/git@v2.56.1.windows.2)"
+  },
+  "google-chrome": {
+    "checkedAt": "2026-12-02",
+    "windowsVersions": "Windows 10 and up",
+    "windowsVersionsSource": "https://support.google.com/chrome/answer/95346 \u2014 \"Windows 10 and up\""
+  },
+  "intellij-idea-community": {
+    "checkedAt": "2026-12-02",
+    "version": "2025.3",
+    "versionSource": "maker's own download URL: https://download.jetbrains.com/idea/idea-2025.3.exe"
+  },
+  "keepass": {
+    "checkedAt": "2026-12-02",
+    "version": "2.62",
+    "versionSource": "maker's own download URL: https://downloads.sourceforge.net/project/keepass/KeePass%202.x/2.62/KeePass-2.62-Setup.exe"
+  },
+  "keepassxc": {
+    "checkedAt": "2026-12-02",
+    "version": "2.8.0",
+    "versionSource": "maker's own download URL: https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
+    "fileSize": "69.4 MB",
+    "fileSizeBytes": 69419008,
+    "fileSizeSource": "GitHub release asset metadata (keepassxreboot/keepassxc@2.8.0)"
+  },
+  "krita": {
+    "checkedAt": "2026-12-02",
+    "version": "6.0.5",
+    "versionSource": "maker's own download URL: https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe",
+    "fileSize": "180 MB",
+    "fileSizeBytes": 180050976,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
+  },
+  "libreoffice": {
+    "checkedAt": "2026-12-02",
+    "version": "26.8.3",
+    "versionSource": "maker's own download URL: https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
+    "fileSize": "376 MB",
+    "fileSizeBytes": 376311808,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
+  },
+  "lmms": {
+    "checkedAt": "2026-12-02",
+    "version": "1.2.2",
+    "versionSource": "maker's own download URL: https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win64.exe",
+    "fileSize": "36.8 MB",
+    "fileSizeBytes": 36829951,
+    "fileSizeSource": "GitHub release asset metadata (LMMS/lmms@v1.2.2)"
+  },
+  "logseq": {
+    "checkedAt": "2026-12-02",
+    "version": "2.0.2",
+    "versionSource": "maker's own download URL: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2-nsis.exe",
+    "fileSize": "153 MB",
+    "fileSizeBytes": 152653328,
+    "fileSizeSource": "GitHub release asset metadata (logseq/logseq@2.0.2)"
+  },
+  "mozilla-firefox": {
+    "checkedAt": "2026-12-02",
+    "windowsVersions": "Windows 10 or later",
+    "windowsVersionsSource": "https://www.mozilla.org/en-US/firefox/system-requirements/ \u2014 \"Windows 10 or later\""
+  },
+  "mpc-be": {
+    "checkedAt": "2026-12-02",
+    "version": "1.9.3",
+    "versionSource": "maker's own download URL: https://github.com/Aleksoid1978/MPC-BE/releases/download/1.9.3/MPC-BE.1.9.3.x64-installer.zip",
+    "fileSize": "20.2 MB",
+    "fileSizeBytes": 20202037,
+    "fileSizeSource": "GitHub release asset metadata (Aleksoid1978/MPC-BE@1.9.3)"
+  },
+  "mpc-hc": {
+    "checkedAt": "2026-12-02",
+    "version": "2.8.5",
+    "versionSource": "maker's own download URL: https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe",
+    "fileSize": "23.2 MB",
+    "fileSizeBytes": 23200143,
+    "fileSizeSource": "GitHub release asset metadata (clsid2/mpc-hc@2.8.5)"
+  },
+  "musescore": {
+    "checkedAt": "2026-12-02",
+    "version": "4.7.7",
+    "versionSource": "maker's own download URL: https://github.com/musescore/MuseScore/releases/download/v4.7.7/MuseScore-Studio-4.7.7.261109195-x86_64.msi",
+    "fileSize": "135 MB",
+    "fileSizeBytes": 135069696,
+    "fileSizeSource": "GitHub release asset metadata (musescore/MuseScore@v4.7.7)"
+  },
+  "mypaint": {
+    "checkedAt": "2026-12-02",
+    "version": "2.0.1",
+    "versionSource": "maker's own download URL: https://github.com/mypaint/mypaint/releases/download/v2.0.1/mypaint-w64-2.0.1-installer.exe",
+    "fileSize": "38.8 MB",
+    "fileSizeBytes": 38782051,
+    "fileSizeSource": "GitHub release asset metadata (mypaint/mypaint@v2.0.1)"
+  },
+  "nodejs": {
+    "checkedAt": "2026-12-02",
+    "version": "26.14.0",
+    "versionSource": "maker's own download URL: https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
+    "fileSize": "36.5 MB",
+    "fileSizeBytes": 36524032,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
+  },
+  "notepad-plus-plus": {
+    "checkedAt": "2026-12-02",
+    "version": "8.9.9.1",
+    "versionSource": "maker's own download URL: https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
+    "fileSize": "7.0 MB",
+    "fileSizeBytes": 7048536,
+    "fileSizeSource": "GitHub release asset metadata (notepad-plus-plus/notepad-plus-plus@v8.9.9.1)"
+  },
+  "obsidian": {
+    "checkedAt": "2026-12-02",
+    "version": "1.15.1",
+    "versionSource": "maker's own download URL: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe",
+    "fileSize": "339 MB",
+    "fileSizeBytes": 339406872,
+    "fileSizeSource": "GitHub release asset metadata (obsidianmd/obsidian-releases@v1.15.1)"
+  },
+  "onlyoffice": {
+    "checkedAt": "2026-12-02",
+    "version": "10.0.0",
+    "versionSource": "maker's own download URL: https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors_x64.exe",
+    "fileSize": "300 MB",
+    "fileSizeBytes": 299860896,
+    "fileSizeSource": "GitHub release asset metadata (ONLYOFFICE/DesktopEditors@v10.0.0)"
+  },
+  "paint-net": {
+    "checkedAt": "2026-12-02",
+    "version": "5.2",
+    "versionSource": "maker's own download URL: https://www.dotpdn.com/files/paint.net.5.2.install.anycpu.web.zip"
+  },
+  "pcsx2": {
+    "checkedAt": "2026-12-02",
+    "version": "2.8.2",
+    "versionSource": "maker's own download URL: https://github.com/PCSX2/pcsx2/releases/download/v2.8.2/pcsx2-v2.8.2-windows-x64-Qt.7z",
+    "fileSize": "25.7 MB",
+    "fileSizeBytes": 25670075,
+    "fileSizeSource": "GitHub release asset metadata (PCSX2/pcsx2@v2.8.2)"
+  },
+  "pdfsam-basic": {
+    "checkedAt": "2026-12-02",
+    "version": "6.0.11",
+    "versionSource": "maker's own download URL: https://github.com/torakiki/pdfsam/releases/download/v6.0.11/pdfsam-basic-6.0.11-windows-x64.msi",
+    "fileSize": "96.9 MB",
+    "fileSizeBytes": 96948224,
+    "fileSizeSource": "GitHub release asset metadata (torakiki/pdfsam@v6.0.11)"
+  },
+  "peazip": {
+    "checkedAt": "2026-12-02",
+    "version": "11.4.0",
+    "versionSource": "maker's own download URL: https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip-11.4.0.WIN64.exe",
+    "fileSize": "11.4 MB",
+    "fileSizeBytes": 11426050,
+    "fileSizeSource": "GitHub release asset metadata (peazip/PeaZip@11.4.0)"
+  },
+  "pidgin": {
+    "checkedAt": "2026-12-02",
+    "version": "2.14.14",
+    "versionSource": "maker's own download URL: https://downloads.sourceforge.net/project/pidgin/Pidgin/2.14.14/pidgin-2.14.14.exe"
+  },
+  "pinta": {
+    "checkedAt": "2026-12-02",
+    "version": "3.1.2",
+    "versionSource": "maker's own download URL: https://github.com/PintaProject/Pinta/releases/download/3.1.2/Pinta-x86_64.exe",
+    "fileSize": "60.7 MB",
+    "fileSizeBytes": 60723896,
+    "fileSizeSource": "GitHub release asset metadata (PintaProject/Pinta@3.1.2)"
+  },
+  "playnite": {
+    "checkedAt": "2026-12-02",
+    "version": "10.66",
+    "versionSource": "maker's own download URL: https://github.com/JosefNemec/Playnite/releases/download/10.66/Playnite1066.exe",
+    "fileSize": "159 MB",
+    "fileSizeBytes": 158570769,
+    "fileSizeSource": "GitHub release asset metadata (JosefNemec/Playnite@10.66)"
+  },
+  "putty": {
+    "checkedAt": "2026-12-02",
+    "version": "0.85",
+    "versionSource": "maker's own download URL: https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi",
+    "fileSize": "3.8 MB",
+    "fileSizeBytes": 3846144,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
+  },
+  "python": {
+    "checkedAt": "2026-12-02",
+    "version": "3.15.2",
+    "versionSource": "maker's own download URL: https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe",
+    "fileSize": "37.7 MB",
+    "fileSizeBytes": 37694360,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
+  },
+  "qbittorrent": {
+    "checkedAt": "2026-12-02",
+    "version": "5.3.1",
+    "versionSource": "maker's own download URL: https://downloads.sourceforge.net/project/qbittorrent/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe"
+  },
+  "qmplay2": {
+    "checkedAt": "2026-12-02",
+    "version": "26.08.02",
+    "versionSource": "maker's own download URL: https://github.com/zaps166/QMPlay2/releases/download/26.08.02/QMPlay2-Win64-26.08.02.exe",
+    "fileSize": "30.0 MB",
+    "fileSizeBytes": 30046635,
+    "fileSizeSource": "GitHub release asset metadata (zaps166/QMPlay2@26.08.02)"
+  },
+  "retroarch": {
+    "checkedAt": "2026-12-02",
+    "version": "1.22.2",
+    "versionSource": "maker's own download URL: https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch-Win64-setup.exe",
+    "fileSize": "209 MB",
+    "fileSizeBytes": 209037907,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
+  },
+  "shotcut": {
+    "checkedAt": "2026-12-02",
+    "version": "26.11.15",
+    "versionSource": "maker's own download URL: https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.exe",
+    "fileSize": "143 MB",
+    "fileSizeBytes": 142844768,
+    "fileSizeSource": "GitHub release asset metadata (mltframework/shotcut@v26.11.15)"
+  },
+  "signal-desktop": {
+    "checkedAt": "2026-12-02",
+    "version": "8.36.0",
+    "versionSource": "maker's own download URL: https://updates.signal.org/desktop/signal-desktop-win-x64-8.36.0.exe",
+    "fileSize": "144 MB",
+    "fileSizeBytes": 143904144,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)"
+  },
+  "standard-notes": {
+    "checkedAt": "2026-12-02",
+    "version": "3.203.0",
+    "versionSource": "maker's own download URL: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win.exe",
+    "fileSize": "242 MB",
+    "fileSizeBytes": 241504256,
+    "fileSizeSource": "GitHub release asset metadata (standardnotes/app@@standardnotes/desktop@3.203.0)"
+  },
+  "stirling-pdf": {
+    "checkedAt": "2026-12-02",
+    "version": "3.5.0",
+    "versionSource": "maker's own download URL: https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-windows-x86_64.msi",
+    "fileSize": "235 MB",
+    "fileSizeBytes": 234663936,
+    "fileSizeSource": "GitHub release asset metadata (Stirling-Tools/Stirling-PDF@v3.5.0)"
+  },
+  "sumatrapdf": {
+    "checkedAt": "2026-12-02",
+    "version": "3.6.1",
+    "versionSource": "maker's own download URL: https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
+    "fileSize": "11.1 MB",
+    "fileSizeBytes": 11075960,
+    "fileSizeSource": "Content-Length stated by the maker's own server (HEAD on the download URL)",
+    "windowsVersions": "Windows 7 to 11",
+    "windowsVersionsSource": "https://www.sumatrapdfreader.org/download-free-pdf-viewer.html \u2014 \"Windows 7-11\""
+  },
+  "transmission": {
+    "checkedAt": "2026-12-02",
+    "version": "4.1.4",
+    "versionSource": "maker's own download URL: https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4-x64.msi",
+    "fileSize": "23.5 MB",
+    "fileSizeBytes": 23457792,
+    "fileSizeSource": "GitHub release asset metadata (transmission/transmission@4.1.4)"
+  },
+  "ventoy": {
+    "checkedAt": "2026-12-02",
+    "version": "1.1.18",
+    "versionSource": "maker's own download URL: https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+    "fileSize": "16.7 MB",
+    "fileSizeBytes": 16680699,
+    "fileSizeSource": "GitHub release asset metadata (ventoy/Ventoy@v1.1.18)"
+  },
+  "veracrypt": {
+    "checkedAt": "2026-12-02",
+    "version": "1.26.31",
+    "versionSource": "maker's own download URL: https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Setup.1.26.31.exe",
+    "fileSize": "44.5 MB",
+    "fileSizeBytes": 44541680,
+    "fileSizeSource": "GitHub release asset metadata (veracrypt/VeraCrypt@VeraCrypt_1.26.31)"
+  },
+  "vidcutter": {
+    "checkedAt": "2026-12-02",
+    "version": "6.0.5.1",
+    "versionSource": "maker's own download URL: https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe",
+    "fileSize": "184 MB",
+    "fileSizeBytes": 183704872,
+    "fileSizeSource": "GitHub release asset metadata (ozmartian/vidcutter@6.0.5.1)"
+  },
+  "vlc-media-player": {
+    "checkedAt": "2026-12-02",
+    "version": "3.0.24",
+    "versionSource": "maker's own download URL: https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
+    "fileSize": "43 MB",
+    "fileSizeBytes": null,
+    "fileSizeSource": "VideoLAN download page states \"Version 3.0.24 - Windows - 43 MB\"",
+    "windowsVersions": "Windows XP SP3 to Windows 11",
+    "windowsVersionsSource": "https://www.videolan.org/vlc/download-windows.html \u2014 \"VLC runs on all versions of Windows, from Windows XP SP3 to the last version of Windows 11.\""
+  },
+  "vscodium": {
+    "checkedAt": "2026-12-02",
+    "version": "1.143.17232",
+    "versionSource": "maker's own download URL: https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
+    "fileSize": "164 MB",
+    "fileSizeBytes": 164378936,
+    "fileSizeSource": "GitHub release asset metadata (VSCodium/vscodium@1.143.17232)"
+  },
+  "windirstat": {
+    "checkedAt": "2026-12-02",
+    "version": "2.9.3",
+    "versionSource": "maker's own download URL: https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x64.msi",
+    "fileSize": "2.5 MB",
+    "fileSizeBytes": 2486272,
+    "fileSizeSource": "GitHub release asset metadata (windirstat/windirstat@release/v2.9.3)"
+  },
+  "winmerge": {
+    "checkedAt": "2026-12-02",
+    "version": "2.16.60.2",
+    "versionSource": "maker's own download URL: https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-Setup.exe",
+    "fileSize": "18.7 MB",
+    "fileSizeBytes": 18728120,
+    "fileSizeSource": "GitHub release asset metadata (WinMerge/winmerge@v2.16.60.2)"
+  },
+  "xampp": {
+    "checkedAt": "2026-12-02",
+    "version": "8.5.13",
+    "versionSource": "maker's own download URL: https://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.5.13/xampp-windows-x64-8.5.13-0-VS17-installer.exe"
+  },
+  "xtreme-download-manager": {
+    "checkedAt": "2026-12-02",
+    "version": "9.0.12",
+    "versionSource": "maker's own download URL: https://github.com/subhra74/xdm/releases/download/9.0.12/xdmsetup-9.0.12.msi",
+    "fileSize": "66.9 MB",
+    "fileSizeBytes": 66898479,
+    "fileSizeSource": "GitHub release asset metadata (subhra74/xdm@9.0.12)"
+  },
+  "microsoft-365": {
+    "windowsVersions": "Windows 11",
+    "checkedAt": "2026-12-02",
+    "note": "Microsoft publishes no version number for Microsoft 365: it is a subscription service with monthly feature updates, not a numbered release. No installer/download size is published on the official system-requirements page either, so fileSize stays null.",
+    "windowsVersionsSource": "https://support.microsoft.com/en-us/office/system-requirements/system-requirements-for-microsoft-365-for-home-use \u2014 System requirements table, Operating system (Windows): \"Windows 11\""
+  },
+  "davinci-resolve": {
+    "version": "21.1",
+    "windowsVersions": "Windows 10 Creators Update",
+    "checkedAt": "2026-12-02",
+    "versionSource": "Blackmagic Design Support Center lists \"DaVinci Resolve 21.1 Update\" as the current software update, and the Blackmagic Design homepage announces \"Introducing DaVinci Resolve 21.1\": https://www.blackmagicdesign.com/nl/support/download/1d629fdc2958483fbfde564e8f046175/Mac%20OS%20X",
+    "note": "Blackmagic Design publishes no download size on its product/download pages (the free download sits behind a registration form), so fileSize stays null.",
+    "windowsVersionsSource": "https://www.blackmagicdesign.com/event/davinciresolvedownload \u2014 \"Minimum system requirements for Windows: Windows 10 Creators Update\" (i.e. Windows 10 Creators Update or later)"
+  },
+  "bitdefender-antivirus-free": {
+    "windowsVersions": "Windows 7 with Service Pack 1, Windows 8.1, Windows 10, Windows 11",
+    "checkedAt": "2026-12-02",
+    "note": "Bitdefender publishes no version number and no installer/download size for Antivirus Free on its free product page or support pages (the installer is a small online stub that fetches the current build), so version and fileSize stay null.",
+    "windowsVersionsSource": "https://www.bitdefender.com/consumer/support/answer/28539/ \u2014 \"System Requirements for All Bitdefender Applications and Services\", Bitdefender Security Apps for Windows: \"Windows 7 with Service Pack 1, Windows 8.1, Windows 10, Windows 11\""
+  },
+  "visual-studio-code": {
+    "version": "1.149.0",
+    "fileSize": "< 200 MB",
+    "windowsVersions": "Supported versions of Windows client (64-bit)",
+    "checkedAt": "2026-12-02",
+    "versionSource": "https://code.visualstudio.com/updates \u2014 \"Visual Studio Code 1.149\", \"Release date: December 2, 2026 Stable\", \"Downloads for 1.149.0\" (coordinator re-verified 2026-12-02; supersedes the 1.147.0 the researcher read earlier the same week)",
+    "fileSizeSource": "https://code.visualstudio.com/Docs/supporting/requirements \u2014 \"Visual Studio Code is a small download (< 200 MB)\" (vendor states an upper bound, not an exact installer size)",
+    "windowsVersionsSource": "https://code.visualstudio.com/Docs/supporting/requirements \u2014 \"VS Code is supported on the following platforms: Supported versions of Windows client (64-bit).\" The vendor does not name specific Windows versions (e.g. 10/11) on this page."
+  },
+  "steam": {
+    "windowsVersions": "Windows 10 and later",
+    "checkedAt": "2026-12-02",
+    "note": "Valve publishes no version number for the Steam client (it self-updates continuously) and no installer size on store.steampowered.com, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://store.steampowered.com/app/55000/?curator_clanid=4777282&utm_source=SteamDB \u2014 Steam Store pages carry Valve's client notice: \"Starting January 1st, 2024, the Steam Client will only support Windows 10 and later versions.\""
+  },
+  "adobe-photoshop": {
+    "version": "28.0",
+    "windowsVersions": "Windows 10 V21H2 or later",
+    "checkedAt": "2026-12-02",
+    "versionSource": "https://helpx.adobe.com/photoshop/desktop/whats-new/photoshop-on-desktop-release-notes.html \u2014 Adobe Photoshop on desktop release notes, \"November 2026 (version 28.0)\" (page last updated Nov 10, 2026)",
+    "note": "Adobe distributes Photoshop through the Creative Cloud desktop app and publishes no standalone installer download size, so fileSize stays null.",
+    "windowsVersionsSource": "https://helpx.adobe.com/photoshop/desktop/get-started/technical-requirements-installation/adobe-photoshop-on-desktop-technical-requirements.html \u2014 Technical requirements for version 28.x and later, Operating system (minimum): \"Windows 10 V21H2 or later\""
+  },
+  "brave-browser": {
+    "windowsVersions": "Windows 10 (1809) or later",
+    "checkedAt": "2026-12-02",
+    "note": "Brave's official system-requirements article states no current version number or download size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://support.brave.app/hc/en-us/articles/360021357112-What-are-the-system-requirements-to-install-Brave \u2014 Windows: \"Windows 10 (1809) or later\""
+  },
+  "microsoft-edge": {
+    "windowsVersions": "Windows 10 SAC 1709 and later, Windows 11",
+    "checkedAt": "2026-12-02",
+    "note": "Microsoft Edge is evergreen/self-updating; the official supported-OS article states no single current version number or download size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-supported-operating-systems \u2014 Supported Operating Systems, Windows Client list begins \"Windows 10 SAC 1709 and later\" and includes \"Windows 11\" (plus LTSC/IoT variants and Windows Server 2016 and later)"
+  },
+  "opera": {
+    "windowsVersions": "Windows 10 or later",
+    "checkedAt": "2026-12-02",
+    "note": "Opera's official system-requirements page states no current version number or download size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://www.opera.com/de/download/requirements \u2014 Opera system requirements, Windows: \"Windows 10 or later\""
+  },
+  "vivaldi": {
+    "windowsVersions": "Windows 10 and newer versions",
+    "checkedAt": "2026-12-02",
+    "note": "Vivaldi's official install help states no current version number or download size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://help.vivaldi.com/author/tonyhelp/page/7/ \u2014 Vivaldi Browser Help, \"Download and Install Vivaldi on desktop\", System requirements: \"On Windows, Vivaldi can be installed on Windows 10 and newer versions.\""
+  },
+  "tor-browser": {
+    "version": "16.0.3",
+    "checkedAt": "2026-12-02",
+    "versionSource": "https://download.torproject.org/tor-browser-for-android/ \u2014 Tor Project's own download directory lists the current release channels as \"Tor Browser 16.0.3 Stable\" / \"Tor Browser 16.0a14 Alpha\"",
+    "note": "The Tor Project download pages state no Windows installer size and no Windows-version requirement, so fileSize and windowsVersions stay null."
+  },
+  "mozilla-thunderbird": {
+    "version": "159.0",
+    "windowsVersions": "Windows 10 or later",
+    "checkedAt": "2026-12-02",
+    "versionSource": "https://www.thunderbird.net/en-US/thunderbird/159.0/system-requirements/?from=mozillacz \u2014 page heading \"Version 159.0\"",
+    "note": "Mozilla's Thunderbird system-requirements page states no installer download size, so fileSize stays null.",
+    "windowsVersionsSource": "https://www.thunderbird.net/en-US/thunderbird/159.0/system-requirements/?from=mozillacz \u2014 Windows: \"Windows 10 or later\""
+  },
+  "audacity": {
+    "version": "4.0.2",
+    "windowsVersions": "Windows 10 & Windows 11 (tested); may also work on Windows 8.1, 7 and Vista",
+    "checkedAt": "2026-12-02",
+    "versionSource": "maker's own download URL: https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
+    "note": "Audacity's official Windows download page states no installer size, so fileSize stays null.",
+    "windowsVersionsSource": "https://www.audacityteam.org/download/windows/ \u2014 \"Audacity is tested on Windows 10 & Windows 11, and may also work on Windows 8.1, 7 and Vista.\""
+  },
+  "inkscape": {
+    "version": "1.4.4",
+    "checkedAt": "2026-12-02",
+    "versionSource": "https://media.inkscape.org/release/1.4.4/platforms/ \u2014 Inkscape's own release server, \"All Platforms for Inkscape 1.4.4\" (the current release listed at inkscape.org/release/)",
+    "note": "The official release listing checked does not state a single Windows installer size (multiple exe/msi/7z packages) or a Windows-version requirement, so fileSize and windowsVersions stay null."
+  },
+  "winrar": {
+    "version": "7.23",
+    "fileSize": "3758 KB",
+    "checkedAt": "2026-12-02",
+    "versionSource": "https://www.win-rar.com/download.html?&L=0 \u2014 \"WinRAR Downloads: Latest English Versions\" lists \"WinRAR 7.23 English 64 bit\"",
+    "fileSizeSource": "https://www.win-rar.com/download.html?&L=0 \u2014 official download table, Size column for WinRAR 7.23 English 64 bit: \"3758 KB\" (vendor states KB, so no byte conversion recorded)",
+    "note": "The official WinRAR download page checked lists platform only as \"Windows\" and does not state specific supported Windows versions, so windowsVersions stays null."
+  },
+  "obs-studio": {
+    "version": "33.0.3",
+    "windowsVersions": "Windows 10, or Windows 11",
+    "checkedAt": "2026-12-02",
+    "versionSource": "maker's own download URL: https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+    "note": "OBS Project's official system-requirements page states no download size, so fileSize stays null.",
+    "windowsVersionsSource": "https://obsproject.com/kb/system-requirements/ \u2014 System Requirements, Windows: \"Windows 10, or Windows 11\""
+  },
+  "spotify": {
+    "windowsVersions": "Windows 10 (64-bit), Windows 11 or above",
+    "checkedAt": "2026-12-02",
+    "note": "Spotify's official supported-devices page states no desktop version number or download size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://support.spotify.com/uk/article/supported-devices-for-spotify/ \u2014 Supported devices for Spotify, Windows: \"Windows 10 (64-bit), Windows 11 or above\""
+  },
+  "discord": {
+    "windowsVersions": "Windows 10+",
+    "checkedAt": "2026-12-02",
+    "note": "Discord's official OS/system-requirements article states no current desktop version number or download size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://support.discord.com/hc/en-us/articles/213491697-What-are-the-OS-system-requirements-for-Discord \u2014 Desktop, Windows minimum: \"Windows 10+\""
+  },
+  "zoom": {
+    "windowsVersions": "Windows 11, Windows 10",
+    "checkedAt": "2026-12-02",
+    "note": "Zoom's official system-requirements article states no single current version number or download size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060748&optimizely_user_id=ca9d62dfce0143d79e3961182cb961ad \u2014 Supported operating systems, Windows: \"Windows 11; Windows 10 (Home, Pro, or Enterprise; S Mode is not supported)\""
+  },
+  "slack": {
+    "windowsVersions": "Windows 11 Version 23H2 or above, Windows Server 2016",
+    "checkedAt": "2026-12-02",
+    "note": "Slack's official system-requirements page lists a minimum supported app version (4.47.59 or above), not the current release version, and no download size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://slack.com/help/articles/115002037526-System-requirements-for-using-Slack \u2014 Desktop, Windows: \"Windows 11 Version 23H2 or above; Windows Server 2016\""
+  },
+  "avast-free-antivirus": {
+    "windowsVersions": "Windows 11, Windows 10, Windows 8/8.1, Windows 7 SP1 or later (32 or 64-bit, edition exclusions apply)",
+    "checkedAt": "2026-12-02",
+    "note": "Avast's official install article states no current version number or installer size (online stub installer), so version and fileSize stay null.",
+    "windowsVersionsSource": "https://support.avast.com/avast/en/gb/home/current/solutions/install-free-antivirus \u2014 Installing Avast Free Antivirus, minimum system requirements: \"Windows 11 except Mixed Reality and IoT Edition; Windows 10 except Mobile and IoT Edition (32 or 64-bit); Windows 8/8.1 except RT and Starter Edition (32 or 64-bit); Windows 7 SP1 with Convenient Rollup Update or higher, any Edition (32 or 64-bit)\""
+  },
+  "malwarebytes-free": {
+    "windowsVersions": "Windows 11, Windows 10",
+    "checkedAt": "2026-12-02",
+    "note": "Malwarebytes' official system-requirements article (updated November 10, 2026) states no current version number or installer size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://help.malwarebytes.com/hc/en-us/articles/31589243089307-System-Requirements-for-Malwarebytes-on-Windows-and-Mac \u2014 System requirements for Windows devices, Operating system: \"Windows 11; Windows 10\""
+  },
+  "wireshark": {
+    "windowsVersions": "Windows 11, 10, Server 2022, Server 2019 and Server 2016",
+    "checkedAt": "2026-12-02",
+    "note": "Wireshark's official User's Guide system-requirements page checked states no single current version number or download size, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroPlatforms.html \u2014 \"Wireshark should support any version of Windows that is still within its extended support lifetime. At the time of writing this includes Windows 11, 10, Server 2022, Server 2019, and Server 2016.\""
+  },
+  "bitdefender-total-security": {
+    "windowsVersions": "Windows 7 with Service Pack 1, Windows 8.1, Windows 10, Windows 11",
+    "checkedAt": "2026-12-02",
+    "note": "Bitdefender publishes no version number or installer size for Total Security on its product/support pages checked, so version and fileSize stay null.",
+    "windowsVersionsSource": "https://www.bitdefender.com/consumer/support/answer/28539/ \u2014 \"System Requirements for All Bitdefender Applications and Services\", Bitdefender Security Apps for Windows (same list also shown on the Total Security product page)"
+  }
 }

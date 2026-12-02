@@ -7,7 +7,7 @@ export default function Footer({ settings }) {
       <div className="wrap footer-grid">
         <div className="footer-brand">
           <span className="brand" style={{ marginBottom: 12 }}>
-            <img className="brand-mark" src="/brand-mark.png" alt="" width={42} height={42} />
+            <img className="brand-mark footer-mark" src="/brand-mark-light.png" alt="" width={54} height={54} />
             <span className="brand-name">{settings.siteName}</span>
           </span>
           <p>{settings.footerNote}</p>
@@ -25,6 +25,7 @@ export default function Footer({ settings }) {
         <nav aria-label="Site">
           <h3>Site</h3>
           <ul>
+            <li><Link href="/all">All software</Link></li>
             <li><Link href="/about">About</Link></li>
             <li><Link href="/guides">Guides</Link></li>
             <li><Link href="/compare">Comparisons</Link></li>

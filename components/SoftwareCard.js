@@ -1,5 +1,8 @@
 import Link from "next/link";
 import AppTile from "./AppTile";
+import DownloadButton, { DownloadArrow } from "./DownloadButton";
+
+export { DownloadArrow };
 
 export function isPaidLicense(license) {
   return typeof license === "string" && license.startsWith("Paid");
@@ -55,21 +58,21 @@ export function downloadLabel(entry) {
   return isPaidLicense(entry.license) ? "Get from official site" : "Download";
 }
 
-export function DownloadArrow() {
-  return (
-    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path
-        d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"
-        stroke="currentColor"
-        strokeWidth="2.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
+// The short one-line action for an entry, shared by the card, the
+// Featured rail, detail pages, guides and comparisons.
+export function entryButtonProps(entry) {
+  return {
+    href: downloadHref(entry),
+    target: downloadTarget(entry),
+    rel: downloadRel(entry),
+    paid: isPaidLicense(entry.license),
+    name: entry.name,
+    developer: entry.developer,
+    directUrl: entry.downloadUrl,
+  };
 }
 
-export default function SoftwareCard({ entry }) {
+export default function SoftwareCard({ entry, addedLabel = null }) {
   return (
     <article className="card">
       <Link className="card-top" href={`/software/${entry.slug}`}>
@@ -80,20 +83,16 @@ export default function SoftwareCard({ entry }) {
         </span>
       </Link>
       <div className="card-bottom">
-        <LicenseBadge license={entry.license} />
-        <a
-          className="dl-btn"
-          href={downloadHref(entry)}
-          target={downloadTarget(entry)}
-          rel={downloadRel(entry)}
-          aria-label={
-            isPaidLicense(entry.license)
-              ? `Get ${entry.name} from the official site`
-              : `Download ${entry.name} from the developer`
-          }
-        >
-          <DownloadArrow /> {downloadLabel(entry)}
-        </a>
+        <div className="card-meta-row">
+          <LicenseBadge license={entry.license} />
+          {entry.price ? (
+            <span className="card-price">{entry.price}</span>
+          ) : null}
+          {addedLabel ? (
+            <span className="card-added">{addedLabel}</span>
+          ) : null}
+        </div>
+        <DownloadButton {...entryButtonProps(entry)} />
       </div>
     </article>
   );

@@ -56,11 +56,26 @@ export default function SearchBox({ autoFocus = false, defaultValue = "" }) {
   }, []);
 
   const matches = useMemo(() => {
-    const needle = q.trim().toLowerCase();
+    const needle = q.trim().toLowerCase().replace(/\s+/g, " ");
     if (!index || needle.length < 1) return [];
+    // Job phrases name a whole shelf ("video editor" → Video Editing) —
+    // the same map the results page ranks with (lib/software.js).
+    const PHRASE_CATEGORY = {
+      "video editor": "video-editing", "video editing": "video-editing",
+      "photo editor": "photo-design", "image editor": "photo-design",
+      "web browser": "browsers", "anti virus": "security-antivirus",
+      "anti-virus": "security-antivirus", "pdf editor": "pdf-tools",
+      "pdf reader": "pdf-tools", "audio editor": "audio-music",
+      "screen recorder": "screen-recording-streaming",
+      "download manager": "download-internet",
+    };
+    const phraseCat = PHRASE_CATEGORY[needle];
     const byName = index.filter((e) => e.name.toLowerCase().includes(needle));
     const byCat = index.filter(
-      (e) => !byName.includes(e) && e.category.toLowerCase().includes(needle)
+      (e) =>
+        !byName.includes(e) &&
+        (e.categorySlug === phraseCat ||
+          e.category.toLowerCase().includes(needle))
     );
     return [...byName, ...byCat].slice(0, 7);
   }, [index, q]);
@@ -110,7 +125,7 @@ export default function SearchBox({ autoFocus = false, defaultValue = "" }) {
           ref={inputRef}
           type="search"
           name="q"
-          placeholder="Search software — try “Excel” or “photo editor”"
+          placeholder="Search software — try “video editor” or “antivirus”"
           aria-label="Search software"
           autoComplete="off"
           role="combobox"

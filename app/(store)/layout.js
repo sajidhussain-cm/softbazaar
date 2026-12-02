@@ -1,5 +1,7 @@
+import { Suspense } from "react";
 import Header from "../../components/Header";
 import ChipRail from "../../components/ChipRail";
+import NavProgress from "../../components/NavProgress";
 import Footer from "../../components/Footer";
 import AdSlot from "../../components/AdSlot";
 import { getSettings } from "../../lib/settings";
@@ -12,14 +14,21 @@ import { getActiveSoftware } from "../../lib/software";
 // the end-of-page ad position, footer. The admin panel lives outside
 // this group and gets its own console shell.
 export default async function StoreLayout({ children }) {
-  const settings = await getSettings();
-  const all = await getActiveSoftware();
+  // Independent reads in parallel — sequential awaits doubled the
+  // database wait on every page (retest #9/N4).
+  const [settings, all] = await Promise.all([
+    getSettings(),
+    getActiveSoftware(),
+  ]);
 
   return (
     <>
       {settings.announcement?.enabled && settings.announcement?.text ? (
         <div className="announce">{settings.announcement.text}</div>
       ) : null}
+      <Suspense fallback={null}>
+        <NavProgress />
+      </Suspense>
       <Header siteName={settings.siteName} totalCount={all.length} />
       <ChipRail />
       <main>{children}</main>

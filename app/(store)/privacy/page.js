@@ -41,8 +41,14 @@ export default async function PrivacyPage() {
         </p>
         <h2>Contact</h2>
         <p>
-          Questions about this policy: {settings.contactEmail}.{" "}
-          {settings.siteName} is operated by Sajid Hussain, based in Pakistan.
+          Questions about this policy:{" "}
+          <a
+            href={`mailto:${settings.contactEmail}`}
+            style={{ color: "var(--tang-deep)", fontWeight: 600 }}
+          >
+            {settings.contactEmail}
+          </a>
+          . {settings.siteName} is operated by Sajid Hussain, based in Pakistan.
         </p>
       </div>
     </div>

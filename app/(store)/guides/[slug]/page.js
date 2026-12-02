@@ -1,9 +1,31 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
-import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, downloadTarget, downloadRel } from "../../../../components/SoftwareCard";
-import { guideBySlug } from "../../../../lib/guides";
+import { LicenseBadge, entryButtonProps } from "../../../../components/SoftwareCard";
+import DownloadButton from "../../../../components/DownloadButton";
+import { GUIDES, guideBySlug } from "../../../../lib/guides";
+import { COMPARISONS, comparisonSlug } from "../../../../lib/comparisons";
 import { getActiveSoftware } from "../../../../lib/software";
+
+export function readingMinutes(text) {
+  const words = String(text || "").split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
+}
+
+export function Byline({ date, minutes }) {
+  const d = date ? new Date(`${date}T00:00:00`) : null;
+  const when =
+    d && !Number.isNaN(d.getTime())
+      ? d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
+      : null;
+  return (
+    <p className="byline">
+      By <strong>Sajid Hussain</strong>
+      {when ? <> · {when}</> : null}
+      {minutes ? <> · {minutes} min read</> : null}
+    </p>
+  );
+}
 
 export async function generateMetadata({ params }) {
   const guide = guideBySlug(params.slug);
@@ -32,6 +54,16 @@ export default async function GuidePage({ params }) {
       <div className="page-head">
         <p className="guide-kicker">{guide.kicker}</p>
         <h1>{guide.title}</h1>
+        <Byline
+          date={guide.date}
+          minutes={readingMinutes(
+            [
+              ...guide.intro,
+              ...guide.picks.map((p) => p.note),
+              ...guide.outro,
+            ].join(" ")
+          )}
+        />
       </div>
       <div className="prose" style={{ maxWidth: 760 }}>
         {guide.intro.map((p, i) => (
@@ -53,15 +85,7 @@ export default async function GuidePage({ params }) {
                 </div>
               </div>
               <p>{p.note}</p>
-              <a
-                className="dl-btn"
-                href={downloadHref(p.entry)}
-                target={downloadTarget(p.entry)}
-                rel={downloadRel(p.entry)}
-                aria-label={`${downloadLabel(p.entry)} ${p.entry.name}`}
-              >
-                <DownloadArrow /> {downloadLabel(p.entry)}
-              </a>{" "}
+              <DownloadButton {...entryButtonProps(p.entry)} />{" "}
               <Link href={`/software/${p.entry.slug}`} style={{ fontWeight: 600, color: "var(--tang-deep)" }}>
                 Full page →
               </Link>
@@ -74,6 +98,50 @@ export default async function GuidePage({ params }) {
           <p key={i}>{p}</p>
         ))}
       </div>
+      <RelatedGuides guide={guide} bySlug={bySlug} />
     </div>
+  );
+}
+
+// Related reading (retest #16/N6): the other guides, plus any
+// head-to-head comparison that involves a title this guide picks.
+function RelatedGuides({ guide, bySlug }) {
+  const pickSlugs = new Set(guide.picks.map((p) => p.slug));
+  const otherGuides = GUIDES.filter((g) => g.slug !== guide.slug);
+  const relatedComparisons = COMPARISONS.filter(
+    (c) => pickSlugs.has(c.a) || pickSlugs.has(c.b)
+  );
+  if (!otherGuides.length && !relatedComparisons.length) return null;
+  return (
+    <section className="related">
+      <h2>Keep reading</h2>
+      <div className="guide-grid">
+        {otherGuides.map((g) => (
+          <Link key={g.slug} className="guide-card" href={`/guides/${g.slug}`}>
+            <span className="guide-kicker">{g.kicker}</span>
+            <h3>{g.title}</h3>
+            <p>{g.description}</p>
+          </Link>
+        ))}
+        {relatedComparisons.map((c) => {
+          const a = bySlug.get(c.a);
+          const b = bySlug.get(c.b);
+          if (!a || !b) return null;
+          return (
+            <Link
+              key={comparisonSlug(c)}
+              className="guide-card"
+              href={`/compare/${comparisonSlug(c)}`}
+            >
+              <span className="guide-kicker">Head to head</span>
+              <h3>
+                {a.name} vs {b.name}
+              </h3>
+              <p>{c.intro.split(". ")[0]}.</p>
+            </Link>
+          );
+        })}
+      </div>
+    </section>
   );
 }

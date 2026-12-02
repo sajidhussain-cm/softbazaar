@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AppTile from "../../../components/AppTile";
+import ComparePicker from "../../../components/ComparePicker";
 import { COMPARISONS, comparisonSlug } from "../../../lib/comparisons";
 import { getActiveSoftware } from "../../../lib/software";
 
@@ -10,7 +11,7 @@ export const metadata = {
   alternates: { canonical: "/compare" },
 };
 
-export default async function CompareIndex() {
+export default async function CompareIndex({ searchParams }) {
   const all = await getActiveSoftware();
   const bySlug = new Map(all.map((e) => [e.slug, e]));
   const pairs = COMPARISONS.map((c) => ({
@@ -18,16 +19,35 @@ export default async function CompareIndex() {
     a: bySlug.get(c.a),
     b: bySlug.get(c.b),
   })).filter((p) => p.a && p.b);
+  const slim = all.map((e) => ({
+    slug: e.slug,
+    name: e.name,
+    tagline: e.tagline,
+    license: e.license,
+    price: e.price || null,
+    platforms: e.platforms,
+    fileSize: e.fileSize || null,
+    version: e.version || null,
+    developer: e.developer,
+    features: e.features || [],
+    icon: e.icon || null,
+    accentColor: e.accentColor,
+  }));
+  const initialA = bySlug.has(searchParams?.a) ? searchParams.a : "";
+  const initialB = bySlug.has(searchParams?.b) ? searchParams.b : "";
 
   return (
     <div className="wrap">
       <div className="page-head">
         <h1>Comparisons</h1>
         <p>
-          The questions visitors actually ask — two well-known titles, the
-          facts side by side, and a verdict that names who each one suits.
+          Pick any two titles on the shelves and see their facts side by
+          side — or start from a written head-to-head below, where a
+          verdict names who each one suits.
         </p>
       </div>
+      <ComparePicker entries={slim} initialA={initialA} initialB={initialB} />
+      <h2 className="related-h">Written head-to-heads</h2>
       <div className="guide-grid">
         {pairs.map(({ c, a, b }) => (
           <Link key={comparisonSlug(c)} className="guide-card" href={`/compare/${comparisonSlug(c)}`}>

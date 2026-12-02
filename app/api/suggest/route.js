@@ -11,6 +11,7 @@ export async function GET() {
     slug: e.slug,
     name: e.name,
     category: categoryBySlug(e.category)?.name || "",
+    categorySlug: e.category,
     icon: e.icon || null,
     accentColor: e.accentColor || "#171512",
   }));

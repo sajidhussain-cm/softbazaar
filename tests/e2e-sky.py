@@ -54,7 +54,7 @@ with sync_playwright() as pw:
           page.locator("header input").count() == 0 and page.locator("header .search-box").count() == 0)
     nav_texts = page.locator(".header-links a").all_inner_texts()
     check("header nav links present",
-          nav_texts == ["Categories", "Featured", "Top shelves", "About"], str(nav_texts))
+          nav_texts == ["All software", "Categories", "Featured", "Top shelves", "About"], str(nav_texts))
     pill = page.locator(".header-pill").inner_text()
     check("header pill shows the live title count", "205" in pill and "titles" in pill and "free" not in pill.lower(), pill.strip())
 

@@ -70,7 +70,7 @@ with sync_playwright() as pw:
     check("M365 detail shows the trial badge", page.locator(".badge.trial", has_text="Paid · Free Trial").count() >= 1)
     check("M365 detail states plainly it is paid software", "is paid software" in c)
     check("M365 detail mentions the free trial by the button", "offers a free trial" in c)
-    check("M365 price row is not 'Free'", "Paid — free trial available" in c)
+    check("M365 price row shows the researched official price", "from $9.99/month" in c and "checked Dec 2026" in c)
     dl = page.locator("a.dl-btn.big")
     check("M365 download button is Microsoft's official page",
           (dl.get_attribute("href") or "") == "https://www.microsoft.com/en-us/microsoft-365/try",
@@ -84,7 +84,7 @@ with sync_playwright() as pw:
     check("Norton detail shows the solid paid badge", page.locator(".badge.paid", has_text="Paid").count() >= 1)
     check("Norton detail states plainly it is paid software", "is paid software" in c)
     check("Norton detail claims no trial", "offers a free trial" not in c)
-    check("Norton price row reads 'Paid'", "<dd>Paid</dd>" in c)
+    check("Norton price row shows the researched official price", "from $94.99/year" in c and "checked Dec 2026" in c)
 
     # ── Category with paid titles: badges on cards ────────────────
     page.goto(BASE + "/category/office-productivity", wait_until="networkidle")

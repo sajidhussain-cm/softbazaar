@@ -48,13 +48,15 @@ with sync_playwright() as pw:
     free_btn = page.locator(".card a.dl-btn[href^='/get/']").first
     check("home free card button points at /get/<slug>", free_btn.count() == 1)
     check("home free card button still says Download",
-          free_btn.inner_text().strip() == "Download", free_btn.inner_text().strip())
+          free_btn.inner_text().strip().startswith("Download ") and
+          "from the official site" in free_btn.inner_text(),
+          free_btn.inner_text().strip())
     raw_free = page.locator(".card a.dl-btn[href^='http']").count()
-    paid_btns = page.locator(".card a.dl-btn", has_text="Get from official site").count()
-    check("home cards: every http button is a paid 'Get from official site' button",
+    paid_btns = page.locator(".card a.dl-btn", has_text="on the official site").count()
+    check("home cards: every http button is a paid 'Get <Name>' button",
           raw_free == paid_btns, f"http buttons={raw_free}, paid-labelled={paid_btns}")
     feat_free = page.locator("#featured a.dl-btn[href^='/get/']").count()
-    feat_paid = page.locator("#featured a.dl-btn", has_text="Get from official site").count()
+    feat_paid = page.locator("#featured a.dl-btn", has_text="on the official site").count()
     feat_all = page.locator("#featured a.dl-btn").count()
     check("featured rows split between gateway and official-site buttons",
           feat_free + feat_paid == feat_all and feat_free > 0 and feat_paid > 0,
@@ -71,8 +73,10 @@ with sync_playwright() as pw:
     page.goto(BASE + "/category/office-productivity", wait_until="networkidle")
     m365 = page.locator(".card", has_text="Microsoft 365").first
     m365_btn = m365.locator("a.dl-btn")
-    check("Microsoft 365 card button says 'Get from official site'",
-          m365_btn.inner_text().strip() == "Get from official site", m365_btn.inner_text().strip())
+    check("Microsoft 365 card button says 'Get Microsoft 365'",
+          m365_btn.inner_text().strip().startswith("Get Microsoft 365") and
+          "on the official site" in m365_btn.inner_text(),
+          m365_btn.inner_text().strip())
     href = m365_btn.get_attribute("href") or ""
     check("Microsoft 365 card button links straight to microsoft.com",
           href.startswith("https://www.microsoft.com/"), href)
@@ -97,7 +101,8 @@ with sync_playwright() as pw:
     check("Microsoft 365 detail button links straight to the official site",
           (big.get_attribute("href") or "").startswith("https://www.microsoft.com/"), big.get_attribute("href") or "")
     check("Microsoft 365 detail button is honestly labelled",
-          "from the official site" in big.inner_text(), big.inner_text().strip())
+          big.inner_text().strip().startswith("Get Microsoft 365") and
+          "on the official site" in big.inner_text(), big.inner_text().strip())
     check("Microsoft 365 detail keeps its paid note",
           "is paid software" in page.locator(".dl-card .paid-note").inner_text())
     page.locator(".dl-card").screenshot(path=f"{SHOTS}/gateway-detail-paid.png")
