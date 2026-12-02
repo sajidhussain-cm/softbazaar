@@ -7,6 +7,7 @@ const emptyForm = {
   name: "", slug: "", category: CATEGORIES[0].slug, tagline: "", description: "",
   features: "", license: "Free", platforms: "Windows", developer: "",
   downloadUrl: "", accentColor: "#171512", featured: false, active: true,
+  version: "", fileSize: "", windowsVersions: "",
 };
 
 function toForm(e) {
@@ -136,6 +137,9 @@ export default function SoftwareManager() {
             <div className="field"><label>Developer</label><input type="text" value={form.developer} onChange={set("developer")} /></div>
             <div className="field"><label>Tile colour (hex)</label><input type="text" value={form.accentColor} onChange={set("accentColor")} placeholder="#F04E12" /></div>
             <div className="field full"><label>Platforms (comma separated)</label><input type="text" value={form.platforms} onChange={set("platforms")} /></div>
+            <div className="field"><label>Version (only if the maker states it)</label><input type="text" value={form.version || ""} onChange={set("version")} placeholder="e.g. 3.0.24" /></div>
+            <div className="field"><label>Download size (only if the maker states it)</label><input type="text" value={form.fileSize || ""} onChange={set("fileSize")} placeholder="e.g. 44 MB" /></div>
+            <div className="field full"><label>Windows versions (only if the maker states them)</label><input type="text" value={form.windowsVersions || ""} onChange={set("windowsVersions")} placeholder="e.g. Windows 10 or later" /></div>
             <div className="field full"><label>Official download URL</label><input type="url" value={form.downloadUrl} onChange={set("downloadUrl")} required />
               <span className="hint">Must be the developer&apos;s own download link — nothing else is allowed on the shelves.</span></div>
           </div>

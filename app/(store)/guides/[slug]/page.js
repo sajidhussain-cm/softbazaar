@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
-import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel } from "../../../../components/SoftwareCard";
+import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, downloadTarget, downloadRel } from "../../../../components/SoftwareCard";
 import { guideBySlug } from "../../../../lib/guides";
 import { getActiveSoftware } from "../../../../lib/software";
 
@@ -56,8 +56,8 @@ export default async function GuidePage({ params }) {
               <a
                 className="dl-btn"
                 href={downloadHref(p.entry)}
-                target="_blank"
-                rel="noopener"
+                target={downloadTarget(p.entry)}
+                rel={downloadRel(p.entry)}
                 aria-label={`${downloadLabel(p.entry)} ${p.entry.name}`}
               >
                 <DownloadArrow /> {downloadLabel(p.entry)}

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
-import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, isPaidLicense } from "../../../../components/SoftwareCard";
+import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, downloadTarget, downloadRel, isPaidLicense } from "../../../../components/SoftwareCard";
 import { comparisonBySlug, comparisonSlug } from "../../../../lib/comparisons";
 import { getSoftwareBySlug } from "../../../../lib/software";
 
@@ -102,12 +102,12 @@ export default async function ComparePage({ params }) {
             <tr>
               <th scope="row">Get it</th>
               <td>
-                <a className="dl-btn" href={downloadHref(a)} target="_blank" rel="noopener">
+                <a className="dl-btn" href={downloadHref(a)} target={downloadTarget(a)} rel={downloadRel(a)}>
                   <DownloadArrow /> {isPaidLicense(a.license) ? `Get ${a.name} from the official site` : `Download ${a.name}`}
                 </a>
               </td>
               <td>
-                <a className="dl-btn" href={downloadHref(b)} target="_blank" rel="noopener">
+                <a className="dl-btn" href={downloadHref(b)} target={downloadTarget(b)} rel={downloadRel(b)}>
                   <DownloadArrow /> {isPaidLicense(b.license) ? `Get ${b.name} from the official site` : `Download ${b.name}`}
                 </a>
               </td>

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
-import SoftwareCard, { LicenseBadge, DownloadArrow, isPaidLicense, downloadHref } from "../../../../components/SoftwareCard";
+import SoftwareCard, { LicenseBadge, DownloadArrow, isPaidLicense, downloadHref, downloadTarget, downloadRel } from "../../../../components/SoftwareCard";
 import ReviewSection from "../../../../components/ReviewSection";
 import ShareRow from "../../../../components/ShareRow";
 import { categoryBySlug } from "../../../../lib/categories";
@@ -110,7 +110,7 @@ export default async function SoftwarePage({ params }) {
           ) : null}
         </div>
         <aside className="dl-card" aria-label={`Download ${entry.name}`}>
-          <a className="dl-btn big" href={downloadHref(entry)} target="_blank" rel="noopener">
+          <a className="dl-btn big" href={downloadHref(entry)} target={downloadTarget(entry)} rel={downloadRel(entry)}>
             <DownloadArrow />{" "}
             {isPaidLicense(entry.license)
               ? `Get ${entry.name} from the official site`

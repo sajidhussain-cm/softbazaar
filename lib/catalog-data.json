@@ -28,6 +28,7 @@
   "category": "browsers",
   "description": "Chromium is the open-source browser from which Chrome, Edge, Brave and many others are built. It offers the same fast engine and extension support without Google's added services and account integration, making it a clean choice for users who want the Chromium experience in its raw form.",
   "developer": "The Chromium Project",
+  "directFile": true,
   "downloadUrl": "https://download-chromium.appspot.com/dl/Win_x64?type=snapshots",
   "features": [
    "Same Blink engine as Chrome",
@@ -52,6 +53,7 @@
   "category": "browsers",
   "description": "Floorp is a free, open-source Firefox derivative that adds workspaces, a dual sidebar, split views and web panels for organising busy browsing sessions. It keeps Firefox's Gecko engine and add-on support while giving heavy tab users far more layout control.",
   "developer": "Ablaze",
+  "directFile": true,
   "downloadUrl": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-windows-x86_64.installer.exe",
   "features": [
    "Workspaces and split-view browsing",
@@ -60,6 +62,7 @@
    "Strong customisation of toolbars and shortcuts",
    "Open source with builds for all desktop platforms"
   ],
+  "fileSize": "119 MB",
   "license": "Open Source",
   "name": "Floorp",
   "platforms": [
@@ -69,13 +72,15 @@
   ],
   "slug": "floorp",
   "tagline": "A flexible Firefox-based browser from Japan's Ablaze team.",
-  "featured": false
+  "featured": false,
+  "version": "12.21.4"
  },
  {
   "accentColor": "#4285F4",
   "category": "browsers",
   "description": "Chrome is the world's most widely used desktop browser, known for quick page loading and near-universal website compatibility. It integrates neatly with Google services and offers the largest extension store of any browser.",
   "developer": "Google",
+  "directFile": true,
   "downloadUrl": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
   "features": [
    "Fast rendering and broad site compatibility",
@@ -93,13 +98,15 @@
   ],
   "slug": "google-chrome",
   "tagline": "Google's fast, widely compatible everyday browser.",
-  "featured": true
+  "featured": true,
+  "windowsVersions": "Windows 10 and up"
  },
  {
   "accentColor": "#00ACFF",
   "category": "browsers",
   "description": "LibreWolf takes the Firefox codebase and removes telemetry, data collection and sponsored content, while tightening privacy and security settings by default. It ships with an ad blocker included and suits users who like Firefox but want a more private setup from the first launch.",
   "developer": "LibreWolf Community",
+  "directFile": true,
   "downloadUrl": "https://librewolf.net/installation/",
   "features": [
    "No telemetry or data collection",
@@ -165,13 +172,15 @@
   ],
   "slug": "mozilla-firefox",
   "tagline": "The independent, privacy-respecting browser from Mozilla.",
-  "featured": true
+  "featured": true,
+  "windowsVersions": "Windows 10 or later"
  },
  {
   "accentColor": "#FA1E4E",
   "category": "browsers",
   "description": "Opera packs tools into the browser that other browsers leave to extensions, including a free built-in VPN, a sidebar with popular messengers, and a battery saver for laptops. Its Flow feature makes it easy to pass links and files between your phone and PC.",
   "developer": "Opera Software",
+  "directFile": true,
   "downloadUrl": "https://www.opera.com/download",
   "features": [
    "Free built-in VPN",
@@ -292,6 +301,7 @@
   "category": "media-players",
   "description": "AIMP is a free audio player for Windows focused on music, with an 18-band equaliser, smart playlists and support for internet radio and many audio formats. It can also convert audio files and edit tags, covering most everyday music tasks in one small program.",
   "developer": "Artem Izmaylov",
+  "directFile": true,
   "downloadUrl": "https://www.aimp.ru/?do=download&os=windows",
   "features": [
    "18-band equaliser and sound effects",
@@ -337,6 +347,7 @@
   "category": "media-players",
   "description": "KMPlayer is a well-established free media player that plays a wide variety of video and audio formats, including high-resolution content. It includes subtitle tools, playback speed control and screen capture, wrapped in a customisable interface.",
   "developer": "KMPlayer Team",
+  "directFile": true,
   "downloadUrl": "https://www.kmplayer.com/",
   "features": [
    "Broad video and audio format support",
@@ -383,6 +394,7 @@
   "category": "media-players",
   "description": "MPC-BE is an open-source Windows player forked from Media Player Classic, with a refined black interface and its own set of built-in filters and splitters. It is a favourite for users who want a small, capable player with strong subtitle and audio handling.",
   "developer": "MPC-BE Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/Aleksoid1978/MPC-BE/releases/download/1.9.3/MPC-BE.1.9.3.x64-installer.zip",
   "features": [
    "Built-in filters, splitters and decoders",
@@ -391,6 +403,7 @@
    "Streaming link playback options",
    "Lightweight with low system usage"
   ],
+  "fileSize": "20.2 MB",
   "license": "Open Source",
   "name": "MPC-BE",
   "platforms": [
@@ -398,13 +411,15 @@
   ],
   "slug": "mpc-be",
   "tagline": "Media Player Classic - Black Edition, with extra polish.",
-  "featured": false
+  "featured": false,
+  "version": "1.9.3"
  },
  {
   "accentColor": "#3A6EA5",
   "category": "media-players",
   "description": "Media Player Classic - Home Cinema is a compact Windows player loved for its speed and low resource use. The original project ended, but this actively maintained community fork keeps it updated with modern codec support, dark theme options and regular fixes.",
   "developer": "MPC-HC Community (clsid2)",
+  "directFile": true,
   "downloadUrl": "https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe",
   "features": [
    "Extremely lightweight and fast startup",
@@ -413,6 +428,7 @@
    "Subtitle download and synchronisation",
    "Actively maintained community fork"
   ],
+  "fileSize": "23.2 MB",
   "license": "Open Source",
   "name": "MPC-HC",
   "platforms": [
@@ -420,13 +436,15 @@
   ],
   "slug": "mpc-hc",
   "tagline": "A feather-light classic Windows video player, kept alive by the community.",
-  "featured": false
+  "featured": false,
+  "version": "2.8.5"
  },
  {
   "accentColor": "#691F69",
   "category": "media-players",
   "description": "mpv is a free, open-source player built for quality and control rather than menus: it is driven by keyboard shortcuts, config files and scripts. It is prized for excellent video scaling, HDR and colour handling, and for playing network streams directly from links.",
   "developer": "mpv Community",
+  "directFile": true,
   "downloadUrl": "https://github.com/shinchiro/mpv-winbuild-cmake/releases/download/20261111/mpv-x86_64-20261111-git-bcde6b93cc.7z",
   "features": [
    "High-quality video scaling and colour output",
@@ -451,6 +469,7 @@
   "category": "media-players",
   "description": "MusicBee is a free Windows music player and manager built for people with real collections, offering fast library handling, smart tagging and auto-playlists. It adds podcasts, web radio, CD ripping and syncing to devices, making it one of the most complete free music organisers available.",
   "developer": "Steven Mayall",
+  "directFile": true,
   "downloadUrl": "https://getmusicbee.com/downloads/",
   "features": [
    "Fast library for very large music collections",
@@ -497,6 +516,7 @@
   "category": "media-players",
   "description": "QMPlay2 is a free, open-source video and audio player built on FFmpeg and Qt, with modules for online content including a YouTube search and playback feature. It supports hardware decoding, subtitles and audio visualisation while staying reasonably light.",
   "developer": "QMPlay2 Project (zaps166)",
+  "directFile": true,
   "downloadUrl": "https://github.com/zaps166/QMPlay2/releases/download/26.08.02/QMPlay2-Win64-26.08.02.exe",
   "features": [
    "Built-in YouTube search and playback",
@@ -505,6 +525,7 @@
    "Subtitle and audio track controls",
    "Audio visualisation and equaliser"
   ],
+  "fileSize": "30.0 MB",
   "license": "Open Source",
   "name": "QMPlay2",
   "platforms": [
@@ -514,13 +535,15 @@
   ],
   "slug": "qmplay2",
   "tagline": "An open-source player with a built-in YouTube browser.",
-  "featured": false
+  "featured": false,
+  "version": "26.08.02"
  },
  {
   "accentColor": "#2A7FFF",
   "category": "media-players",
   "description": "SMPlayer wraps powerful playback engines in an easy interface and remembers the position and settings of every file you play, so you can resume exactly where you left off. It can also search for subtitles automatically and play online videos through optional companion tools.",
   "developer": "Ricardo Villalba",
+  "directFile": true,
   "downloadUrl": "https://www.smplayer.info/en/downloads",
   "features": [
    "Remembers position and settings per file",
@@ -566,6 +589,7 @@
   "category": "video-editing",
   "description": "CapCut Desktop brings the popular mobile editor to Windows and Mac, with auto captions, background removal, trendy effects and a large library of templates and music for short-form video. Its free version covers most creator needs, while some premium effects and cloud features sit behind the optional paid tier.",
   "developer": "CapCut (ByteDance)",
+  "directFile": true,
   "downloadUrl": "https://www.capcut.com/tools/desktop-video-editor",
   "features": [
    "Automatic captions and background removal",
@@ -659,6 +683,7 @@
   "category": "video-editing",
   "description": "Lightworks has been used to cut real feature films, and its free tier keeps the same fast, keyboard-friendly editing core with effects, colour tools and titles. Free exports are limited in resolution compared with the paid tiers, but for learning professional editing workflows it is an excellent start.",
   "developer": "EditShare (LWKS)",
+  "directFile": true,
   "downloadUrl": "https://lwks.com/",
   "features": [
    "Professional timeline editing used on feature films",
@@ -707,6 +732,7 @@
   "category": "video-editing",
   "description": "Olive is a free, open-source non-linear editor aiming to bring node-based compositing, usually found in expensive tools, into an accessible timeline editor. It is still alpha software under active rewrite, so it suits curious users and testers more than deadline-critical projects.",
   "developer": "Olive Team",
+  "directFile": true,
   "downloadUrl": "https://olivevideoeditor.org/download.php",
   "features": [
    "Node-based compositing workflow",
@@ -755,6 +781,7 @@
   "category": "video-editing",
   "description": "Shotcut is a free, open-source multi-track video editor with native support for a huge range of formats, so you rarely need to convert footage first. It offers a modular interface, plenty of audio and video filters, and 4K export, making it a solid step up from basic trimmers.",
   "developer": "Meltytech",
+  "directFile": true,
   "downloadUrl": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.exe",
   "features": [
    "Multi-track timeline with wide format support",
@@ -763,6 +790,7 @@
    "No import needed: native timeline editing",
    "Customisable, dockable interface panels"
   ],
+  "fileSize": "143 MB",
   "license": "Open Source",
   "name": "Shotcut",
   "platforms": [
@@ -772,13 +800,15 @@
   ],
   "slug": "shotcut",
   "tagline": "A capable open-source editor that stays out of your way.",
-  "featured": true
+  "featured": true,
+  "version": "26.11.15"
  },
  {
   "accentColor": "#C0392B",
   "category": "video-editing",
   "description": "VidCutter is a small open-source app for the most common editing task of all: cutting out the parts you do not want and joining the rest into one file. Its SmartCut option gives frame-accurate cuts when you need them, while the interface stays refreshingly uncomplicated.",
   "developer": "VidCutter Project (ozmartian)",
+  "directFile": true,
   "downloadUrl": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe",
   "features": [
    "Simple clip cutting and joining",
@@ -787,6 +817,7 @@
    "No re-encoding for standard cuts",
    "Lightweight and quick to learn"
   ],
+  "fileSize": "184 MB",
   "license": "Open Source",
   "name": "VidCutter",
   "platforms": [
@@ -796,13 +827,15 @@
   ],
   "slug": "vidcutter",
   "tagline": "Dead-simple open-source trimming and joining.",
-  "featured": false
+  "featured": false,
+  "version": "6.0.5.1"
  },
  {
   "accentColor": "#005BAA",
   "category": "video-editing",
   "description": "VSDC's free edition packs in tools rarely given away, including chroma key, masking and a wide set of visual effects, and it runs well even on modest PCs. Some advanced features are reserved for the Pro version, but the free editor is generous for everyday projects.",
   "developer": "Flash-Integro",
+  "directFile": true,
   "downloadUrl": "https://www.videosoftdev.com/free-video-editor/download",
   "features": [
    "Chroma key and green-screen removal",
@@ -856,6 +889,7 @@
    "Tethered shooting support",
    "GPU-accelerated processing"
   ],
+  "fileSize": "139 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
@@ -863,9 +897,11 @@
    "Linux"
   ],
   "developer": "darktable Project",
+  "directFile": true,
   "downloadUrl": "https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-win64.exe",
   "accentColor": "#C0392B",
-  "featured": false
+  "featured": false,
+  "version": "5.6.2"
  },
  {
   "name": "Figma",
@@ -886,6 +922,7 @@
    "macOS"
   ],
   "developer": "Figma, Inc.",
+  "directFile": true,
   "downloadUrl": "https://desktop.figma.com/win/FigmaSetup.exe",
   "accentColor": "#1E1E1E",
   "featured": false
@@ -903,6 +940,7 @@
    "Extensible with plug-ins and scripts",
    "Opens and exports PSD and many formats"
   ],
+  "fileSize": "186 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
@@ -910,9 +948,12 @@
    "Linux"
   ],
   "developer": "The GIMP Team",
+  "directFile": true,
   "downloadUrl": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
   "accentColor": "#5C5543",
-  "featured": true
+  "featured": true,
+  "version": "3.2.8",
+  "windowsVersions": "Windows 10 (1903) or newer"
  },
  {
   "name": "Inkscape",
@@ -956,6 +997,7 @@
    "Windows"
   ],
   "developer": "Irfan Skiljan",
+  "directFile": true,
   "downloadUrl": "https://www.irfanview.info/files/iview476_x64_setup.exe",
   "accentColor": "#B03A2E",
   "featured": false
@@ -973,6 +1015,7 @@
    "Layer management and wrap-around mode",
    "Tablet pressure support"
   ],
+  "fileSize": "180 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
@@ -980,9 +1023,11 @@
    "Linux"
   ],
   "developer": "Krita Foundation",
+  "directFile": true,
   "downloadUrl": "https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe",
   "accentColor": "#3E8EDE",
-  "featured": false
+  "featured": false,
+  "version": "6.0.5"
  },
  {
   "name": "MyPaint",
@@ -997,15 +1042,18 @@
    "Full graphics tablet support",
    "Layer support for organised work"
   ],
+  "fileSize": "38.8 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
    "Linux"
   ],
   "developer": "MyPaint Contributors",
+  "directFile": true,
   "downloadUrl": "https://github.com/mypaint/mypaint/releases/download/v2.0.1/mypaint-w64-2.0.1-installer.exe",
   "accentColor": "#D35400",
-  "featured": false
+  "featured": false,
+  "version": "2.0.1"
  },
  {
   "name": "Paint.NET",
@@ -1025,9 +1073,11 @@
    "Windows"
   ],
   "developer": "dotPDN LLC",
+  "directFile": true,
   "downloadUrl": "https://www.dotpdn.com/files/paint.net.5.2.install.anycpu.web.zip",
   "accentColor": "#3B6EA5",
-  "featured": false
+  "featured": false,
+  "version": "5.2"
  },
  {
   "name": "Pinta",
@@ -1042,6 +1092,7 @@
    "Drawing tools for shapes and text",
    "Lightweight and easy to learn"
   ],
+  "fileSize": "60.7 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
@@ -1049,9 +1100,11 @@
    "Linux"
   ],
   "developer": "Pinta Project",
+  "directFile": true,
   "downloadUrl": "https://github.com/PintaProject/Pinta/releases/download/3.1.2/Pinta-x86_64.exe",
   "accentColor": "#16A085",
-  "featured": false
+  "featured": false,
+  "version": "3.1.2"
  },
  {
   "name": "RawTherapee",
@@ -1114,6 +1167,7 @@
    "Templates and relation-based organisation",
    "Free plan with local vault"
   ],
+  "fileSize": "252 MB",
   "license": "Free version",
   "platforms": [
    "Windows",
@@ -1121,9 +1175,11 @@
    "Linux"
   ],
   "developer": "Any Association",
+  "directFile": true,
   "downloadUrl": "https://github.com/anyproto/anytype-ts/releases/download/v0.57.7/Anytype.Setup.0.57.7.exe",
   "accentColor": "#FF6A00",
-  "featured": false
+  "featured": false,
+  "version": "0.57.7"
  },
  {
   "name": "Apache OpenOffice",
@@ -1215,6 +1271,7 @@
    "Linux"
   ],
   "developer": "Graeme Gott",
+  "directFile": true,
   "downloadUrl": "https://gottcode.org/focuswriter/download/?os=windows",
   "accentColor": "#607D8B",
   "featured": false
@@ -1239,6 +1296,7 @@
    "Linux"
   ],
   "developer": "SoftMaker Software GmbH",
+  "directFile": true,
   "downloadUrl": "https://www.softmaker.net/down/freeoffice2024.msi",
   "accentColor": "#00579B",
   "featured": false
@@ -1256,6 +1314,7 @@
    "Templates and extensions library",
    "No account or subscription needed"
   ],
+  "fileSize": "376 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
@@ -1263,9 +1322,11 @@
    "Linux"
   ],
   "developer": "The Document Foundation",
+  "directFile": true,
   "downloadUrl": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
   "accentColor": "#18A303",
-  "featured": true
+  "featured": true,
+  "version": "26.8.3"
  },
  {
   "name": "Logseq",
@@ -1280,6 +1341,7 @@
    "PDF annotation built in",
    "Works offline, no account needed"
   ],
+  "fileSize": "153 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
@@ -1287,9 +1349,11 @@
    "Linux"
   ],
   "developer": "Logseq Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2-nsis.exe",
   "accentColor": "#002B36",
-  "featured": false
+  "featured": false,
+  "version": "2.0.2"
  },
  {
   "name": "Microsoft OneNote",
@@ -1327,14 +1391,17 @@
    "Macro recording and playback",
    "Huge plug-in ecosystem"
   ],
+  "fileSize": "7.0 MB",
   "license": "Open Source",
   "platforms": [
    "Windows"
   ],
   "developer": "Don Ho",
+  "directFile": true,
   "downloadUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
   "accentColor": "#4CAF50",
-  "featured": false
+  "featured": false,
+  "version": "8.9.9.1"
  },
  {
   "name": "Obsidian",
@@ -1349,6 +1416,7 @@
    "Hundreds of community plug-ins",
    "Free for personal use, fully offline"
   ],
+  "fileSize": "339 MB",
   "license": "Free version",
   "platforms": [
    "Windows",
@@ -1356,9 +1424,11 @@
    "Linux"
   ],
   "developer": "Dynalist Inc.",
+  "directFile": true,
   "downloadUrl": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe",
   "accentColor": "#7C3AED",
-  "featured": false
+  "featured": false,
+  "version": "1.15.1"
  },
  {
   "name": "ONLYOFFICE Desktop Editors",
@@ -1373,6 +1443,7 @@
    "Built-in PDF viewing and forms",
    "Plugins for extended features"
   ],
+  "fileSize": "300 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
@@ -1380,9 +1451,11 @@
    "Linux"
   ],
   "developer": "Ascensio System SIA",
+  "directFile": true,
   "downloadUrl": "https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors_x64.exe",
   "accentColor": "#FF6F3D",
-  "featured": false
+  "featured": false,
+  "version": "10.0.0"
  },
  {
   "name": "Standard Notes",
@@ -1397,6 +1470,7 @@
    "Plain text and checklist editors",
    "Cross-platform sync"
   ],
+  "fileSize": "242 MB",
   "license": "Free version",
   "platforms": [
    "Windows",
@@ -1404,9 +1478,11 @@
    "Linux"
   ],
   "developer": "Standard Notes",
+  "directFile": true,
   "downloadUrl": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win.exe",
   "accentColor": "#086DA6",
-  "featured": false
+  "featured": false,
+  "version": "3.203.0"
  },
  {
   "name": "WPS Office",
@@ -1606,6 +1682,7 @@
    "Works fully offline for privacy",
    "No watermarks or page limits"
   ],
+  "fileSize": "96.9 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
@@ -1613,9 +1690,11 @@
    "Linux"
   ],
   "developer": "Sober Lemur S.r.l.",
+  "directFile": true,
   "downloadUrl": "https://github.com/torakiki/pdfsam/releases/download/v6.0.11/pdfsam-basic-6.0.11-windows-x64.msi",
   "accentColor": "#3D9970",
-  "featured": false
+  "featured": false,
+  "version": "6.0.11"
  },
  {
   "name": "Sejda PDF Desktop",
@@ -1654,6 +1733,7 @@
    "Runs locally or self-hosted with Docker",
    "No uploads to external servers"
   ],
+  "fileSize": "235 MB",
   "license": "Open Source",
   "platforms": [
    "Windows",
@@ -1661,9 +1741,11 @@
    "Linux"
   ],
   "developer": "Stirling Tools",
+  "directFile": true,
   "downloadUrl": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-windows-x86_64.msi",
   "accentColor": "#C0392B",
-  "featured": false
+  "featured": false,
+  "version": "3.5.0"
  },
  {
   "name": "SumatraPDF",
@@ -1678,14 +1760,18 @@
    "Keyboard-friendly navigation",
    "No bloat, no ads, no sign-up"
   ],
+  "fileSize": "11.1 MB",
   "license": "Open Source",
   "platforms": [
    "Windows"
   ],
   "developer": "Krzysztof Kowalczyk",
+  "directFile": true,
   "downloadUrl": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
   "accentColor": "#F5C518",
-  "featured": false
+  "featured": false,
+  "version": "3.6.1",
+  "windowsVersions": "Windows 7 to 11"
  },
  {
   "name": "Xodo",
@@ -1737,6 +1823,7 @@
   "category": "audio-music",
   "description": "Cakewalk by BandLab is a full-featured digital audio workstation offered free, with unlimited audio and MIDI tracks, a mixing console and a suite of instruments and effects. It grew out of the long-running SONAR line and suits serious home-studio production.",
   "developer": "BandLab Technologies",
+  "directFile": true,
   "downloadUrl": "https://www.bandlab.com/products/cakewalk",
   "features": [
    "Unlimited audio and MIDI tracks",
@@ -1780,6 +1867,7 @@
   "category": "audio-music",
   "description": "LMMS is an open-source digital audio workstation for composing melodies, mixing tracks and producing electronic music. It includes built-in instruments, a beat and bassline editor, and support for external plug-ins and MIDI keyboards.",
   "developer": "LMMS Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win64.exe",
   "features": [
    "Song editor and piano roll",
@@ -1787,6 +1875,7 @@
    "Beat and bassline editor",
    "VST and MIDI support"
   ],
+  "fileSize": "36.8 MB",
   "license": "Open Source",
   "name": "LMMS",
   "platforms": [
@@ -1796,13 +1885,15 @@
   ],
   "slug": "lmms",
   "tagline": "Make beats and full songs in a free studio",
-  "featured": false
+  "featured": false,
+  "version": "1.2.2"
  },
  {
   "accentColor": "#E67E22",
   "category": "audio-music",
   "description": "The free version of MediaMonkey organises large media libraries, fixes tags and artwork, and syncs collections with phones and other devices. It is aimed at collectors who have outgrown a basic player and need stronger library tools.",
   "developer": "Ventis Media Inc.",
+  "directFile": true,
   "downloadUrl": "https://www.mediamonkey.com/download",
   "features": [
    "Library management for large collections",
@@ -1847,6 +1938,7 @@
   "category": "audio-music",
   "description": "MuseScore is an open-source notation program for creating professional-looking scores, from simple lead sheets to full orchestral parts. You can hear your work played back instantly, transpose it, and export it for printing or sharing.",
   "developer": "Muse Group",
+  "directFile": true,
   "downloadUrl": "https://github.com/musescore/MuseScore/releases/download/v4.7.7/MuseScore-Studio-4.7.7.261109195-x86_64.msi",
   "features": [
    "Full score notation editor",
@@ -1854,6 +1946,7 @@
    "Transpose and extract parts",
    "Export to PDF, MusicXML and audio"
   ],
+  "fileSize": "135 MB",
   "license": "Open Source",
   "name": "MuseScore",
   "platforms": [
@@ -1863,13 +1956,15 @@
   ],
   "slug": "musescore",
   "tagline": "Write, play back and print sheet music",
-  "featured": false
+  "featured": false,
+  "version": "4.7.7"
  },
  {
   "accentColor": "#2E7D6F",
   "category": "audio-music",
   "description": "Ocenaudio is a free audio editor designed to make everyday editing tasks quick and approachable. It offers real-time preview of effects, precise selection tools and a clear waveform view that stays responsive even with long files.",
   "developer": "Ocenaudio Team",
+  "directFile": true,
   "downloadUrl": "https://www.ocenaudio.com/start_download/ocenaudio_windows64.exe",
   "features": [
    "Real-time effect preview",
@@ -1893,6 +1988,7 @@
   "category": "audio-music",
   "description": "The Spotify desktop app gives free, ad-supported access to a huge catalogue of songs, albums and podcasts. Free accounts can browse curated playlists, follow artists and listen on shuffle where applicable, with an optional paid upgrade available separately.",
   "developer": "Spotify AB",
+  "directFile": true,
   "downloadUrl": "https://download.scdn.co/SpotifySetup.exe",
   "features": [
    "Streaming music and podcasts",
@@ -1916,6 +2012,7 @@
   "category": "audio-music",
   "description": "Tenacity is a community-maintained fork of Audacity focused on multi-track recording and editing without telemetry. It keeps the familiar workflow of its predecessor while being developed openly by volunteers.",
   "developer": "Tenacity Team",
+  "directFile": true,
   "downloadUrl": "https://tenacityaudio.org/",
   "features": [
    "Multi-track recording and editing",
@@ -1960,6 +2057,7 @@
   "category": "security-antivirus",
   "description": "Avast Free Antivirus provides real-time protection against viruses, malware and phishing, along with a Wi-Fi network inspector. It runs quietly in the background and updates its definitions automatically for everyday home use.",
   "developer": "Avast Software (Gen Digital)",
+  "directFile": true,
   "downloadUrl": "https://files.avast.com/iavs9x/avast_free_antivirus_setup_online.exe",
   "features": [
    "Real-time antivirus protection",
@@ -1982,6 +2080,7 @@
   "category": "security-antivirus",
   "description": "AVG AntiVirus Free protects against viruses, spyware and ransomware, and checks links and email attachments before they can cause harm. It also scans for performance issues and receives security updates automatically.",
   "developer": "AVG Technologies (Gen Digital)",
+  "directFile": true,
   "downloadUrl": "https://www.avg.com/en-us/free-antivirus-download",
   "features": [
    "Real-time virus and malware protection",
@@ -2048,6 +2147,7 @@
   "category": "security-antivirus",
   "description": "ClamWin is a free, open-source antivirus for Windows built on the ClamAV engine, offering scheduled scans and automatic definition updates. It is an on-demand scanner without a real-time resident shield, so many users run it as a second-opinion tool.",
   "developer": "ClamWin Team",
+  "directFile": true,
   "downloadUrl": "https://downloads.sourceforge.net/clamwin/clamwin-0.103.2.1-setup.exe",
   "features": [
    "Scheduled virus scanning",
@@ -2062,13 +2162,15 @@
   ],
   "slug": "clamwin",
   "tagline": "Open-source antivirus scanner for Windows",
-  "featured": false
+  "featured": false,
+  "version": "0.103.2.1"
  },
  {
   "accentColor": "#4CAF50",
   "category": "security-antivirus",
   "description": "KeePass is an open-source password manager that stores your credentials in a single encrypted database file that you control locally. It includes a strong password generator and needs no account or subscription to use.",
   "developer": "Dominik Reichl",
+  "directFile": true,
   "downloadUrl": "https://downloads.sourceforge.net/project/keepass/KeePass%202.x/2.62/KeePass-2.62-Setup.exe",
   "features": [
    "Local encrypted password database",
@@ -2083,13 +2185,15 @@
   ],
   "slug": "keepass",
   "tagline": "Store all your passwords in one encrypted vault",
-  "featured": true
+  "featured": true,
+  "version": "2.62"
  },
  {
   "accentColor": "#69B946",
   "category": "security-antivirus",
   "description": "KeePassXC is an open-source, cross-platform fork of KeePassX that stores passwords in an encrypted local database compatible with KeePass format. It adds modern touches such as browser integration, a built-in TOTP feature and a password health check, with no cloud account needed.",
   "developer": "KeePassXC Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
   "features": [
    "Encrypted local KeePass-format database",
@@ -2097,6 +2201,7 @@
    "TOTP and password health reports",
    "Password generator and auto-type"
   ],
+  "fileSize": "69.4 MB",
   "license": "Open Source",
   "name": "KeePassXC",
   "platforms": [
@@ -2106,13 +2211,15 @@
   ],
   "slug": "keepassxc",
   "tagline": "Cross-platform, community-driven password manager",
-  "featured": false
+  "featured": false,
+  "version": "2.8.0"
  },
  {
   "accentColor": "#0D47A1",
   "category": "security-antivirus",
   "description": "Malwarebytes Free scans your PC for malware, adware and other threats that traditional antivirus tools sometimes miss, and removes what it finds. The free edition is an on-demand scanner and cleanup tool rather than a full real-time replacement for antivirus.",
   "developer": "Malwarebytes Inc.",
+  "directFile": true,
   "downloadUrl": "https://downloads.malwarebytes.com/file/mb-windows",
   "features": [
    "On-demand malware scanning",
@@ -2135,6 +2242,7 @@
   "category": "security-antivirus",
   "description": "Proton Pass is an encrypted password manager from the makers of Proton Mail, with a free plan that covers unlimited logins on unlimited devices. Its distinctive extra is hide-my-email aliases, which help keep your real address off sign-up forms.",
   "developer": "Proton AG",
+  "directFile": true,
   "downloadUrl": "https://proton.me/pass/download",
   "features": [
    "End-to-end encrypted vault",
@@ -2179,6 +2287,7 @@
   "category": "security-antivirus",
   "description": "VeraCrypt is open-source encryption software that can create encrypted containers, encrypt whole partitions and protect an entire system drive. It is the successor to TrueCrypt and is widely used to keep sensitive data unreadable if a device is lost or stolen.",
   "developer": "IDRIX",
+  "directFile": true,
   "downloadUrl": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Setup.1.26.31.exe",
   "features": [
    "Encrypted file containers",
@@ -2186,6 +2295,7 @@
    "On-the-fly encryption and decryption",
    "Hidden volume support"
   ],
+  "fileSize": "44.5 MB",
   "license": "Open Source",
   "name": "VeraCrypt",
   "platforms": [
@@ -2195,13 +2305,15 @@
   ],
   "slug": "veracrypt",
   "tagline": "Strong disk encryption for files, drives and systems",
-  "featured": false
+  "featured": false,
+  "version": "1.26.31"
  },
  {
   "accentColor": "#333333",
   "category": "system-utilities",
   "description": "7-Zip is a free, open-source file archiver that creates and extracts ZIP, 7z and many other formats with strong compression. It integrates into the Windows right-click menu and is a staple utility for handling downloads and backups.",
   "developer": "Igor Pavlov",
+  "directFile": true,
   "downloadUrl": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
   "features": [
    "Creates and extracts 7z, ZIP, TAR and more",
@@ -2209,6 +2321,7 @@
    "Windows shell integration",
    "Extracts RAR, ISO and many other formats"
   ],
+  "fileSize": "1.7 MB",
   "license": "Open Source",
   "name": "7-Zip",
   "platforms": [
@@ -2218,13 +2331,16 @@
   ],
   "slug": "7-zip",
   "tagline": "Free archiver with high compression",
-  "featured": true
+  "featured": true,
+  "version": "26.06",
+  "windowsVersions": "Windows 11, 10, 8, 7, Vista and XP"
  },
  {
   "accentColor": "#FF6B35",
   "category": "system-utilities",
   "description": "balenaEtcher is a free, open-source tool for writing operating system images to SD cards and USB drives in three simple steps. It validates the write afterwards and protects against accidentally selecting a system drive, making it popular for Raspberry Pi and Linux installs.",
   "developer": "Balena Ltd.",
+  "directFile": true,
   "downloadUrl": "https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9.Setup.exe",
   "features": [
    "Flash images in three steps",
@@ -2232,6 +2348,7 @@
    "Protects against selecting system drives",
    "Supports IMG, ISO and ZIP images"
   ],
+  "fileSize": "274 MB",
   "license": "Open Source",
   "name": "balenaEtcher",
   "platforms": [
@@ -2241,13 +2358,15 @@
   ],
   "slug": "balena-etcher",
   "tagline": "Flash OS images to SD cards and USB drives safely",
-  "featured": false
+  "featured": false,
+  "version": "2.1.9"
  },
  {
   "accentColor": "#455A64",
   "category": "system-utilities",
   "description": "BleachBit is an open-source system cleaner that deletes caches, cookies, logs and temporary files from Windows, Linux and many applications. It can also shred files and wipe free space so deleted data is harder to recover.",
   "developer": "BleachBit Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/bleachbit/bleachbit/releases/download/v6.0.6/BleachBit-6.0.6-setup-English.exe",
   "features": [
    "Cleans caches, cookies and logs",
@@ -2255,6 +2374,7 @@
    "File shredding and free-space wiping",
    "Command-line and portable options"
   ],
+  "fileSize": "14.5 MB",
   "license": "Open Source",
   "name": "BleachBit",
   "platforms": [
@@ -2263,13 +2383,15 @@
   ],
   "slug": "bleachbit",
   "tagline": "Open-source cleaner that frees space and privacy",
-  "featured": false
+  "featured": false,
+  "version": "6.0.6"
  },
  {
   "accentColor": "#C8202E",
   "category": "system-utilities",
   "description": "The free edition of CCleaner removes temporary files, browser traces and other clutter to free up space and reduce tracking. It also includes a registry cleaner, startup manager and an uninstaller for tidying a Windows PC.",
   "developer": "Piriform (Gen Digital)",
+  "directFile": true,
   "downloadUrl": "https://www.ccleaner.com/ccleaner/download",
   "features": [
    "Junk and temporary file cleaning",
@@ -2334,6 +2456,7 @@
   "category": "system-utilities",
   "description": "HWMonitor reads your PC's main health sensors and displays temperatures, voltages, fan speeds and power use in one simple window. It is useful for checking whether a system is overheating or a fan has stopped working.",
   "developer": "CPUID",
+  "directFile": true,
   "downloadUrl": "https://www.cpuid.com/softwares/hwmonitor.html",
   "features": [
    "CPU and GPU temperature readings",
@@ -2376,6 +2499,7 @@
   "category": "system-utilities",
   "description": "PeaZip is a free, open-source archive manager that can open and create a very large number of compressed formats. Beyond basic zipping, it offers secure deletion, file splitting, archive conversion and password management tools.",
   "developer": "PeaZip Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip-11.4.0.WIN64.exe",
   "features": [
    "Supports over 200 archive formats",
@@ -2383,6 +2507,7 @@
    "Secure file deletion",
    "Split and join large files"
   ],
+  "fileSize": "11.4 MB",
   "license": "Open Source",
   "name": "PeaZip",
   "platforms": [
@@ -2392,13 +2517,15 @@
   ],
   "slug": "peazip",
   "tagline": "Open-source archiver supporting 200+ formats",
-  "featured": false
+  "featured": false,
+  "version": "11.4.0"
  },
  {
   "accentColor": "#0078B8",
   "category": "system-utilities",
   "description": "The free version of Recuva scans hard drives, memory cards and USB sticks for files you deleted by accident and attempts to restore them. A wizard guides you by file type and location, and a deep scan mode looks harder for damaged or long-deleted files.",
   "developer": "Piriform (Gen Digital)",
+  "directFile": true,
   "downloadUrl": "https://www.ccleaner.com/recuva",
   "features": [
    "Recovers deleted photos, documents and more",
@@ -2462,6 +2589,7 @@
   "category": "system-utilities",
   "description": "TreeSize Free scans a drive or folder and shows, in a clear tree view, which folders are using the most space. It is the quickest way to find the large files and forgotten folders behind a full disk.",
   "developer": "JAM Software",
+  "directFile": true,
   "downloadUrl": "https://www.jam-software.com/treesize_free/TreeSizeFreeSetup.exe",
   "features": [
    "Folder size breakdown in tree view",
@@ -2483,6 +2611,7 @@
   "category": "system-utilities",
   "description": "Ventoy is an open-source tool that turns a USB drive into a multi-boot device: install Ventoy once, then simply copy ISO files onto the stick and choose which one to boot from a menu. It removes the need to reformat the drive for every new installer.",
   "developer": "Ventoy Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
   "features": [
    "Boot multiple ISOs from one USB drive",
@@ -2490,6 +2619,7 @@
    "Supports Secure Boot",
    "Works with ISO, WIM, IMG and other formats"
   ],
+  "fileSize": "16.7 MB",
   "license": "Open Source",
   "name": "Ventoy",
   "platforms": [
@@ -2498,13 +2628,15 @@
   ],
   "slug": "ventoy",
   "tagline": "One USB stick, many bootable ISO files",
-  "featured": false
+  "featured": false,
+  "version": "1.1.18"
  },
  {
   "accentColor": "#00897B",
   "category": "system-utilities",
   "description": "WinDirStat is an open-source disk usage analyser that shows your files as a treemap of coloured rectangles, so the biggest space hogs stand out immediately. A directory list and file-type statistics help you decide what to delete or move.",
   "developer": "WinDirStat Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x64.msi",
   "features": [
    "Treemap view of disk usage",
@@ -2512,6 +2644,7 @@
    "File extension statistics",
    "Built-in cleanup actions"
   ],
+  "fileSize": "2.5 MB",
   "license": "Open Source",
   "name": "WinDirStat",
   "platforms": [
@@ -2519,13 +2652,15 @@
   ],
   "slug": "windirstat",
   "tagline": "Visualise disk usage with a colourful treemap",
-  "featured": false
+  "featured": false,
+  "version": "2.9.3"
  },
  {
   "accentColor": "#E67E22",
   "category": "download-internet",
   "description": "Advanced IP Scanner scans your local network in seconds and lists connected devices with their names, IP and MAC addresses, and manufacturers. It can also detect shared folders and remote services, and integrates with remote desktop tools for quick access.",
   "developer": "Famatech",
+  "directFile": true,
   "downloadUrl": "https://www.advanced-ip-scanner.com/download",
   "features": [
    "Fast scan of local network devices",
@@ -2620,6 +2755,7 @@
   "category": "download-internet",
   "description": "JDownloader 2 watches your clipboard for links and queues downloads from a wide range of hosting services with minimal manual work. It can handle CAPTCHAs with prompts, extract archives automatically after downloading, and be managed remotely through a web interface.",
   "developer": "AppWork GmbH",
+  "directFile": true,
   "downloadUrl": "https://jdownloader.org/download/index",
   "features": [
    "Automatic link grabbing from clipboard",
@@ -2668,6 +2804,7 @@
   "category": "download-internet",
   "description": "PuTTY lets you open secure SSH, Telnet and serial sessions to remote machines from a small, single-purpose program. It has been a standard tool for server administrators for years because it is reliable, portable, and needs no installation to be useful.",
   "developer": "Simon Tatham",
+  "directFile": true,
   "downloadUrl": "https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi",
   "features": [
    "SSH, Telnet and serial connections",
@@ -2676,6 +2813,7 @@
    "Key generation companion tools included",
    "No installation required for basic use"
   ],
+  "fileSize": "3.8 MB",
   "license": "Open Source",
   "name": "PuTTY",
   "platforms": [
@@ -2683,13 +2821,15 @@
   ],
   "slug": "putty",
   "tagline": "The classic free SSH and Telnet client for Windows.",
-  "featured": false
+  "featured": false,
+  "version": "0.85"
  },
  {
   "accentColor": "#2F67BA",
   "category": "download-internet",
   "description": "qBittorrent is an open-source torrent client designed as a clean alternative to older, cluttered clients. It includes an integrated search engine, RSS feed support, and a web interface for managing downloads from another device, all without advertising.",
   "developer": "The qBittorrent Project",
+  "directFile": true,
   "downloadUrl": "https://downloads.sourceforge.net/project/qbittorrent/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe",
   "features": [
    "No ads or bundled extras",
@@ -2707,13 +2847,15 @@
   ],
   "slug": "qbittorrent",
   "tagline": "A lightweight, ad-free torrent client with a familiar interface.",
-  "featured": true
+  "featured": true,
+  "version": "5.3.1"
  },
  {
   "accentColor": "#D32F2F",
   "category": "download-internet",
   "description": "Transmission is an open-source torrent client known for using very few system resources while still covering the essentials. It offers encryption, magnet link support, per-torrent speed limits, and a simple interface that suits both desktop use and always-on machines.",
   "developer": "Transmission Project",
+  "directFile": true,
   "downloadUrl": "https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4-x64.msi",
   "features": [
    "Very low memory and CPU use",
@@ -2722,6 +2864,7 @@
    "Web interface and remote control",
    "Blocklists for bad peers"
   ],
+  "fileSize": "23.5 MB",
   "license": "Open Source",
   "name": "Transmission",
   "platforms": [
@@ -2731,13 +2874,15 @@
   ],
   "slug": "transmission",
   "tagline": "A fast, minimal torrent client that stays out of your way.",
-  "featured": false
+  "featured": false,
+  "version": "4.1.4"
  },
  {
   "accentColor": "#3D7A33",
   "category": "download-internet",
   "description": "WinSCP is a free Windows tool for transferring files over SFTP, SCP, FTP and WebDAV, with strong support for SSH security. Beyond transfers, it can synchronize folders, edit remote files, and automate repeat jobs with scripts.",
   "developer": "Martin Přikryl",
+  "directFile": true,
   "downloadUrl": "https://winscp.net/eng/download.php",
   "features": [
    "SFTP, SCP, FTP and WebDAV support",
@@ -2784,6 +2929,7 @@
   "category": "download-internet",
   "description": "Xtreme Download Manager, or XDM, intercepts downloads from your browser and accelerates them by splitting files into segments. It can also save streaming videos from many sites, convert files after downloading, and resume transfers that were interrupted.",
   "developer": "Subhra Das Gupta",
+  "directFile": true,
   "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.12/xdmsetup-9.0.12.msi",
   "features": [
    "Browser integration for download capture",
@@ -2792,6 +2938,7 @@
    "Built-in file converter",
    "Download scheduling and queue management"
   ],
+  "fileSize": "66.9 MB",
   "license": "Open Source",
   "name": "Xtreme Download Manager",
   "platforms": [
@@ -2801,13 +2948,15 @@
   ],
   "slug": "xtreme-download-manager",
   "tagline": "Grabs downloads and streaming video straight from your browser.",
-  "featured": false
+  "featured": false,
+  "version": "9.0.12"
  },
  {
   "accentColor": "#5865F2",
   "category": "communication",
   "description": "Discord lets you create or join servers organized into text and voice channels for gaming groups, study circles, and communities of any kind. Voice chat, screen sharing and streaming are built in, so a group can talk and share without extra tools.",
   "developer": "Discord Inc.",
+  "directFile": true,
   "downloadUrl": "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x64",
   "features": [
    "Text, voice and video channels",
@@ -2832,6 +2981,7 @@
   "category": "communication",
   "description": "Element is an open-source messaging app based on the Matrix protocol, so you are not locked into a single company's servers. It offers end-to-end encrypted rooms, voice and video calls, and bridges that can connect conversations from other networks.",
   "developer": "Element (New Vector Ltd)",
+  "directFile": true,
   "downloadUrl": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe",
   "features": [
    "End-to-end encrypted rooms",
@@ -2856,6 +3006,7 @@
   "category": "communication",
   "description": "eM Client combines email with calendar, contacts and tasks in a familiar Outlook-style layout. Its free license covers personal use with up to two accounts, and setup is quick thanks to automatic configuration for most major mail services.",
   "developer": "eM Client s.r.o.",
+  "directFile": true,
   "downloadUrl": "https://www.emclient.com/dist/latest/setup.msi",
   "features": [
    "Email, calendar, contacts and tasks",
@@ -2879,6 +3030,7 @@
   "category": "communication",
   "description": "Ferdium lets you add services like WhatsApp Web, Telegram, Slack and email web apps into a single window with separate workspaces. It helps cut tab clutter, supports notification controls per service, and is an open-source continuation of the Franz concept.",
   "developer": "Ferdium Contributors",
+  "directFile": true,
   "downloadUrl": "https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-win-AutoSetup-7.2.3-x64.exe",
   "features": [
    "Combine many web services in one app",
@@ -2887,6 +3039,7 @@
    "No mandatory account or tracking",
    "Supports custom services"
   ],
+  "fileSize": "136 MB",
   "license": "Open Source",
   "name": "Ferdium",
   "platforms": [
@@ -2896,13 +3049,15 @@
   ],
   "slug": "ferdium",
   "tagline": "All your chat and web services in one organized window.",
-  "featured": false
+  "featured": false,
+  "version": "7.2.3"
  },
  {
   "accentColor": "#3B82F6",
   "category": "communication",
   "description": "Mailspring brings your email accounts together in a clean unified inbox with fast search and useful touches like read receipts and send-later in its feature set. The free version covers everyday email well and feels noticeably more modern than many older desktop clients.",
   "developer": "Foundry 376, LLC",
+  "directFile": true,
   "downloadUrl": "https://updates.getmailspring.com/download?platform=win32",
   "features": [
    "Unified inbox for multiple accounts",
@@ -2927,6 +3082,7 @@
   "category": "communication",
   "description": "The free version of Microsoft Teams combines chat, video meetings and file sharing in one app for work groups, classes and personal circles. It ties in with Microsoft account sign-in and makes it easy to schedule calls and collaborate on shared documents.",
   "developer": "Microsoft Corporation",
+  "directFile": true,
   "downloadUrl": "https://teams.microsoft.com/downloads/desktopurl?env=production&plat=windows&arch=x64&managedInstaller=true&download=true",
   "features": [
    "Group chat and channels",
@@ -2950,6 +3106,7 @@
   "category": "communication",
   "description": "Thunderbird manages multiple email accounts in one place with tabs, powerful search, and strong spam filtering. It also includes a calendar and address book, and can be extended with add-ons while keeping your mail under your own control on your PC.",
   "developer": "MZLA Technologies Corporation",
+  "directFile": true,
   "downloadUrl": "https://download.mozilla.org/?product=thunderbird-latest-ssl&os=win64&lang=en-US",
   "features": [
    "Multiple email accounts in one inbox view",
@@ -2974,6 +3131,7 @@
   "category": "communication",
   "description": "Pidgin is a long-running open-source chat client that can connect to multiple messaging networks simultaneously through protocol plugins. Its plain, lightweight interface appeals to users who want several accounts open without running several separate apps.",
   "developer": "Pidgin Developers",
+  "directFile": true,
   "downloadUrl": "https://downloads.sourceforge.net/project/pidgin/Pidgin/2.14.14/pidgin-2.14.14.exe",
   "features": [
    "Multiple accounts and networks in one window",
@@ -2990,13 +3148,15 @@
   ],
   "slug": "pidgin",
   "tagline": "One simple client for many chat networks at once.",
-  "featured": false
+  "featured": false,
+  "version": "2.14.14"
  },
  {
   "accentColor": "#3A76F0",
   "category": "communication",
   "description": "Signal Desktop is the companion app for the Signal private messenger, bringing encrypted chats, calls and group conversations to your computer. It links to your phone account and keeps the focus on privacy, with no ads or trackers.",
   "developer": "Signal Messenger LLC",
+  "directFile": true,
   "downloadUrl": "https://updates.signal.org/desktop/signal-desktop-win-x64-8.36.0.exe",
   "features": [
    "End-to-end encrypted messages and calls",
@@ -3005,6 +3165,7 @@
    "No ads or affiliate trackers",
    "Links securely to your phone account"
   ],
+  "fileSize": "144 MB",
   "license": "Open Source",
   "name": "Signal Desktop",
   "platforms": [
@@ -3014,13 +3175,15 @@
   ],
   "slug": "signal-desktop",
   "tagline": "Private messaging with end-to-end encryption by default.",
-  "featured": false
+  "featured": false,
+  "version": "8.36.0"
  },
  {
   "accentColor": "#611F69",
   "category": "communication",
   "description": "The free version of Slack organizes workplace communication into channels for projects and topics, alongside direct messages and quick voice huddles. Searchable history and a large library of app integrations help teams keep conversations and tools in one place.",
   "developer": "Slack Technologies (Salesforce)",
+  "directFile": true,
   "downloadUrl": "https://slack.com/ssb/download-win64",
   "features": [
    "Channels for teams and projects",
@@ -3045,6 +3208,7 @@
   "category": "communication",
   "description": "Telegram Desktop gives you access to your Telegram chats on your computer, with messages stored in the cloud so everything stays in sync across devices. It supports very large groups and channels, fast file sharing, and stickers, GIFs and bots.",
   "developer": "Telegram FZ-LLC",
+  "directFile": true,
   "downloadUrl": "https://telegram.org/dl/desktop/win64",
   "features": [
    "Cloud sync across all your devices",
@@ -3069,6 +3233,7 @@
   "category": "communication",
   "description": "The free version of Zoom lets you host and join video meetings with screen sharing and in-meeting chat. It is widely used for classes, interviews and team calls because joining usually takes a single link, with no account needed for guests.",
   "developer": "Zoom Communications, Inc.",
+  "directFile": true,
   "downloadUrl": "https://zoom.us/client/latest/ZoomInstaller.exe",
   "features": [
    "HD video and audio meetings",
@@ -3093,6 +3258,7 @@
   "category": "gaming",
   "description": "The Battle.net desktop app installs, updates and launches Blizzard and Activision games such as World of Warcraft, Overwatch 2 and Call of Duty titles. It also provides friends, chat and voice communication across those games.",
   "developer": "Blizzard Entertainment, Inc.",
+  "directFile": true,
   "downloadUrl": "https://www.battle.net/download/getInstallerForGame?os=win&gameProgram=BATTLENET_APP&version=Live",
   "features": [
    "Install and update Blizzard/Activision games",
@@ -3116,6 +3282,7 @@
   "category": "gaming",
   "description": "The EA app replaces Origin as Electronic Arts' PC platform for downloading and playing games like The Sims, EA Sports titles and Battlefield. It offers automatic updates, cloud saves on supported games, and a friends system that can connect with other platforms.",
   "developer": "Electronic Arts Inc.",
+  "directFile": true,
   "downloadUrl": "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller.exe",
   "features": [
    "Download and update EA games",
@@ -3139,6 +3306,7 @@
   "category": "gaming",
   "description": "The Epic Games Launcher is the gateway to the Epic Games Store, where you can claim regularly offered free games and manage your library. It also installs and updates titles such as Fortnite and provides access to Unreal Engine tools.",
   "developer": "Epic Games, Inc.",
+  "directFile": true,
   "downloadUrl": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi",
   "features": [
    "Weekly free game giveaways",
@@ -3162,6 +3330,7 @@
   "category": "gaming",
   "description": "GOG Galaxy manages games bought from GOG, a store known for DRM-free releases, and can also track games and friends from other platforms. It handles downloads, updates and rollback to earlier versions for supported titles.",
   "developer": "GOG sp. z o.o.",
+  "directFile": true,
   "downloadUrl": "https://www.gog.com/galaxy",
   "features": [
    "DRM-free game library management",
@@ -3209,6 +3378,7 @@
   "category": "gaming",
   "description": "PCSX2 is an open-source PlayStation 2 emulator for playing PS2 games you own on a computer, requiring your own console BIOS and game discs or images from them. It offers higher internal resolutions, save states, and wide controller support beyond the original hardware.",
   "developer": "PCSX2 Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/PCSX2/pcsx2/releases/download/v2.8.2/pcsx2-v2.8.2-windows-x64-Qt.7z",
   "features": [
    "Upscaled graphics beyond original hardware",
@@ -3217,6 +3387,7 @@
    "Per-game settings and patches",
    "Active open-source development"
   ],
+  "fileSize": "25.7 MB",
   "license": "Open Source",
   "name": "PCSX2",
   "platforms": [
@@ -3226,13 +3397,15 @@
   ],
   "slug": "pcsx2",
   "tagline": "Play PlayStation 2 games you own on your PC.",
-  "featured": false
+  "featured": false,
+  "version": "2.8.2"
  },
  {
   "accentColor": "#EF4118",
   "category": "gaming",
   "description": "Playnite imports your games from Steam, Epic, GOG and many other services into a single browsable library, so you do not have to remember which launcher owns which game. It tracks play time, supports themes and extensions, and can also include emulated games you own.",
   "developer": "Josef Nemec",
+  "directFile": true,
   "downloadUrl": "https://github.com/JosefNemec/Playnite/releases/download/10.66/Playnite1066.exe",
   "features": [
    "Unified library across many launchers",
@@ -3241,6 +3414,7 @@
    "Fullscreen controller-friendly mode",
    "No account or tracking required"
   ],
+  "fileSize": "159 MB",
   "license": "Open Source",
   "name": "Playnite",
   "platforms": [
@@ -3248,13 +3422,15 @@
   ],
   "slug": "playnite",
   "tagline": "One open-source library for games from every launcher.",
-  "featured": false
+  "featured": false,
+  "version": "10.66"
  },
  {
   "accentColor": "#F5A623",
   "category": "gaming",
   "description": "PPSSPP is an open-source PSP emulator that runs games you own at much higher resolutions than the original handheld, with texture upscaling and save states. It supports transferring saves from a real PSP and works with a wide range of controllers.",
   "developer": "Henrik Rydgård",
+  "directFile": true,
   "downloadUrl": "https://www.ppsspp.org/files/1_20_4/ppsspp_win.zip",
   "features": [
    "HD upscaling and texture filtering",
@@ -3279,6 +3455,7 @@
   "category": "gaming",
   "description": "RetroArch is an open-source frontend that runs emulation cores for many classic consoles and computers through one consistent interface. It is intended for playing games you own, and adds modern touches like shaders, save states, rewinding and netplay where cores support them.",
   "developer": "Libretro Team",
+  "directFile": true,
   "downloadUrl": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch-Win64-setup.exe",
   "features": [
    "Many emulation cores in one app",
@@ -3287,6 +3464,7 @@
    "Netplay on supported cores",
    "Controller auto-configuration"
   ],
+  "fileSize": "209 MB",
   "license": "Open Source",
   "name": "RetroArch",
   "platforms": [
@@ -3296,13 +3474,15 @@
   ],
   "slug": "retroarch",
   "tagline": "A single frontend for many classic-game emulation cores.",
-  "featured": false
+  "featured": false,
+  "version": "1.22.2"
  },
  {
   "accentColor": "#1B78C4",
   "category": "gaming",
   "description": "Steam is Valve's platform for buying, downloading and playing PC games, with automatic updates and cloud saves for supported titles. It also adds friends, chat, achievements and a huge catalog of free-to-play games alongside paid releases.",
   "developer": "Valve Corporation",
+  "directFile": true,
   "downloadUrl": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
   "features": [
    "Huge store with regular sales",
@@ -3327,6 +3507,7 @@
   "category": "gaming",
   "description": "Ubisoft Connect is the launcher for Ubisoft PC games such as Assassin's Creed, Far Cry and Rainbow Six Siege. It manages downloads and updates, and adds challenges, rewards and cross-progression features for supported titles.",
   "developer": "Ubisoft Entertainment",
+  "directFile": true,
   "downloadUrl": "https://static3.cdn.ubi.com/orbit/launcher_installer/UbisoftConnectInstaller.exe",
   "features": [
    "Install and update Ubisoft games",
@@ -3349,6 +3530,7 @@
   "category": "programming-development",
   "description": "Android Studio is Google's official integrated development environment for building Android applications in Kotlin and Java. It includes a visual layout editor, a fast Android emulator, APK analysis tools and profiling features to build, test and optimise apps for phones, tablets and other devices.",
   "developer": "Google",
+  "directFile": true,
   "downloadUrl": "https://developer.android.com/studio",
   "features": [
    "Visual layout editor with preview",
@@ -3418,6 +3600,7 @@
   "category": "programming-development",
   "description": "DBeaver Community is a free, open-source database management tool that connects to MySQL, PostgreSQL, SQLite, Oracle, SQL Server and many other databases through a single interface. It offers a SQL editor with completion, a visual data browser and editor, and diagram tools for exploring database structure.",
   "developer": "DBeaver Corp",
+  "directFile": true,
   "downloadUrl": "https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe",
   "features": [
    "Connects to many popular databases",
@@ -3441,6 +3624,7 @@
   "category": "programming-development",
   "description": "Eclipse is a widely used open-source integrated development environment, best known for Java development but extensible to many other languages through plugins. It offers a rich editor, incremental compilation, debugging and a marketplace of add-ons maintained by a large community and the Eclipse Foundation.",
   "developer": "Eclipse Foundation",
+  "directFile": true,
   "downloadUrl": "https://www.eclipse.org/downloads/download.php?file=/oomph/epp/2025-12/R/eclipse-inst-jre-win64.exe&mirror_id=1",
   "features": [
    "Mature Java development tools",
@@ -3464,6 +3648,7 @@
   "category": "programming-development",
   "description": "Git is a free and open source version control system designed to handle everything from small to very large projects with speed and efficiency. It lets developers branch, merge and track every change in their code, and it underpins collaboration on platforms like GitHub and GitLab.",
   "developer": "Git Community",
+  "directFile": true,
   "downloadUrl": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
   "features": [
    "Distributed version control",
@@ -3471,6 +3656,7 @@
    "Full history tracking for every file",
    "Command line tools plus Git Bash on Windows"
   ],
+  "fileSize": "75.2 MB",
   "license": "Open Source",
   "name": "Git",
   "platforms": [
@@ -3480,13 +3666,15 @@
   ],
   "slug": "git",
   "tagline": "The standard distributed version control system.",
-  "featured": false
+  "featured": false,
+  "version": "2.56.1"
  },
  {
   "accentColor": "#FE2857",
   "category": "programming-development",
   "description": "IntelliJ IDEA Community is the open-source edition of JetBrains' flagship IDE for JVM development, with strong support for Java and Kotlin. It provides intelligent code completion, refactoring tools, a built-in debugger and version control integration that help you write correct code faster.",
   "developer": "JetBrains",
+  "directFile": true,
   "downloadUrl": "https://download.jetbrains.com/idea/idea-2025.3.exe",
   "features": [
    "Smart completion for Java and Kotlin",
@@ -3503,13 +3691,15 @@
   ],
   "slug": "intellij-idea-community",
   "tagline": "A smart Java and Kotlin IDE from JetBrains.",
-  "featured": false
+  "featured": false,
+  "version": "2025.3"
  },
  {
   "accentColor": "#339933",
   "category": "programming-development",
   "description": "Node.js is a JavaScript runtime built on Chrome's V8 engine that lets you build fast, scalable network applications and command-line tools with JavaScript. It ships with the npm package manager, giving access to a vast ecosystem of reusable libraries for web servers, APIs and automation.",
   "developer": "OpenJS Foundation",
+  "directFile": true,
   "downloadUrl": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
   "features": [
    "JavaScript runtime based on V8",
@@ -3517,6 +3707,7 @@
    "Event-driven, non-blocking I/O",
    "Ideal for APIs, servers and tooling"
   ],
+  "fileSize": "36.5 MB",
   "license": "Open Source",
   "name": "Node.js",
   "platforms": [
@@ -3526,13 +3717,15 @@
   ],
   "slug": "nodejs",
   "tagline": "Run JavaScript on the server and desktop.",
-  "featured": false
+  "featured": false,
+  "version": "26.14.0"
  },
  {
   "accentColor": "#FF6C37",
   "category": "programming-development",
   "description": "Postman is a popular platform for building and using APIs, letting developers send requests, inspect responses and organise their work into collections. The free version covers API testing, automated checks, environment variables and team-friendly documentation for everyday development work.",
   "developer": "Postman, Inc.",
+  "directFile": true,
   "downloadUrl": "https://dl.pstmn.io/download/latest/win64",
   "features": [
    "Send and inspect API requests easily",
@@ -3556,6 +3749,7 @@
   "category": "programming-development",
   "description": "Python is a high-level programming language known for clear, readable syntax that makes it a favourite for beginners and professionals alike. It is widely used for web development, automation, data analysis, artificial intelligence and scripting, backed by a huge standard library and community packages.",
   "developer": "Python Software Foundation",
+  "directFile": true,
   "downloadUrl": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe",
   "features": [
    "Clear, beginner-friendly syntax",
@@ -3563,6 +3757,7 @@
    "pip package manager for extra libraries",
    "Used for web, data, AI and automation"
   ],
+  "fileSize": "37.7 MB",
   "license": "Open Source",
   "name": "Python",
   "platforms": [
@@ -3572,13 +3767,15 @@
   ],
   "slug": "python",
   "tagline": "A readable, versatile programming language for everyone.",
-  "featured": false
+  "featured": false,
+  "version": "3.15.2"
  },
  {
   "accentColor": "#007ACC",
   "category": "programming-development",
   "description": "Visual Studio Code is a lightweight but powerful source code editor with built-in support for JavaScript, TypeScript and Node.js, plus a huge extension marketplace for other languages and tools. It includes IntelliSense code completion, an integrated debugger and terminal, and built-in Git support in a clean, fast interface.",
   "developer": "Microsoft",
+  "directFile": true,
   "downloadUrl": "https://update.code.visualstudio.com/latest/win32-x64-user/stable",
   "features": [
    "IntelliSense smart code completion",
@@ -3602,6 +3799,7 @@
   "category": "programming-development",
   "description": "Visual Studio Community is a complete integrated development environment for building Windows, web, cloud and mobile applications, especially with .NET and C++. It offers a powerful debugger, visual designers, code analysis and workload-based installation so you only install the tools you need.",
   "developer": "Microsoft",
+  "directFile": true,
   "downloadUrl": "https://aka.ms/vs/17/release/vs_community.exe",
   "features": [
    "Full IDE for .NET, C++ and more",
@@ -3623,6 +3821,7 @@
   "category": "programming-development",
   "description": "VSCodium provides community-built binaries of Visual Studio Code compiled directly from Microsoft's open-source repository, without the tracking and telemetry added to the official build. It looks and works like VS Code and supports most of the same extensions, making it a popular choice for privacy-conscious developers.",
   "developer": "VSCodium Community",
+  "directFile": true,
   "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
   "features": [
    "Built from the open-source VS Code codebase",
@@ -3630,6 +3829,7 @@
    "Familiar editor, debugger and terminal",
    "Compatible with many VS Code extensions"
   ],
+  "fileSize": "164 MB",
   "license": "Open Source",
   "name": "VSCodium",
   "platforms": [
@@ -3639,13 +3839,15 @@
   ],
   "slug": "vscodium",
   "tagline": "VS Code built from open source, without telemetry.",
-  "featured": false
+  "featured": false,
+  "version": "1.143.17232"
  },
  {
   "accentColor": "#FF6600",
   "category": "programming-development",
   "description": "WinMerge is an open-source differencing and merging tool for Windows that shows exactly what changed between versions of files and folders. It highlights differences inside text files, supports many file formats, and can generate reports, making it handy for code reviews and project comparisons.",
   "developer": "WinMerge Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-Setup.exe",
   "features": [
    "Visual file and folder comparison",
@@ -3653,6 +3855,7 @@
    "Three-way merge support",
    "Handles many document and archive formats"
   ],
+  "fileSize": "18.7 MB",
   "license": "Open Source",
   "name": "WinMerge",
   "platforms": [
@@ -3660,13 +3863,15 @@
   ],
   "slug": "winmerge",
   "tagline": "Visually compare and merge files and folders.",
-  "featured": false
+  "featured": false,
+  "version": "2.16.60.2"
  },
  {
   "accentColor": "#FB7A24",
   "category": "programming-development",
   "description": "XAMPP is a free local development environment that bundles the Apache web server, MariaDB database, and PHP and Perl interpreters into one easy installer. It lets developers run and test websites such as WordPress locally on their own computer before publishing them online.",
   "developer": "Apache Friends",
+  "directFile": true,
   "downloadUrl": "https://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.5.13/xampp-windows-x64-8.5.13-0-VS17-installer.exe",
   "features": [
    "Apache, MariaDB, PHP and Perl bundle",
@@ -3683,13 +3888,15 @@
   ],
   "slug": "xampp",
   "tagline": "A local Apache, MySQL and PHP stack in one installer.",
-  "featured": false
+  "featured": false,
+  "version": "8.5.13"
  },
  {
   "accentColor": "#F26522",
   "category": "screen-recording-streaming",
   "description": "Bandicam is a screen recorder known for capturing gameplay and desktop activity at high frame rates while keeping file sizes small. The free version records with a watermark and a per-clip time limit, but still gives a good taste of its game, screen and device recording modes for short clips.",
   "developer": "Bandicam Company",
+  "directFile": true,
   "downloadUrl": "https://dl.bandicam.com/BDCamSetup.exe",
   "features": [
    "Game recording with high frame rates",
@@ -3711,6 +3918,7 @@
   "category": "screen-recording-streaming",
   "description": "CamStudio is a free screen recording program that captures everything happening on your desktop along with audio, saving the result as video files or streaming Flash clips. It is a straightforward choice for creating software demonstrations and tutorials, with options to add captions and choose the recording region.",
   "developer": "CamStudio Contributors",
+  "directFile": true,
   "downloadUrl": "https://camstudio.org/assets/current-version/CamStudio-x64.exe",
   "features": [
    "Records screen activity with audio",
@@ -3732,6 +3940,7 @@
   "category": "screen-recording-streaming",
   "description": "Debut Video Capture from NCH Software records video from your screen, webcam, network cameras and other capture devices. A free version is available for home use, with options to adjust colours, add captions and time stamps, and schedule recordings in common video formats.",
   "developer": "NCH Software",
+  "directFile": true,
   "downloadUrl": "https://www.nchsoftware.com/capture/debutsetup.exe",
   "features": [
    "Records screen, webcam and capture devices",
@@ -3754,6 +3963,7 @@
   "category": "screen-recording-streaming",
   "description": "FlashBack Express is the free edition of Blueberry Software's screen recorder for creating tutorials, presentations and gameplay clips. It records your screen, webcam and microphone together without watermarks or time limits, and lets you trim recordings and share them directly to YouTube.",
   "developer": "Blueberry Software",
+  "directFile": true,
   "downloadUrl": "https://www.flashbackrecorder.com/express/",
   "features": [
    "Records screen, webcam and microphone",
@@ -3863,6 +4073,7 @@
   "category": "screen-recording-streaming",
   "description": "ScreenPal, formerly Screencast-O-Matic, is a screen recorder and video editor used widely for lessons, training and product demos. Its free version lets you record your screen and webcam, trim recordings and add basic captions, with hosting available through the ScreenPal platform.",
   "developer": "ScreenPal",
+  "directFile": true,
   "downloadUrl": "https://screenpal.com/download",
   "features": [
    "Screen and webcam recording",
@@ -3906,6 +4117,7 @@
   "category": "screen-recording-streaming",
   "description": "Streamlabs Desktop is a free streaming application built on OBS technology that adds ready-made themes, on-screen alerts and widgets for donations and followers. It is aimed at live streamers who want an easier setup, with tools for going live on Twitch, YouTube and Facebook from one dashboard.",
   "developer": "Streamlabs",
+  "directFile": true,
   "downloadUrl": "https://streamlabs.com/streamlabs-live-streaming-software",
   "features": [
    "Built-in alerts and stream widgets",
@@ -3949,6 +4161,7 @@
   "category": "cloud-backup",
   "description": "Cobian Reflector is the current generation of the long-running Cobian Backup family, a free tool for scheduling automatic backups of files and directories. It supports full, incremental and differential backups, compression and encryption, and can copy to local drives, network locations or FTP servers.",
   "developer": "CobianSoft",
+  "directFile": true,
   "downloadUrl": "https://www.cobiansoft.com/",
   "features": [
    "Scheduled automatic backup tasks",
@@ -3993,6 +4206,7 @@
   "category": "cloud-backup",
   "description": "Duplicati is a free, open-source backup client that stores encrypted, compressed and incremental backups on cloud services and remote servers. It runs through a web-based interface, supports scheduling and retention rules, and works with destinations such as Google Drive, OneDrive, Amazon S3 and SFTP.",
   "developer": "Duplicati Team",
+  "directFile": true,
   "downloadUrl": "https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi",
   "features": [
    "AES-256 encrypted backups",
@@ -4000,6 +4214,7 @@
    "Backs up to many cloud and server targets",
    "Scheduling and retention policies"
   ],
+  "fileSize": "110 MB",
   "license": "Open Source",
   "name": "Duplicati",
   "platforms": [
@@ -4009,13 +4224,15 @@
   ],
   "slug": "duplicati",
   "tagline": "Encrypted backups to almost any storage, for free.",
-  "featured": false
+  "featured": false,
+  "version": "2.4.1.2"
  },
  {
   "accentColor": "#4CAF50",
   "category": "cloud-backup",
   "description": "FreeFileSync is a free folder comparison and synchronisation tool that keeps backup copies of your files up to date on external drives, network shares and cloud folders. It detects moved and renamed files, supports two-way and mirror sync, and can run unattended in batch mode for regular backups.",
   "developer": "FreeFileSync Project",
+  "directFile": true,
   "downloadUrl": "https://freefilesync.org/download/FreeFileSync_14.13_Windows_Setup.exe",
   "features": [
    "Visual folder comparison before syncing",
@@ -4023,6 +4240,7 @@
    "Detects moved and renamed files",
    "Batch jobs for unattended backups"
   ],
+  "fileSize": "22.2 MB",
   "license": "Open Source",
   "name": "FreeFileSync",
   "platforms": [
@@ -4032,13 +4250,15 @@
   ],
   "slug": "freefilesync",
   "tagline": "Compare and synchronise folders quickly and safely.",
-  "featured": false
+  "featured": false,
+  "version": "14.13"
  },
  {
   "accentColor": "#34A853",
   "category": "cloud-backup",
   "description": "Google Drive for Desktop lets you access and sync files stored in Google Drive directly from your computer's file explorer. You can stream files on demand to save disk space or mirror folders for offline use, and back up selected folders from your PC to your Google account's free storage allowance.",
   "developer": "Google",
+  "directFile": true,
   "downloadUrl": "https://dl.google.com/drive-file-stream/GoogleDriveSetup.exe",
   "features": [
    "Access Drive files in File Explorer or Finder",
@@ -4061,6 +4281,7 @@
   "category": "cloud-backup",
   "description": "MEGAsync is the desktop sync client for MEGA, a cloud storage service known for end-to-end encryption and a comparatively generous free storage allowance. It syncs chosen folders between your computer and the cloud, supports file sharing with encrypted links, and can back up important folders automatically.",
   "developer": "MEGA Ltd.",
+  "directFile": true,
   "downloadUrl": "https://mega.nz/MEGAsyncSetup64.exe",
   "features": [
    "End-to-end encrypted cloud storage",
@@ -4084,6 +4305,7 @@
   "category": "cloud-backup",
   "description": "OneDrive is Microsoft's cloud storage service, integrated into Windows and available as a free app with a starter storage allowance. It backs up your Desktop, Documents and Pictures folders, keeps files available on demand to save space, and makes sharing and co-editing Office documents straightforward.",
   "developer": "Microsoft",
+  "directFile": true,
   "downloadUrl": "https://go.microsoft.com/fwlink/?linkid=844652",
   "features": [
    "Built into Windows File Explorer",
@@ -4106,6 +4328,7 @@
   "category": "cloud-backup",
   "description": "pCloud Drive creates a virtual drive on your computer so you can open and work with cloud files as if they were stored locally, without using up disk space. The free plan includes starter storage, automatic sync for selected folders, file sharing and built-in media playback for photos, music and video.",
   "developer": "pCloud AG",
+  "directFile": true,
   "downloadUrl": "https://www.pcloud.com/download-free-online-cloud-file-storage.html",
   "features": [
    "Virtual drive with no local space used",
@@ -4175,6 +4398,7 @@
   "category": "media-players",
   "description": "VLC is a free and open-source media player from the VideoLAN project that plays almost any video or audio file you throw at it, with every common codec built in and nothing extra to install. It also handles DVDs, streams and conversions, and it carries no ads, no spyware and no user tracking.",
   "developer": "VideoLAN",
+  "directFile": true,
   "downloadUrl": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
   "features": [
    "Plays virtually every media format and codec",
@@ -4183,6 +4407,7 @@
    "No ads, spyware or user tracking",
    "Runs on Windows, macOS and Linux"
   ],
+  "fileSize": "43 MB",
   "license": "Open Source",
   "name": "VLC Media Player",
   "platforms": [
@@ -4192,13 +4417,16 @@
   ],
   "slug": "vlc-media-player",
   "tagline": "The player that opens almost any video or audio file.",
-  "featured": true
+  "featured": true,
+  "version": "3.0.24",
+  "windowsVersions": "Windows XP SP3 to Windows 11"
  },
  {
   "accentColor": "#2564CF",
   "category": "office-productivity",
   "description": "Microsoft 365 is the subscription edition of MS Office: Word, Excel, PowerPoint, Outlook, OneNote and Teams, always on the latest version, with 1 TB of OneDrive cloud storage per person. Plans cover one person or a whole family across PC, Mac and phones, and Microsoft offers a one-month free trial from the official page. Downloading and activation happen through your Microsoft account, so the copy you get is always the genuine one from Microsoft.",
   "developer": "Microsoft",
+  "directFile": true,
   "downloadUrl": "https://www.microsoft.com/en-us/microsoft-365/try",
   "features": [
    "Word, Excel, PowerPoint, Outlook and OneNote included",

@@ -31,6 +31,26 @@ export function downloadHref(entry) {
   return isPaidLicense(entry.license) ? entry.downloadUrl : `/get/${entry.slug}`;
 }
 
+// Which tab a title's button opens in — data-driven from the gateway
+// audit's final classification, persisted on the entry as `directFile`.
+// A free title whose maker serves a genuine file: the /get/ gateway
+// answers with the file itself, so the button stays in the SAME tab —
+// the browser downloads in the background and the visitor never leaves
+// the page (a target="_blank" here would strand them on a blank tab
+// showing the maker's domain while the file downloads — the exact
+// "sent to another website" feeling the store exists to avoid).
+// A free title whose maker only offers a download PAGE keeps the new
+// tab (same-tab would navigate away from the store entirely), and paid
+// titles always open the maker's page in a new tab.
+export function downloadTarget(entry) {
+  if (!isPaidLicense(entry.license) && entry.directFile) return undefined;
+  return "_blank";
+}
+
+export function downloadRel(entry) {
+  return downloadTarget(entry) ? "noopener" : undefined;
+}
+
 export function downloadLabel(entry) {
   return isPaidLicense(entry.license) ? "Get from official site" : "Download";
 }
@@ -64,8 +84,8 @@ export default function SoftwareCard({ entry }) {
         <a
           className="dl-btn"
           href={downloadHref(entry)}
-          target="_blank"
-          rel="noopener"
+          target={downloadTarget(entry)}
+          rel={downloadRel(entry)}
           aria-label={
             isPaidLicense(entry.license)
               ? `Get ${entry.name} from the official site`

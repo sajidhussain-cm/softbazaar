@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, isPaidLicense } from "../../components/SoftwareCard";
+import { LicenseBadge, DownloadArrow, downloadHref, downloadLabel, downloadTarget, downloadRel, isPaidLicense } from "../../components/SoftwareCard";
 import SearchBox from "../../components/SearchBox";
 import AppTile from "../../components/AppTile";
 import CardGrid from "../../components/CardGrid";
@@ -47,8 +47,8 @@ function PickCard({ entry }) {
         <a
           className="dl-btn"
           href={downloadHref(entry)}
-          target="_blank"
-          rel="noopener"
+          target={downloadTarget(entry)}
+          rel={downloadRel(entry)}
           aria-label={
             isPaidLicense(entry.license)
               ? `Get ${entry.name} from the official site`
