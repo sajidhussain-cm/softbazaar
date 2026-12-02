@@ -305,6 +305,61 @@ check("service worker never intercepts the gateway or API",
 check("root layout links the manifest and registers the worker",
   srcOf("app/layout.js").includes("manifest.webmanifest") && srcOf("app/layout.js").includes("SwRegister"));
 
+// ── Neon data layer: file-store fallback (no DATABASE_URL) ─────────────
+// With the env var unset, lib/db.js must report disabled and lib/store.js
+// must behave exactly as the original JSON store. The round-trip runs in
+// a temp cwd because the store resolves data/ from process.cwd().
+{
+  const os = await import("os");
+  const { mkdtempSync, rmSync, readFileSync: readTmp } = await import("fs");
+  const { pathToFileURL } = await import("url");
+  const savedUrl = process.env.DATABASE_URL;
+  const savedCwd = process.cwd();
+  const tmp = mkdtempSync(path.join(os.tmpdir(), "sb-store-"));
+  try {
+    delete process.env.DATABASE_URL;
+    process.chdir(tmp);
+    const db = await import(pathToFileURL(path.join(root, "lib/db.js")).href);
+    check("db layer disabled without DATABASE_URL", db.dbEnabled() === false);
+    process.env.DATABASE_URL = "postgres://unused.invalid/db";
+    check("db layer enabled when DATABASE_URL is set", db.dbEnabled() === true);
+    delete process.env.DATABASE_URL;
+
+    const store = await import(pathToFileURL(path.join(root, "lib/store.js")).href);
+    check("fallback submissions start empty", (await store.getSubmissions()).length === 0);
+    const sub = await store.addSubmission({ type: "report", name: "T", email: "t@example.com", software: "vlc", message: "broken link" });
+    const subs = await store.getSubmissions();
+    check("fallback submission round-trips", subs.length === 1 && subs[0].id === sub.id && subs[0].type === "report" && subs[0].software === "vlc");
+    const onDisk = JSON.parse(readTmp(path.join(tmp, "data", "submissions.json"), "utf8"));
+    check("fallback submission file shape is exact",
+      JSON.stringify(Object.keys(onDisk[0]).sort()) === JSON.stringify(["createdAt", "email", "id", "message", "name", "software", "type"]));
+    check("fallback submission delete", (await store.deleteSubmission(sub.id)) === true && (await store.getSubmissions()).length === 0);
+    check("fallback submission delete missing id", (await store.deleteSubmission("nope")) === false);
+
+    const rev = await store.addReview({ slug: "vlc", rating: 5, name: "T", comment: "great" });
+    check("fallback review starts pending", rev.status === "pending" && (await store.getApprovedReviews("vlc")).length === 0);
+    check("fallback review approve flow", (await store.setReviewStatus(rev.id, "approved")) === true && (await store.getApprovedReviews("vlc")).length === 1);
+    check("fallback review delete", (await store.deleteReview(rev.id)) === true && (await store.getReviews()).length === 0);
+
+    check("fallback download counts", (await store.recordDownload("vlc")) === 1 && (await store.recordDownload("vlc")) === 2 && (await store.getDownloadCounts()).vlc === 2);
+
+    const nl = await store.addSubscriber("Person@Example.com");
+    check("fallback subscriber added lower-cased", nl.dupe === false && nl.entry.email === "person@example.com");
+    check("fallback subscriber dupe rejected", (await store.addSubscriber("person@example.com")).dupe === true);
+    check("fallback subscriber delete", (await store.deleteSubscriber(nl.entry.id)) === true && (await store.getSubscribers()).length === 0);
+  } finally {
+    if (savedUrl === undefined) delete process.env.DATABASE_URL;
+    else process.env.DATABASE_URL = savedUrl;
+    process.chdir(savedCwd);
+    rmSync(tmp, { recursive: true, force: true });
+  }
+  check("settings routes through the db layer", srcOf("lib/settings.js").includes('from "./db.js"'));
+  check("catalog routes through the db layer", srcOf("lib/software.js").includes('from "./db.js"'));
+  check("store keeps its file fallback", srcOf("lib/store.js").includes("readJson") && srcOf("lib/store.js").includes("writeJson"));
+  const pkgJson = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8"));
+  check("pg driver is a dependency", Boolean(pkgJson.dependencies && pkgJson.dependencies.pg));
+}
+
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {
   console.log("\nFAILURES (first 40):");
