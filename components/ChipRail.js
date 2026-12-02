@@ -3,6 +3,32 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { CATEGORIES } from "../lib/categories";
 
+// Rail display order (owner decision, 2026-12-02): the shelves people
+// actually come for first — video editing, development, design — and
+// Browsers last, since everyone already has one. This orders ONLY the
+// chip rail; lib/categories.js keeps the canonical list for the rest
+// of the site (footer, sitemap, shelves).
+const RAIL_ORDER = [
+  "video-editing",
+  "programming-development",
+  "photo-design",
+  "office-productivity",
+  "screen-recording-streaming",
+  "gaming",
+  "pdf-tools",
+  "security-antivirus",
+  "communication",
+  "system-utilities",
+  "audio-music",
+  "media-players",
+  "download-internet",
+  "cloud-backup",
+  "browsers",
+];
+const railCategories = RAIL_ORDER.map((slug) =>
+  CATEGORIES.find((c) => c.slug === slug)
+).filter(Boolean);
+
 // The category chip rail. Its active chip is derived from the live route
 // (usePathname), never from a value frozen at render time: "/" lights
 // "All software", "/category/<slug>" lights that category, and every
@@ -24,7 +50,7 @@ export default function ChipRail() {
         <Link className={`chip${active === "home" ? " on" : ""}`} href="/">
           All software
         </Link>
-        {CATEGORIES.map((c) => (
+        {railCategories.map((c) => (
           <Link
             key={c.slug}
             className={`chip${active === c.slug ? " on" : ""}`}

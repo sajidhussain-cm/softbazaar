@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#EDF5FD;color:#171512;margin:0;padding:26px 30px}
+h1{font-size:21px;margin:0 0 4px}
+.sub{font-size:13.5px;color:#5a6472;margin:0 0 20px}
+.row{margin-bottom:20px}
+.lab{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#8a4b12;margin:0 0 8px}
+.lab b{color:#171512;font-size:14.5px;text-transform:none;letter-spacing:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;display:inline-flex;align-items:center;padding:9px 16px;border-radius:999px;background:#fff;border:1.5px solid #d8dee6;color:#171512;font-size:14.5px;font-weight:600;white-space:nowrap;transition:all .25s ease;z-index:0}
+.chip.on{background:#171512;color:#fff;border-color:#171512}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+.ring::before{content:'';position:absolute;inset:-3px;border-radius:999px;background:conic-gradient(from var(--a),#F04E12 0deg,transparent 90deg,#171512 180deg,transparent 270deg,#F04E12 360deg);opacity:0;z-index:-1;transition:opacity .2s}
+.ring:hover::before{opacity:1;animation:spin 1.1s linear infinite}
+.ring:hover{border-color:transparent}
+@keyframes spin{to{--a:360deg}}
+.sweep{overflow:hidden}
+.sweep::after{content:'';position:absolute;inset:0;background:#F04E12;transform:scaleX(0);transform-origin:left;transition:transform .35s ease;z-index:-1;border-radius:999px}
+.sweep:hover{color:#fff;border-color:#F04E12}
+.sweep:hover::after{transform:scaleX(1)}
+.lift:hover{background:#171512;color:#fff;border-color:#171512;transform:translateY(-2px);box-shadow:0 6px 14px rgba(23,21,18,.28)}
+.glow:hover{border-color:#F04E12;color:#C93E0B;animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(240,78,18,.45)}50%{box-shadow:0 0 0 7px rgba(240,78,18,0)}}
+#cursor{position:fixed;width:18px;height:18px;border-radius:50%;background:rgba(240,78,18,.35);border:2px solid #F04E12;pointer-events:none;z-index:99;transform:translate(-50%,-50%)}
+</style></head><body>
+<h1>SoftBazaar — Category chips: hover styles</h1>
+<p class="sub">Har style mein mouse chip par le ja kar dikhaya gaya hai. Pehla chip (kala) active haalat hai.</p>
+<div class="row"><p class="lab"><b>Style 1</b> — Ghumta hua ring</p>
+<div class="chips"><span class="chip ring on">All software</span><span class="chip ring hov">Video Editing</span><span class="chip ring hov">Programming &amp; Development</span><span class="chip ring hov">Photo &amp; Design</span><span class="chip ring hov">Office &amp; Productivity</span><span class="chip ring hov">Gaming</span></div></div>
+<div class="row"><p class="lab"><b>Style 2</b> — Rang bharta hai (sweep)</p>
+<div class="chips"><span class="chip sweep on">All software</span><span class="chip sweep hov">Video Editing</span><span class="chip sweep hov">Programming &amp; Development</span><span class="chip sweep hov">Photo &amp; Design</span><span class="chip sweep hov">Office &amp; Productivity</span><span class="chip sweep hov">Gaming</span></div></div>
+<div class="row"><p class="lab"><b>Style 3</b> — Kala + halki lift</p>
+<div class="chips"><span class="chip lift on">All software</span><span class="chip lift hov">Video Editing</span><span class="chip lift hov">Programming &amp; Development</span><span class="chip lift hov">Photo &amp; Design</span><span class="chip lift hov">Office &amp; Productivity</span><span class="chip lift hov">Gaming</span></div></div>
+<div class="row"><p class="lab"><b>Style 4</b> — Chamkata border (pulse)</p>
+<div class="chips"><span class="chip glow on">All software</span><span class="chip glow hov">Video Editing</span><span class="chip glow hov">Programming &amp; Development</span><span class="chip glow hov">Photo &amp; Design</span><span class="chip glow hov">Office &amp; Productivity</span><span class="chip glow hov">Gaming</span></div></div>
+<div id="cursor"></div>
+<script>document.addEventListener('mousemove',e=>{const c=document.getElementById('cursor');c.style.left=e.clientX+'px';c.style.top=e.clientY+'px'})</script>
+</body></html>
