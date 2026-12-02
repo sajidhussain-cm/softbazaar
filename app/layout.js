@@ -3,6 +3,7 @@ import { Archivo, Inter } from "next/font/google";
 import "./globals.css";
 import { getSettings } from "../lib/settings";
 import { SITE_URL } from "../lib/site";
+import SwRegister from "../components/SwRegister";
 
 const display = Archivo({
   subsets: ["latin"],
@@ -15,10 +16,20 @@ const body = Inter({
   variable: "--font-body",
 });
 
+export const viewport = {
+  themeColor: "#dceeff",
+};
+
 export async function generateMetadata() {
   const s = await getSettings();
   return {
     metadataBase: new URL(SITE_URL),
+    manifest: "/manifest.webmanifest",
+    appleWebApp: {
+      capable: true,
+      statusBarStyle: "default",
+      title: s.siteName,
+    },
     title: {
       default: `${s.siteName} — Software for your PC, straight from the developer`,
       template: `%s | ${s.siteName}`,
@@ -47,7 +58,10 @@ export async function generateMetadata() {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <SwRegister />
+      </body>
     </html>
   );
 }
