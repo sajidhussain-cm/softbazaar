@@ -727,3 +727,59 @@ on the hard legal line — official sources only, nothing hosted/mirrored.
   counts, split, 404s, gateway 302s, sitemap 293 URLs, TTFB 0.66s.
   Full report:
   ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-platform-split.md
+
+## Games sections (2026-12-04, commit 2a27171, LIVE)
+
+- **What:** famous games added as two storefronts beside the software
+  store — 30 PC games at /games and 19 Android games at
+  /android/games. Catalog 249 → 298. Backup:
+  branch `backup-2026-12-04-pre-games` + tar in the library.
+- **Structure:** two-level switching everywhere — platform switch
+  (PC/Android) over a new TypeSwitch (Software/Games on PC, Apps/Games
+  on Android) on home, /android, both games pages and /all (which gains
+  ?type=games views per platform). Games are data-only categories
+  pc-games/android-games with a gameCategory genre field
+  (lib/game-categories.js): PC genres Battle Royale, Action &
+  Shooters, RPG, MOBA & Strategy, Sports & Racing, Sandbox & Life
+  Sim, Casual & Party; Android genres Battle Royale, Action, RPG &
+  Adventure, Casual & Puzzle, Sports & Racing, Strategy & Sandbox.
+  Genre pages at /games/category/<slug> and
+  /android/games/category/<slug>; /category/pc-games and
+  /category/android-games 307 to the storefronts.
+- **Separation kept:** home and /android stay software/app stores
+  (games filtered from every shelf and count) with one curated shelf
+  each — "Top PC Games" / "Top Android Games". Search groups results
+  PC software / Android apps / Games; cards and detail pages carry a
+  PC GAME / ANDROID GAME badge; game detail pages breadcrumb into the
+  games storefronts, keep alternatives inside them, and use JSON-LD
+  applicationCategory "Game". Header pill: "217 PC titles · 32
+  Android apps · 49 games".
+- **Legal line (unchanged, enforced by unit guards):** every game
+  links only to its official store — Steam, Epic, Riot, EA/publisher
+  sites, Google Play; nothing is hosted or mirrored. GTA VI is NOT
+  listed (no PC version exists) and /games carries the honest warning
+  about fake "GTA VI download" sites. All 49 URLs script-verified
+  (Epic's two pages bot-wall scripts — canonical store pages,
+  corroborated by search, recorded honestly in verification.json).
+- **Icons & prices:** real icons for all 49 games (Google Play art,
+  Steam capsules, Simple Icons brand SVGs, one vendor icon, one
+  Steam-CDN art for Rocket League) — contact-sheet eyeballed;
+  catalog-wide real-icon count 287/298. Researched prices for 12 paid
+  games (Steam/Play list prices; sale prices noted in
+  price-research.json); Minecraft PC listed without a price because
+  minecraft.net exposes none in its page text.
+- **Tests:** unit 9,066/0 (new games guard block; paid-software count
+  scoped to 22, expansion guards scoped to their categories); new
+  e2e-games 60/60; all existing suites green (e2e 12/12, sky 34/34,
+  sticky 14/14, paid 38/38, gateway 21/21, sections 28/28, features
+  53/53, retest 29/29, expansion 40/40, platform-split 37/37).
+  0px overflow at 1280 + 390 on home, /games, /android/games and a
+  game detail page. Live-verified by content: counts, genre pages,
+  redirects, /get/ 302s (Epic/Steam/Play), search grouping, sitemap
+  357 URLs, TTFB 0.86s on /games. Full report:
+  ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-games.md
+- Skips/notes: Stumble Guys uses its real Play package
+  (com.kitkagames.fallbuddies — the guessed id 404s); Warzone is the
+  free Call of Duty HQ Steam app, described as such; licence labels
+  use the catalog vocabulary ("Paid"), with the official-store
+  honesty carried by the button wording and copy.
