@@ -8,7 +8,11 @@ import { SITE_NAME } from "../../../../lib/site";
 export function generateStaticParams() {
   // android-apps is data-only in CATEGORIES (it keys the catalog
   // entries); its page is the /android storefront, reached by redirect.
-  return CATEGORIES.filter((c) => c.slug !== "android-apps").map((c) => ({
+  // pc-games / android-games are the same pattern (games sections,
+  // 2026-12-04): their pages are /games and /android/games.
+  return CATEGORIES.filter(
+    (c) => !["android-apps", "pc-games", "android-games"].includes(c.slug)
+  ).map((c) => ({
     slug: c.slug,
   }));
 }
@@ -16,6 +20,8 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   // Android apps have their own storefront (platform split, 2026-12-04).
   if (params.slug === "android-apps") return {};
+  // Games have their own storefronts (games sections, 2026-12-04).
+  if (params.slug === "pc-games" || params.slug === "android-games") return {};
   const cat = categoryBySlug(params.slug);
   if (!cat) return {};
   // The extension shelf (expansion, 2026-12-04) gets honest metadata of
@@ -36,6 +42,9 @@ export async function generateMetadata({ params }) {
 export default async function CategoryPage({ params }) {
   // The old mixed shelf URL now lands on the Android storefront.
   if (params.slug === "android-apps") redirect("/android");
+  // Games categories land on the games storefronts.
+  if (params.slug === "pc-games") redirect("/games");
+  if (params.slug === "android-games") redirect("/android/games");
   const cat = categoryBySlug(params.slug);
   if (!cat) notFound();
   const entries = (await getByCategory(cat.slug)).map((e, i) => ({

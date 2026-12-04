@@ -31,8 +31,9 @@ export default async function StoreLayout({ children }) {
       </Suspense>
       <Header
         siteName={settings.siteName}
-        pcCount={all.filter((s) => s.category !== "android-apps").length}
+        pcCount={all.filter((s) => !["android-apps", "pc-games", "android-games"].includes(s.category)).length}
         androidCount={all.filter((s) => s.category === "android-apps").length}
+        gamesCount={all.filter((s) => s.category === "pc-games" || s.category === "android-games").length}
       />
       <ChipRail />
       <main>{children}</main>

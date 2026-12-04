@@ -8,7 +8,7 @@ import Link from "next/link";
 // The pill counts the two storefronts separately (platform split,
 // 2026-12-04): PC titles and Android apps are different catalogues,
 // and the pill says so instead of one mixed number.
-export default function Header({ siteName, pcCount = 0, androidCount = 0 }) {
+export default function Header({ siteName, pcCount = 0, androidCount = 0, gamesCount = 0 }) {
   const [first, ...rest] = (siteName || "SoftBazaar").split(/(?<=^.{4})/);
   return (
     <header className="site-header">
@@ -23,15 +23,16 @@ export default function Header({ siteName, pcCount = 0, androidCount = 0 }) {
         <nav className="header-links" aria-label="Site">
           <Link href="/all">All software</Link>
           <Link href="/android">Android apps</Link>
+          <Link href="/games">PC games</Link>
           <Link href="/#categories">Categories</Link>
           <Link href="/#featured">Featured</Link>
           <Link href="/#top-shelves">Top shelves</Link>
           <Link href="/about">About</Link>
         </nav>
         <Link className="header-pill" href="/all"
-          aria-label={`Browse all ${pcCount} PC titles and ${androidCount} Android apps`}
+          aria-label={`Browse all ${pcCount} PC titles, ${androidCount} Android apps and ${gamesCount} games`}
         >
-          <strong>{pcCount}</strong>&nbsp;PC titles · <strong>{androidCount}</strong>&nbsp;Android apps
+          <strong>{pcCount}</strong>&nbsp;PC titles · <strong>{androidCount}</strong>&nbsp;Android apps · <strong>{gamesCount}</strong>&nbsp;games
         </Link>
       </div>
     </header>

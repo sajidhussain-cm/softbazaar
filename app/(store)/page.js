@@ -6,12 +6,14 @@ import AppTile from "../../components/AppTile";
 import CardGrid from "../../components/CardGrid";
 import PickRail from "../../components/PickRail";
 import PlatformSwitch from "../../components/PlatformSwitch";
+import TypeSwitch from "../../components/TypeSwitch";
 import AdSlot from "../../components/AdSlot";
 import ContactBand from "../../components/ContactBand";
 import NewsletterForm from "../../components/NewsletterForm";
 import SoftwareCard from "../../components/SoftwareCard";
 import { CATEGORIES } from "../../lib/categories";
-import { isPcEntry } from "../../lib/android-categories";
+import { isAndroidEntry, isPcEntry } from "../../lib/android-categories";
+import { isGameEntry, isPcGame } from "../../lib/game-categories";
 import { getActiveSoftware, getFeatured, getTrending } from "../../lib/software";
 import { getSettings } from "../../lib/settings";
 
@@ -192,6 +194,14 @@ function ExploreBand() {
         <span className="count">More corners of the store</span>
       </div>
       <div className="guide-grid">
+        <Link className="guide-card" href="/games">
+          <span className="guide-kicker">Play</span>
+          <h2>PC games</h2>
+          <p>
+            Fortnite, GTA V, Minecraft and the rest of the famous names —
+            in their own storefront, each linked to its official store.
+          </p>
+        </Link>
         <Link className="guide-card" href="/android">
           <span className="guide-kicker">For your phone</span>
           <h2>Android apps</h2>
@@ -249,11 +259,21 @@ export default async function HomePage() {
   // The homepage is the PC storefront (platform split, 2026-12-04):
   // every shelf, rail and count below is PC-only. Android apps live
   // behind the platform switch, in their own storefront at /android.
-  const pc = all.filter(isPcEntry);
-  const androidCount = all.length - pc.length;
-  const pcCategories = CATEGORIES.filter((c) => c.slug !== "android-apps");
-  const featured = (await getFeatured()).filter(isPcEntry);
-  const trending = (await getTrending()).filter(isPcEntry);
+  // Games sections (2026-12-04): the homepage stays the SOFTWARE store —
+  // games are filtered out of every shelf and count here and live behind
+  // the type switch, with one curated shelf below pointing at /games.
+  const pc = all.filter((e) => isPcEntry(e) && !isGameEntry(e));
+  const androidCount = all.filter(isAndroidEntry).length;
+  const pcGames = all.filter(isPcGame);
+  const topGames = [
+    "fortnite", "counter-strike-2", "minecraft", "valorant",
+    "grand-theft-auto-v", "roblox", "apex-legends", "elden-ring",
+  ].map((slug) => pcGames.find((g) => g.slug === slug)).filter(Boolean);
+  const pcCategories = CATEGORIES.filter(
+    (c) => !["android-apps", "pc-games", "android-games"].includes(c.slug)
+  );
+  const featured = (await getFeatured()).filter((e) => isPcEntry(e) && !isGameEntry(e));
+  const trending = (await getTrending()).filter((e) => isPcEntry(e) && !isGameEntry(e));
   const newlyAdded = pickNewlyAdded(pc);
   const shelves = pcCategories.map((c) => ({
     cat: c,
@@ -265,6 +285,7 @@ export default async function HomePage() {
       <section className="hero">
         <div className="wrap hero-inner">
           <PlatformSwitch active="pc" />
+          <div><TypeSwitch active="software" softwareHref="/" gamesHref="/games" /></div>
           <p className="hero-eyebrow">The software store for PC</p>
           <h1>
             Software for your PC.<br />
@@ -339,6 +360,15 @@ export default async function HomePage() {
           />
         ))}
       </div>
+
+      {topGames.length ? (
+        <Shelf
+          title="Top PC Games"
+          entries={topGames}
+          total={pcGames.length}
+          href="/games"
+        />
+      ) : null}
 
       <NewlyAdded entries={newlyAdded} />
 

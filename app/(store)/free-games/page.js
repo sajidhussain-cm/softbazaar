@@ -111,6 +111,16 @@ export default function FreeGamesPage() {
           <Link href="/category/gaming">Gaming shelf</Link> — keeps them
           organised if you want it to.
         </p>
+        <h2>Looking for a specific game?</h2>
+        <p>
+          The famous names live in the games storefronts:{" "}
+          <Link href="/games">PC games</Link> — Fortnite, GTA V, Minecraft,
+          VALORANT and more, each from its official store — and{" "}
+          <Link href="/android/games">Android games</Link> — PUBG Mobile,
+          Free Fire MAX, Roblox and the rest, each from its official
+          Google Play listing. Many of them are free to play every day of
+          the year, not just on giveaway weeks.
+        </p>
         <h2>The honest fine print</h2>
         <p>
           Free here means the stores&apos; own offers, on the stores&apos;

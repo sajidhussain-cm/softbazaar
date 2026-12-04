@@ -107,7 +107,7 @@ with sync_playwright() as pw:
     # ── Sitemap grew by 22 (raw body via the request API — Chromium's
     # XML viewer duplicates text in page.content(), so never count there)
     sm = page.request.get(BASE + "/sitemap.xml").text()
-    check("sitemap lists all 249 software pages", sm.count("/software/") == 249, f"got {sm.count('/software/')}")
+    check("sitemap lists all 298 software pages", sm.count("/software/") == 298, f"got {sm.count('/software/')}")
     check("sitemap includes the paid detail pages",
           "/software/microsoft-365" in sm and "/software/adobe-photoshop" in sm and "/software/anydesk" in sm)
 

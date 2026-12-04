@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { CATEGORIES } from "../lib/categories";
 import { ANDROID_CATEGORIES } from "../lib/android-categories";
+import { ANDROID_GAME_CATEGORIES, PC_GAME_CATEGORIES } from "../lib/game-categories";
 
 // Rail display order (owner decision, 2026-12-02): the shelves people
 // actually come for first — video editing, development, design — and
@@ -52,6 +53,8 @@ const railCategories = RAIL_ORDER.map((slug) =>
 export default function ChipRail() {
   const pathname = usePathname() || "/";
   const onAndroid = pathname === "/android" || pathname.startsWith("/android/");
+  const onPcGames = pathname === "/games" || pathname.startsWith("/games/");
+  const onAndroidGames = pathname === "/android/games" || pathname.startsWith("/android/games/");
   let active = null;
   let firstChip = { href: "/", label: "All software" };
   let chips = railCategories.map((c) => ({
@@ -59,7 +62,27 @@ export default function ChipRail() {
     name: c.name,
     href: `/category/${c.slug}`,
   }));
-  if (onAndroid) {
+  if (onAndroidGames) {
+    firstChip = { href: "/android/games", label: "All Android games" };
+    chips = ANDROID_GAME_CATEGORIES.map((c) => ({
+      slug: c.slug,
+      name: c.name,
+      href: `/android/games/category/${c.slug}`,
+    }));
+    if (pathname === "/android/games") active = "home";
+    else if (pathname.startsWith("/android/games/category/"))
+      active = pathname.split("/")[4] || null;
+  } else if (onPcGames) {
+    firstChip = { href: "/games", label: "All PC games" };
+    chips = PC_GAME_CATEGORIES.map((c) => ({
+      slug: c.slug,
+      name: c.name,
+      href: `/games/category/${c.slug}`,
+    }));
+    if (pathname === "/games") active = "home";
+    else if (pathname.startsWith("/games/category/"))
+      active = pathname.split("/")[3] || null;
+  } else if (onAndroid) {
     firstChip = { href: "/android", label: "All Android apps" };
     chips = ANDROID_CATEGORIES.map((c) => ({
       slug: c.slug,

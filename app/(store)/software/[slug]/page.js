@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
-import SoftwareCard, { LicenseBadge, isPaidLicense, entryButtonProps } from "../../../../components/SoftwareCard";
+import SoftwareCard, { LicenseBadge, TypeBadge, isPaidLicense, entryButtonProps } from "../../../../components/SoftwareCard";
 import DownloadButton from "../../../../components/DownloadButton";
 import SupportNote from "../../../../components/SupportNote";
 import ReviewSection from "../../../../components/ReviewSection";
@@ -12,6 +12,12 @@ import {
   androidCategoryBySlug,
   isAndroidEntry,
 } from "../../../../lib/android-categories";
+import {
+  androidGameCategoryBySlug,
+  isGameEntry,
+  isPcGame,
+  pcGameCategoryBySlug,
+} from "../../../../lib/game-categories";
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
 import { getApprovedReviews } from "../../../../lib/store";
 import { rivalsFor } from "../../../../lib/rivals";
@@ -22,19 +28,22 @@ export async function generateMetadata({ params }) {
   if (!entry) return {};
   const paid = isPaidLicense(entry.license);
   const trial = entry.license === "Paid · Free Trial";
+  const game = isGameEntry(entry);
   const storeApp =
     entry.category === "android-apps" || entry.category === "browser-extensions";
   return {
-    title: paid
+    title: paid && !game
       ? `${entry.name} — official download`
-      : storeApp
+      : storeApp || game
         ? `${entry.name} — official listing`
         : `${entry.name} — free download`,
-    description: paid
-      ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page — paid software${trial ? ", free trial available" : ""}.`
-      : storeApp
-        ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
-        : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
+    description: game
+      ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store page — SoftBazaar never hosts game files.`
+      : paid
+        ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page — paid software${trial ? ", free trial available" : ""}.`
+        : storeApp
+          ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
+          : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
     alternates: { canonical: `/software/${entry.slug}` },
   };
 }
@@ -48,6 +57,15 @@ export default async function SoftwarePage({ params }) {
   const cat = categoryBySlug(entry.category);
   const android = isAndroidEntry(entry);
   const androidCat = android ? androidCategoryBySlug(entry.androidCategory) : null;
+  // Games (2026-12-04): a game's shelf is its genre within its own games
+  // storefront; alternatives stay inside that storefront, genre first.
+  const game = isGameEntry(entry);
+  const pcGame = isPcGame(entry);
+  const gameCat = game
+    ? pcGame
+      ? pcGameCategoryBySlug(entry.gameCategory)
+      : androidGameCategoryBySlug(entry.gameCategory)
+    : null;
   const all = await getActiveSoftware();
   const bySlug = new Map(all.map((s) => [s.slug, s]));
   // Alternatives: hand-mapped genuine rivals first, then the rest of the
@@ -56,22 +74,20 @@ export default async function SoftwarePage({ params }) {
   // first, then the wider Android store — never PC titles.
   const rivalSlugs = rivalsFor(entry.slug).filter((s) => bySlug.has(s));
   const seen = new Set([entry.slug, ...rivalSlugs]);
+  const sameShelf = (s) => {
+    if (game) return s.category === entry.category && s.gameCategory === entry.gameCategory;
+    if (android) return isAndroidEntry(s) && s.androidCategory === entry.androidCategory;
+    return s.category === entry.category;
+  };
+  const widerShelf = (s) => {
+    if (game) return s.category === entry.category && s.gameCategory !== entry.gameCategory;
+    if (android) return isAndroidEntry(s) && s.androidCategory !== entry.androidCategory;
+    return false;
+  };
   const alternatives = [
     ...rivalSlugs.map((s) => bySlug.get(s)),
-    ...all.filter(
-      (s) =>
-        !seen.has(s.slug) &&
-        (android
-          ? isAndroidEntry(s) && s.androidCategory === entry.androidCategory
-          : s.category === entry.category)
-    ),
-    ...all.filter(
-      (s) =>
-        !seen.has(s.slug) &&
-        (android
-          ? isAndroidEntry(s) && s.androidCategory !== entry.androidCategory
-          : false)
-    ),
+    ...all.filter((s) => !seen.has(s.slug) && sameShelf(s)),
+    ...all.filter((s) => !seen.has(s.slug) && widerShelf(s)),
   ].slice(0, 8);
   const average = reviews.length
     ? reviews.reduce((a, r) => a + r.rating, 0) / reviews.length
@@ -83,7 +99,7 @@ export default async function SoftwarePage({ params }) {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: entry.name,
-    applicationCategory: cat ? cat.name : undefined,
+    applicationCategory: game ? "Game" : cat ? cat.name : undefined,
     operatingSystem: entry.platforms.join(", "),
     ...(reviews.length
       ? {
@@ -103,7 +119,27 @@ export default async function SoftwarePage({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <p className="crumb">
-        {android ? (
+        {game ? (
+          <>
+            <Link href={pcGame ? "/games" : "/android/games"}>
+              {pcGame ? "PC games" : "Android games"}
+            </Link>
+            {gameCat ? (
+              <>
+                {" "}›{" "}
+                <Link
+                  href={
+                    pcGame
+                      ? `/games/category/${gameCat.slug}`
+                      : `/android/games/category/${gameCat.slug}`
+                  }
+                >
+                  {gameCat.name}
+                </Link>
+              </>
+            ) : null}
+          </>
+        ) : android ? (
           <>
             <Link href="/android">Android apps</Link>
             {androidCat ? (
@@ -135,6 +171,7 @@ export default async function SoftwarePage({ params }) {
           <p className="detail-tag">{entry.tagline}</p>
           <div className="badge-row">
             <LicenseBadge license={entry.license} />
+            <TypeBadge entry={entry} />
             {entry.platforms.map((p) => (
               <span className="badge" key={p}>{p}</span>
             ))}
@@ -163,10 +200,12 @@ export default async function SoftwarePage({ params }) {
           <SupportNote />
           {isPaidLicense(entry.license) ? (
             <p className="paid-note">
-              <strong>{entry.name} is paid software.</strong>{" "}
+              <strong>{`${entry.name} is ${game ? "a paid game" : "paid software"}.`}</strong>{" "}
               {entry.license === "Paid · Free Trial"
                 ? `${entry.developer} offers a free trial — this button takes you to ${entry.developer}'s official page, where the trial and the paid plans live.`
-                : `This button takes you to ${entry.developer}'s official page, where the paid plans live.`}
+                : game
+                  ? "This button takes you to the game's official store page, where the purchase happens — SoftBazaar never sells or hosts games itself."
+                  : `This button takes you to ${entry.developer}'s official page, where the paid plans live.`}
             </p>
           ) : null}
           <dl className="info-list">
@@ -200,7 +239,26 @@ export default async function SoftwarePage({ params }) {
               <dt>Platforms</dt>
               <dd>{entry.platforms.join(", ")}</dd>
             </div>
-            {android && androidCat ? (
+            {game && gameCat ? (
+              <div>
+                <dt>Genre</dt>
+                <dd>
+                  <Link
+                    href={
+                      pcGame
+                        ? `/games/category/${gameCat.slug}`
+                        : `/android/games/category/${gameCat.slug}`
+                    }
+                  >
+                    {gameCat.name}
+                  </Link>{" "}
+                  ·{" "}
+                  <Link href={pcGame ? "/games" : "/android/games"}>
+                    {pcGame ? "PC games" : "Android games"}
+                  </Link>
+                </dd>
+              </div>
+            ) : android && androidCat ? (
               <div>
                 <dt>Category</dt>
                 <dd>
@@ -229,8 +287,10 @@ export default async function SoftwarePage({ params }) {
                       — checked Dec 2026 on{" "}
                       {entry.priceUrl ? (
                         <a href={entry.priceUrl} target="_blank" rel="noopener">
-                          the developer&rsquo;s pricing page
+                          {game ? "the official store page" : "the developer’s pricing page"}
                         </a>
+                      ) : game ? (
+                        "the official store page"
                       ) : (
                         "the developer's pricing page"
                       )}
@@ -267,7 +327,17 @@ export default async function SoftwarePage({ params }) {
         <section className="shelf">
           <div className="shelf-head">
             <h2>Alternatives to {entry.name}</h2>
-            {android && androidCat ? (
+            {game && gameCat ? (
+              <Link
+                href={
+                  pcGame
+                    ? `/games/category/${gameCat.slug}`
+                    : `/android/games/category/${gameCat.slug}`
+                }
+              >
+                See all {gameCat.name}
+              </Link>
+            ) : android && androidCat ? (
               <Link href={`/android/category/${androidCat.slug}`}>
                 See all {androidCat.name}
               </Link>

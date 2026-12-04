@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { CATEGORIES } from "../../lib/categories";
 import { ANDROID_CATEGORIES } from "../../lib/android-categories";
+import { ANDROID_GAME_CATEGORIES, PC_GAME_CATEGORIES } from "../../lib/game-categories";
 
 const LICENSES = ["Open Source", "Free", "Free version", "Paid", "Paid · Free Trial"];
 const emptyForm = {
@@ -9,7 +10,7 @@ const emptyForm = {
   features: "", license: "Free", platforms: "Windows", developer: "",
   downloadUrl: "", accentColor: "#171512", featured: false, active: true,
   version: "", fileSize: "", windowsVersions: "",
-  androidCategory: "", affiliateUrl: "",
+  androidCategory: "", gameCategory: "", affiliateUrl: "",
 };
 
 function toForm(e) {
@@ -147,6 +148,14 @@ export default function SoftwareManager() {
                 <select value={form.androidCategory || ""} onChange={set("androidCategory")}>
                   <option value="">— choose a shelf —</option>
                   {ANDROID_CATEGORIES.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
+                </select>
+              </div>
+            ) : null}
+            {form.category === "pc-games" || form.category === "android-games" ? (
+              <div className="field"><label>Game genre</label>
+                <select value={form.gameCategory || ""} onChange={set("gameCategory")}>
+                  <option value="">— choose a genre —</option>
+                  {(form.category === "pc-games" ? PC_GAME_CATEGORIES : ANDROID_GAME_CATEGORIES).map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
                 </select>
               </div>
             ) : null}

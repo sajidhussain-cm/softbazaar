@@ -59,8 +59,8 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     check("home 1280 overflow 0px", overflow(page) == 0, f"{overflow(page)}px")
     check("home carries the platform switch",
-          page.locator(".platform-switch").count() == 1
-          and page.locator(".platform-switch .ps-opt.on").inner_text().strip() == "PC Software")
+          page.locator(".platform-switch[aria-label='Choose a platform']").count() == 1
+          and page.locator(".platform-switch[aria-label='Choose a platform'] .ps-opt.on").inner_text().strip() == "PC Software")
     home_hrefs = page.locator("a[href^='/software/']").evaluate_all(
         "els => els.map(e => e.getAttribute('href'))")
     leaked = [e["slug"] for e in ANDROID if f"/software/{e['slug']}" in home_hrefs]
@@ -74,18 +74,26 @@ with sync_playwright() as pw:
     check("/android 1280 overflow 0px", overflow(page) == 0)
     and_hrefs = page.locator("a[href^='/software/']").evaluate_all(
         "els => els.map(e => e.getAttribute('href'))")
-    leaked_pc = [e["slug"] for e in PC if f"/software/{e['slug']}" in and_hrefs]
+    # Games sections (2026-12-04): /android also carries its curated
+    # Top Android Games shelf — Android games belong to this storefront;
+    # PC software and PC games must never leak in.
+    leaked_pc = [e["slug"] for e in CATALOG
+                 if e["category"] not in ("android-apps", "android-games")
+                 and f"/software/{e['slug']}" in and_hrefs]
     check("/android contains ONLY Android titles", leaked_pc == [], f"leaked: {leaked_pc[:5]}")
     cats = page.locator("#top-shelves .shelf").count()
     cat_chips = page.locator("a.chip[href^='/android/category/']").count()
     check("/android shows >=4 Android categories", cats >= 4 and cat_chips >= 4,
           f"{cats} shelves, {cat_chips} category chips")
     check("/android switch marks Android active",
-          page.locator(".platform-switch .ps-opt.on").inner_text().strip() == "Android Apps")
-    check("every Android card button says exactly 'Download'",
-          page.locator(".card a.dl-btn").count() > 0
+          page.locator(".platform-switch[aria-label='Choose a platform'] .ps-opt.on").inner_text().strip() == "Android Apps")
+    # Scoped to the app shelves: the Top Android Games shelf below them
+    # follows the same licence rule (paid games say "Get"), while every
+    # Android APP is free, so its button must say exactly "Download".
+    check("every Android app card button says exactly 'Download'",
+          page.locator("#top-shelves .card a.dl-btn").count() > 0
           and all(t.strip() == "Download"
-                  for t in page.locator(".card a.dl-btn").all_inner_texts()))
+                  for t in page.locator("#top-shelves .card a.dl-btn").all_inner_texts()))
     page.screenshot(path=f"{SHOTS}/split-android-1280.png")
 
     # ── /all toggle: strict per platform ─────────────────────────
@@ -165,7 +173,7 @@ with sync_playwright() as pw:
     import re
     sm = page.request.get(BASE + "/sitemap.xml").text()
     urls = re.findall(r"<loc>([^<]+)</loc>", sm)
-    check("sitemap has ~293 URLs", 288 <= len(urls) <= 298, f"{len(urls)} URLs")
+    check("sitemap has ~357 URLs", 352 <= len(urls) <= 362, f"{len(urls)} URLs")
     check("sitemap carries /android and its categories",
           any(u.endswith("/android") for u in urls)
           and any("/android/category/" in u for u in urls))

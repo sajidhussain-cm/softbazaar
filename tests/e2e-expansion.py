@@ -149,7 +149,7 @@ with sync_playwright() as pw:
     # ── Sitemap ──────────────────────────────────────────────────
     sm = page.request.get(BASE + "/sitemap.xml").text()
     check("sitemap carries the split catalogue",
-          sm.count("/software/") == 249 and "/free-games" in sm
+          sm.count("/software/") == 298 and "/free-games" in sm
           and "/android" in sm and "/android/category/communication" in sm
           and "/category/browser-extensions" in sm
           and "/category/web-tools" not in sm and "/category/android-apps" not in sm

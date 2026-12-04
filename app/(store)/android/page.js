@@ -2,9 +2,11 @@ import Link from "next/link";
 import SearchBox from "../../../components/SearchBox";
 import CardGrid from "../../../components/CardGrid";
 import PlatformSwitch from "../../../components/PlatformSwitch";
+import TypeSwitch from "../../../components/TypeSwitch";
 import AdSlot from "../../../components/AdSlot";
 import ContactBand from "../../../components/ContactBand";
-import { ANDROID_CATEGORIES, isAndroidEntry } from "../../../lib/android-categories";
+import { ANDROID_CATEGORIES, isAndroidEntry, isPcEntry } from "../../../lib/android-categories";
+import { isAndroidGame, isGameEntry } from "../../../lib/game-categories";
 import { getActiveSoftware } from "../../../lib/software";
 import { getSettings } from "../../../lib/settings";
 
@@ -39,7 +41,12 @@ export default async function AndroidPage() {
   const settings = await getSettings();
   const all = await getActiveSoftware();
   const apps = all.filter(isAndroidEntry);
-  const pcCount = all.length - apps.length;
+  const pcCount = all.filter((s) => isPcEntry(s) && !isGameEntry(s)).length;
+  const androidGames = all.filter(isAndroidGame);
+  const topGames = [
+    "pubg-mobile", "free-fire-max", "roblox-android", "call-of-duty-mobile",
+    "candy-crush-saga", "minecraft-android", "brawl-stars", "subway-surfers",
+  ].map((slug) => androidGames.find((g) => g.slug === slug)).filter(Boolean);
   const shelves = ANDROID_CATEGORIES.map((c) => ({
     cat: c,
     entries: apps.filter((s) => s.androidCategory === c.slug),
@@ -50,6 +57,7 @@ export default async function AndroidPage() {
       <section className="hero">
         <div className="wrap hero-inner">
           <PlatformSwitch active="android" />
+          <div><TypeSwitch active="software" softwareLabel="Apps" softwareHref="/android" gamesHref="/android/games" /></div>
           <p className="hero-eyebrow">The app store for Android</p>
           <h1>
             Apps for your phone.<br />
@@ -88,6 +96,17 @@ export default async function AndroidPage() {
           />
         ))}
       </div>
+
+      {topGames.length ? (
+        <section className="shelf wrap">
+          <div className="shelf-head">
+            <h2>Top Android Games</h2>
+            <span className="count">{androidGames.length} games</span>
+            <Link href="/android/games">See all →</Link>
+          </div>
+          <CardGrid entries={topGames} />
+        </section>
+      ) : null}
 
       <ContactBand />
     </>

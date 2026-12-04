@@ -47,7 +47,10 @@ export default async function NotFoundContent() {
       <h2 className="notfound-h">Browse the shelves</h2>
       <div className="notfound-cats">
         <Link href="/all">All software</Link>
-        {CATEGORIES.map((c) => (
+        <Link href="/android">Android apps</Link>
+        <Link href="/games">PC games</Link>
+        <Link href="/android/games">Android games</Link>
+        {CATEGORIES.filter((c) => !["android-apps", "pc-games", "android-games"].includes(c.slug)).map((c) => (
           <Link key={c.slug} href={`/category/${c.slug}`}>
             {c.name}
           </Link>

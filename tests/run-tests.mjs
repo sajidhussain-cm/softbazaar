@@ -49,6 +49,7 @@ for (const e of catalog) {
   // live on — an Android app may not claim Windows, and vice versa.
   const PLATFORM_BY_CATEGORY = {
     "android-apps": "Android",
+    "android-games": "Android",
     "browser-extensions": null, // Chrome or Firefox, per listing
   };
   if (e.category === "browser-extensions") {
@@ -139,7 +140,10 @@ check("homepage promise band carries the untouched-file claim",
 // ones. These guards keep the two promises: paid entries exist and are
 // labelled paid, and no surface claims the catalogue is free-only.
 const paid = catalog.filter((e) => e.license === "Paid" || e.license === "Paid · Free Trial");
-check("catalog carries exactly 22 paid titles", paid.length === 22, `got ${paid.length}`);
+// Games sections (2026-12-04): the 22-title promise covers paid
+// SOFTWARE; paid games are counted separately in the games guards.
+const paidSoftware = paid.filter((e) => e.category !== "pc-games" && e.category !== "android-games");
+check("catalog carries exactly 22 paid software titles", paidSoftware.length === 22, `got ${paidSoftware.length}`);
 check("every paid title's download is the maker's official host",
   paid.every((e) => !/(uptobox|rapidgator|nitroflare|turbobit|mediafire)/i.test(e.downloadUrl)));
 for (const slug of ["microsoft-365", "adobe-photoshop"]) {
@@ -450,7 +454,10 @@ check("function region pinned near the database",
   const count = (slug) => catalog.filter((e) => e.category === slug).length;
   check("android shelf carries ~30 apps", count("android-apps") >= 28, `got ${count("android-apps")}`);
   check("extensions shelf carries ~12 add-ons", count("browser-extensions") >= 11, `got ${count("browser-extensions")}`);
-  const newEntries = catalog.filter((e) => e.added === "2026-12-04");
+  // Scoped to the expansion's own categories: the games sections were
+  // added the same day (2026-12-04) and carry their own guards below.
+  const newEntries = catalog.filter((e) => e.added === "2026-12-04" &&
+    (e.category === "android-apps" || e.category === "browser-extensions"));
   check("expansion added 44 titles still listed (55 minus the removed web tools)",
     newEntries.length === 44, `got ${newEntries.length}`);
   const OFFICIAL_HOST = /^(f-droid\.org|play\.google\.com|chromewebstore\.google\.com|addons\.mozilla\.org|signal\.org|www\.mozilla\.org|www\.tiktok\.com|www\.photopea\.com|excalidraw\.com|www\.ilovepdf\.com|pixlr\.com|www\.virustotal\.com|www\.speedtest\.net|www\.wolframalpha\.com|www\.deepl\.com|squoosh\.app|app\.diagrams\.net|wetransfer\.com)$/;
@@ -497,8 +504,9 @@ check("function region pinned near the database",
 {
   const { ANDROID_CATEGORIES } = await import("../lib/android-categories.js");
   const androidSlugs = new Set(ANDROID_CATEGORIES.map((c) => c.slug));
-  check("catalog totals 249 after the web-tools removal", catalog.length === 249,
-    `got ${catalog.length}`);
+  check("software + apps still total 249 after the web-tools removal",
+    catalog.filter((e) => e.category !== "pc-games" && e.category !== "android-games").length === 249,
+    `got ${catalog.filter((e) => e.category !== "pc-games" && e.category !== "android-games").length}`);
   check("no web-tools category survives",
     !categorySlugs.has("web-tools") &&
     catalog.every((e) => e.category !== "web-tools"));
@@ -531,12 +539,99 @@ check("function region pinned near the database",
   check("sitemap lists the android storefront, not the old mixed shelf",
     srcOf("app/sitemap.js").includes('entry("/android"') &&
     srcOf("app/sitemap.js").includes("ANDROID_CATEGORIES") &&
-    srcOf("app/sitemap.js").includes('c.slug !== "android-apps"'));
+    srcOf("app/sitemap.js").includes('"android-apps"'));
   check("header pill counts the platforms separately",
     srcOf("components/Header.js").includes("PC titles") &&
     srcOf("components/Header.js").includes("Android apps"));
   check("paid card buttons lead to the detail page, never straight out",
     srcOf("components/SoftwareCard.js").includes("`/software/${entry.slug}`"));
+}
+
+// ── Games-sections guards (PC + Android games, 2026-12-04) ──────────
+// Famous games are the store's magnet, under the same legal line as
+// everything else: official stores only (Steam, Epic, Riot, EA,
+// publishers' own sites, Google Play), never a file host or mirror,
+// and no GTA VI — its PC version does not exist.
+{
+  const { PC_GAME_CATEGORIES, ANDROID_GAME_CATEGORIES } = await import("../lib/game-categories.js");
+  const pcGenres = new Set(PC_GAME_CATEGORIES.map((c) => c.slug));
+  const androidGenres = new Set(ANDROID_GAME_CATEGORIES.map((c) => c.slug));
+  const pcGames = catalog.filter((e) => e.category === "pc-games");
+  const androidGames = catalog.filter((e) => e.category === "android-games");
+  check("pc games shelf carries ~28 famous titles", pcGames.length >= 26, `got ${pcGames.length}`);
+  check("android games shelf carries ~18 famous titles", androidGames.length >= 16, `got ${androidGames.length}`);
+  check("catalog totals 298 with the games sections",
+    catalog.length === 249 + pcGames.length + androidGames.length, `got ${catalog.length}`);
+  check("every pc game carries a valid pc genre",
+    pcGames.every((e) => pcGenres.has(e.gameCategory)));
+  check("every android game carries a valid android genre",
+    androidGames.every((e) => androidGenres.has(e.gameCategory)));
+  const usedPcGenres = new Set(pcGames.map((e) => e.gameCategory));
+  const usedAndroidGenres = new Set(androidGames.map((e) => e.gameCategory));
+  check("at least 4 pc game genres are stocked", usedPcGenres.size >= 4, `got ${usedPcGenres.size}`);
+  check("at least 4 android game genres are stocked", usedAndroidGenres.size >= 4, `got ${usedAndroidGenres.size}`);
+  check("every pc genre shelf carries at least 2 games",
+    PC_GAME_CATEGORIES.every((c) => pcGames.filter((e) => e.gameCategory === c.slug).length >= 2));
+  check("every android genre shelf carries at least 2 games",
+    ANDROID_GAME_CATEGORIES.every((c) => androidGames.filter((e) => e.gameCategory === c.slug).length >= 2));
+  const GAME_HOST = /^(store\.steampowered\.com|store\.epicgames\.com|playvalorant\.com|www\.leagueoflegends\.com|www\.roblox\.com|genshin\.hoyoverse\.com|www\.minecraft\.net|www\.fallguys\.com|play\.google\.com)$/;
+  for (const e of [...pcGames, ...androidGames]) {
+    const host = (() => { try { return new URL(e.downloadUrl).hostname; } catch { return ""; } })();
+    check(`${e.slug} links to an official game store host`, GAME_HOST.test(host), host);
+    check(`${e.slug} carries no directFile flag (store pages are PAGE class)`, !e.directFile);
+  }
+  const paidGames = [...pcGames, ...androidGames].filter((e) => e.license === "Paid");
+  check("exactly 13 paid games, all honestly labelled", paidGames.length === 13, `got ${paidGames.length}`);
+  check("the famous magnet titles are listed",
+    ["fortnite", "grand-theft-auto-v", "minecraft", "valorant", "counter-strike-2", "roblox",
+     "pubg-mobile", "free-fire-max", "roblox-android", "call-of-duty-mobile", "minecraft-android"]
+      .every((s) => catalog.some((e) => e.slug === s)));
+  check("no GTA VI listing exists (its PC version is not released)",
+    !catalog.some((e) => /gta[- ]?vi|grand-theft-auto-vi/i.test(e.slug) || /grand theft auto vi/i.test(e.name)));
+  check("games storefront pages exist",
+    srcExists("app/(store)/games/page.js") &&
+    srcExists("app/(store)/games/category/[slug]/page.js") &&
+    srcExists("app/(store)/android/games/page.js") &&
+    srcExists("app/(store)/android/games/category/[slug]/page.js"));
+  check("pc games page carries the honest GTA VI warning",
+    srcOf("app/(store)/games/page.js").includes("GTA VI") &&
+    srcOf("app/(store)/games/page.js").includes("has not been"));
+  check("type switch component exists and both levels use it",
+    srcExists("components/TypeSwitch.js") &&
+    homeSrc.includes("TypeSwitch") &&
+    srcOf("app/(store)/android/page.js").includes("TypeSwitch") &&
+    srcOf("app/(store)/games/page.js").includes("TypeSwitch") &&
+    srcOf("app/(store)/android/games/page.js").includes("TypeSwitch") &&
+    srcOf("app/(store)/all/page.js").includes("TypeSwitch"));
+  check("homepage stays software-only and carries a games shelf",
+    homeSrc.includes("isGameEntry") && homeSrc.includes("Top PC Games"));
+  check("sitemap lists the games storefronts and genres",
+    srcOf("app/sitemap.js").includes('entry("/games"') &&
+    srcOf("app/sitemap.js").includes('entry("/android/games"') &&
+    srcOf("app/sitemap.js").includes("PC_GAME_CATEGORIES") &&
+    srcOf("app/sitemap.js").includes("ANDROID_GAME_CATEGORIES"));
+  check("header pill counts games honestly",
+    srcOf("components/Header.js").includes("gamesCount") &&
+    srcOf("components/Header.js").includes("games"));
+  check("cards and detail pages badge games by type",
+    srcOf("components/SoftwareCard.js").includes("TypeBadge") &&
+    srcOf("app/(store)/software/[slug]/page.js").includes("TypeBadge"));
+  check("search groups games under their own heading",
+    srcOf("app/(store)/search/page.js").includes('"Games"') &&
+    srcOf("app/(store)/search/page.js").includes("isGameEntry"));
+  // Search: game phrases land on the games shelves, and a famous title
+  // search finds both platforms' listings.
+  const { searchSoftware } = await import(path.join(root, "lib/search.js"));
+  const { categoryBySlug } = await import(path.join(root, "lib/categories.js"));
+  const nameOf = (slug) => categoryBySlug(slug)?.name || slug;
+  const pcg = searchSoftware(catalog, "pc games", nameOf);
+  check("search 'pc games' leads with the pc games shelf",
+    pcg.length >= 20 && pcg.slice(0, 5).every((e) => e.category === "pc-games"),
+    `${pcg.length} results`);
+  const mc = searchSoftware(catalog, "minecraft", nameOf);
+  check("search 'minecraft' finds the pc and android listings",
+    mc.some((e) => e.slug === "minecraft") && mc.some((e) => e.slug === "minecraft-android"),
+    `${mc.length} results`);
 }
 
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);

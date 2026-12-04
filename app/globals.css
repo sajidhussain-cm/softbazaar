@@ -183,8 +183,9 @@ img { max-width: 100%; }
 }
 .ps-opt:hover { color: var(--ink); }
 .ps-opt.on { background: var(--ink); color: #fff; }
+.type-switch { margin-top: 10px; }
 .ps-opt:focus-visible { outline: 3px solid var(--tang); outline-offset: 2px; }
-.all-switch { display: flex; justify-content: center; padding-top: 26px; }
+.all-switch { display: flex; flex-direction: column; align-items: center; padding-top: 26px; }
 .all-switch .platform-switch { margin-bottom: 0; }
 
 /* The commission/support line on detail pages: small, quiet, honest. */
@@ -317,6 +318,7 @@ main [id] { scroll-margin-top: 84px; }
 .badge.oss { background: #e7f3ea; color: var(--good); }
 .badge.freever { background: var(--tang-wash); color: var(--tang-deep); }
 .badge.paid { background: var(--ink); color: #fff; }
+.badge.game { background: rgba(124, 58, 237, .13); color: #6d28d9; }
 .badge.trial { background: var(--card); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
 .badge.plat { background: #dceeff; color: #0b4f86; }
 .paid-note {

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import AppTile from "./AppTile";
 import DownloadButton, { DownloadArrow } from "./DownloadButton";
+import { isAndroidGame, isPcGame } from "../lib/game-categories";
 
 export { DownloadArrow };
 
@@ -78,6 +79,14 @@ export function detailLabel(entry) {
 // store was PC-first — but a title that does NOT run on Windows must
 // say where it lives (Android, Chrome, the web) at a glance, so nobody
 // mistakes a phone app for a PC download.
+// Games carry a type badge so a game never reads as software in mixed
+// lists (search results, the /all browser): "PC GAME" / "ANDROID GAME".
+export function TypeBadge({ entry }) {
+  if (isPcGame(entry)) return <span className="badge game">PC Game</span>;
+  if (isAndroidGame(entry)) return <span className="badge game">Android Game</span>;
+  return null;
+}
+
 export function PlatformBadge({ entry }) {
   const platforms = entry.platforms || [];
   if (!platforms.length || platforms.includes("Windows")) return null;
@@ -128,6 +137,7 @@ export default function SoftwareCard({ entry, addedLabel = null }) {
       <div className="card-bottom">
         <div className="card-meta-row">
           <LicenseBadge license={entry.license} />
+          <TypeBadge entry={entry} />
           <PlatformBadge entry={entry} />
           {entry.price ? (
             <span className="card-price">{entry.price}</span>

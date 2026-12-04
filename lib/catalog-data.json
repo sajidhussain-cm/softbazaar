@@ -6162,5 +6162,1174 @@
     "downloadUrl": "https://chromewebstore.google.com/detail/sponsorblock-for-youtube/mnjggcdmjocbbbhaepdhchncahnbgone",
     "accentColor": "#D32F2F",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "fortnite",
+    "name": "Fortnite",
+    "category": "pc-games",
+    "gameCategory": "battle-royale",
+    "tagline": "The free battle royale phenomenon from Epic Games",
+    "description": "Fortnite drops 100 players onto one island to fight until a single player or squad remains, with building, constant seasonal updates and live events that change the map. Alongside Battle Royale it now includes LEGO Fortnite, Rocket Racing, Fortnite Festival and thousands of creator-made games. It is free to play on PC through the Epic Games Launcher, with optional V-Bucks purchases for outfits and the Battle Pass.",
+    "features": [
+      "100-player Battle Royale with building",
+      "Zero Build mode for pure gunplay",
+      "LEGO Fortnite, Festival and Racing modes included",
+      "Frequent seasons, live events and creator islands"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Epic Games",
+    "downloadUrl": "https://store.epicgames.com/p/fortnite",
+    "accentColor": "#9D4DFF",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "pubg-battlegrounds",
+    "name": "PUBG: BATTLEGROUNDS",
+    "category": "pc-games",
+    "gameCategory": "battle-royale",
+    "tagline": "The original large-scale battle royale shooter",
+    "description": "PUBG: BATTLEGROUNDS is the game that started the battle royale boom: up to 100 players parachute onto large maps, scavenge weapons and gear, and fight inside a shrinking zone until one survivor takes the chicken dinner. Its gunplay is slower and more tactical than most rivals, with realistic ballistics, vehicles and maps ranging from Erangel to Miramar. The PC version on Steam is free to play, with optional in-game purchases.",
+    "features": [
+      "Up to 100 players on large, detailed maps",
+      "Tactical gunplay with realistic ballistics",
+      "Solo, duo and squad queues, ranked and casual",
+      "Vehicles, throwables and a training mode"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "KRAFTON, Inc.",
+    "downloadUrl": "https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/",
+    "accentColor": "#F2A900",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "apex-legends",
+    "name": "Apex Legends",
+    "category": "pc-games",
+    "gameCategory": "battle-royale",
+    "tagline": "Fast, hero-based battle royale from the makers of Titanfall",
+    "description": "Apex Legends is a free-to-play hero shooter and battle royale where squads of three pick Legends with unique abilities and fight to be the last team standing. Movement is the star: sliding, climbing and zip-lining make fights fast and vertical, and the ping system lets squads communicate without a microphone. It also includes rotating limited-time modes and an Arenas-style Mixtape playlist.",
+    "features": [
+      "Squad-based battle royale with unique Legends",
+      "Fast movement: slide, climb and zip-line",
+      "Smart ping system for silent teamwork",
+      "Ranked leagues and rotating Mixtape modes"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Respawn Entertainment",
+    "downloadUrl": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+    "accentColor": "#CD3333",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "call-of-duty-warzone",
+    "name": "Call of Duty: Warzone",
+    "category": "pc-games",
+    "gameCategory": "battle-royale",
+    "tagline": "Free-to-play Call of Duty battle royale on a massive scale",
+    "description": "Call of Duty: Warzone is the free-to-play battle royale built on Call of Duty's gunplay, dropping large lobbies into Verdansk-style maps with contracts, buy stations and the Gulag, where eliminated players fight for a second chance. On PC it is accessed through the free Call of Duty HQ app on Steam, which also hosts the current premium Call of Duty titles. Progress and weapons carry across Warzone and the premium games.",
+    "features": [
+      "Large-lobby battle royale with the Gulag second-chance fight",
+      "Contracts, buy stations and custom loadouts",
+      "Shared progression with premium Call of Duty titles",
+      "Regular new maps, modes and seasonal events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Activision",
+    "downloadUrl": "https://store.steampowered.com/app/1938090/Call_of_Duty/",
+    "accentColor": "#6B7F3E",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "valorant",
+    "name": "VALORANT",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Riot's precise 5v5 tactical hero shooter",
+    "description": "VALORANT is a free-to-play 5v5 tactical shooter where precise gunplay meets agent abilities: attackers try to plant the Spike while defenders hold sites across tightly designed maps. Every agent brings a distinct kit of smokes, flashes and mobility tools, so rounds are won by teamwork and information as much as aim. It runs well on modest PCs and its ranked ladder and pro scene are among the biggest in esports.",
+    "features": [
+      "5v5 round-based tactical matches",
+      "20+ agents with unique ability kits",
+      "Competitive ranked ladder and Premier team play",
+      "Runs smoothly on modest hardware"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Riot Games",
+    "downloadUrl": "https://playvalorant.com/",
+    "accentColor": "#FF4655",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "counter-strike-2",
+    "name": "Counter-Strike 2",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "The definitive competitive FPS, free on Steam",
+    "description": "Counter-Strike 2 is Valve's free upgrade to CS:GO and the most-played shooter on Steam: two teams of five battle over bomb sites with an economy of weapon buys, utility grenades and razor-thin aim duels. The Source 2 engine brought responsive smokes, sub-tick server updates and overhauled maps. Whether you play casual matches or chase a Premier rating, it remains the purest test of FPS skill.",
+    "features": [
+      "5v5 bomb-defusal with a buy-round economy",
+      "Premier rating and competitive matchmaking",
+      "Responsive volumetric smoke grenades",
+      "Huge skin marketplace and community servers"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "developer": "Valve",
+    "downloadUrl": "https://store.steampowered.com/app/730/CounterStrike_2/",
+    "accentColor": "#DE9B35",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "overwatch-2",
+    "name": "Overwatch 2",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Blizzard's colourful team-based hero shooter",
+    "description": "Overwatch 2 is a free-to-play hero shooter where two teams of five pick from a roster of more than 40 heroes across tank, damage and support roles. Matches revolve around objectives — pushing payloads, holding points and clashing in team fights built around ultimate abilities. Seasonal updates add heroes, maps and modes, and cross-play lets PC players squad up with console friends.",
+    "features": [
+      "40+ heroes across tank, damage and support",
+      "Objective modes: Push, Control, Escort and Clash",
+      "Cross-play and cross-progression",
+      "Seasonal events, heroes and maps"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Blizzard Entertainment",
+    "downloadUrl": "https://store.steampowered.com/app/2357570/Overwatch_2/",
+    "accentColor": "#F06414",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "team-fortress-2",
+    "name": "Team Fortress 2",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Valve's class-based shooter classic, still free",
+    "description": "Team Fortress 2 is the class-based multiplayer shooter that defined the genre: nine distinct classes, from the rocket-jumping Soldier to the invisible Spy, fight over payloads, control points and flags in a stylised 1960s world. Nearly two decades after release it still draws huge crowds thanks to its humour, endless hats and community servers. It is completely free on Steam, with optional cosmetic purchases.",
+    "features": [
+      "Nine iconic classes with distinct roles",
+      "Payload, Control Point, Capture the Flag and more",
+      "Thousands of community servers and maps",
+      "Famous humour and a huge cosmetic economy"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Valve",
+    "downloadUrl": "https://store.steampowered.com/app/440/Team_Fortress_2/",
+    "accentColor": "#C05A2E",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "warframe",
+    "name": "Warframe",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Free co-op ninja action across the solar system",
+    "description": "Warframe is a free-to-play co-op action game where you control the Warframes — bio-mechanical suits with spectacular powers — through missions across the solar system. Squads of up to four run story quests, open-world zones, endless defence missions and deep gear customisation with hundreds of weapons and mods. It has grown for over a decade with major expansions, and almost everything can be earned by playing.",
+    "features": [
+      "Co-op missions for up to four players",
+      "60+ Warframes with unique powers",
+      "Deep weapon and mod customisation",
+      "Huge story campaign and open-world zones"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Digital Extremes",
+    "downloadUrl": "https://store.steampowered.com/app/230410/Warframe/",
+    "accentColor": "#00A5B5",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "destiny-2",
+    "name": "Destiny 2",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Bungie's free-to-start sci-fi looter shooter",
+    "description": "Destiny 2 is an online action MMO from the makers of Halo: you play a Guardian wielding Light and Darkness powers through story campaigns, six-player raids and competitive Crucible matches. A large part of the game — including the opening campaign, strikes, Gambit and PvP — is free, with expansions adding more story and raids. Its gunplay is widely considered the best in the genre.",
+    "features": [
+      "Story campaigns, strikes and six-player raids",
+      "Three classes with Light and Darkness subclasses",
+      "Crucible PvP and the PvEvP Gambit mode",
+      "Deep weapon loot and build-crafting"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Bungie",
+    "downloadUrl": "https://store.steampowered.com/app/1085660/Destiny_2/",
+    "accentColor": "#5B7DA3",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "war-thunder",
+    "name": "War Thunder",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Free military vehicle combat: tanks, planes and ships",
+    "description": "War Thunder is a free-to-play MMO military game where thousands of real tanks, aircraft and warships from the 20th and 21st centuries fight in combined-arms battles. Nations like the USA, Germany, USSR, Britain and Japan each have deep research trees, and damage models simulate armour penetration and component damage in detail. Arcade battles keep it accessible while realistic and simulator modes reward study.",
+    "features": [
+      "2,000+ tanks, planes, helicopters and ships",
+      "Combined-arms battles on huge maps",
+      "Arcade, Realistic and Simulator modes",
+      "Detailed armour and damage simulation"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Gaijin Entertainment",
+    "downloadUrl": "https://store.steampowered.com/app/236390/War_Thunder/",
+    "accentColor": "#5C6B7A",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "grand-theft-auto-v",
+    "name": "Grand Theft Auto V",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Rockstar's record-breaking open-world crime epic",
+    "description": "Grand Theft Auto V follows three criminals — Michael, Franklin and Trevor — through interlocking heists across Los Santos and Blaine County, in one of the most detailed open worlds ever made. The story campaign alone runs for dozens of hours, and GTA Online continues it with a huge, constantly updated multiplayer world of businesses, races and heists. This is the official Steam version from Rockstar Games; beware sites offering 'free GTA V downloads' — those are scams or malware.",
+    "features": [
+      "Three playable protagonists with switching mid-mission",
+      "Huge open world: city, desert, mountains and ocean",
+      "GTA Online with heists, businesses and races",
+      "First-person and third-person play"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Rockstar Games",
+    "downloadUrl": "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V/",
+    "accentColor": "#5B8C2A",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$29.99",
+    "priceUrl": "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V/"
+  },
+  {
+    "slug": "red-dead-redemption-2",
+    "name": "Red Dead Redemption 2",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Rockstar's sweeping Western masterpiece",
+    "description": "Red Dead Redemption 2 tells the story of Arthur Morgan and the Van der Linde gang as the age of outlaws ends in 1899 America. Its open world — five states of frontier towns, swamps, mountains and plains — is famous for its detail, wildlife and slow-burn storytelling, and the campaign is regularly ranked among the greatest ever made. Red Dead Online is included, adding a multiplayer frontier of roles, missions and posses.",
+    "features": [
+      "Epic 60-hour story campaign",
+      "Five-state open world with living wildlife",
+      "Hunting, fishing, bounty hunting and camp life",
+      "Red Dead Online multiplayer included"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Rockstar Games",
+    "downloadUrl": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/",
+    "accentColor": "#C8102E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/"
+  },
+  {
+    "slug": "genshin-impact",
+    "name": "Genshin Impact",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Explore the vast anime world of Teyvat, free to play",
+    "description": "Genshin Impact is a free-to-play open-world action RPG set in Teyvat, a land of seven nations each tied to an element. You build a party of four characters and swap between them mid-fight to trigger elemental reactions, while exploring, gliding and climbing across a huge hand-crafted world. Regular updates add regions, characters and story chapters; characters are obtained through the game's wish system.",
+    "features": [
+      "Huge open world across seven elemental nations",
+      "Party of four with elemental reaction combat",
+      "Co-op exploration with friends",
+      "Frequent new regions, characters and story"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "HoYoverse",
+    "downloadUrl": "https://genshin.hoyoverse.com/",
+    "accentColor": "#5AA9E6",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "path-of-exile",
+    "name": "Path of Exile",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "The deep, dark and completely free action RPG",
+    "description": "Path of Exile is a free-to-play online action RPG set on the dark continent of Wraeclast, famous for its enormous passive skill tree, socketable skill gems and player-driven economy. Every few months a new league resets the game with fresh mechanics, keeping builds and strategies evolving after more than a decade. Nothing that affects power is sold for money — purchases are cosmetic or storage only.",
+    "features": [
+      "Legendary 1,300+ node passive skill tree",
+      "Skill gems and deep build crafting",
+      "New challenge leagues every few months",
+      "No pay-to-win: cosmetics and stash tabs only"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Grinding Gear Games",
+    "downloadUrl": "https://store.steampowered.com/app/238960/Path_of_Exile/",
+    "accentColor": "#9E2B25",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "lost-ark",
+    "name": "Lost Ark",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Free MMO action RPG with spectacular combat",
+    "description": "Lost Ark is a free-to-play MMO action RPG that mixes Diablo-style combat with a full MMO world: you sail between continents, run cinematic dungeons and fight enormous bosses in legion raids. Its classes — from Gunslinger to Sorceress — each play completely differently, and the endgame revolves around honing gear and mastering raid mechanics with a party. It is published in the West by Amazon Games.",
+    "features": [
+      "Fast, flashy action combat with 20+ classes",
+      "Cinematic dungeons and large-scale raids",
+      "Sailing, islands and a huge world to explore",
+      "Deep endgame gear and skill customisation"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Smilegate RPG",
+    "downloadUrl": "https://store.steampowered.com/app/1599340/Lost_Ark/",
+    "accentColor": "#A98534",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "elden-ring",
+    "name": "ELDEN RING",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "FromSoftware's open-world epic, Game of the Year 2022",
+    "description": "ELDEN RING combines FromSoftware's demanding action combat with a vast open world, the Lands Between, created with George R. R. Martin's mythos. You ride across plains, swamps and castles, delve into legacy dungeons and face demigods in some of the most memorable boss fights ever designed. The Shadow of the Erdtree expansion adds a second enormous land to conquer.",
+    "features": [
+      "Vast open world with seamless dungeons",
+      "Challenging, rewarding melee and magic combat",
+      "Deep character builds and weapon arts",
+      "Shadow of the Erdtree expansion available"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "FromSoftware Inc.",
+    "downloadUrl": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+    "accentColor": "#B9973F",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1245620/ELDEN_RING/"
+  },
+  {
+    "slug": "baldurs-gate-3",
+    "name": "Baldur's Gate 3",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "The award-winning D&D role-playing epic",
+    "description": "Baldur's Gate 3 is a story-rich, party-based RPG from Larian Studios set in the Forgotten Realms: infected with a mind flayer parasite, you gather companions and decide whether to resist the darkness or embrace it. Almost every situation can be solved multiple ways — combat, stealth, dialogue or creative use of the environment — with dice rolls deciding the risky moments. It won Game of the Year 2023 and supports four-player online co-op.",
+    "features": [
+      "Turn-based combat on D&D 5e rules",
+      "12 classes, 11 races and fully voiced companions",
+      "Four-player online and two-player split-screen co-op",
+      "Huge choice-driven story with many endings"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Larian Studios",
+    "downloadUrl": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/",
+    "accentColor": "#8C2B2B",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/"
+  },
+  {
+    "slug": "cyberpunk-2077",
+    "name": "Cyberpunk 2077",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "CD PROJEKT RED's open-world RPG in Night City",
+    "description": "Cyberpunk 2077 is an open-world action-adventure RPG set in Night City, a megalopolis obsessed with power and body modification. You play V, a mercenary chasing an implant that is slowly overwriting their mind, in a story shared with Johnny Silverhand, played by Keanu Reeves. The 2.0 update rebuilt perks, cyberware and police systems, and the Phantom Liberty expansion added a spy-thriller campaign in Dogtown.",
+    "features": [
+      "Dense open-world Night City to explore",
+      "First-person combat, hacking and stealth builds",
+      "Branching story with meaningful choices",
+      "Phantom Liberty expansion and 2.0 overhaul"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "CD PROJEKT RED",
+    "downloadUrl": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+    "accentColor": "#D9C407",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/"
+  },
+  {
+    "slug": "league-of-legends",
+    "name": "League of Legends",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The world's most-played MOBA, free from Riot",
+    "description": "League of Legends is the free-to-play 5v5 MOBA that defined the genre: two teams pick from more than 165 champions and battle across lanes to destroy the enemy Nexus. Matches blend mechanical skill, strategy and teamwork, and the ranked ladder runs from Iron to Challenger. It is also the biggest esport on the planet, and regular patches, new champions and the rotating ARAM mode keep it fresh.",
+    "features": [
+      "165+ champions with unique abilities",
+      "Ranked ladder from Iron to Challenger",
+      "ARAM and rotating game modes",
+      "The world's biggest esports scene"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Riot Games",
+    "downloadUrl": "https://www.leagueoflegends.com/",
+    "accentColor": "#C89B3C",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "dota-2",
+    "name": "Dota 2",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Valve's deep, demanding and entirely free MOBA",
+    "description": "Dota 2 is a free-to-play 5v5 MOBA where two teams of heroes with four unique abilities each fight to destroy the enemy Ancient. Every one of its 120+ heroes is free from the start — money only buys cosmetics — making it one of the fairest competitive games ever made. Its depth is legendary: denies, Roshan fights, buybacks and an item system that can completely change a hero's role.",
+    "features": [
+      "All 120+ heroes free, forever",
+      "Deep strategy: items, buybacks, Roshan",
+      "Ranked matchmaking and Battle Pass events",
+      "Home of The International, esports' biggest prize pool"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Valve",
+    "downloadUrl": "https://store.steampowered.com/app/570/Dota_2/",
+    "accentColor": "#B8382F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "rocket-league",
+    "name": "Rocket League",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Soccer with rocket-powered cars, free to play",
+    "description": "Rocket League is what happens when soccer meets driving: teams of rocket-powered cars hit a giant ball into the goal in five-minute matches that are easy to learn and endlessly hard to master. Aerials, flip resets and ceiling shots make high-level play spectacular, and cross-platform play keeps queues instant. It is free to play on PC through the Epic Games Store, with optional cosmetics and the Rocket Pass.",
+    "features": [
+      "1v1, 2v2, 3v3 and 4v4 soccer with cars",
+      "Deep skill ceiling: aerials and mechanics",
+      "Extra modes: Rumble, Hoops, Snow Day, Dropshot",
+      "Cross-platform play and progression"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Psyonix",
+    "downloadUrl": "https://store.epicgames.com/p/rocket-league",
+    "accentColor": "#1E88C7",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "ea-sports-fc-26",
+    "name": "EA SPORTS FC 26",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "The latest edition of the world's football game",
+    "description": "EA SPORTS FC 26 is the newest instalment of EA's football series, with more than 20,000 licensed players, 750+ teams and 35+ leagues including the Premier League, UEFA Champions League and Liga F. Career Mode, Ultimate Team, Clubs and the new Archetypes system headline this year's game, with gameplay split into Competitive and Authentic presets for online and offline play. This listing links to the official Steam store page.",
+    "features": [
+      "20,000+ licensed players and 750+ teams",
+      "Ultimate Team, Career Mode and Clubs",
+      "UEFA Champions League and top leagues licensed",
+      "Competitive and Authentic gameplay presets"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "EA Canada",
+    "downloadUrl": "https://store.steampowered.com/app/3405690/EA_SPORTS_FC_26/",
+    "accentColor": "#14532D",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$69.99",
+    "priceUrl": "https://store.steampowered.com/app/3405690/EA_SPORTS_FC_26/"
+  },
+  {
+    "slug": "roblox",
+    "name": "Roblox",
+    "category": "pc-games",
+    "gameCategory": "sandbox-life",
+    "tagline": "Millions of player-made games in one platform",
+    "description": "Roblox is a platform hosting millions of games and experiences made by its community — obstacle courses, tycoons, role-play cities, shooters and simulators, all free to join. Players create an avatar, add friends and jump between experiences, while creators build with Roblox Studio and the Lua-based Luau language. It is one of the most popular gaming platforms in the world, especially with younger players.",
+    "features": [
+      "Millions of community-made games and experiences",
+      "Free Roblox Studio for creating your own games",
+      "Cross-platform: PC, mobile, console and VR",
+      "Avatar customisation and friends system"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Roblox Corporation",
+    "downloadUrl": "https://www.roblox.com/",
+    "accentColor": "#E2231A",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "minecraft",
+    "name": "Minecraft",
+    "category": "pc-games",
+    "gameCategory": "sandbox-life",
+    "tagline": "The best-selling game of all time: build anything",
+    "description": "Minecraft is the block-building phenomenon where you mine, craft and build in infinite procedurally generated worlds. Survival mode challenges you to gather food, fight monsters and eventually face the Ender Dragon, while Creative mode gives unlimited blocks for pure building. The PC package includes both Java Edition — the moddable original — and Bedrock Edition for cross-play with console and mobile friends.",
+    "features": [
+      "Java and Bedrock editions in one purchase",
+      "Survival, Creative, Adventure and Hardcore modes",
+      "Infinite procedurally generated worlds",
+      "Mods, servers and a giant creator community"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Mojang Studios",
+    "downloadUrl": "https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc",
+    "accentColor": "#5FA83C",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "the-sims-4",
+    "name": "The Sims 4",
+    "category": "pc-games",
+    "gameCategory": "sandbox-life",
+    "tagline": "Create people and control their lives, free to play",
+    "description": "The Sims 4 is EA's life simulation game: you create Sims with distinct looks and personalities, build their homes room by room, and steer their careers, relationships and chaos. The base game became free to play in 2022, with dozens of optional expansion, game and stuff packs adding everything from seasons and pets to university and growing families. A huge gallery lets you download other players' Sims and houses.",
+    "features": [
+      "Create-a-Sim with detailed personalities",
+      "Build mode for houses and community lots",
+      "Free base game; many optional expansion packs",
+      "In-game Gallery of player creations"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "developer": "Maxis",
+    "downloadUrl": "https://store.steampowered.com/app/1222670/The_Sims_4/",
+    "accentColor": "#21B573",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "stardew-valley",
+    "name": "Stardew Valley",
+    "category": "pc-games",
+    "gameCategory": "sandbox-life",
+    "tagline": "The beloved farming life-sim, made by one person",
+    "description": "Stardew Valley is a farming role-playing game where you inherit your grandfather's overgrown farm and rebuild it season by season — growing crops, raising animals, fishing, mining and befriending the villagers of Pelican Town. Made almost entirely by solo developer ConcernedApe, it has grown through free updates into one of the most content-rich and relaxing games ever made. Up to eight players can farm together online.",
+    "features": [
+      "Farming, fishing, mining and foraging",
+      "12 marriage candidates and a living village",
+      "Online co-op for up to eight players",
+      "Years of free content updates"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "ConcernedApe",
+    "downloadUrl": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+    "accentColor": "#3F7FB5",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$14.99",
+    "priceUrl": "https://store.steampowered.com/app/413150/Stardew_Valley/"
+  },
+  {
+    "slug": "terraria",
+    "name": "Terraria",
+    "category": "pc-games",
+    "gameCategory": "sandbox-life",
+    "tagline": "Dig, fight, explore and build in 2D",
+    "description": "Terraria is a 2D sandbox adventure where every world is procedurally generated and fully destructible: dig for ores, build houses for NPCs, craft hundreds of weapons and armour sets, and take on a long ladder of bosses from the Eye of Cthulhu to the Moon Lord. It plays like a 2D blend of Minecraft's building and a full action RPG's progression. Four-player online co-op and years of free updates keep it essential.",
+    "features": [
+      "Fully destructible procedurally generated worlds",
+      "30+ bosses and hundreds of weapons",
+      "Building, NPC towns and crafting progression",
+      "Online co-op and large mod support"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "developer": "Re-Logic",
+    "downloadUrl": "https://store.steampowered.com/app/105600/Terraria/",
+    "accentColor": "#5A8F3C",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$9.99",
+    "priceUrl": "https://store.steampowered.com/app/105600/Terraria/"
+  },
+  {
+    "slug": "fall-guys",
+    "name": "Fall Guys",
+    "category": "pc-games",
+    "gameCategory": "casual-party",
+    "tagline": "60 beans race through chaotic obstacle courses",
+    "description": "Fall Guys is a free-to-play party royale where up to 32 jelly-bean contestants stumble through obstacle courses, team games and survival rounds until one takes the crown. Rounds range from races over seesaws and spinning hammers to finals on crumbling hex tiles, and a level editor lets players build and share their own courses. It is bright, silly and ideal for groups.",
+    "features": [
+      "Up to 32 players in knockout shows",
+      "Dozens of races, survival and team rounds",
+      "Creative mode: build and share courses",
+      "Constant costumes and collaboration events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Mediatonic",
+    "downloadUrl": "https://www.fallguys.com/",
+    "accentColor": "#E5448E",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "among-us",
+    "name": "Among Us",
+    "category": "pc-games",
+    "gameCategory": "casual-party",
+    "tagline": "The social deduction hit: find the impostor",
+    "description": "Among Us is the social deduction game for 4–15 players: Crewmates run around a spaceship completing tasks while one or more Impostors secretly sabotage and eliminate them. Emergency meetings turn into debates, accusations and very confident wrong votes. Quick rounds, proximity chaos and cross-platform play made it a worldwide phenomenon — it is best played with friends on voice chat.",
+    "features": [
+      "4–15 players, online or local",
+      "Crewmate tasks vs Impostor sabotage",
+      "Multiple maps: Skeld, Polus, Airship, Fungle",
+      "Quick chat and custom game settings"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Innersloth",
+    "downloadUrl": "https://store.steampowered.com/app/945360/Among_Us/",
+    "accentColor": "#C51111",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$4.99",
+    "priceUrl": "https://store.steampowered.com/app/945360/Among_Us/"
+  },
+  {
+    "slug": "pubg-mobile",
+    "name": "PUBG MOBILE",
+    "category": "android-games",
+    "gameCategory": "battle-royale",
+    "tagline": "The original battle royale, built for mobile",
+    "description": "PUBG MOBILE brings the full battle royale experience to Android: 100 players drop onto Erangel, Miramar and other maps to loot, drive and fight until one player or squad survives. Beyond the classic mode it adds fast 4v4 arena battles, the Metro Royale looting mode and regular themed events with new vehicles and gear. It is free to play with optional purchases for outfits and the Royale Pass.",
+    "features": [
+      "100-player battle royale on multiple maps",
+      "4v4 arena and Metro Royale modes",
+      "Vehicles, realistic ballistics and voice chat",
+      "Frequent themed events and updates"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Level Infinite",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.tencent.ig",
+    "accentColor": "#F2A900",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "free-fire-max",
+    "name": "Free Fire MAX",
+    "category": "android-games",
+    "gameCategory": "battle-royale",
+    "tagline": "Fast 10-minute battle royale matches",
+    "description": "Free Fire MAX is Garena's enhanced version of Free Fire, the battle royale designed for quick matches and modest phones: 50 players land on an island and fight for about 10 minutes until one Booyah remains. MAX adds improved graphics, the Craftland room creator and Firelink technology so MAX and regular Free Fire players can play together. Characters with unique skills and a huge choice of modes keep it fresh.",
+    "features": [
+      "50-player matches in about 10 minutes",
+      "Enhanced graphics and Craftland custom rooms",
+      "Characters with unique active skills",
+      "Runs well on budget phones"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Garena International I",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.dts.freefiremax",
+    "accentColor": "#F97316",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "stumble-guys",
+    "name": "Stumble Guys",
+    "category": "android-games",
+    "gameCategory": "battle-royale",
+    "tagline": "32-player knockout party royale chaos",
+    "description": "Stumble Guys is a multiplayer party royale where up to 32 players race through obstacle courses, dodge giant balls and survive elimination rounds until one winner is left standing. Courses are short, colourful and chaotic, and custom parties let you run private tournaments with friends. Regular events add new maps, emotes and collaborations with famous franchises.",
+    "features": [
+      "Up to 32 players in knockout races",
+      "Custom parties and tournaments with friends",
+      "New maps and events every season",
+      "Cross-play with the PC version"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Scopely",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.kitkagames.fallbuddies",
+    "accentColor": "#6D5DF6",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "call-of-duty-mobile",
+    "name": "Call of Duty: Mobile",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "Console-style CoD multiplayer and battle royale on mobile",
+    "description": "Call of Duty: Mobile packs the series' signature multiplayer into a free Android game: Team Deathmatch, Domination and Search & Destroy on classic maps like Nuketown and Standoff, plus a full battle royale mode and ranked play. Controls are fully customisable with an advanced HUD layout, and loadouts, scorestreaks and operator skills carry the authentic CoD feel. New seasons arrive monthly with maps, weapons and events.",
+    "features": [
+      "Classic CoD maps and modes in 5v5 multiplayer",
+      "Full battle royale and ranked seasons",
+      "Customisable HUD and controls",
+      "Monthly seasons with new content"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Activision Publishing, Inc.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter",
+    "accentColor": "#6B7F3E",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "brawl-stars",
+    "name": "Brawl Stars",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "Supercell's fast 3v3 and battle royale brawler",
+    "description": "Brawl Stars is a fast-paced multiplayer game from the makers of Clash of Clans: teams of three battle in modes like Gem Grab, Brawl Ball and Heist, most matches finishing in under three minutes. Dozens of Brawlers each have a signature attack, Super ability and gadgets to unlock and upgrade. A solo and duo battle royale mode, Showdown, rounds out the package.",
+    "features": [
+      "3v3 modes that finish in minutes",
+      "Dozens of Brawlers with unique Supers",
+      "Showdown battle royale, solo or duo",
+      "Clubs, friendly battles and esports scene"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Supercell",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars",
+    "accentColor": "#E0A800",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "genshin-impact-android",
+    "name": "Genshin Impact",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "Teyvat's huge open world on your phone",
+    "description": "Genshin Impact on Android is the full open-world action RPG: explore the seven nations of Teyvat, build a party of four characters and chain elemental reactions in fast, flashy combat. The mobile version shares accounts and cross-save with PC and console, so your progress travels with you. New regions, characters and story chapters arrive in regular updates; characters are obtained through the wish system.",
+    "features": [
+      "Full open world with cross-save to PC and console",
+      "Four-character parties and elemental combat",
+      "Co-op exploration with friends",
+      "Regular new regions and story chapters"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "COGNOSPHERE PTE. LTD.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact",
+    "accentColor": "#5AA9E6",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "pokemon-go",
+    "name": "Pokémon GO",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "Catch Pokémon in the real world around you",
+    "description": "Pokémon GO turns the real world into a Pokémon adventure: walk around your neighbourhood to find wild Pokémon, spin PokéStops, hatch eggs and battle in gyms and raids. Community Days, seasons and events keep adding reasons to go out, and features like Adventure Sync track your walking even with the app closed. You can trade and battle with friends, and team up for five-star raids against legendary Pokémon.",
+    "features": [
+      "Real-world map exploration and catching",
+      "Gym battles, raids and Team GO Rocket",
+      "Trading and PvP battles with friends",
+      "Community Days and seasonal events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Niantic, Inc.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo",
+    "accentColor": "#2A75BB",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "gta-san-andreas",
+    "name": "Grand Theft Auto: San Andreas",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "Rockstar's classic, remastered for mobile",
+    "description": "Grand Theft Auto: San Andreas is Rockstar's beloved open-world classic brought to Android with remastered, high-resolution graphics: Carl Johnson returns to Los Santos to save his family and take control of the streets across three cities and the countryside between them. The mobile version adds customisable touch controls and controller support. This is the official paid listing from Rockstar Games — avoid 'free San Andreas APK' sites, which are a common malware trap.",
+    "features": [
+      "Full San Andreas story across three cities",
+      "Remastered graphics for mobile",
+      "Customisable touch controls and controller support",
+      "Cloud saves through Rockstar Games Social Club"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Rockstar Games",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.rockstargames.gtasa",
+    "accentColor": "#D97A16",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$6.99",
+    "priceUrl": "https://play.google.com/store/apps/details?id=com.rockstargames.gtasa"
+  },
+  {
+    "slug": "stardew-valley-android",
+    "name": "Stardew Valley",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "The full farming life-sim on Android",
+    "description": "Stardew Valley on Android is the complete game: inherit a run-down farm and rebuild it through the seasons — grow crops, raise animals, fish, mine, fight cave monsters and get to know the villagers of Pelican Town, twelve of whom you can marry. The mobile version is rebuilt for touch with auto-select tools and auto-attack options, and includes the big 1.6 content update. One purchase, no ads and no in-app purchases.",
+    "features": [
+      "Complete farming, fishing, mining and social sim",
+      "Touch controls designed for mobile",
+      "Includes the 1.6 content update",
+      "No ads and no in-app purchases"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "ConcernedApe",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley",
+    "accentColor": "#3F7FB5",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$4.99",
+    "priceUrl": "https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley"
+  },
+  {
+    "slug": "candy-crush-saga",
+    "name": "Candy Crush Saga",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "The match-3 puzzle game everyone knows",
+    "description": "Candy Crush Saga is King's match-3 phenomenon: swap candies to line up three or more of a kind across thousands of levels, each with its own targets, blockers and boosters. Special candies combine into powerful effects, and new levels arrive every week. Progress syncs across devices with a King or Facebook account, and events and leaderboards add a competitive edge.",
+    "features": [
+      "Thousands of match-3 levels, updated weekly",
+      "Boosters, special candies and combos",
+      "Events, leaderboards and team play",
+      "Syncs progress across devices"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "King",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga",
+    "accentColor": "#C13584",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "subway-surfers",
+    "name": "Subway Surfers",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "The endless runner that never stopped",
+    "description": "Subway Surfers is the endless runner where Jake and friends dash along train tracks, dodging oncoming trains, leaping barriers and grinding on top of carriages while the inspector gives chase. Coins buy hoverboards, jetpacks and character outfits, and the World Tour moves the action to a new city every few weeks. Simple swipe controls make it the perfect pick-up-and-play game.",
+    "features": [
+      "Endless running with swipe controls",
+      "World Tour: a new city every few weeks",
+      "Hoverboards, jetpacks and power-ups",
+      "Seasonal hunts and character collections"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "SYBO Games",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf",
+    "accentColor": "#FF7847",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "among-us-android",
+    "name": "Among Us",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "Find the impostor — free on mobile",
+    "description": "Among Us is the social deduction hit for 4–15 players: Crewmates complete tasks around the ship while Impostors fake tasks, sabotage systems and pick off the crew. Emergency meetings are where the game happens — argue, accuse and vote, hopefully ejecting the right player. The Android version is free with ads and optional cosmetics, and cross-play means you can join friends on PC and console.",
+    "features": [
+      "4–15 players with cross-platform play",
+      "Crewmate tasks vs Impostor sabotage",
+      "Four maps including the Airship and Fungle",
+      "Quick chat for playing without voice"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Innersloth LLC",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.innersloth.spacemafia",
+    "accentColor": "#C51111",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "efootball",
+    "name": "eFootball",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Konami's free football game for mobile",
+    "description": "eFootball is Konami's free-to-play football game: play with a veritable smorgasbord of real clubs and national teams, build a Dream Team of current stars and legends, and take it online in divisions and events. Matches are built for mobile with both touch controls and controller support, and weekly updates keep squads in line with the real season. Training modes and AI matches make it easy to learn before going online.",
+    "features": [
+      "Dream Team building with stars and legends",
+      "Online divisions, events and friend matches",
+      "Authentic clubs and national teams",
+      "Touch controls plus controller support"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "KONAMI",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=jp.konami.pesam",
+    "accentColor": "#0057B8",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "ea-sports-fc-mobile",
+    "name": "EA SPORTS FC Mobile",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Build your Ultimate Team anywhere",
+    "description": "EA SPORTS FC Mobile is EA's football game built for phones: build and train an Ultimate Team from more than 18,000 licensed players across the Premier League, Champions League, LaLiga and more, then play real-time 11v11 matches, VS Attack and Manager Mode. Dynamic events follow the real football calendar, and refined controls include gesture passing and power shots. It is free to play with optional purchases.",
+    "features": [
+      "18,000+ licensed players and 690+ teams",
+      "Real-time 11v11, VS Attack and Manager Mode",
+      "Train and rank up your Ultimate Team",
+      "Events tied to the real football season"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Electronic Arts",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.ea.gp.fifamobile",
+    "accentColor": "#14532D",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "asphalt-legends",
+    "name": "Asphalt Legends Unite",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Gameloft's arcade racer with 250+ hypercars",
+    "description": "Asphalt Legends Unite (formerly Asphalt 9: Legends) is Gameloft's arcade racing flagship: more than 250 licensed cars from Ferrari, Porsche, Lamborghini and others race through stunning locations from San Francisco to Singapore. TouchDrive controls make it accessible while manual controls reward skill, and cross-platform multiplayer lets you race friends on mobile, console and PC. A career mode with hundreds of events anchors the single-player side.",
+    "features": [
+      "250+ licensed hypercars to collect and upgrade",
+      "Cross-platform multiplayer racing",
+      "Career mode with hundreds of events",
+      "TouchDrive or full manual controls"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Gameloft SE",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM",
+    "accentColor": "#D92323",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "clash-of-clans",
+    "name": "Clash of Clans",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Build a village, raise a clan, raid millions",
+    "description": "Clash of Clans is Supercell's strategy phenomenon: build and upgrade your village, train armies of Barbarians, Archers, Dragons and Heroes, and raid other players for gold, elixir and trophies. Join a Clan to donate troops, fight in Clan Wars and Clan War Leagues, and compete in monthly events and the Clan Capital. Years of updates have added the Builder Base, hero equipment and a steady stream of new content.",
+    "features": [
+      "Build and defend your own village",
+      "Clan Wars, Leagues and Clan Capital raids",
+      "Dozens of troops, spells and Heroes",
+      "Monthly events and seasons"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Supercell",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.supercell.clashofclans",
+    "accentColor": "#C07F2A",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "clash-royale",
+    "name": "Clash Royale",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Real-time card battles in the Clash universe",
+    "description": "Clash Royale mixes card collecting, tower defence and real-time strategy: build a deck of eight cards — troops, spells and buildings from the Clash world — and destroy your opponent's towers in three-minute duels. Card levels, evolutions and champions add long-term progression, while Clan Wars and special challenges keep the meta moving. Matches are short, tense and perfect for mobile.",
+    "features": [
+      "Three-minute real-time card duels",
+      "100+ cards to collect, upgrade and evolve",
+      "Clan Wars and 2v2 battles",
+      "Ranked Path of Legends ladder"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Supercell",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.supercell.clashroyale",
+    "accentColor": "#2B6CB0",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "roblox-android",
+    "name": "Roblox",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Millions of player-made games in one app",
+    "description": "Roblox on Android opens the door to millions of community-made games and experiences — obbies, tycoons, role-play, shooters and simulators — all in one free app. Your avatar, friends and progress sync with PC, console and VR versions, so you can start a game on your phone and continue it anywhere. New experiences trend every week, from Brookhaven RP to Blox Fruits and Grow a Garden.",
+    "features": [
+      "Millions of community-made games",
+      "Cross-platform avatar, friends and progress",
+      "New trending experiences every week",
+      "Chat and parties with friends"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Roblox Corporation",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.roblox.client",
+    "accentColor": "#E2231A",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "minecraft-android",
+    "name": "Minecraft",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "The pocket edition of the world's biggest game",
+    "description": "Minecraft on Android is the full Bedrock game in your pocket: explore infinite worlds, survive nights of creepers and skeletons, build whatever you can imagine in Creative, and dig down to face the Ender Dragon. Cross-platform multiplayer lets you play with friends on console and PC through Realms or free servers, and the Marketplace adds community-made worlds, skins and mini-games. One purchase, endless worlds.",
+    "features": [
+      "Survival and Creative in infinite worlds",
+      "Cross-play with PC and console friends",
+      "Realms private servers and free public servers",
+      "Marketplace worlds, skins and add-ons"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Mojang",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe",
+    "accentColor": "#5FA83C",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$6.99",
+    "priceUrl": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe"
   }
 ]
