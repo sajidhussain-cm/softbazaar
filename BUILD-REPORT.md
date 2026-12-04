@@ -703,3 +703,27 @@ on the hard legal line — official sources only, nothing hosted/mirrored.
   Bitwarden-Android via Play (F-Droid listing 404); Epic hub URL not
   machine-verifiable from this network (403/tunnel) — canonical
   official address linked as-is.
+
+## Platform split + owner corrections (2026-12-04, commit 9e8face, LIVE)
+
+- **Split:** homepage + /all default to PC only (zero Android titles
+  rendered); Android moved to its own storefront at /android with 8
+  Android categories (androidCategory field on all 32 apps);
+  /all?platform=android toggles strictly; search groups results by
+  platform; header pill counts per platform ("217 PC titles · 32
+  Android apps"); /category/android-apps 307s to /android.
+- **Web Tools removed:** 11 listings + category + chip + sitemap —
+  catalog 260 → 249 (217 PC + 32 Android); the URLs 404. /free-games
+  stays.
+- **Buttons (owner's wording):** free = "Download" only; paid card =
+  "Get" → detail page; paid detail = "Get from the official website"
+  via /get/. Official-source claim lives once, in the promise band.
+- **Commission-ready:** optional affiliateUrl (all empty) preferred by
+  /get/ when set; conditional support note on every detail page.
+- **Fix:** header row wraps ≤640px — the longer pill's 31px phone
+  overflow is 0px now.
+- **Tests:** unit 7,537/0; new e2e-platform-split 37/37; all existing
+  suites green (expansion rewritten 40/40). Live-verified by content:
+  counts, split, 404s, gateway 302s, sitemap 293 URLs, TTFB 0.66s.
+  Full report:
+  ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-platform-split.md
