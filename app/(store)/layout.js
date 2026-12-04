@@ -5,7 +5,6 @@ import NavProgress from "../../components/NavProgress";
 import Footer from "../../components/Footer";
 import AdSlot from "../../components/AdSlot";
 import { getSettings } from "../../lib/settings";
-import { getActiveSoftware } from "../../lib/software";
 
 // Storefront shell: announcement bar, the (non-sticky) header, then the
 // sticky category chip rail — a sibling of the header, because a sticky
@@ -14,12 +13,10 @@ import { getActiveSoftware } from "../../lib/software";
 // the end-of-page ad position, footer. The admin panel lives outside
 // this group and gets its own console shell.
 export default async function StoreLayout({ children }) {
-  // Independent reads in parallel — sequential awaits doubled the
-  // database wait on every page (retest #9/N4).
-  const [settings, all] = await Promise.all([
-    getSettings(),
-    getActiveSoftware(),
-  ]);
+  // The header no longer needs catalogue counts (the counts pill was
+  // removed on the owner's word, 2026-12-04), so the layout only reads
+  // the settings now.
+  const settings = await getSettings();
 
   return (
     <>
@@ -29,12 +26,7 @@ export default async function StoreLayout({ children }) {
       <Suspense fallback={null}>
         <NavProgress />
       </Suspense>
-      <Header
-        siteName={settings.siteName}
-        pcCount={all.filter((s) => !["android-apps", "pc-games", "android-games"].includes(s.category)).length}
-        androidCount={all.filter((s) => s.category === "android-apps").length}
-        gamesCount={all.filter((s) => s.category === "pc-games" || s.category === "android-games").length}
-      />
+      <Header siteName={settings.siteName} />
       <ChipRail />
       <main>{children}</main>
       <div className="wrap">

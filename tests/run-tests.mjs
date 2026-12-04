@@ -426,8 +426,9 @@ check("compare-any-two tool is wired into /compare",
 check("download button carries click feedback + fallback link",
   srcOf("components/DownloadButton.js").includes("use this direct link") &&
   srcOf("components/DownloadButton.js").includes("download page"));
-check("header pill links to /all",
-  srcOf("components/Header.js").includes('className="header-pill" href="/all"'));
+check("header carries no counts pill (owner removed it, 2026-12-04)",
+  !srcOf("components/Header.js").includes("header-pill") &&
+  !srcOf("components/Header.js").includes("gamesCount"));
 check("sitemap includes /all",
   srcOf("app/sitemap.js").includes('entry("/all"'));
 check("every paid price carries its official pricing page",
@@ -540,9 +541,8 @@ check("function region pinned near the database",
     srcOf("app/sitemap.js").includes('entry("/android"') &&
     srcOf("app/sitemap.js").includes("ANDROID_CATEGORIES") &&
     srcOf("app/sitemap.js").includes('"android-apps"'));
-  check("header pill counts the platforms separately",
-    srcOf("components/Header.js").includes("PC titles") &&
-    srcOf("components/Header.js").includes("Android apps"));
+  check("header announces no platform counts (pill removed, 2026-12-04)",
+    !srcOf("components/Header.js").includes("PC titles"));
   check("paid card buttons lead to the detail page, never straight out",
     srcOf("components/SoftwareCard.js").includes("`/software/${entry.slug}`"));
 }
@@ -558,9 +558,9 @@ check("function region pinned near the database",
   const androidGenres = new Set(ANDROID_GAME_CATEGORIES.map((c) => c.slug));
   const pcGames = catalog.filter((e) => e.category === "pc-games");
   const androidGames = catalog.filter((e) => e.category === "android-games");
-  check("pc games shelf carries ~28 famous titles", pcGames.length >= 26, `got ${pcGames.length}`);
-  check("android games shelf carries ~18 famous titles", androidGames.length >= 16, `got ${androidGames.length}`);
-  check("catalog totals 298 with the games sections",
+  check("pc games shelf carries ~100 famous titles", pcGames.length >= 100, `got ${pcGames.length}`);
+  check("android games shelf carries ~55 famous titles", androidGames.length >= 55, `got ${androidGames.length}`);
+  check("catalog totals 249 + all games with the games sections",
     catalog.length === 249 + pcGames.length + androidGames.length, `got ${catalog.length}`);
   check("every pc game carries a valid pc genre",
     pcGames.every((e) => pcGenres.has(e.gameCategory)));
@@ -574,14 +574,14 @@ check("function region pinned near the database",
     PC_GAME_CATEGORIES.every((c) => pcGames.filter((e) => e.gameCategory === c.slug).length >= 2));
   check("every android genre shelf carries at least 2 games",
     ANDROID_GAME_CATEGORIES.every((c) => androidGames.filter((e) => e.gameCategory === c.slug).length >= 2));
-  const GAME_HOST = /^(store\.steampowered\.com|store\.epicgames\.com|playvalorant\.com|www\.leagueoflegends\.com|www\.roblox\.com|genshin\.hoyoverse\.com|www\.minecraft\.net|www\.fallguys\.com|play\.google\.com)$/;
+  const GAME_HOST = /^(store\.steampowered\.com|store\.epicgames\.com|playvalorant\.com|www\.leagueoflegends\.com|www\.roblox\.com|genshin\.hoyoverse\.com|www\.minecraft\.net|www\.fallguys\.com|play\.google\.com|www\.escapefromtarkov\.com)$/;
   for (const e of [...pcGames, ...androidGames]) {
     const host = (() => { try { return new URL(e.downloadUrl).hostname; } catch { return ""; } })();
     check(`${e.slug} links to an official game store host`, GAME_HOST.test(host), host);
     check(`${e.slug} carries no directFile flag (store pages are PAGE class)`, !e.directFile);
   }
   const paidGames = [...pcGames, ...androidGames].filter((e) => e.license === "Paid");
-  check("exactly 13 paid games, all honestly labelled", paidGames.length === 13, `got ${paidGames.length}`);
+  check("exactly 89 paid games, all honestly labelled", paidGames.length === 89, `got ${paidGames.length}`);
   check("the famous magnet titles are listed",
     ["fortnite", "grand-theft-auto-v", "minecraft", "valorant", "counter-strike-2", "roblox",
      "pubg-mobile", "free-fire-max", "roblox-android", "call-of-duty-mobile", "minecraft-android"]
@@ -603,6 +603,18 @@ check("function region pinned near the database",
     srcOf("app/(store)/games/page.js").includes("TypeSwitch") &&
     srcOf("app/(store)/android/games/page.js").includes("TypeSwitch") &&
     srcOf("app/(store)/all/page.js").includes("TypeSwitch"));
+  // Owner's layout correction (2026-12-04): the counts line under the
+  // search bar is gone everywhere, and the type switch sits directly
+  // below the search bar in its place — on all four hero pages.
+  for (const p of ["app/(store)/page.js", "app/(store)/android/page.js",
+                   "app/(store)/games/page.js", "app/(store)/android/games/page.js"]) {
+    const src = srcOf(p);
+    check(`${p} hero carries no counts line`,
+      !src.includes("hero-stats"));
+    check(`${p} type switch sits directly below the search bar`,
+      src.indexOf("hero-search") > -1 &&
+      src.indexOf("<TypeSwitch") > src.indexOf("hero-search"));
+  }
   check("homepage stays software-only and carries a games shelf",
     homeSrc.includes("isGameEntry") && homeSrc.includes("Top PC Games"));
   check("sitemap lists the games storefronts and genres",
@@ -610,9 +622,8 @@ check("function region pinned near the database",
     srcOf("app/sitemap.js").includes('entry("/android/games"') &&
     srcOf("app/sitemap.js").includes("PC_GAME_CATEGORIES") &&
     srcOf("app/sitemap.js").includes("ANDROID_GAME_CATEGORIES"));
-  check("header pill counts games honestly",
-    srcOf("components/Header.js").includes("gamesCount") &&
-    srcOf("components/Header.js").includes("games"));
+  check("header announces no games count (pill removed, 2026-12-04)",
+    !srcOf("components/Header.js").includes("header-pill"));
   check("cards and detail pages badge games by type",
     srcOf("components/SoftwareCard.js").includes("TypeBadge") &&
     srcOf("app/(store)/software/[slug]/page.js").includes("TypeBadge"));

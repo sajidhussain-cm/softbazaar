@@ -90,12 +90,6 @@ img { max-width: 100%; }
 .header-links { display: flex; gap: 30px; flex: none; margin-left: auto; align-items: center; }
 .header-links a { text-decoration: none; font-weight: 500; font-size: 15px; color: var(--ink-soft); }
 .header-links a:hover { color: var(--ink); }
-.header-pill {
-  flex: none; background: var(--ink); color: #fff; white-space: nowrap;
-  text-decoration: none;
-  font-size: 13.5px; font-weight: 500; padding: 9px 16px; border-radius: 999px;
-}
-.header-pill strong { color: #ffb59d; font-weight: 700; }
 
 /* The one sticky element on the store: the category rail. Solid
    background (never translucent) so scrolled content can't show
@@ -160,12 +154,6 @@ img { max-width: 100%; }
 .hero-search .search-box { padding: 5px 5px 5px 19px; }
 .hero-search .search-box button { padding: 11px 24px; font-size: 15px; }
 .hero-search .search-box input { font-size: 15.5px; }
-.hero-stats { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; font-size: 14px; color: var(--ink-soft); }
-.hero-stats span {
-  background: rgba(255, 255, 255, .78); border: 1px solid var(--line);
-  border-radius: 12px; padding: 10px 18px;
-}
-.hero-stats strong { color: var(--ink); font-weight: 700; font-size: 15px; margin-right: 5px }
 
 /* ── Platform switch (platform split, 2026-12-04) ── */
 /* The segmented control that keeps the two storefronts apart: a pale
@@ -184,6 +172,10 @@ img { max-width: 100%; }
 .ps-opt:hover { color: var(--ink); }
 .ps-opt.on { background: var(--ink); color: #fff; }
 .type-switch { margin-top: 10px; }
+/* In the heroes the type switch sits directly under the search bar
+   (owner, 2026-12-04), where .hero-search's bottom margin already
+   gives the gap — no extra top margin there. */
+.hero-inner .type-switch { margin-top: 0; }
 .ps-opt:focus-visible { outline: 3px solid var(--tang); outline-offset: 2px; }
 .all-switch { display: flex; flex-direction: column; align-items: center; padding-top: 26px; }
 .all-switch .platform-switch { margin-bottom: 0; }
@@ -744,15 +736,8 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
 @media (max-width: 640px) {
   .wrap { padding: 0 16px; }
   .header-links { display: none; }
-  /* The pill now carries both platform counts ("217 PC titles · 32
-     Android apps") and no longer fits beside the brand on a phone —
-     let the header row wrap so the pill drops to its own line at
-     full, honest width instead of pushing the page sideways. */
-  .header-row { flex-wrap: wrap; gap: 10px 16px; }
-  .header-pill { font-size: 12.5px; padding: 8px 13px; }
   .hero-inner { padding-top: 36px; }
   .hero h1 { font-size: 36px; }
-  .hero-stats { gap: 8px; }
   .tape-zone { margin: 24px 0 32px; }
   .pick { width: 212px; padding: 16px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 12px; }

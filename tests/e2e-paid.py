@@ -3,8 +3,9 @@
 Requires the production server on :3100 (`npm run build && npx next start -p 3100`).
 Checks the 2026-12-02 paid integration: 22 honestly-labelled paid titles
 live alongside the free ones — paid badges on cards and detail pages, the
-plain paid note by the download button, the true per-platform counts
-(217 PC / 32 Android) in the header pill and hero stats, the trending row carrying the newly featured famous
+plain paid note by the download button, no counts announced in the
+header or hero (owner removed the pill and the counts line, 2026-12-04),
+the trending row carrying the newly featured famous
 names, alias search (excel / ms office / photoshop / idm), the sitemap
 grown by 22, and zero console errors / 0px overflow at 1440 + 390.
 Screenshots land in screenshots/. Run with the Vibe Builder venv python.
@@ -34,12 +35,10 @@ with sync_playwright() as pw:
     # ── Home: true total everywhere, no free-only claim ───────────
     page.goto(BASE + "/", wait_until="networkidle")
     content = page.content()
-    pill = page.locator(".header-pill").inner_text()
-    check("header pill shows the per-platform counts 217 PC / 32 Android",
-          "217" in pill and "32" in pill, pill.strip())
-    check("header pill no longer says 'free titles'", "free" not in pill.lower(), pill.strip())
-    hero_stats = page.locator(".hero-stats").inner_text()
-    check("hero stats show 217 PC titles — free & paid", "217" in hero_stats and "paid" in hero_stats.lower(), hero_stats.strip().replace("\n", " "))
+    # Owner correction (2026-12-04): the header counts pill and the
+    # hero counts line are gone — the header announces no totals.
+    check("header carries no counts pill", page.locator(".header-pill").count() == 0)
+    check("hero carries no counts line", page.locator(".hero-stats").count() == 0)
     check("home carries no 'genuinely free' claim", "genuinely free" not in content.lower())
     check("home H1 no longer claims free software", "Free software for your PC" not in content)
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
@@ -107,7 +106,7 @@ with sync_playwright() as pw:
     # ── Sitemap grew by 22 (raw body via the request API — Chromium's
     # XML viewer duplicates text in page.content(), so never count there)
     sm = page.request.get(BASE + "/sitemap.xml").text()
-    check("sitemap lists all 298 software pages", sm.count("/software/") == 298, f"got {sm.count('/software/')}")
+    check("sitemap lists all 446 software pages", sm.count("/software/") == 446, f"got {sm.count('/software/')}")
     check("sitemap includes the paid detail pages",
           "/software/microsoft-365" in sm and "/software/adobe-photoshop" in sm and "/software/anydesk" in sm)
 

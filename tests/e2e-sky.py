@@ -55,8 +55,8 @@ with sync_playwright() as pw:
     nav_texts = page.locator(".header-links a").all_inner_texts()
     check("header nav links present",
           nav_texts == ["All software", "Android apps", "PC games", "Categories", "Featured", "Top shelves", "About"], str(nav_texts))
-    pill = page.locator(".header-pill").inner_text()
-    check("header pill shows the per-platform counts", "217" in pill and "32" in pill and "titles" in pill and "free" not in pill.lower(), pill.strip())
+    check("header carries no counts pill (owner removed it, 2026-12-04)",
+          page.locator(".header-pill").count() == 0)
 
     grad = page.evaluate("getComputedStyle(document.body).backgroundImage")
     check("body ground is the sky gradient", "linear-gradient" in grad and "220,238,255" in grad.replace(" ", ""), grad[:80])

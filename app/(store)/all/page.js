@@ -66,11 +66,9 @@ export default async function AllSoftwarePage({ searchParams }) {
         <div className="page-head">
           <h1>All Android games</h1>
           <p>
-            The whole phone games shelf on one page — {androidGames.length}{" "}
-            games across {ANDROID_GAME_CATEGORIES.length} genres, every one
-            linked to its official Google Play listing. Looking for PC
-            games? They have {pcGames.length} titles of their own, one
-            switch away.
+            The whole phone games shelf on one page — genre by genre,
+            every one linked to its official Google Play listing. Looking
+            for PC games? They have a shelf of their own, one switch away.
           </p>
         </div>
         <section className="shelf" style={{ paddingTop: 22 }}>
@@ -91,10 +89,9 @@ export default async function AllSoftwarePage({ searchParams }) {
         <div className="page-head">
           <h1>All Android apps</h1>
           <p>
-            The whole phone shelf on one page — {androidApps.length} apps
-            across {ANDROID_CATEGORIES.length} categories, every one
-            linked to its official listing. Looking for PC software? It
-            has {pcSoftware.length} titles of its own, one switch away.
+            The whole phone shelf on one page — every app linked to its
+            official listing. Looking for PC software? It has a store of
+            its own, one switch away.
           </p>
         </div>
         <section className="shelf" style={{ paddingTop: 22 }}>
@@ -112,10 +109,10 @@ export default async function AllSoftwarePage({ searchParams }) {
         <div className="page-head">
           <h1>All PC games</h1>
           <p>
-            The whole games shelf on one page — {pcGames.length} games
-            across {PC_GAME_CATEGORIES.length} genres, free-to-play and
-            paid side by side and labelled in plain sight. Every game
-            links to its official store page; nothing is hosted here.
+            The whole games shelf on one page — genre by genre,
+            free-to-play and paid side by side and labelled in plain
+            sight. Every game links to its official store page; nothing
+            is hosted here.
           </p>
         </div>
         <section className="shelf" style={{ paddingTop: 22 }}>
@@ -135,11 +132,10 @@ export default async function AllSoftwarePage({ searchParams }) {
       <div className="page-head">
         <h1>All software</h1>
         <p>
-          The whole PC store on one shelf — {pcSoftware.length} titles
-          across {pcCategories.length} categories, free and paid side by
-          side and labelled in plain sight. Every download comes directly
-          from the developer. Android apps live in their own store —{" "}
-          {androidApps.length} of them, one switch away.
+          The whole PC store on one shelf — free and paid side by side
+          and labelled in plain sight. Every download comes directly
+          from the developer. Android apps live in their own store, one
+          switch away.
         </p>
       </div>
       <section className="shelf" style={{ paddingTop: 22 }}>

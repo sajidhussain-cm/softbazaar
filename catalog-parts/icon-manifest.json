@@ -2382,5 +2382,1189 @@
     "source": "steam-capsule",
     "verified": true,
     "width": 460
+  },
+  "gardenscapes": {
+    "detail": "Icon from the official Google Play listing (com.playrix.gardenscapes).",
+    "file": "/icons/gardenscapes.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "coin-master": {
+    "detail": "Icon from the official Google Play listing (com.moonactive.coinmaster).",
+    "file": "/icons/coin-master.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "whiteout-survival": {
+    "detail": "Icon from the official Google Play listing (com.gof.global).",
+    "file": "/icons/whiteout-survival.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "last-war-survival": {
+    "detail": "Icon from the official Google Play listing (com.fun.lastwar.gp).",
+    "file": "/icons/last-war-survival.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "evony-the-kings-return": {
+    "detail": "Icon from the official Google Play listing (com.topgamesinc.evony).",
+    "file": "/icons/evony-the-kings-return.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "mario-kart-tour": {
+    "detail": "Icon from the official Google Play listing (com.nintendo.zaka).",
+    "file": "/icons/mario-kart-tour.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "need-for-speed-no-limits": {
+    "detail": "Icon from the official Google Play listing (com.ea.game.nfs14_row).",
+    "file": "/icons/need-for-speed-no-limits.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "dream-league-soccer": {
+    "detail": "Icon from the official Google Play listing (com.firsttouchgames.dls7).",
+    "file": "/icons/dream-league-soccer.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "terraria-android": {
+    "detail": "Icon from the official Google Play listing (com.and.games505.TerrariaPaid).",
+    "file": "/icons/terraria-android.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "dead-cells": {
+    "detail": "Icon from the official Google Play listing (com.playdigious.deadcells.mobile).",
+    "file": "/icons/dead-cells.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "slay-the-spire": {
+    "detail": "Icon from the official Google Play listing (com.humble.SlayTheSpire).",
+    "file": "/icons/slay-the-spire.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "monument-valley": {
+    "detail": "Icon from the official Google Play listing (com.ustwo.monumentvalley).",
+    "file": "/icons/monument-valley.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "papers-please": {
+    "detail": "Icon from the official Google Play listing (com.llc3909.papersplease).",
+    "file": "/icons/papers-please.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "geometry-dash": {
+    "detail": "Icon from the official Google Play listing (com.robtopx.geometryjump).",
+    "file": "/icons/geometry-dash.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "halo-infinite": {
+    "detail": "Official Steam store header capsule art (app 1240440).",
+    "file": "/icons/halo-infinite.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "brawlhalla": {
+    "detail": "Official Steam store header capsule art (app 291550).",
+    "file": "/icons/brawlhalla.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "paladins": {
+    "detail": "Official Steam store header capsule art (app 444090).",
+    "file": "/icons/paladins.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "smite": {
+    "detail": "Official Steam store header capsule art (app 386360).",
+    "file": "/icons/smite.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "albion-online": {
+    "detail": "Official Steam store header capsule art (app 761890).",
+    "file": "/icons/albion-online.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "guild-wars-2": {
+    "detail": "Official Steam store header capsule art (app 1284210).",
+    "file": "/icons/guild-wars-2.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "eve-online": {
+    "detail": "Official Steam store header capsule art (app 8500).",
+    "file": "/icons/eve-online.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "runescape": {
+    "detail": "Official Steam store header capsule art (app 1343400).",
+    "file": "/icons/runescape.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "the-first-descendant": {
+    "detail": "Official Steam store header capsule art (app 2074920).",
+    "file": "/icons/the-first-descendant.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "once-human": {
+    "detail": "Official Steam store header capsule art (app 2139460).",
+    "file": "/icons/once-human.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "warface": {
+    "detail": "Official Steam store header capsule art (app 291480).",
+    "file": "/icons/warface.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "splitgate": {
+    "detail": "Official Steam store header capsule art (app 677620).",
+    "file": "/icons/splitgate.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "efootball-pc": {
+    "detail": "Official Steam store header capsule art (app 1665460).",
+    "file": "/icons/efootball-pc.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "final-fantasy-xiv-online": {
+    "detail": "Official Steam store header capsule art (app 39210).",
+    "file": "/icons/final-fantasy-xiv-online.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "unturned": {
+    "detail": "Official Steam store header capsule art (app 304930).",
+    "file": "/icons/unturned.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "maplestory": {
+    "detail": "Official Steam store header capsule art (app 216150).",
+    "file": "/icons/maplestory.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "black-desert": {
+    "detail": "Official Steam store header capsule art (app 582660).",
+    "file": "/icons/black-desert.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "the-witcher-3-wild-hunt": {
+    "detail": "Official Steam store header capsule art (app 292030).",
+    "file": "/icons/the-witcher-3-wild-hunt.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "skyrim-special-edition": {
+    "detail": "Official Steam store header capsule art (app 489830).",
+    "file": "/icons/skyrim-special-edition.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "grand-theft-auto-iv-complete-edition": {
+    "detail": "Official Steam store header capsule art (app 12210).",
+    "file": "/icons/grand-theft-auto-iv-complete-edition.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "hogwarts-legacy": {
+    "detail": "Official Steam store header capsule art (app 990080).",
+    "file": "/icons/hogwarts-legacy.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "god-of-war": {
+    "detail": "Official Steam store header capsule art (app 1593500).",
+    "file": "/icons/god-of-war.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "marvels-spider-man-remastered": {
+    "detail": "Official Steam store header capsule art (app 1817070).",
+    "file": "/icons/marvels-spider-man-remastered.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "horizon-zero-dawn-complete-edition": {
+    "detail": "Official Steam store header capsule art (app 1151640).",
+    "file": "/icons/horizon-zero-dawn-complete-edition.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "forza-horizon-5": {
+    "detail": "Official Steam store header capsule art (app 1551360).",
+    "file": "/icons/forza-horizon-5.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "microsoft-flight-simulator": {
+    "detail": "Official Steam store header capsule art (app 1250410).",
+    "file": "/icons/microsoft-flight-simulator.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "sid-meiers-civilization-vi": {
+    "detail": "Official Steam store header capsule art (app 289070).",
+    "file": "/icons/sid-meiers-civilization-vi.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "cities-skylines": {
+    "detail": "Official Steam store header capsule art (app 255710).",
+    "file": "/icons/cities-skylines.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "starfield": {
+    "detail": "Official Steam store header capsule art (app 1716740).",
+    "file": "/icons/starfield.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "diablo-iv": {
+    "detail": "Official Steam store header capsule art (app 2344520).",
+    "file": "/icons/diablo-iv.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "helldivers-2": {
+    "detail": "Official Steam store header capsule art (app 553850).",
+    "file": "/icons/helldivers-2.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "palworld": {
+    "detail": "Official Steam store header capsule art (app 1623730).",
+    "file": "/icons/palworld.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "lethal-company": {
+    "detail": "Official Steam store header capsule art (app 1966720).",
+    "file": "/icons/lethal-company.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "valheim": {
+    "detail": "Official Steam store header capsule art (app 892970).",
+    "file": "/icons/valheim.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "rust": {
+    "detail": "Official Steam store header capsule art (app 252490).",
+    "file": "/icons/rust.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "phasmophobia": {
+    "detail": "Official Steam store header capsule art (app 739630).",
+    "file": "/icons/phasmophobia.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "dead-by-daylight": {
+    "detail": "Official Steam store header capsule art (app 381210).",
+    "file": "/icons/dead-by-daylight.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "resident-evil-4": {
+    "detail": "Official Steam store header capsule art (app 2050650).",
+    "file": "/icons/resident-evil-4.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "hollow-knight": {
+    "detail": "Official Steam store header capsule art (app 367520).",
+    "file": "/icons/hollow-knight.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "hades": {
+    "detail": "Official Steam store header capsule art (app 1145360).",
+    "file": "/icons/hades.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "cuphead": {
+    "detail": "Official Steam store header capsule art (app 268910).",
+    "file": "/icons/cuphead.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "undertale": {
+    "detail": "Official Steam store header capsule art (app 391540).",
+    "file": "/icons/undertale.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "vampire-survivors": {
+    "detail": "Official Steam store header capsule art (app 1794680).",
+    "file": "/icons/vampire-survivors.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "balatro": {
+    "detail": "Official Steam store header capsule art (app 2379780).",
+    "file": "/icons/balatro.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "need-for-speed-heat": {
+    "detail": "Official Steam store header capsule art (app 1222680).",
+    "file": "/icons/need-for-speed-heat.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "the-crew-motorfest": {
+    "detail": "Official Steam store header capsule art (app 2698940).",
+    "file": "/icons/the-crew-motorfest.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "assetto-corsa": {
+    "detail": "Official Steam store header capsule art (app 244210).",
+    "file": "/icons/assetto-corsa.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "nba-2k26": {
+    "detail": "Official Steam store header capsule art (app 3472040).",
+    "file": "/icons/nba-2k26.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "wwe-2k25": {
+    "detail": "Official Steam store header capsule art (app 2878960).",
+    "file": "/icons/wwe-2k25.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "f1-25": {
+    "detail": "Official Steam store header capsule art (app 3059520).",
+    "file": "/icons/f1-25.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "ark-survival-evolved": {
+    "detail": "Official Steam store header capsule art (app 346110).",
+    "file": "/icons/ark-survival-evolved.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "dayz": {
+    "detail": "Official Steam store header capsule art (app 221100).",
+    "file": "/icons/dayz.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "sons-of-the-forest": {
+    "detail": "Official Steam store header capsule art (app 1326470).",
+    "file": "/icons/sons-of-the-forest.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "it-takes-two": {
+    "detail": "Official Steam store header capsule art (app 1426210).",
+    "file": "/icons/it-takes-two.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "portal-2": {
+    "detail": "Official Steam store header capsule art (app 620).",
+    "file": "/icons/portal-2.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "left-4-dead-2": {
+    "detail": "Official Steam store header capsule art (app 550).",
+    "file": "/icons/left-4-dead-2.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "garrys-mod": {
+    "detail": "Official Steam store header capsule art (app 4000).",
+    "file": "/icons/garrys-mod.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "euro-truck-simulator-2": {
+    "detail": "Official Steam store header capsule art (app 227300).",
+    "file": "/icons/euro-truck-simulator-2.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "football-manager-2024": {
+    "detail": "Official Steam store header capsule art (app 2252570).",
+    "file": "/icons/football-manager-2024.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "crusader-kings-iii": {
+    "detail": "Official Steam store header capsule art (app 1158310).",
+    "file": "/icons/crusader-kings-iii.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "hearts-of-iron-iv": {
+    "detail": "Official Steam store header capsule art (app 394360).",
+    "file": "/icons/hearts-of-iron-iv.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "total-war-warhammer-iii": {
+    "detail": "Official Steam store header capsule art (app 1142710).",
+    "file": "/icons/total-war-warhammer-iii.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "age-of-empires-iv-anniversary-edition": {
+    "detail": "Official Steam store header capsule art (app 1466860).",
+    "file": "/icons/age-of-empires-iv-anniversary-edition.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "deep-rock-galactic": {
+    "detail": "Official Steam store header capsule art (app 548430).",
+    "file": "/icons/deep-rock-galactic.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "satisfactory": {
+    "detail": "Official Steam store header capsule art (app 526870).",
+    "file": "/icons/satisfactory.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "factorio": {
+    "detail": "Official Steam store header capsule art (app 427520).",
+    "file": "/icons/factorio.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "rimworld": {
+    "detail": "Official Steam store header capsule art (app 294100).",
+    "file": "/icons/rimworld.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "project-zomboid": {
+    "detail": "Official Steam store header capsule art (app 108600).",
+    "file": "/icons/project-zomboid.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "the-forest": {
+    "detail": "Official Steam store header capsule art (app 242760).",
+    "file": "/icons/the-forest.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "subnautica": {
+    "detail": "Official Steam store header capsule art (app 264710).",
+    "file": "/icons/subnautica.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "persona-5-royal": {
+    "detail": "Official Steam store header capsule art (app 1687950).",
+    "file": "/icons/persona-5-royal.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "tekken-8": {
+    "detail": "Official Steam store header capsule art (app 1778820).",
+    "file": "/icons/tekken-8.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "street-fighter-6": {
+    "detail": "Official Steam store header capsule art (app 1364780).",
+    "file": "/icons/street-fighter-6.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "mortal-kombat-1": {
+    "detail": "Official Steam store header capsule art (app 1971870).",
+    "file": "/icons/mortal-kombat-1.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "sekiro-shadows-die-twice": {
+    "detail": "Official Steam store header capsule art (app 814380).",
+    "file": "/icons/sekiro-shadows-die-twice.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "dark-souls-iii": {
+    "detail": "Official Steam store header capsule art (app 374320).",
+    "file": "/icons/dark-souls-iii.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "lies-of-p": {
+    "detail": "Official Steam store header capsule art (app 1627720).",
+    "file": "/icons/lies-of-p.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "ghost-of-tsushima-directors-cut": {
+    "detail": "Official Steam store header capsule art (app 2215430).",
+    "file": "/icons/ghost-of-tsushima-directors-cut.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "the-last-of-us-part-i": {
+    "detail": "Official Steam store header capsule art (app 1888930).",
+    "file": "/icons/the-last-of-us-part-i.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "days-gone": {
+    "detail": "Official Steam store header capsule art (app 1259420).",
+    "file": "/icons/days-gone.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "detroit-become-human": {
+    "detail": "Official Steam store header capsule art (app 1222140).",
+    "file": "/icons/detroit-become-human.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "dying-light-2-stay-human": {
+    "detail": "Official Steam store header capsule art (app 534380).",
+    "file": "/icons/dying-light-2-stay-human.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "far-cry-6": {
+    "detail": "Official Steam store header capsule art (app 2369390).",
+    "file": "/icons/far-cry-6.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "assassins-creed-valhalla": {
+    "detail": "Official Steam store header capsule art (app 2208920).",
+    "file": "/icons/assassins-creed-valhalla.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "battlefield-2042": {
+    "detail": "Official Steam store header capsule art (app 1517290).",
+    "file": "/icons/battlefield-2042.png",
+    "height": 215,
+    "source": "steam-capsule",
+    "verified": true,
+    "width": 460
+  },
+  "escape-from-tarkov": {
+    "detail": "Favicon of the official site (www.escapefromtarkov.com) at 128px.",
+    "file": "/icons/escape-from-tarkov.png",
+    "height": 128,
+    "source": "favicon",
+    "verified": false,
+    "width": 128
+  },
+  "mobile-legends-bang-bang": {
+    "detail": "Icon from the official Google Play listing (com.mobile.legends).",
+    "file": "/icons/mobile-legends-bang-bang.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "honor-of-kings": {
+    "detail": "Icon from the official Google Play listing (com.levelinfinite.sgameGlobal).",
+    "file": "/icons/honor-of-kings.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "league-of-legends-wild-rift": {
+    "detail": "Icon from the official Google Play listing (com.riotgames.league.wildrift).",
+    "file": "/icons/league-of-legends-wild-rift.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "diablo-immortal": {
+    "detail": "Icon from the official Google Play listing (com.blizzard.diablo.immortal).",
+    "file": "/icons/diablo-immortal.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "8-ball-pool": {
+    "detail": "Icon from the official Google Play listing (com.miniclip.eightballpool).",
+    "file": "/icons/8-ball-pool.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "ludo-king": {
+    "detail": "Icon from the official Google Play listing (com.ludo.king).",
+    "file": "/icons/ludo-king.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "carrom-pool": {
+    "detail": "Icon from the official Google Play listing (com.miniclip.carrom).",
+    "file": "/icons/carrom-pool.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "temple-run-2": {
+    "detail": "Icon from the official Google Play listing (com.imangi.templerun2).",
+    "file": "/icons/temple-run-2.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "hill-climb-racing-2": {
+    "detail": "Icon from the official Google Play listing (com.fingersoft.hcr2).",
+    "file": "/icons/hill-climb-racing-2.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "shadow-fight-3": {
+    "detail": "Icon from the official Google Play listing (com.nekki.shadowfight3).",
+    "file": "/icons/shadow-fight-3.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "standoff-2": {
+    "detail": "Icon from the official Google Play listing (com.axlebolt.standoff2).",
+    "file": "/icons/standoff-2.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "honkai-star-rail": {
+    "detail": "Icon from the official Google Play listing (com.HoYoverse.hkrpgoversea).",
+    "file": "/icons/honkai-star-rail.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "zenless-zone-zero": {
+    "detail": "Icon from the official Google Play listing (com.HoYoverse.Nap).",
+    "file": "/icons/zenless-zone-zero.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "wuthering-waves": {
+    "detail": "Icon from the official Google Play listing (com.kurogame.wutheringwaves.global).",
+    "file": "/icons/wuthering-waves.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "marvel-snap": {
+    "detail": "Icon from the official Google Play listing (com.nvsgames.snap).",
+    "file": "/icons/marvel-snap.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "pokemon-unite": {
+    "detail": "Icon from the official Google Play listing (jp.pokemon.pokemonunite).",
+    "file": "/icons/pokemon-unite.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "altos-odyssey": {
+    "detail": "Icon from the official Google Play listing (com.noodlecake.altosodyssey).",
+    "file": "/icons/altos-odyssey.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "jetpack-joyride": {
+    "detail": "Icon from the official Google Play listing (com.halfbrick.jetpackjoyride).",
+    "file": "/icons/jetpack-joyride.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "world-cricket-championship-3": {
+    "detail": "Icon from the official Google Play listing (com.nextwave.wcc3).",
+    "file": "/icons/world-cricket-championship-3.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "real-cricket-24": {
+    "detail": "Icon from the official Google Play listing (com.nautilus.realcricket).",
+    "file": "/icons/real-cricket-24.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "mini-militia": {
+    "detail": "Icon from the official Google Play listing (com.appsomniacs.da2).",
+    "file": "/icons/mini-militia.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "critical-ops": {
+    "detail": "Icon from the official Google Play listing (com.criticalforceentertainment.criticalops).",
+    "file": "/icons/critical-ops.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "tower-of-fantasy": {
+    "detail": "Icon from the official Google Play listing (com.levelinfinite.hotta.gp).",
+    "file": "/icons/tower-of-fantasy.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "hay-day": {
+    "detail": "Icon from the official Google Play listing (com.supercell.hayday).",
+    "file": "/icons/hay-day.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "boom-beach": {
+    "detail": "Icon from the official Google Play listing (com.supercell.boombeach).",
+    "file": "/icons/boom-beach.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "township": {
+    "detail": "Icon from the official Google Play listing (com.playrix.township).",
+    "file": "/icons/township.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "royal-match": {
+    "detail": "Icon from the official Google Play listing (com.dreamgames.royalmatch).",
+    "file": "/icons/royal-match.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "rise-of-kingdoms": {
+    "detail": "Icon from the official Google Play listing (com.lilithgame.roc.gp).",
+    "file": "/icons/rise-of-kingdoms.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "state-of-survival": {
+    "detail": "Icon from the official Google Play listing (com.kingsgroup.sos).",
+    "file": "/icons/state-of-survival.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "hearthstone": {
+    "detail": "Icon from the official Google Play listing (com.blizzard.wtcg.hearthstone).",
+    "file": "/icons/hearthstone.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "teamfight-tactics": {
+    "detail": "Icon from the official Google Play listing (com.riotgames.league.teamfighttactics).",
+    "file": "/icons/teamfight-tactics.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "legends-of-runeterra": {
+    "detail": "Icon from the official Google Play listing (com.riotgames.legendsofruneterra).",
+    "file": "/icons/legends-of-runeterra.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "yu-gi-oh-master-duel": {
+    "detail": "Icon from the official Google Play listing (jp.konami.masterduel).",
+    "file": "/icons/yu-gi-oh-master-duel.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "sky-children-of-the-light": {
+    "detail": "Icon from the official Google Play listing (com.tgc.sky.android).",
+    "file": "/icons/sky-children-of-the-light.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "archero": {
+    "detail": "Icon from the official Google Play listing (com.habby.archero).",
+    "file": "/icons/archero.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "survivor-io": {
+    "detail": "Icon from the official Google Play listing (com.dxx.firenow).",
+    "file": "/icons/survivor-io.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "war-robots": {
+    "detail": "Icon from the official Google Play listing (com.pixonic.wwr).",
+    "file": "/icons/war-robots.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "world-of-tanks-blitz": {
+    "detail": "Icon from the official Google Play listing (net.wargaming.wot.blitz).",
+    "file": "/icons/world-of-tanks-blitz.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "modern-combat-5": {
+    "detail": "Icon from the official Google Play listing (com.gameloft.android.ANMP.GloftM5HM).",
+    "file": "/icons/modern-combat-5.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "csr-racing-2": {
+    "detail": "Icon from the official Google Play listing (com.naturalmotion.customstreetracer2).",
+    "file": "/icons/csr-racing-2.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "head-ball-2": {
+    "detail": "Icon from the official Google Play listing (com.masomo.headball2).",
+    "file": "/icons/head-ball-2.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "farlight-84": {
+    "detail": "Icon from the official Google Play listing (com.miraclegames.farlight84).",
+    "file": "/icons/farlight-84.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "blood-strike": {
+    "detail": "Icon from the official Google Play listing (com.netease.newspike).",
+    "file": "/icons/blood-strike.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "arena-breakout": {
+    "detail": "Icon from the official Google Play listing (com.proximabeta.mf.uamo).",
+    "file": "/icons/arena-breakout.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "delta-force": {
+    "detail": "Icon from the official Google Play listing (com.proxima.dfm).",
+    "file": "/icons/delta-force.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "solo-leveling-arise": {
+    "detail": "Icon from the official Google Play listing (com.netmarble.sololv).",
+    "file": "/icons/solo-leveling-arise.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "afk-journey": {
+    "detail": "Icon from the official Google Play listing (com.farlightgames.igame.gp).",
+    "file": "/icons/afk-journey.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
+  },
+  "reverse-1999": {
+    "detail": "Icon from the official Google Play listing (com.bluepoch.m.en.reverse1999).",
+    "file": "/icons/reverse-1999.png",
+    "height": 512,
+    "source": "google-play",
+    "verified": true,
+    "width": 512
   }
 }

@@ -783,3 +783,47 @@ on the hard legal line — official sources only, nothing hosted/mirrored.
   free Call of Duty HQ Steam app, described as such; licence labels
   use the catalog vocabulary ("Paid"), with the official-store
   honesty carried by the button wording and copy.
+
+## Games expansion + hero corrections (2026-12-04)
+
+Owner reviewed the live games sections and ordered two things: the
+hero/header counts announcements go, with the type switch moved under
+the search bar; and many more famous games.
+
+- **Hero/header corrections:** the header counts pill is removed
+  entirely (Header renders brand + nav only; the layout no longer
+  computes catalogue counts). The hero counts line ("N PC titles —
+  free & paid" and its siblings) is removed from all four hero pages
+  (home, /android, /games, /android/games), and the TypeSwitch now
+  sits directly below the search bar in the spot it occupied; the
+  platform switch at the top is untouched. The /all page-head prose
+  no longer announces counts either. What remains is functional UI
+  only: the catalogue browser's own listing count, search-result
+  counts, and per-shelf category totals.
+- **Catalog 298 → 446:** +86 PC games (116 total) and +62 Android
+  games (81 total), every URL verified live against its official
+  store before listing (Steam store pages + appdetails API for
+  prices; Google Play listings), verify-or-drop throughout. New
+  genres: PC Survival (11), Horror (4), Indie (6); Android
+  MOBA & Strategy (10). Paid games now 89, with researched list
+  prices for 73 of them (Steam appdetails `price_overview.initial`;
+  Play `itemprop="price"`). Drops: GTA Trilogy Definitive Edition
+  (the appid is GTA III alone — no Trilogy app exists), Real Racing 3
+  and Rocket League Sideswipe (both delisted from Play). Real icons
+  for all 148 new games (Steam header capsules, Play listing icons;
+  Escape from Tarkov carries an honest unverified favicon fallback);
+  catalog-wide real icons 435/446. Top Games shelves refreshed
+  (Witcher 3 + Halo Infinite on PC; Mobile Legends + Honor of Kings
+  on Android).
+- **Tests:** unit 13,662/0 (pill/hero-stats now asserted absent,
+  placement checks per hero page, thresholds ~100/~55, paid games
+  89); e2e-games extended to 71/71 (bounding-box switch placement,
+  new-genre pages exact, /get/ samples for Halo Infinite + Mobile
+  Legends, full-catalogue /all games views via load-more); all other
+  suites green (e2e 12/12, sky 34/34, sticky 14/14, paid 37/37,
+  gateway 21/21, sections 28/28, features 53/53, retest 29/29,
+  expansion 40/40, platform-split 37/37). Sitemap 509 URLs. Local
+  note: a stale data/catalog.json override (298 entries, left by an
+  earlier admin pass) was removed before testing — production never
+  had it. Full report:
+  ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-games-expansion.md

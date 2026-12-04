@@ -41,11 +41,10 @@ export default async function AndroidPage() {
   const settings = await getSettings();
   const all = await getActiveSoftware();
   const apps = all.filter(isAndroidEntry);
-  const pcCount = all.filter((s) => isPcEntry(s) && !isGameEntry(s)).length;
   const androidGames = all.filter(isAndroidGame);
   const topGames = [
-    "pubg-mobile", "free-fire-max", "roblox-android", "call-of-duty-mobile",
-    "candy-crush-saga", "minecraft-android", "brawl-stars", "subway-surfers",
+    "pubg-mobile", "mobile-legends-bang-bang", "honor-of-kings", "free-fire-max",
+    "call-of-duty-mobile", "roblox-android", "minecraft-android", "brawl-stars",
   ].map((slug) => androidGames.find((g) => g.slug === slug)).filter(Boolean);
   const shelves = ANDROID_CATEGORIES.map((c) => ({
     cat: c,
@@ -57,7 +56,6 @@ export default async function AndroidPage() {
       <section className="hero">
         <div className="wrap hero-inner">
           <PlatformSwitch active="android" />
-          <div><TypeSwitch active="software" softwareLabel="Apps" softwareHref="/android" gamesHref="/android/games" /></div>
           <p className="hero-eyebrow">The app store for Android</p>
           <h1>
             Apps for your phone.<br />
@@ -73,11 +71,9 @@ export default async function AndroidPage() {
           <div className="hero-search">
             <SearchBox />
           </div>
-          <div className="hero-stats">
-            <span><strong>{apps.length}</strong> Android apps — all free</span>
-            <span><strong>{shelves.length}</strong> categories</span>
-            <span><strong>{pcCount}</strong> PC titles in the PC store</span>
-          </div>
+          {/* Type switch directly under the search bar; the counts
+              line that sat here is gone (owner, 2026-12-04). */}
+          <div><TypeSwitch active="software" softwareLabel="Apps" softwareHref="/android" gamesHref="/android/games" /></div>
         </div>
       </section>
 

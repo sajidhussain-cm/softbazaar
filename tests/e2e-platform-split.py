@@ -65,9 +65,8 @@ with sync_playwright() as pw:
         "els => els.map(e => e.getAttribute('href'))")
     leaked = [e["slug"] for e in ANDROID if f"/software/{e['slug']}" in home_hrefs]
     check("PC homepage contains ZERO Android titles", leaked == [], f"leaked: {leaked[:5]}")
-    pill = page.locator(".header-pill").inner_text().replace("\xa0", " ")
-    check("home header pill counts per platform",
-          "217 PC titles" in pill and "32 Android apps" in pill, pill.strip())
+    check("home header announces no platform counts (pill removed, 2026-12-04)",
+          page.locator(".header-pill").count() == 0)
 
     # ── /android: ONLY Android titles, >=4 Android categories ────
     page.goto(BASE + "/android", wait_until="networkidle")
@@ -173,7 +172,7 @@ with sync_playwright() as pw:
     import re
     sm = page.request.get(BASE + "/sitemap.xml").text()
     urls = re.findall(r"<loc>([^<]+)</loc>", sm)
-    check("sitemap has ~357 URLs", 352 <= len(urls) <= 362, f"{len(urls)} URLs")
+    check("sitemap has ~509 URLs", 504 <= len(urls) <= 514, f"{len(urls)} URLs")
     check("sitemap carries /android and its categories",
           any(u.endswith("/android") for u in urls)
           and any("/android/category/" in u for u in urls))

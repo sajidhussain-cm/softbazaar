@@ -1,0 +1,2114 @@
+[
+  {
+    "slug": "halo-infinite",
+    "name": "Halo Infinite",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Master Chief returns — multiplayer is free on Steam",
+    "description": "Halo Infinite pairs a full single-player campaign, where Master Chief explores the shattered Zeta Halo ring, with a completely free multiplayer suite. Arena and Big Team Battle matches keep the classic Halo sandbox of vehicles, equipment and power weapons, and live seasons keep adding maps and modes. The multiplayer is free to play; the campaign is sold separately.",
+    "features": [
+      "Free multiplayer: Arena and Big Team Battle",
+      "Solo campaign on Zeta Halo (sold separately)",
+      "Forge map editor and custom games",
+      "Cross-play with Xbox"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "343 Industries",
+    "downloadUrl": "https://store.steampowered.com/app/1240440/Halo_Infinite/",
+    "accentColor": "#107C10",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "brawlhalla",
+    "name": "Brawlhalla",
+    "category": "pc-games",
+    "gameCategory": "casual-party",
+    "tagline": "Free platform fighting with 50+ Legends",
+    "description": "Brawlhalla is a free-to-play platform fighter where up to eight players brawl on floating stages, grabbing weapon drops and knocking rivals further and further off the arena. Its roster of more than 50 Legends, constant crossover events and full cross-play make it one of the most accessible fighting games on PC. Ranked ladders, custom rooms and rotating modes keep matches fresh.",
+    "features": [
+      "2D platform fighting for up to 8 players",
+      "50+ Legends and regular crossover events",
+      "Full cross-play and cross-progression",
+      "Ranked 1v1, 2v2 and free-for-all modes"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Blue Mammoth Games",
+    "downloadUrl": "https://store.steampowered.com/app/291550/Brawlhalla/",
+    "accentColor": "#2E6DB4",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "paladins",
+    "name": "Paladins",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Free hero shooter with deep loadout customisation",
+    "description": "Paladins is a free-to-play fantasy hero shooter where teams of Champions — each with their own weapons, abilities and ultimate — fight over objectives in Siege, Onslaught and Team Deathmatch. Its card-based loadout system lets you build a Champion around your playstyle, and in-match item purchases counter the enemy team. It remains a lighter, more customisable alternative to bigger hero shooters.",
+    "features": [
+      "50+ Champions across four roles",
+      "Card loadouts that reshape each Champion",
+      "Siege, Onslaught and Deathmatch modes",
+      "Free to play with cosmetic purchases"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Evil Mojo Games",
+    "downloadUrl": "https://store.steampowered.com/app/444090/Paladins/",
+    "accentColor": "#00A8B5",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "smite",
+    "name": "SMITE",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Third-person MOBA where gods do the fighting",
+    "description": "SMITE is a free-to-play MOBA played from behind your god's shoulder instead of from above, so skill shots, dodges and jukes feel like an action game. More than 130 gods from world mythologies fill the roster, and the classic three-lane Conquest mode sits alongside faster Arena, Joust and Assault queues. It is free on Steam with optional cosmetic purchases.",
+    "features": [
+      "Third-person action-MOBA combat",
+      "130+ playable gods from global mythology",
+      "Conquest, Arena, Joust and Assault modes",
+      "Free to play, cross-play enabled"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Titan Forge Games",
+    "downloadUrl": "https://store.steampowered.com/app/386360/SMITE/",
+    "accentColor": "#C8A028",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "albion-online",
+    "name": "Albion Online",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Player-driven sandbox MMO where you are what you wear",
+    "description": "Albion Online is a free-to-play sandbox MMORPG with a fully player-driven economy: nearly every item is crafted by players, and your abilities come from the gear you wear rather than a fixed class. Farm, gather, craft and trade in safe zones, or risk full-loot PvP in the black zones for the best rewards. One account plays across PC and mobile.",
+    "features": [
+      "Classless system — abilities come from gear",
+      "Player-crafted economy and trading",
+      "Full-loot PvP zones and guild warfare",
+      "Cross-platform with mobile"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Sandbox Interactive",
+    "downloadUrl": "https://store.steampowered.com/app/761890/Albion_Online/",
+    "accentColor": "#B5441C",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "guild-wars-2",
+    "name": "Guild Wars 2",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Award-winning MMO with no subscription — core game free",
+    "description": "Guild Wars 2 is a buy-once, no-subscription MMORPG whose core game is free on Steam. Its world events replace traditional quest chains, combat is action-based with dodges and weapon-swap skills, and large-scale World vs World battles pit servers against each other. Expansions add elite specialisations, mounts and new regions, all without a monthly fee.",
+    "features": [
+      "Core game free, expansions buy-once",
+      "Dynamic world events instead of quest hubs",
+      "Action combat with dodging and weapon skills",
+      "World vs World large-scale PvP"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "ArenaNet",
+    "downloadUrl": "https://store.steampowered.com/app/1284210/Guild_Wars_2/",
+    "accentColor": "#C60000",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "eve-online",
+    "name": "EVE Online",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The single-shard space MMO of war, trade and betrayal",
+    "description": "EVE Online is a free-to-play sci-fi MMO where tens of thousands of pilots share one persistent universe of more than 7,000 star systems. Mine, manufacture, trade, explore or join player alliances whose wars and betrayals make real headlines — every ship you lose is gone for good. A free Alpha account lets you fly and fight indefinitely, with Omega subscriptions unlocking the full skill tree.",
+    "features": [
+      "One shared universe, 7,000+ star systems",
+      "Player-run economy, industry and alliances",
+      "Real-loss PvP with meaningful stakes",
+      "Free Alpha access, optional Omega upgrade"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "CCP",
+    "downloadUrl": "https://store.steampowered.com/app/8500/EVE_Online/",
+    "accentColor": "#1B4F72",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "runescape",
+    "name": "RuneScape",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "The classic free MMO, still growing after 20+ years",
+    "description": "RuneScape is the long-running free-to-play fantasy MMORPG set in Gielinor, with hundreds of quests, 28 skills to train and a modern combat system alongside the classic point-and-click feel. Train everything from Necromancy to Archaeology, take on raid-like bosses, or simply fish and trade on the Grand Exchange. A free account covers a huge portion of the game; membership unlocks the rest.",
+    "features": [
+      "Hundreds of quests and 28 trainable skills",
+      "Free world plus a much larger members' world",
+      "Bosses, minigames and a player economy",
+      "Cross-play with mobile"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Jagex",
+    "downloadUrl": "https://store.steampowered.com/app/1343400/RuneScape/",
+    "accentColor": "#8C6A1D",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "the-first-descendant",
+    "name": "The First Descendant",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Free looter shooter with superpowered Descendants",
+    "description": "The First Descendant is a free-to-play co-op looter shooter where you play as Descendants — fighters with unique powers defending the continent of Ingris from alien invaders. Squads of up to four grind missions and giant Colossus boss fights for weapons, modules and new characters to build. Regular seasons add Descendants, dungeons and gear to chase.",
+    "features": [
+      "4-player co-op looter shooter",
+      "Unique Descendants with build-defining powers",
+      "Giant Colossus intercept battles",
+      "Free to play with seasonal updates"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "NEXON Games",
+    "downloadUrl": "https://store.steampowered.com/app/2074920/The_First_Descendant/",
+    "accentColor": "#5B2EE5",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "once-human",
+    "name": "Once Human",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "Free post-apocalyptic survival in a contaminated world",
+    "description": "Once Human is a free-to-play open-world survival game set after a catastrophe that contaminated everything with Stardust. Build a territory, craft weapons, farm and fish, and fight mutated creatures and rival factions — solo or with friends — across a large shared world. Seasonal scenarios reset the map with new rules and content, keeping the survival loop fresh.",
+    "features": [
+      "Open-world survival, solo or co-op",
+      "Base building, crafting and farming",
+      "Mutated bosses and contaminated zones",
+      "Free to play with seasonal scenarios"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Starry Studio",
+    "downloadUrl": "https://store.steampowered.com/app/2139460/Once_Human/",
+    "accentColor": "#7A4A21",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "warface",
+    "name": "Warface",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Free military FPS with co-op raids and PvP",
+    "description": "Warface: Clutch is a free-to-play military shooter with five classes — Rifleman, Medic, Engineer, Sniper and the robot SED — across competitive PvP modes and story-driven co-op raids and special operations. Short, fast matches, a huge arsenal and regular seasonal events make it an easy drop-in shooter. It is free on Steam with optional in-game purchases.",
+    "features": [
+      "Five classes including a playable robot",
+      "Co-op raids and special operations",
+      "Fast PvP modes and ranked play",
+      "Free to play"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "MY.GAMES",
+    "downloadUrl": "https://store.steampowered.com/app/291480/Warface/",
+    "accentColor": "#556B2F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "splitgate",
+    "name": "Splitgate",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Free arena FPS where portals change everything",
+    "description": "Splitgate is a free-to-play arena shooter built around one idea: every player can place portals. Shoot through them, flank through them, or launch yourself across the map at speed — classic Halo-style gunplay meets portal trickery. Matches cover team deathmatch, objective modes and a deep custom-games browser with a full map creator.",
+    "features": [
+      "Portal guns in a classic arena FPS",
+      "Team modes, ranked and custom games",
+      "Built-in map creator and sharing",
+      "Free to play"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "1047 Games",
+    "downloadUrl": "https://store.steampowered.com/app/677620/Splitgate/",
+    "accentColor": "#00B4D8",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "efootball-pc",
+    "name": "eFootball",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Konami's free-to-play football game on PC",
+    "description": "eFootball is Konami's free-to-play football game for PC: play with real clubs and national teams, build a Dream Team of current stars and legends, and take it online in divisions and events. Weekly live updates keep squads in line with the real season, and training modes and AI matches make it easy to learn before going online. This is the official Steam PC version.",
+    "features": [
+      "Dream Team building with stars and legends",
+      "Online divisions, events and friend matches",
+      "Authentic clubs and national teams",
+      "Free to play on Steam"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Konami",
+    "downloadUrl": "https://store.steampowered.com/app/1665460/eFootball/",
+    "accentColor": "#0057B8",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "final-fantasy-xiv-online",
+    "name": "Final Fantasy XIV Online",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Huge story MMO with a famously generous free trial",
+    "description": "Final Fantasy XIV Online is a story-driven MMORPG set in Eorzea, famous for its long, acclaimed narrative that runs from A Realm Reborn through multiple expansions. The Steam listing is the full game, but a free trial (via the official site) lets you play the base game and the first two expansions with no time limit before buying. Dungeons, raids, crafting, housing and one character that can play every job round out the package.",
+    "features": [
+      "Free trial covers base game plus two expansions",
+      "One character can level every job",
+      "Acclaimed multi-expansion main story",
+      "Dungeons, raids, crafting and housing"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Square Enix",
+    "downloadUrl": "https://store.steampowered.com/app/39210/Final_Fantasy_XIV_Online/",
+    "accentColor": "#7B1FA2",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "unturned",
+    "name": "Unturned",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "Free blocky zombie survival with huge mod support",
+    "description": "Unturned is a free-to-play open-world zombie survival game: scavenge towns, build bases, farm, drive vehicles and survive the turned — alone, with friends, or on public servers with PvP. Its simple look hides deep systems, and thousands of Steam Workshop maps, vehicles and mods keep it changing. It has been free and actively updated for over a decade.",
+    "features": [
+      "Open-world zombie survival, solo or online",
+      "Base building, vehicles and farming",
+      "Thousands of Workshop maps and mods",
+      "Completely free to play"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Smartly Dressed Games",
+    "downloadUrl": "https://store.steampowered.com/app/304930/Unturned/",
+    "accentColor": "#4E7A3A",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "maplestory",
+    "name": "MapleStory",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "The original 2D side-scrolling MMORPG, free to play",
+    "description": "MapleStory is Nexon's long-running free-to-play 2D MMORPG, where chibi characters pick from more than 40 jobs and quest, grind and boss their way across a colourful side-scrolling world. Huge damage numbers, flashy skills, guilds and constant events are the draw, along with the Reboot servers where gear is earned by playing rather than bought. It remains one of the most distinctive MMOs on PC.",
+    "features": [
+      "40+ jobs with flashy 2D combat",
+      "Reboot servers with earn-it-yourself gearing",
+      "Boss raids, guilds and constant events",
+      "Free to play"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Nexon",
+    "downloadUrl": "https://store.steampowered.com/app/216150/MapleStory/",
+    "accentColor": "#E86A92",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "black-desert",
+    "name": "Black Desert",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Stunning action MMO with life skills and node wars",
+    "description": "Black Desert is a buy-to-play MMORPG famous for its character creator, fast action combat and a living world of trade, fishing, farming, horse training and housing. Guilds fight node and siege wars over territory, while solo players grind, life-skill and explore one of the best-looking MMO worlds on PC. The Steam version is the standard game with optional in-game purchases.",
+    "features": [
+      "Fast, combo-based action combat",
+      "Deep life skills: trade, fishing, farming",
+      "Node wars and large guild sieges",
+      "Detailed character customisation"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Pearl Abyss",
+    "downloadUrl": "https://store.steampowered.com/app/582660/Black_Desert/",
+    "accentColor": "#8E44AD",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$9.99",
+    "priceUrl": "https://store.steampowered.com/app/582660/Black_Desert/"
+  },
+  {
+    "slug": "the-witcher-3-wild-hunt",
+    "name": "The Witcher 3: Wild Hunt",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Geralt's masterpiece open-world RPG",
+    "description": "The Witcher 3: Wild Hunt is CD PROJEKT RED's landmark open-world RPG: monster hunter Geralt of Rivia searches for Ciri across war-torn kingdoms, the Skellige isles and the city of Novigrad. Its quests are famous for moral grey areas and consequences, and the Steam version is the updated Remastered edition with visual upgrades and photo mode. Two huge expansions, Hearts of Stone and Blood and Wine, are sold separately or in bundles.",
+    "features": [
+      "100+ hours of story and side quests",
+      "Choices with real, lasting consequences",
+      "Remastered edition with visual upgrades",
+      "Gwent, monster contracts and horse racing"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "CD PROJEKT RED",
+    "downloadUrl": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/",
+    "accentColor": "#A6192E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$49.99",
+    "priceUrl": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/"
+  },
+  {
+    "slug": "skyrim-special-edition",
+    "name": "The Elder Scrolls V: Skyrim Special Edition",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Bethesda's dragon-slaying open-world classic",
+    "description": "The Elder Scrolls V: Skyrim Special Edition is the remastered version of Bethesda's open-world RPG, where you play the Dragonborn in a province of civil war, dragons and ancient ruins. The Special Edition includes the Dawnguard, Hearthfire and Dragonborn expansions, remastered visuals and full mod support — Skyrim's modding community is one of the largest in gaming. Go anywhere, be anyone, and take as long as you like.",
+    "features": [
+      "Huge open world with total freedom",
+      "All three expansions included",
+      "Remastered visuals and 64-bit engine",
+      "Massive modding community support"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Bethesda Game Studios",
+    "downloadUrl": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/",
+    "accentColor": "#5D6D7E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/"
+  },
+  {
+    "slug": "grand-theft-auto-iv-complete-edition",
+    "name": "Grand Theft Auto IV: The Complete Edition",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Niko Bellic's Liberty City story, with both episodes",
+    "description": "Grand Theft Auto IV: The Complete Edition brings Rockstar's grounded Liberty City crime story to Steam in one package: Niko Bellic's main game plus The Lost and Damned and The Ballad of Gay Tony episodes. Its darker tone, physics-driven driving and detailed city still set it apart from other GTA games. This edition is single-player focused and includes all three stories.",
+    "features": [
+      "Main game plus both story episodes",
+      "Liberty City rebuilt in dense detail",
+      "Physics-driven driving and gunplay",
+      "Three interwoven crime stories"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Rockstar Games",
+    "downloadUrl": "https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/",
+    "accentColor": "#1F618D",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$19.99",
+    "priceUrl": "https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/"
+  },
+  {
+    "slug": "hogwarts-legacy",
+    "name": "Hogwarts Legacy",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Open-world magic at Hogwarts in the 1800s",
+    "description": "Hogwarts Legacy is an open-world action RPG set in the wizarding world of the 1800s, a century before Harry Potter. Create your student, attend classes, learn spells, tame beasts and explore Hogwarts, Hogsmeade and the Highlands on foot or by broom. A goblin rebellion and dark wizards drive the main story, while the castle itself is packed with secrets and puzzles.",
+    "features": [
+      "Explore Hogwarts, Hogsmeade and beyond",
+      "Spellcasting combat and potion brewing",
+      "Broom flight and magical beasts to care for",
+      "Customisable student and Room of Requirement"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Avalanche Software",
+    "downloadUrl": "https://store.steampowered.com/app/990080/Hogwarts_Legacy/",
+    "accentColor": "#6C3483",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/990080/Hogwarts_Legacy/"
+  },
+  {
+    "slug": "god-of-war",
+    "name": "God of War",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Kratos and Atreus face the Norse gods",
+    "description": "God of War (2018) reboots Santa Monica Studio's series as a father-and-son journey through Norse mythology: Kratos and Atreus travel to scatter ashes from the highest peak, fighting trolls, draugr and gods along the way. The over-the-shoulder camera, Leviathan Axe combat and one-shot presentation make it feel like a playable myth. The PC version adds unlocked framerates, ultrawide support and modern upscaling.",
+    "features": [
+      "Emotional father-and-son story",
+      "Leviathan Axe and shield combat",
+      "Norse realms, puzzles and boss fights",
+      "Ultrawide and high-refresh PC support"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Santa Monica Studio",
+    "downloadUrl": "https://store.steampowered.com/app/1593500/God_of_War/",
+    "accentColor": "#922B21",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$49.99",
+    "priceUrl": "https://store.steampowered.com/app/1593500/God_of_War/"
+  },
+  {
+    "slug": "marvels-spider-man-remastered",
+    "name": "Marvel's Spider-Man Remastered",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Swing through New York as Peter Parker",
+    "description": "Marvel's Spider-Man Remastered brings Insomniac's acclaimed superhero game to PC: an experienced Peter Parker balances his personal life with protecting New York from Mister Negative, Doctor Octopus and the Sinister Six. Web-swinging traversal, fluid gadget-based combat and a heartfelt original story headline the package, which includes The City That Never Sleeps DLC chapters. PC features include ray-traced reflections and ultrawide support.",
+    "features": [
+      "Fluid web-swinging across Manhattan",
+      "Original story with the Sinister Six",
+      "Includes The City That Never Sleeps DLC",
+      "Ray tracing and ultrawide on PC"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Insomniac Games",
+    "downloadUrl": "https://store.steampowered.com/app/1817070/Marvel_s_Spider_Man_Remastered/",
+    "accentColor": "#B03A2E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1817070/Marvel_s_Spider_Man_Remastered/"
+  },
+  {
+    "slug": "horizon-zero-dawn-complete-edition",
+    "name": "Horizon Zero Dawn Complete Edition",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Hunt machine beasts in a fallen world",
+    "description": "Horizon Zero Dawn Complete Edition is Guerrilla's open-world action RPG where Aloy, an outcast hunter, uncovers why civilisation fell and machines rule the wilds. Combat is tactical: scan machines, target weak points and set traps with elemental weapons and the ropecaster. The Complete Edition includes The Frozen Wilds expansion, and the PC version adds ultrawide support and unlocked framerates.",
+    "features": [
+      "Tactical machine-hunting combat",
+      "Open world from deserts to frozen peaks",
+      "Includes The Frozen Wilds expansion",
+      "Deep mystery-driven story"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Guerrilla",
+    "downloadUrl": "https://store.steampowered.com/app/1151640/Horizon_Zero_Dawn_Complete_Edition/",
+    "accentColor": "#CA6F1E",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "forza-horizon-5",
+    "name": "Forza Horizon 5",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Festival racing across a huge open-world Mexico",
+    "description": "Forza Horizon 5 is Playground Games' open-world racer set in Mexico, with more than 800 cars, a full campaign of festival events, and seasons that change the world weekly. Race deserts, jungles, volcanoes and cities solo or online, build custom events with EventLab, or just cruise with friends. It is one of the best-looking and most generous racing games on PC.",
+    "features": [
+      "800+ cars and a huge Mexican open world",
+      "Campaign, seasons and online racing",
+      "EventLab custom races and liveries",
+      "Cross-play with Xbox"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Playground Games",
+    "downloadUrl": "https://store.steampowered.com/app/1551360/Forza_Horizon_5/",
+    "accentColor": "#D35400",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1551360/Forza_Horizon_5/"
+  },
+  {
+    "slug": "microsoft-flight-simulator",
+    "name": "Microsoft Flight Simulator",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "The whole Earth, simulated in your cockpit",
+    "description": "Microsoft Flight Simulator (2020) recreates the entire planet from satellite data and photogrammetry, letting you fly everything from a Cessna to an A320 between more than 37,000 airports. Live weather, real air traffic and detailed cockpits make it as much a world simulator as a flight one. The 40th Anniversary Edition adds helicopters, gliders and classic aircraft.",
+    "features": [
+      "Entire Earth mapped from real data",
+      "Live weather and air traffic",
+      "Airliners, bush planes, helicopters, gliders",
+      "Full cockpit simulation and assists"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Asobo Studio",
+    "downloadUrl": "https://store.steampowered.com/app/1250410/Microsoft_Flight_Simulator/",
+    "accentColor": "#2874A6",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1250410/Microsoft_Flight_Simulator/"
+  },
+  {
+    "slug": "sid-meiers-civilization-vi",
+    "name": "Sid Meier's Civilization VI",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Build an empire to stand the test of time",
+    "description": "Sid Meier's Civilization VI is Firaxis' turn-based strategy classic: lead a civilisation from the Stone Age to the Information Age, expanding cities across district-based maps, researching technologies and winning by science, culture, religion, diplomacy or domination. Leaders have distinct agendas and abilities, so every game plays differently. Expansions Rise and Fall and Gathering Storm are sold separately and add eras, disasters and the World Congress.",
+    "features": [
+      "Turn-based 4X from ancient to future eras",
+      "District-based city building",
+      "Multiple victory paths and unique leaders",
+      "Hot-seat and online multiplayer"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Firaxis Games",
+    "downloadUrl": "https://store.steampowered.com/app/289070/Sid_Meier_s_Civilization_VI/",
+    "accentColor": "#7D6608",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/289070/Sid_Meier_s_Civilization_VI/"
+  },
+  {
+    "slug": "cities-skylines",
+    "name": "Cities: Skylines",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The modern city-builder benchmark",
+    "description": "Cities: Skylines is Colossal Order's city-building simulation: zone districts, lay roads, manage power, water, transit, budgets and services, and grow a village into a metropolis of hundreds of thousands. Its traffic simulation is famously demanding, and a decade of DLC and Steam Workshop mods adds everything from trams to natural disasters. Still the go-to single-player city builder on PC.",
+    "features": [
+      "Deep zoning, budget and service simulation",
+      "Realistic traffic and citizen simulation",
+      "Huge Steam Workshop mod library",
+      "Map editor and scenario tools"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Colossal Order",
+    "downloadUrl": "https://store.steampowered.com/app/255710/Cities_Skylines/",
+    "accentColor": "#1A5276",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$29.99",
+    "priceUrl": "https://store.steampowered.com/app/255710/Cities_Skylines/"
+  },
+  {
+    "slug": "starfield",
+    "name": "Starfield",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Bethesda's space RPG across 1,000+ planets",
+    "description": "Starfield is Bethesda's first new universe in decades: a space RPG where you join Constellation, explore more than 1,000 planets, build outposts and customise your own starship. Ground combat, ship battles, faction questlines and a New Game+ mystery structure the journey across the Settled Systems. It uses the studio's signature open-ended design, transplanted to the stars.",
+    "features": [
+      "1,000+ planets to explore",
+      "Ship building and space combat",
+      "Faction quests and outpost building",
+      "New Game+ with a twist"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Bethesda Game Studios",
+    "downloadUrl": "https://store.steampowered.com/app/1716740/Starfield/",
+    "accentColor": "#2E4053",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$49.99",
+    "priceUrl": "https://store.steampowered.com/app/1716740/Starfield/"
+  },
+  {
+    "slug": "diablo-iv",
+    "name": "Diablo IV",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Blizzard's dark action RPG returns to Sanctuary",
+    "description": "Diablo IV is Blizzard's grim action RPG set in Sanctuary decades after Reaper of Souls, with Lilith's return driving a darker, more grounded campaign. Five classes clear dungeons, nightmare sigils and world bosses across a shared open world, chasing loot through seasons and the endgame Helltide. The Vessel of Hatred expansion and seasonal content are sold separately.",
+    "features": [
+      "Five classes with deep skill and Paragon builds",
+      "Shared open world with world bosses",
+      "Nightmare dungeons and seasonal endgame",
+      "Co-op for up to four players"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Blizzard Entertainment",
+    "downloadUrl": "https://store.steampowered.com/app/2344520/Diablo_IV/",
+    "accentColor": "#78281F",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$49.99",
+    "priceUrl": "https://store.steampowered.com/app/2344520/Diablo_IV/"
+  },
+  {
+    "slug": "helldivers-2",
+    "name": "HELLDIVERS 2",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Co-op chaos spreading managed democracy",
+    "description": "HELLDIVERS 2 is Arrowhead's third-person co-op shooter where squads of up to four drop onto hostile planets to fight Terminids and Automatons for Super Earth. Friendly fire is always on, stratagems rain everything from airstrikes to mechs, and the community's successes and failures steer a live galactic war. It is chaotic, funny and demanding in equal measure.",
+    "features": [
+      "4-player co-op with friendly fire on",
+      "Stratagems: airstrikes, turrets and mechs",
+      "Live galactic war shaped by all players",
+      "Regular warbonds and content drops"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Arrowhead Game Studios",
+    "downloadUrl": "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+    "accentColor": "#B7950B",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/553850/HELLDIVERS_2/"
+  },
+  {
+    "slug": "palworld",
+    "name": "Palworld",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "Creature collecting meets survival crafting and guns",
+    "description": "Palworld is Pocketpair's open-world survival game where you catch Pals — creatures that fight beside you, work your base, farm, craft and power your factory lines. Build, explore dungeons, take on tower bosses and play solo or in co-op and dedicated servers. Its blend of creature collecting, base automation and third-person shooting made it a breakout hit in early access.",
+    "features": [
+      "Catch and work with 100+ Pals",
+      "Base building with creature automation",
+      "Survival crafting, dungeons and bosses",
+      "Solo, co-op and dedicated servers"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Pocketpair",
+    "downloadUrl": "https://store.steampowered.com/app/1623730/Palworld/",
+    "accentColor": "#1E8449",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$29.99",
+    "priceUrl": "https://store.steampowered.com/app/1623730/Palworld/"
+  },
+  {
+    "slug": "lethal-company",
+    "name": "Lethal Company",
+    "category": "pc-games",
+    "gameCategory": "horror",
+    "tagline": "Scrap-hauling co-op horror that is as funny as it is scary",
+    "description": "Lethal Company is Zeekerss' co-op horror game where crews of up to four land on abandoned moons, grab scrap to meet the company quota, and try to leave before the local monsters — and the dark — get them. Proximity voice chat turns every run into improvised comedy and terror at once. It is in early access and updated with new moons, creatures and gear.",
+    "features": [
+      "1–4 player co-op scrap runs",
+      "Proximity voice chat drives the scares",
+      "Dozens of creatures with unique behaviours",
+      "Early access with regular updates"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Zeekerss",
+    "downloadUrl": "https://store.steampowered.com/app/1966720/Lethal_Company/",
+    "accentColor": "#616A6B",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$9.99",
+    "priceUrl": "https://store.steampowered.com/app/1966720/Lethal_Company/"
+  },
+  {
+    "slug": "valheim",
+    "name": "Valheim",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "Viking survival in a procedurally generated purgatory",
+    "description": "Valheim is Iron Gate's Norse survival game: explore a procedurally generated tenth world, build longhouses and fortresses, sail the seas and defeat five Forsaken bosses to prove yourself to Odin. Its stamina-based combat, weather and building systems reward preparation, and it shines in co-op for up to ten players. Still in early access with new biomes being added.",
+    "features": [
+      "1–10 player Viking co-op survival",
+      "Boss progression across distinct biomes",
+      "Freeform building and sailing",
+      "Procedurally generated worlds"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Iron Gate AB",
+    "downloadUrl": "https://store.steampowered.com/app/892970/Valheim/",
+    "accentColor": "#4D5656",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$29.99",
+    "priceUrl": "https://store.steampowered.com/app/892970/Valheim/"
+  },
+  {
+    "slug": "rust",
+    "name": "Rust",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "The harshest survival sandbox on PC",
+    "description": "Rust is Facepunch's brutal multiplayer survival game: wake naked on an island, gather, build a base, raid and be raided by other players in a world that wipes on a schedule. Electricity, farming, vehicles, monuments with puzzles and radiation, and a monthly update cadence keep its servers fiercely competitive. There is no story and no mercy — the other players are the content.",
+    "features": [
+      "Large-scale PvP survival and raiding",
+      "Base building with electricity and traps",
+      "Monuments, puzzles and events like the oil rig",
+      "Monthly updates and server wipes"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Facepunch Studios",
+    "downloadUrl": "https://store.steampowered.com/app/252490/Rust/",
+    "accentColor": "#A93226",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/252490/Rust/"
+  },
+  {
+    "slug": "phasmophobia",
+    "name": "Phasmophobia",
+    "category": "pc-games",
+    "gameCategory": "horror",
+    "tagline": "Co-op ghost hunting with real investigation",
+    "description": "Phasmophobia is Kinetic Games' co-op horror investigation game: teams of up to four enter haunted locations with EMF readers, spirit boxes, cameras and thermometers to identify the ghost type — while it hunts. Evidence is subtle, sanity drains in the dark, and voice recognition lets the ghost hear you. Regular updates add maps, equipment tiers and new ghost behaviours.",
+    "features": [
+      "1–4 player paranormal investigation",
+      "Evidence-based ghost identification",
+      "Voice recognition and proximity chat",
+      "Multiple haunted locations and difficulties"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Kinetic Games",
+    "downloadUrl": "https://store.steampowered.com/app/739630/Phasmophobia/",
+    "accentColor": "#283747",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$19.99",
+    "priceUrl": "https://store.steampowered.com/app/739630/Phasmophobia/"
+  },
+  {
+    "slug": "dead-by-daylight",
+    "name": "Dead by Daylight",
+    "category": "pc-games",
+    "gameCategory": "horror",
+    "tagline": "Asymmetrical horror: four survivors, one killer",
+    "description": "Dead by Daylight is Behaviour's 4v1 multiplayer horror game: four Survivors repair generators and escape while one Killer — from original creations to licensed icons like Michael Myers and the Xenomorph — hunts them down. Perks, items and map knowledge create a deep cat-and-mouse meta, and cross-progression links your unlocks across platforms. New chapters arrive several times a year.",
+    "features": [
+      "4v1 asymmetrical multiplayer horror",
+      "Licensed killers from famous franchises",
+      "Deep perk and build system",
+      "Cross-play and cross-progression"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Behaviour Interactive",
+    "downloadUrl": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+    "accentColor": "#7B241C",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$19.99",
+    "priceUrl": "https://store.steampowered.com/app/381210/Dead_by_Daylight/"
+  },
+  {
+    "slug": "resident-evil-4",
+    "name": "Resident Evil 4",
+    "category": "pc-games",
+    "gameCategory": "horror",
+    "tagline": "Capcom's acclaimed remake of the action-horror classic",
+    "description": "Resident Evil 4 is Capcom's ground-up remake of the 2005 classic: Leon S. Kennedy heads to a remote European village to rescue the president's daughter from the Los Illuminados cult. Modernised controls, knife parries, stealth options and expanded areas keep the tension while sharpening the action. The Separate Ways DLC, following Ada Wong, is sold separately.",
+    "features": [
+      "Remade campaign with modern controls",
+      "Knife parries, stealth and crafting",
+      "Mercenaries mode included free",
+      "Intense village, castle and island chapters"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "CAPCOM",
+    "downloadUrl": "https://store.steampowered.com/app/2050650/Resident_Evil_4/",
+    "accentColor": "#943126",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/2050650/Resident_Evil_4/"
+  },
+  {
+    "slug": "hollow-knight",
+    "name": "Hollow Knight",
+    "category": "pc-games",
+    "gameCategory": "indie",
+    "tagline": "Explore the fallen kingdom of Hallownest",
+    "description": "Hollow Knight is Team Cherry's hand-drawn metroidvania: a tiny knight descends into Hallownest, a vast ruined insect kingdom, mapping its caverns and duelling its corrupted champions. Tight combat, tough bosses and melancholic lore told through the world itself made it a modern classic. The Steam version includes all four free content packs, including the brutal Godmaster challenges.",
+    "features": [
+      "Vast interconnected world to map and master",
+      "40+ bosses and precise nail combat",
+      "All four free DLC packs included",
+      "Charms system for custom builds"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Team Cherry",
+    "downloadUrl": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+    "accentColor": "#2C3E50",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$14.99",
+    "priceUrl": "https://store.steampowered.com/app/367520/Hollow_Knight/"
+  },
+  {
+    "slug": "hades",
+    "name": "Hades",
+    "category": "pc-games",
+    "gameCategory": "indie",
+    "tagline": "Escape the underworld, one run at a time",
+    "description": "Hades is Supergiant's roguelike dungeon crawler where Zagreus, prince of the dead, fights his way out of the underworld with help — and boons — from the Olympian gods. Every failed run advances the story and your relationships, and combining god boons creates wildly different builds each attempt. It won a Hugo Award for its writing and remains the benchmark for narrative roguelikes.",
+    "features": [
+      "Roguelike runs with permanent story progress",
+      "Combine Olympian boons into unique builds",
+      "Award-winning writing and voice acting",
+      "Six weapons with multiple aspects"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Supergiant Games",
+    "downloadUrl": "https://store.steampowered.com/app/1145360/Hades/",
+    "accentColor": "#6E2C00",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$24.99",
+    "priceUrl": "https://store.steampowered.com/app/1145360/Hades/"
+  },
+  {
+    "slug": "cuphead",
+    "name": "Cuphead",
+    "category": "pc-games",
+    "gameCategory": "indie",
+    "tagline": "1930s cartoon boss rush with hand-drawn art",
+    "description": "Cuphead is Studio MDHR's run-and-gun boss-rush game drawn entirely in 1930s rubber-hose cartoon style, with a live jazz soundtrack. Cuphead and Mugman battle a gauntlet of inventive, multi-phase bosses across Inkwell Isle, in solo play or two-player local co-op. It is famously difficult and famously beautiful; The Delicious Last Course DLC is sold separately.",
+    "features": [
+      "Hand-drawn 1930s cartoon animation",
+      "Boss-rush structure with multi-phase fights",
+      "Solo or 2-player local co-op",
+      "Original jazz and big-band soundtrack"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Studio MDHR",
+    "downloadUrl": "https://store.steampowered.com/app/268910/Cuphead/",
+    "accentColor": "#B9770E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$19.99",
+    "priceUrl": "https://store.steampowered.com/app/268910/Cuphead/"
+  },
+  {
+    "slug": "undertale",
+    "name": "Undertale",
+    "category": "pc-games",
+    "gameCategory": "indie",
+    "tagline": "The RPG where nobody has to die",
+    "description": "Undertale is tobyfox's indie RPG where a child falls into the Underground, a world of monsters — and every encounter can be resolved by fighting or by talking, sparing and understanding. Bullet-hell dodging powers its battles, and the game remembers your choices across playthroughs in ways few games attempt. Its humour, heart and soundtrack made it one of the most beloved indies ever made.",
+    "features": [
+      "Spare or fight every monster",
+      "Bullet-hell dodge mechanics in battles",
+      "Choices remembered across runs",
+      "Iconic soundtrack by tobyfox"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "tobyfox",
+    "downloadUrl": "https://store.steampowered.com/app/391540/Undertale/",
+    "accentColor": "#424949",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$9.99",
+    "priceUrl": "https://store.steampowered.com/app/391540/Undertale/"
+  },
+  {
+    "slug": "vampire-survivors",
+    "name": "Vampire Survivors",
+    "category": "pc-games",
+    "gameCategory": "indie",
+    "tagline": "The bullet-heaven that started a genre",
+    "description": "Vampire Survivors is poncle's minimalist survival game: move one character through swarms of thousands of monsters, auto-attacking with an escalating arsenal of weapons and passive items until you become a walking screen-clearing storm. Runs last up to 30 minutes, and meta progression unlocks new characters, stages and secrets. Absurdly cheap, absurdly addictive, with free updates and DLC stages.",
+    "features": [
+      "One-stick survival against huge swarms",
+      "Weapon evolutions and build combos",
+      "Dozens of characters and stages to unlock",
+      "Runs capped at 30 minutes"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "poncle",
+    "downloadUrl": "https://store.steampowered.com/app/1794680/Vampire_Survivors/",
+    "accentColor": "#7D3C98",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$4.99",
+    "priceUrl": "https://store.steampowered.com/app/1794680/Vampire_Survivors/"
+  },
+  {
+    "slug": "balatro",
+    "name": "Balatro",
+    "category": "pc-games",
+    "gameCategory": "indie",
+    "tagline": "Poker roguelike powered by absurd Jokers",
+    "description": "Balatro is LocalThunk's poker-based roguelike deckbuilder: play familiar poker hands to score chips, then bend the rules with 150 Jokers, tarot and planet cards, vouchers and blinds that demand ever-bigger numbers. Every run becomes a new scoring engine, and its crisp presentation and endless synergies made it an award-winning phenomenon. Easy to learn, very hard to put down.",
+    "features": [
+      "Poker hands meet roguelike deckbuilding",
+      "150 Jokers with stacking synergies",
+      "Tarot, planet and spectral card modifiers",
+      "Endless mode after winning runs"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "LocalThunk",
+    "downloadUrl": "https://store.steampowered.com/app/2379780/Balatro/",
+    "accentColor": "#1F618D",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$14.99",
+    "priceUrl": "https://store.steampowered.com/app/2379780/Balatro/"
+  },
+  {
+    "slug": "need-for-speed-heat",
+    "name": "Need for Speed Heat",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Palm City street racing, legal by day, risky by night",
+    "description": "Need for Speed Heat splits racing in two: sanctioned Speedhunters Showdown events by day earn cash, while illegal night street races earn Rep — and bring aggressive police chases. Build and customise a garage of licensed cars in Palm City, a neon-soaked take on Miami, and swap between day and night freely. It is the last classic-style entry before Unbound and a favourite for customisation fans.",
+    "features": [
+      "Day events for cash, night races for Rep",
+      "Aggressive cop chases after dark",
+      "Deep car and character customisation",
+      "Open-world Palm City to explore"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Ghost Games",
+    "downloadUrl": "https://store.steampowered.com/app/1222680/Need_for_Speed_Heat/",
+    "accentColor": "#884EA0",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$69.99",
+    "priceUrl": "https://store.steampowered.com/app/1222680/Need_for_Speed_Heat/"
+  },
+  {
+    "slug": "the-crew-motorfest",
+    "name": "The Crew Motorfest",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Ubisoft's festival racer set in Hawaii",
+    "description": "The Crew Motorfest moves Ubisoft's open-world racing series to O'ahu, Hawaii, with themed Playlists that tour car culture — Japanese street racing, classic cars, off-roading, Lamborghini and more. Cars, bikes, boats and planes are all in the garage, and vehicles owned in The Crew 2 could be imported at launch. Regular seasons keep adding playlists, cars and events.",
+    "features": [
+      "Open-world O'ahu with festival events",
+      "Themed Playlists across car culture",
+      "Cars, bikes, boats and planes",
+      "Frequent seasonal content"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Ubisoft Ivory Tower",
+    "downloadUrl": "https://store.steampowered.com/app/2698940/The_Crew_Motorfest/",
+    "accentColor": "#CA6F1E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/2698940/The_Crew_Motorfest/"
+  },
+  {
+    "slug": "assetto-corsa",
+    "name": "Assetto Corsa",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Hardcore racing simulation with legendary mod support",
+    "description": "Assetto Corsa is Kunos Simulazioni's serious racing simulator: laser-scanned tracks, a tyre and physics model still praised by sim racers, and licensed cars from road machines to GT and F1 machinery. Its second life comes from mods — thousands of community cars, tracks and the Content Manager ecosystem extend it endlessly. Best experienced with a wheel, it remains a sim-racing staple.",
+    "features": [
+      "Laser-scanned tracks and detailed physics",
+      "Road, GT, historic and open-wheel cars",
+      "Massive mod library for cars and tracks",
+      "Single-player championships and online racing"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Kunos Simulazioni",
+    "downloadUrl": "https://store.steampowered.com/app/244210/Assetto_Corsa/",
+    "accentColor": "#922B21",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$19.99",
+    "priceUrl": "https://store.steampowered.com/app/244210/Assetto_Corsa/"
+  },
+  {
+    "slug": "nba-2k26",
+    "name": "NBA 2K26",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Visual Concepts' latest NBA simulation",
+    "description": "NBA 2K26 is the latest entry in 2K's basketball series, with MyCAREER's story-driven journey, MyTEAM card collecting, MyNBA franchise control and The City hub for online play. ProPLAY technology translates real NBA footage into animations, and this year's game refreshes gameplay, presentation and the WNBA's presence across modes. It is the current-season game with up-to-date rosters.",
+    "features": [
+      "MyCAREER, MyTEAM, MyNBA and The City",
+      "Current rosters and WNBA integration",
+      "ProPLAY animation from real footage",
+      "Online park and competitive modes"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Visual Concepts",
+    "downloadUrl": "https://store.steampowered.com/app/3472040/NBA_2K26/",
+    "accentColor": "#1A5276",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$69.99",
+    "priceUrl": "https://store.steampowered.com/app/3472040/NBA_2K26/"
+  },
+  {
+    "slug": "wwe-2k25",
+    "name": "WWE 2K25",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "The biggest WWE roster ever, with The Island",
+    "description": "WWE 2K25 celebrates the Bloodline era with more than 300 playable Superstars and Legends, a Showcase mode hosted by Paul Heyman, and the new Island online hub on top of MyRISE, MyGM, MyFACTION and Universe modes. Intergender matches, chain wrestling and upgraded creation tools headline the gameplay changes. It is the current flagship WWE game on PC.",
+    "features": [
+      "300+ Superstars and Legends",
+      "Bloodline Showcase and The Island hub",
+      "MyRISE, MyGM, MyFACTION and Universe",
+      "Deep creation suite for wrestlers and arenas"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Visual Concepts",
+    "downloadUrl": "https://store.steampowered.com/app/2878960/WWE_2K25/",
+    "accentColor": "#7B241C",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/2878960/WWE_2K25/"
+  },
+  {
+    "slug": "f1-25",
+    "name": "F1 25",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Codemasters' official Formula 1 game for 2025",
+    "description": "F1 25 is the official game of the 2025 FIA Formula One World Championship, with all teams, drivers and circuits, a refreshed My Team career with owner management, and the return of the Braking Point story mode. LIDAR-scanned tracks, reverse layouts and tie-in content with the F1 movie round out the package. It supports wheels, VR-adjacent setups and full online racing.",
+    "features": [
+      "All 2025 teams, drivers and tracks",
+      "Braking Point 3 story mode",
+      "My Team 2.0 with owner management",
+      "Ranked and casual online racing"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Codemasters",
+    "downloadUrl": "https://store.steampowered.com/app/3059520/F1_25/",
+    "accentColor": "#A93226",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$49.99",
+    "priceUrl": "https://store.steampowered.com/app/3059520/F1_25/"
+  },
+  {
+    "slug": "ark-survival-evolved",
+    "name": "ARK: Survival Evolved",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "Tame dinosaurs and survive the ARK",
+    "description": "ARK: Survival Evolved drops you on a mysterious island where dinosaurs and other extinct creatures roam: punch trees, craft tools, build bases and tame everything from raptors to a T. rex to ride into battle. Play solo, in tribes on official servers, or on thousands of modded community servers across a library of official maps. Its blend of survival, taming and boss progression defined a genre.",
+    "features": [
+      "Tame and ride 100+ creatures",
+      "Tribe-based PvP and PvE servers",
+      "Multiple official maps and full mod support",
+      "Boss fights and deep crafting trees"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Studio Wildcard",
+    "downloadUrl": "https://store.steampowered.com/app/346110/ARK_Survival_Evolved/",
+    "accentColor": "#196F3D",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$14.99",
+    "priceUrl": "https://store.steampowered.com/app/346110/ARK_Survival_Evolved/"
+  },
+  {
+    "slug": "dayz",
+    "name": "DayZ",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "The original hardcore zombie survival sandbox",
+    "description": "DayZ is Bohemia Interactive's unforgiving open-world survival game in the post-Soviet land of Chernarus: food, water, warmth, blood and disease all matter, and other survivors are the biggest threat and the only help. There is no save and no respawn with your gear — every life is a new story of looting, tension and betrayal. Official and modded community servers keep its 230 km² world alive.",
+    "features": [
+      "Hardcore survival: hunger, disease, weather",
+      "230 km² of Chernarus to loot and cross",
+      "Tense, unscripted player encounters",
+      "Official and heavily modded servers"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Bohemia Interactive",
+    "downloadUrl": "https://store.steampowered.com/app/221100/DayZ/",
+    "accentColor": "#4D5656",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$49.99",
+    "priceUrl": "https://store.steampowered.com/app/221100/DayZ/"
+  },
+  {
+    "slug": "sons-of-the-forest",
+    "name": "Sons of the Forest",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "Cannibal-island survival, bigger and stranger",
+    "description": "Sons of the Forest is Endnight's sequel to The Forest: sent to find a missing billionaire on a remote island, you craft, build and fight cannibals and mutants through changing seasons. Kelvin, an AI companion who takes orders, and Virginia, a mysterious ally, change the solo experience, while co-op supports up to eight players. Its building system and enemy AI are a leap over the original.",
+    "features": [
+      "Up to 8-player co-op survival",
+      "AI companion Kelvin follows your orders",
+      "Freeform log building and crafting",
+      "Seasons that change the island"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Endnight Games",
+    "downloadUrl": "https://store.steampowered.com/app/1326470/Sons_of_the_Forest/",
+    "accentColor": "#145A32",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$29.99",
+    "priceUrl": "https://store.steampowered.com/app/1326470/Sons_of_the_Forest/"
+  },
+  {
+    "slug": "it-takes-two",
+    "name": "It Takes Two",
+    "category": "pc-games",
+    "gameCategory": "casual-party",
+    "tagline": "Award-winning co-op adventure built for two",
+    "description": "It Takes Two is Hazelight's co-op-only adventure: feuding couple Cody and May, turned into dolls, must work together through constantly changing levels — every chapter introduces a new mechanic, from magnet puzzles to flying, snowball fights to a space odyssey. It won Game of the Year at The Game Awards, and only one copy is needed thanks to the Friend's Pass. A modern co-op essential.",
+    "features": [
+      "Built exclusively for two players",
+      "New mechanics in every chapter",
+      "Friend's Pass: one copy, two players",
+      "Online or split-screen couch co-op"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Hazelight Studios",
+    "downloadUrl": "https://store.steampowered.com/app/1426210/It_Takes_Two/",
+    "accentColor": "#B03A2E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/1426210/It_Takes_Two/"
+  },
+  {
+    "slug": "portal-2",
+    "name": "Portal 2",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Valve's puzzle masterpiece, solo and co-op",
+    "description": "Portal 2 is Valve's first-person puzzle landmark: Chell returns to Aperture Science with the portal gun, facing GLaDOS, the cheerfully dim Wheatley, gels that change surfaces, laser cubes and excursion funnels. The writing and voice acting are among the best in games, and a separate two-robot co-op campaign doubles the puzzle count. Community test chambers on the Workshop add thousands more.",
+    "features": [
+      "Portal-gun puzzles with gels and funnels",
+      "Full separate co-op campaign",
+      "Iconic writing and voice performances",
+      "Steam Workshop community chambers"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Valve",
+    "downloadUrl": "https://store.steampowered.com/app/620/Portal_2/",
+    "accentColor": "#2874A6",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$9.99",
+    "priceUrl": "https://store.steampowered.com/app/620/Portal_2/"
+  },
+  {
+    "slug": "left-4-dead-2",
+    "name": "Left 4 Dead 2",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Valve's co-op zombie shooter, still the standard",
+    "description": "Left 4 Dead 2 is Valve's four-player co-op FPS: Survivors fight through campaigns in the infected American South while the AI Director reshuffles spawns, items and intensity based on how you play. Special Infected — the Tank, Witch, Spitter and Charger among them — force constant teamwork, and Versus mode lets players take the monsters' side. Includes all Left 4 Dead 1 campaigns and years of Workshop content.",
+    "features": [
+      "4-player co-op with the AI Director",
+      "Versus and survival modes included",
+      "All campaigns from both games",
+      "Huge Workshop mod community"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Valve",
+    "downloadUrl": "https://store.steampowered.com/app/550/Left_4_Dead_2/",
+    "accentColor": "#616A6B",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$9.99",
+    "priceUrl": "https://store.steampowered.com/app/550/Left_4_Dead_2/"
+  },
+  {
+    "slug": "garrys-mod",
+    "name": "Garry's Mod",
+    "category": "pc-games",
+    "gameCategory": "sandbox-life",
+    "tagline": "The physics sandbox that spawned a thousand game modes",
+    "description": "Garry's Mod is Facepunch's physics sandbox built on Valve's Source engine: spawn props, ragdolls, vehicles and contraptions, pose scenes, or jump into community game modes like Trouble in Terrorist Town and Prop Hunt. It has no goals of its own — hundreds of thousands of Workshop addons and busy servers supply them. A PC institution and a piece of internet culture in itself.",
+    "features": [
+      "Unlimited physics sandbox building",
+      "Famous modes: TTT, Prop Hunt, DarkRP",
+      "Hundreds of thousands of Workshop addons",
+      "Multiplayer servers for every taste"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Facepunch Studios",
+    "downloadUrl": "https://store.steampowered.com/app/4000/Garry_s_Mod/",
+    "accentColor": "#1F618D",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$9.99",
+    "priceUrl": "https://store.steampowered.com/app/4000/Garry_s_Mod/"
+  },
+  {
+    "slug": "euro-truck-simulator-2",
+    "name": "Euro Truck Simulator 2",
+    "category": "pc-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Haul cargo across Europe in gaming's calmest sim",
+    "description": "Euro Truck Simulator 2 is SCS Software's beloved trucking sim: deliver cargo between cities across a large map of Europe, earn money, buy and upgrade your own trucks, hire drivers and build a logistics company. Its slow, satisfying loop, detailed truck models and constant map expansions have kept it a Steam top-seller for over a decade. Multiplayer convoys and a huge mod scene complete the package.",
+    "features": [
+      "Huge drivable map of Europe",
+      "Own, tune and customise your trucks",
+      "Build a company with hired drivers",
+      "Convoy multiplayer and deep mod support"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "SCS Software",
+    "downloadUrl": "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/",
+    "accentColor": "#7D6608",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$19.99",
+    "priceUrl": "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/"
+  },
+  {
+    "slug": "football-manager-2024",
+    "name": "Football Manager 2024",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The definitive football management simulation",
+    "description": "Football Manager 2024 is Sports Interactive's deep management sim: take control of a club in more than 100 leagues, set tactics, training and transfers, and live every press conference and dressing-room decision. FM24 added set-piece creators, intermediary agents and the ability to carry over your FM23 save. Note: the Steam page is live but the game currently shows no purchase price in Steam's data, as the title has been withdrawn from sale following licensing changes — check the page for current availability.",
+    "features": [
+      "100+ playable leagues worldwide",
+      "Deep tactics, training and transfers",
+      "Set-piece creator and smarter AI managers",
+      "Carry over Football Manager 2023 saves"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Sports Interactive",
+    "downloadUrl": "https://store.steampowered.com/app/2252570/Football_Manager_2024/",
+    "accentColor": "#5B2C6F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "crusader-kings-iii",
+    "name": "Crusader Kings III",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Medieval dynasty simulator where stories write themselves",
+    "description": "Crusader Kings III is Paradox's grand-strategy RPG: rule a medieval dynasty from 867 or 1066, marrying, scheming, warring and occasionally being murdered by your own family across centuries. Characters have traits, stress and secrets, so every reign becomes an unscripted drama of ambition and revenge. It is the most accessible Crusader Kings yet, with a full 3D court and character portraits.",
+    "features": [
+      "Dynasty gameplay across centuries",
+      "Intrigue, schemes and character drama",
+      "Start in 867 or 1066 anywhere on the map",
+      "Multiplayer and extensive mod support"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Paradox Development Studio",
+    "downloadUrl": "https://store.steampowered.com/app/1158310/Crusader_Kings_III/",
+    "accentColor": "#7D6608",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$49.99",
+    "priceUrl": "https://store.steampowered.com/app/1158310/Crusader_Kings_III/"
+  },
+  {
+    "slug": "hearts-of-iron-iv",
+    "name": "Hearts of Iron IV",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Command a nation through World War II",
+    "description": "Hearts of Iron IV is Paradox's WWII grand-strategy game: lead any nation from 1936, managing production, research, divisions, navies, air forces and national focuses that can bend history — restore monarchies, change ideologies or win the war your way. Division design and logistics reward deep planning, and a large DLC and mod ecosystem keeps scenarios fresh. Multiplayer supports huge historical and alt-history games.",
+    "features": [
+      "Play any nation from 1936 or 1939",
+      "Division designer and full war economy",
+      "Alternate-history focus trees",
+      "Large-scale multiplayer campaigns"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Paradox Development Studio",
+    "downloadUrl": "https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/",
+    "accentColor": "#616A6B",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$49.99",
+    "priceUrl": "https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/"
+  },
+  {
+    "slug": "total-war-warhammer-iii",
+    "name": "Total War: WARHAMMER III",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Total War meets Warhammer Fantasy at full scale",
+    "description": "Total War: WARHAMMER III completes Creative Assembly's fantasy trilogy: real-time battles and turn-based empire building across the Realm of Chaos, with factions from Kislev and Grand Cathay to the four Chaos Gods. Owners of the earlier games unlock the enormous Immortal Empires combined campaign, one of the biggest strategy maps ever made. Co-op campaigns and regular DLC keep it growing.",
+    "features": [
+      "Turn-based strategy with huge real-time battles",
+      "Immortal Empires combined mega-campaign",
+      "Eight launch factions incl. Chaos Gods",
+      "Co-op and multiplayer campaigns"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Creative Assembly",
+    "downloadUrl": "https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/",
+    "accentColor": "#78281F",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/"
+  },
+  {
+    "slug": "age-of-empires-iv-anniversary-edition",
+    "name": "Age of Empires IV: Anniversary Edition",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Classic RTS, rebuilt for a new generation",
+    "description": "Age of Empires IV: Anniversary Edition is Relic's return to the classic real-time strategy series: build towns, gather resources and command armies through campaigns covering the Normans, the Hundred Years War, the Mongols and the rise of Moscow. Civilisations play asymmetrically — English longbows, Mongol mobility, Delhi's scholars — and the Anniversary Edition bundles updates and The Sultans Ascend expansion content path. Ranked seasons keep the competitive scene active.",
+    "features": [
+      "Four historical campaigns at launch",
+      "Asymmetric civilisations and landmarks",
+      "Classic base-building RTS gameplay",
+      "Ranked multiplayer and seasons"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Relic Entertainment",
+    "downloadUrl": "https://store.steampowered.com/app/1466860/Age_of_Empires_IV_Anniversary_Edition/",
+    "accentColor": "#935116",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/1466860/Age_of_Empires_IV_Anniversary_Edition/"
+  },
+  {
+    "slug": "deep-rock-galactic",
+    "name": "Deep Rock Galactic",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Co-op dwarf mining, shooting and beer",
+    "description": "Deep Rock Galactic is Ghost Ship Games' co-op FPS: up to four dwarves — Gunner, Scout, Driller and Engineer — descend into fully destructible caves on Hoxxes IV to mine minerals and survive waves of alien bugs. Class tools combine beautifully, missions are procedurally generated, and the tone is pure camaraderie: Rock and Stone. Seasonal content is free and cosmetic-only.",
+    "features": [
+      "1–4 player co-op mining missions",
+      "Four classes with synergistic tools",
+      "Fully destructible procedural caves",
+      "Free seasons, paid cosmetics only"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Ghost Ship Games",
+    "downloadUrl": "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/",
+    "accentColor": "#CA6F1E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$29.99",
+    "priceUrl": "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/"
+  },
+  {
+    "slug": "satisfactory",
+    "name": "Satisfactory",
+    "category": "pc-games",
+    "gameCategory": "sandbox-life",
+    "tagline": "Build a planet-sized factory in first person",
+    "description": "Satisfactory is Coffee Stain's first-person factory builder: land on an alien planet, mine resources, and chain miners, smelters, constructors and kilometres of conveyor belts into automated production lines, trains and drones. Explore a handcrafted open world between building sessions, alone or in co-op. Version 1.0 completed the game with a full progression from portable miners to nuclear power and particle accelerators.",
+    "features": [
+      "First-person automation and factory building",
+      "Handcrafted open world to explore",
+      "Trains, drones and nuclear power tiers",
+      "Solo or co-op building"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Coffee Stain Studios",
+    "downloadUrl": "https://store.steampowered.com/app/526870/Satisfactory/",
+    "accentColor": "#B9770E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/526870/Satisfactory/"
+  },
+  {
+    "slug": "factorio",
+    "name": "Factorio",
+    "category": "pc-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The factory must grow",
+    "description": "Factorio is Wube Software's legendary automation game: crash-land, mine by hand, then build sprawling factories of belts, inserters, trains and robots that research their way to a rocket launch — while the local biters evolve to meet your pollution. Its optimisation and depth are unmatched, and the Space Age expansion takes the factory to other planets. If you like systems, this is the purest form of them.",
+    "features": [
+      "Automation from hand-mining to rocket launch",
+      "Trains, robots and circuit networks",
+      "Enemies that evolve with your pollution",
+      "Legendary performance and mod support"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Wube Software",
+    "downloadUrl": "https://store.steampowered.com/app/427520/Factorio/",
+    "accentColor": "#935116",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$35.00",
+    "priceUrl": "https://store.steampowered.com/app/427520/Factorio/"
+  },
+  {
+    "slug": "rimworld",
+    "name": "RimWorld",
+    "category": "pc-games",
+    "gameCategory": "sandbox-life",
+    "tagline": "A sci-fi colony sim where anything can happen",
+    "description": "RimWorld is Ludeon Studios' colony simulation driven by an AI storyteller: three crash-landed survivors build a base, recruit (and capture) new colonists, and endure raids, plagues, manhunting squirrels and each other's mental breaks. Every colonist has traits, relationships and a body simulated down to individual organs. The result is a story generator that produces tragedy and comedy in equal measure, expanded further by DLC and mods.",
+    "features": [
+      "AI storyteller-driven colony simulation",
+      "Deeply simulated colonists and relationships",
+      "Base building, defence and caravans",
+      "Huge mod scene and story DLC"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Ludeon Studios",
+    "downloadUrl": "https://store.steampowered.com/app/294100/RimWorld/",
+    "accentColor": "#7D6608",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$34.99",
+    "priceUrl": "https://store.steampowered.com/app/294100/RimWorld/"
+  },
+  {
+    "slug": "project-zomboid",
+    "name": "Project Zomboid",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "This is how you died — isometric zombie survival",
+    "description": "Project Zomboid is The Indie Stone's isometric zombie survival game set in Knox County, Kentucky: loot houses, fortify a base, farm, fish, fix cars and manage depression, hunger and injuries while the power and water shut off. It is famously detailed and famously fatal — the opening words promise your death. Multiplayer servers and an enormous mod scene make it a long-term survival home.",
+    "features": [
+      "Deep isometric zombie survival simulation",
+      "Skills, traits and long-term character builds",
+      "Base fortification, farming and vehicles",
+      "Multiplayer and extensive mods"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "The Indie Stone",
+    "downloadUrl": "https://store.steampowered.com/app/108600/Project_Zomboid/",
+    "accentColor": "#4D5656",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$24.99",
+    "priceUrl": "https://store.steampowered.com/app/108600/Project_Zomboid/"
+  },
+  {
+    "slug": "the-forest",
+    "name": "The Forest",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "Survive a cannibal island after a plane crash",
+    "description": "The Forest is Endnight's first-person survival horror: after a plane crash, search for your missing son on a peninsula of forests and caves inhabited by cannibal tribes whose behaviour escalates as you build and explore. Chop, build and fortify by day; defend at night and descend into cave systems that hide the island's secrets. Playable solo or in co-op, it remains a benchmark survival story.",
+    "features": [
+      "First-person survival with a real story",
+      "Base building and escalating tribal AI",
+      "Cave exploration and dark secrets",
+      "Solo or multiplayer co-op"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Endnight Games",
+    "downloadUrl": "https://store.steampowered.com/app/242760/The_Forest/",
+    "accentColor": "#145A32",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$19.99",
+    "priceUrl": "https://store.steampowered.com/app/242760/The_Forest/"
+  },
+  {
+    "slug": "subnautica",
+    "name": "Subnautica",
+    "category": "pc-games",
+    "gameCategory": "survival",
+    "tagline": "Dive an alien ocean, equal parts wonder and fear",
+    "description": "Subnautica is Unknown Worlds' underwater survival adventure: crashed on ocean planet 4546B, you dive from safe shallows into deep, dark biomes, building bases and submarines and unravelling what happened to the planet — and to you. There are no guns; curiosity and preparation are your tools. Its hand-crafted world and creature design made it one of the most loved survival games ever.",
+    "features": [
+      "Hand-crafted underwater open world",
+      "Base and submarine building",
+      "Story mystery across deepening biomes",
+      "No weapons — exploration is the game"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Unknown Worlds Entertainment",
+    "downloadUrl": "https://store.steampowered.com/app/264710/Subnautica/",
+    "accentColor": "#1A5276",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$29.99",
+    "priceUrl": "https://store.steampowered.com/app/264710/Subnautica/"
+  },
+  {
+    "slug": "persona-5-royal",
+    "name": "Persona 5 Royal",
+    "category": "pc-games",
+    "gameCategory": "rpg",
+    "tagline": "Steal hearts in Tokyo's stylish JRPG phenomenon",
+    "description": "Persona 5 Royal is ATLUS' expanded JRPG: by day you are a Tokyo high-school student; by night, the Phantom Thieves enter Palaces — dungeons built from corrupt adults' desires — to steal their hearts and change society. Royal adds a full extra semester, new characters and quality-of-life upgrades to an already huge game. Its style, soundtrack and turn-based combat are genre-defining.",
+    "features": [
+      "100+ hour story with life-sim calendar",
+      "Turn-based battles with Persona fusion",
+      "Royal content: new semester and characters",
+      "Iconic art direction and soundtrack"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "ATLUS",
+    "downloadUrl": "https://store.steampowered.com/app/1687950/Persona_5_Royal/",
+    "accentColor": "#B03A2E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1687950/Persona_5_Royal/"
+  },
+  {
+    "slug": "tekken-8",
+    "name": "TEKKEN 8",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Bandai Namco's flagship 3D fighter",
+    "description": "TEKKEN 8 continues the Mishima saga with the series' most aggressive system yet: the Heat mechanic rewards pressure, and stages break and burn as fights escalate. The roster launched with 32 fighters, Unreal Engine 5 visuals and rollback netcode, alongside a full story mode, Arcade Quest for beginners and deep customisation. Regular seasons add characters and stages.",
+    "features": [
+      "32-fighter launch roster, rollback netcode",
+      "Heat system for aggressive play",
+      "Cinematic story mode and Arcade Quest",
+      "Extensive fighter customisation"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Bandai Namco Studios",
+    "downloadUrl": "https://store.steampowered.com/app/1778820/TEKKEN_8/",
+    "accentColor": "#922B21",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/1778820/TEKKEN_8/"
+  },
+  {
+    "slug": "street-fighter-6",
+    "name": "Street Fighter 6",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Capcom's fighter opens its doors to everyone",
+    "description": "Street Fighter 6 rebuilds Capcom's series around three modes: Fighting Ground for versus play, Battle Hub for online community, and World Tour, a full single-player RPG where your created fighter learns from the legends. The Drive System powers parries, rushes and reversals, and Modern controls let newcomers throw special moves with single buttons. It is the most welcoming Street Fighter ever made.",
+    "features": [
+      "World Tour single-player adventure mode",
+      "Drive System: parry, rush and overdrive",
+      "Classic and beginner-friendly Modern controls",
+      "Rollback netcode and Battle Hub"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "CAPCOM",
+    "downloadUrl": "https://store.steampowered.com/app/1364780/Street_Fighter_6/",
+    "accentColor": "#6C3483",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/1364780/Street_Fighter_6/"
+  },
+  {
+    "slug": "mortal-kombat-1",
+    "name": "Mortal Kombat 1",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "A rebooted universe with Kameo fighters",
+    "description": "Mortal Kombat 1 restarts NetherRealm's timeline in Liu Kang's New Era, with a cinematic story mode, reimagined classic fighters and the Kameo system — partner characters who jump in with assists and their own Fatalities. Invasions mode adds a seasonal single-player board of challenges, and the series' signature gore and humour are fully intact. Kombat Packs add guest fighters over time.",
+    "features": [
+      "Cinematic story in a rebooted timeline",
+      "Kameo assist fighters system",
+      "Invasions seasonal single-player mode",
+      "Signature Fatalities and deep lore"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "NetherRealm Studios",
+    "downloadUrl": "https://store.steampowered.com/app/1971870/Mortal_Kombat_1/",
+    "accentColor": "#7B241C",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$49.99",
+    "priceUrl": "https://store.steampowered.com/app/1971870/Mortal_Kombat_1/"
+  },
+  {
+    "slug": "sekiro-shadows-die-twice",
+    "name": "Sekiro: Shadows Die Twice",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "FromSoftware's shinobi duel of posture and steel",
+    "description": "Sekiro: Shadows Die Twice is FromSoftware's action game set in a mythic Sengoku Japan: as the Wolf, a shinobi with a prosthetic arm of gadgets, you rescue your young lord through duels decided by posture, deflections and deathblows rather than stamina and levels. It is the studio's most focused combat system, with grappling-hook traversal and unforgettable boss fights. The GOTY Edition includes boss-rush gauntlets and reflections.",
+    "features": [
+      "Posture-and-deflect sword combat",
+      "Prosthetic tools and grappling traversal",
+      "Boss-rush gauntlets in GOTY Edition",
+      "No multiplayer — a pure solo challenge"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "FromSoftware",
+    "downloadUrl": "https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice/",
+    "accentColor": "#616A6B",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice/"
+  },
+  {
+    "slug": "dark-souls-iii",
+    "name": "DARK SOULS III",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "The final chapter of the Dark Souls saga",
+    "description": "DARK SOULS III closes FromSoftware's trilogy in the kingdom of Lothric, where the Lords of Cinder must be returned to their thrones as the fire fades. Combat is faster than earlier entries, weapon arts add new moves, and the boss roster — from the Abyss Watchers to the Nameless King — is among the series' best. Includes online co-op, invasions and the series' cryptic, world-told storytelling.",
+    "features": [
+      "Fast, weapon-art-driven combat",
+      "Iconic boss encounters throughout",
+      "Co-op, invasions and covenant PvP",
+      "Two major DLC chapters sold separately"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "FromSoftware",
+    "downloadUrl": "https://store.steampowered.com/app/374320/DARK_SOULS_III/",
+    "accentColor": "#424949",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/374320/DARK_SOULS_III/"
+  },
+  {
+    "slug": "lies-of-p",
+    "name": "Lies of P",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Pinocchio reimagined as a dark soulslike",
+    "description": "Lies of P is NEOWIZ's Belle Époque soulslike: Pinocchio wakes in the ruined city of Krat, fighting puppet frenzies and monsters with combinable weapons and a mechanical Legion Arm. Lying or telling the truth shapes the story, and the combat — parries, fable arts and weapon assembly — stands comfortably beside the genre's best. The Overture expansion extends Geppetto's story further.",
+    "features": [
+      "Weapon assembly: mix blades and handles",
+      "Legion Arm tools and parry-focused combat",
+      "Choices between lies and truth matter",
+      "Dark, beautiful Belle Époque world"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "NEOWIZ",
+    "downloadUrl": "https://store.steampowered.com/app/1627720/Lies_of_P/",
+    "accentColor": "#5D4037",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1627720/Lies_of_P/"
+  },
+  {
+    "slug": "ghost-of-tsushima-directors-cut",
+    "name": "Ghost of Tsushima DIRECTOR'S CUT",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Sucker Punch's samurai epic comes to PC",
+    "description": "Ghost of Tsushima DIRECTOR'S CUT brings the samurai open-world epic to PC: Jin Sakai defends Tsushima Island from the Mongol invasion, torn between the honourable way of the samurai and the dishonourable tactics of the Ghost. The Director's Cut includes the Iki Island expansion, Legends co-op mode and, on PC, unlocked framerates, ultrawide support and modern upscaling. Its duels, standoffs and photo mode are standout features.",
+    "features": [
+      "Open-world samurai action and stealth",
+      "Includes Iki Island expansion",
+      "Legends online co-op mode",
+      "Ultrawide and unlocked framerate on PC"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Sucker Punch Productions",
+    "downloadUrl": "https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTOR_S_CUT/",
+    "accentColor": "#922B21",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTOR_S_CUT/"
+  },
+  {
+    "slug": "the-last-of-us-part-i",
+    "name": "The Last of Us Part I",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Naughty Dog's landmark story, rebuilt for PC",
+    "description": "The Last of Us Part I is the ground-up remake of Naughty Dog's 2013 classic: Joel escorts Ellie across a ruined America, and their bond carries one of gaming's most celebrated stories. The remake rebuilds visuals, AI and accessibility to the standard of Part II, and includes the Left Behind prequel chapter. On PC it adds ultrawide support, upscaling and full controller options including DualSense features.",
+    "features": [
+      "Complete visual remake of the 2013 classic",
+      "Includes Left Behind chapter",
+      "Extensive accessibility options",
+      "Ultrawide and upscaling support on PC"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Naughty Dog",
+    "downloadUrl": "https://store.steampowered.com/app/1888930/The_Last_of_Us_Part_I/",
+    "accentColor": "#4D5656",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1888930/The_Last_of_Us_Part_I/"
+  },
+  {
+    "slug": "days-gone",
+    "name": "Days Gone",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Ride the broken road in a freaker-infested Oregon",
+    "description": "Days Gone is Bend Studio's open-world action game: biker-turned-drifter Deacon St. John searches for his lost wife in a Pacific Northwest overrun by Freakers — fast, swarming infected that gather in hordes of hundreds. Your motorcycle is lifeline and upgrade path, and clearing hordes becomes the game's signature challenge. The PC version adds unlocked framerates and enhanced visuals.",
+    "features": [
+      "Horde fights against hundreds of Freakers",
+      "Upgradeable motorcycle as core progression",
+      "Open-world Oregon with dynamic weather",
+      "Story-driven survival campaign"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Bend Studio",
+    "downloadUrl": "https://store.steampowered.com/app/1259420/Days_Gone/",
+    "accentColor": "#6E5100",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/1259420/Days_Gone/"
+  },
+  {
+    "slug": "detroit-become-human",
+    "name": "Detroit: Become Human",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Quantic Dream's branching android drama",
+    "description": "Detroit: Become Human is Quantic Dream's choice-driven adventure set in 2038 Detroit, where androids Connor, Kara and Markus begin to deviate from their programming. Every scene branches — investigations, negotiations and chases can end in dozens of ways, and a flowchart after each chapter shows the paths you missed. Its performances and consequence-heavy design make it the studio's most replayable game.",
+    "features": [
+      "Three playable android protagonists",
+      "Deeply branching scenes with flowcharts",
+      "Investigation, dialogue and action choices",
+      "Consequences that reshape the ending"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Quantic Dream",
+    "downloadUrl": "https://store.steampowered.com/app/1222140/Detroit_Become_Human/",
+    "accentColor": "#2874A6",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$39.99",
+    "priceUrl": "https://store.steampowered.com/app/1222140/Detroit_Become_Human/"
+  },
+  {
+    "slug": "dying-light-2-stay-human",
+    "name": "Dying Light 2 Stay Human",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Parkour and melee in a city after the fall",
+    "description": "Dying Light 2 Stay Human is Techland's open-world action game in Villedor, a city where factions fight by day and the infected own the night. First-person parkour and brutal melee combat drive exploration, while story choices reshape districts and alliances. The Reloaded Edition bundles updates and the Bloody Ties arena content, and co-op supports up to four players through most of the campaign.",
+    "features": [
+      "First-person parkour across a vertical city",
+      "Day-night cycle that changes the danger",
+      "Choices that reshape city districts",
+      "4-player co-op campaign"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Techland",
+    "downloadUrl": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human/",
+    "accentColor": "#935116",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human/"
+  },
+  {
+    "slug": "far-cry-6",
+    "name": "Far Cry 6",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Guerrilla revolution on the island of Yara",
+    "description": "Far Cry 6 takes Ubisoft's open-world shooter to Yara, a Caribbean island frozen under dictator Antón Castillo, played by Giancarlo Esposito. As Dani Rojas you join the Libertad revolution, cobbling together Resolver weapons, Supremo backpacks and animal companions like Chorizo the dog to liberate regions province by province. Co-op covers the whole campaign, and the island is packed with races, hunts and hidden stories.",
+    "features": [
+      "Huge tropical open world to liberate",
+      "Resolver improvised weapons and Supremos",
+      "Full campaign in 2-player co-op",
+      "Animal companions including Chorizo"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Ubisoft Toronto",
+    "downloadUrl": "https://store.steampowered.com/app/2369390/Far_Cry_6/",
+    "accentColor": "#B7950B",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/2369390/Far_Cry_6/"
+  },
+  {
+    "slug": "assassins-creed-valhalla",
+    "name": "Assassin's Creed Valhalla",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Lead a Viking clan to a new home in England",
+    "description": "Assassin's Creed Valhalla is Ubisoft's Viking action RPG: Eivor leads the Raven Clan from Norway to settle in 9th-century England, raiding monasteries, forging alliances and building the settlement of Ravensthorpe. Dual-wielding any two weapons, assaults on fortresses and a web of regional story arcs fill a very large game, with the Discovery Tour offering a combat-free educational mode. Expansions take the saga to Ireland, Francia and myth itself.",
+    "features": [
+      "Viking raids, assaults and settlement building",
+      "Dual-wield any weapon combination",
+      "Huge multi-region England map",
+      "Discovery Tour educational mode"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Ubisoft Montreal",
+    "downloadUrl": "https://store.steampowered.com/app/2208920/Assassin_s_Creed_Valhalla/",
+    "accentColor": "#1A5276",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/2208920/Assassin_s_Creed_Valhalla/"
+  },
+  {
+    "slug": "battlefield-2042",
+    "name": "Battlefield 2042",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "DICE's large-scale near-future warfare",
+    "description": "Battlefield 2042 is DICE's multiplayer FPS set in a world of climate collapse: 128-player Conquest and Breakthrough on huge maps (64 players on some platforms and modes), Specialists with unique gadgets, and Portal, a toolkit mixing maps, weapons and rules from Battlefield 1942, Bad Company 2 and Battlefield 3. Years of updates rebuilt classes and maps, making the current version far stronger than its launch state.",
+    "features": [
+      "128-player battles on massive maps",
+      "Portal: classic Battlefield content remixed",
+      "Specialists, vehicles and dynamic weather",
+      "Cross-play across platforms"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "DICE",
+    "downloadUrl": "https://store.steampowered.com/app/1517290/Battlefield_2042/",
+    "accentColor": "#4D5656",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$59.99",
+    "priceUrl": "https://store.steampowered.com/app/1517290/Battlefield_2042/"
+  },
+  {
+    "slug": "escape-from-tarkov",
+    "name": "Escape from Tarkov",
+    "category": "pc-games",
+    "gameCategory": "action",
+    "tagline": "Hardcore extraction shooter — buy only from the official site",
+    "description": "Escape from Tarkov is Battlestate Games' hardcore online extraction shooter: raid locations around the fictional city of Tarkov with gear you can lose forever, fight players and AI scavengers, manage injuries, hunger and weapon condition in obsessive detail, and extract to keep your loot. It is sold only through the official website (linked here), not on Steam, and remains in beta with regular wipes and updates. Punishing, tense and unlike anything else.",
+    "features": [
+      "Hardcore raids with permanent gear loss",
+      "Deep weapon modding and ballistics",
+      "Injury, hunger and survival systems",
+      "Sold only via the official website"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Windows"
+    ],
+    "developer": "Battlestate Games",
+    "downloadUrl": "https://www.escapefromtarkov.com/preorder-page",
+    "accentColor": "#9A7B2D",
+    "featured": false,
+    "added": "2026-12-04"
+  }
+]

@@ -173,5 +173,370 @@
     "note": "No price recorded: the official minecraft.net store page does not expose a machine-readable price in its page text (checked 2026-12-04), so Minecraft is listed without a price rather than with an unverified one.",
     "priceText": null,
     "pricingUrl": "https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc"
+  },
+  "black-desert": {
+    "priceText": "$9.99",
+    "pricingUrl": "https://store.steampowered.com/app/582660/Black_Desert/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "the-witcher-3-wild-hunt": {
+    "priceText": "$49.99",
+    "pricingUrl": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "skyrim-special-edition": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "grand-theft-auto-iv-complete-edition": {
+    "priceText": "$19.99",
+    "pricingUrl": "https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "hogwarts-legacy": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/990080/Hogwarts_Legacy/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "god-of-war": {
+    "priceText": "$49.99",
+    "pricingUrl": "https://store.steampowered.com/app/1593500/God_of_War/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "marvels-spider-man-remastered": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/1817070/Marvel_s_Spider_Man_Remastered/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "forza-horizon-5": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/1551360/Forza_Horizon_5/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "microsoft-flight-simulator": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/1250410/Microsoft_Flight_Simulator/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "sid-meiers-civilization-vi": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/289070/Sid_Meier_s_Civilization_VI/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "cities-skylines": {
+    "priceText": "$29.99",
+    "pricingUrl": "https://store.steampowered.com/app/255710/Cities_Skylines/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "starfield": {
+    "priceText": "$49.99",
+    "pricingUrl": "https://store.steampowered.com/app/1716740/Starfield/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "diablo-iv": {
+    "priceText": "$49.99",
+    "pricingUrl": "https://store.steampowered.com/app/2344520/Diablo_IV/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "helldivers-2": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "palworld": {
+    "priceText": "$29.99",
+    "pricingUrl": "https://store.steampowered.com/app/1623730/Palworld/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "lethal-company": {
+    "priceText": "$9.99",
+    "pricingUrl": "https://store.steampowered.com/app/1966720/Lethal_Company/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "valheim": {
+    "priceText": "$29.99",
+    "pricingUrl": "https://store.steampowered.com/app/892970/Valheim/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "rust": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/252490/Rust/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "phasmophobia": {
+    "priceText": "$19.99",
+    "pricingUrl": "https://store.steampowered.com/app/739630/Phasmophobia/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "dead-by-daylight": {
+    "priceText": "$19.99",
+    "pricingUrl": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "resident-evil-4": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/2050650/Resident_Evil_4/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "hollow-knight": {
+    "priceText": "$14.99",
+    "pricingUrl": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "hades": {
+    "priceText": "$24.99",
+    "pricingUrl": "https://store.steampowered.com/app/1145360/Hades/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "cuphead": {
+    "priceText": "$19.99",
+    "pricingUrl": "https://store.steampowered.com/app/268910/Cuphead/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "undertale": {
+    "priceText": "$9.99",
+    "pricingUrl": "https://store.steampowered.com/app/391540/Undertale/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "vampire-survivors": {
+    "priceText": "$4.99",
+    "pricingUrl": "https://store.steampowered.com/app/1794680/Vampire_Survivors/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "balatro": {
+    "priceText": "$14.99",
+    "pricingUrl": "https://store.steampowered.com/app/2379780/Balatro/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "need-for-speed-heat": {
+    "priceText": "$69.99",
+    "pricingUrl": "https://store.steampowered.com/app/1222680/Need_for_Speed_Heat/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "the-crew-motorfest": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/2698940/The_Crew_Motorfest/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "assetto-corsa": {
+    "priceText": "$19.99",
+    "pricingUrl": "https://store.steampowered.com/app/244210/Assetto_Corsa/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "nba-2k26": {
+    "priceText": "$69.99",
+    "pricingUrl": "https://store.steampowered.com/app/3472040/NBA_2K26/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "wwe-2k25": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/2878960/WWE_2K25/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "f1-25": {
+    "priceText": "$49.99",
+    "pricingUrl": "https://store.steampowered.com/app/3059520/F1_25/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "ark-survival-evolved": {
+    "priceText": "$14.99",
+    "pricingUrl": "https://store.steampowered.com/app/346110/ARK_Survival_Evolved/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "dayz": {
+    "priceText": "$49.99",
+    "pricingUrl": "https://store.steampowered.com/app/221100/DayZ/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "sons-of-the-forest": {
+    "priceText": "$29.99",
+    "pricingUrl": "https://store.steampowered.com/app/1326470/Sons_of_the_Forest/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "it-takes-two": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/1426210/It_Takes_Two/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "portal-2": {
+    "priceText": "$9.99",
+    "pricingUrl": "https://store.steampowered.com/app/620/Portal_2/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "left-4-dead-2": {
+    "priceText": "$9.99",
+    "pricingUrl": "https://store.steampowered.com/app/550/Left_4_Dead_2/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "garrys-mod": {
+    "priceText": "$9.99",
+    "pricingUrl": "https://store.steampowered.com/app/4000/Garry_s_Mod/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "euro-truck-simulator-2": {
+    "priceText": "$19.99",
+    "pricingUrl": "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "crusader-kings-iii": {
+    "priceText": "$49.99",
+    "pricingUrl": "https://store.steampowered.com/app/1158310/Crusader_Kings_III/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "hearts-of-iron-iv": {
+    "priceText": "$49.99",
+    "pricingUrl": "https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "total-war-warhammer-iii": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "age-of-empires-iv-anniversary-edition": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/1466860/Age_of_Empires_IV_Anniversary_Edition/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "deep-rock-galactic": {
+    "priceText": "$29.99",
+    "pricingUrl": "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "satisfactory": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/526870/Satisfactory/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "factorio": {
+    "priceText": "$35.00",
+    "pricingUrl": "https://store.steampowered.com/app/427520/Factorio/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "rimworld": {
+    "priceText": "$34.99",
+    "pricingUrl": "https://store.steampowered.com/app/294100/RimWorld/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "project-zomboid": {
+    "priceText": "$24.99",
+    "pricingUrl": "https://store.steampowered.com/app/108600/Project_Zomboid/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "the-forest": {
+    "priceText": "$19.99",
+    "pricingUrl": "https://store.steampowered.com/app/242760/The_Forest/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "subnautica": {
+    "priceText": "$29.99",
+    "pricingUrl": "https://store.steampowered.com/app/264710/Subnautica/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "persona-5-royal": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/1687950/Persona_5_Royal/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "tekken-8": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/1778820/TEKKEN_8/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "street-fighter-6": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/1364780/Street_Fighter_6/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "mortal-kombat-1": {
+    "priceText": "$49.99",
+    "pricingUrl": "https://store.steampowered.com/app/1971870/Mortal_Kombat_1/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "sekiro-shadows-die-twice": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "dark-souls-iii": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/374320/DARK_SOULS_III/",
+    "note": "Base-game list price on the official Steam store page (checked 2026-12-04); a sale discount was active at check time, so the checkout price may be lower."
+  },
+  "lies-of-p": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/1627720/Lies_of_P/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "ghost-of-tsushima-directors-cut": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTOR_S_CUT/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "the-last-of-us-part-i": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/1888930/The_Last_of_Us_Part_I/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "days-gone": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/1259420/Days_Gone/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "detroit-become-human": {
+    "priceText": "$39.99",
+    "pricingUrl": "https://store.steampowered.com/app/1222140/Detroit_Become_Human/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "dying-light-2-stay-human": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "far-cry-6": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/2369390/Far_Cry_6/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "assassins-creed-valhalla": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/2208920/Assassin_s_Creed_Valhalla/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "battlefield-2042": {
+    "priceText": "$59.99",
+    "pricingUrl": "https://store.steampowered.com/app/1517290/Battlefield_2042/",
+    "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+  },
+  "dead-cells": {
+    "priceText": "$8.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "geometry-dash": {
+    "priceText": "$3.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "monument-valley": {
+    "priceText": "$3.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.ustwo.monumentvalley",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "papers-please": {
+    "priceText": "$4.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.llc3909.papersplease",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "slay-the-spire": {
+    "priceText": "$9.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.humble.SlayTheSpire",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "terraria-android": {
+    "priceText": "$4.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.and.games505.TerrariaPaid",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
   }
 }

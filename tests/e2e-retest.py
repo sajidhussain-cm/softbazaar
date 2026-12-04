@@ -81,9 +81,8 @@ with sync_playwright() as pw:
         "els => els.map(e => e.textContent.trim())")
     check("homepage shelf labels show category totals (12 for Browsers)",
           "12 titles" in shelf_counts, str(shelf_counts[:4]))
-    pill = page.locator("a.header-pill")
-    check("header pill is a link to /all",
-          pill.count() == 1 and (pill.get_attribute("href") or "") == "/all")
+    check("header carries no counts pill (owner removed it, 2026-12-04)",
+          page.locator("a.header-pill").count() == 0)
     newly = page.locator("section.shelf", has_text="Newly added")
     added_badges = newly.locator(".card-added").count()
     free_badges = newly.locator(".badge", has_text="Free").count()

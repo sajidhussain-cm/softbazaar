@@ -1,14 +1,13 @@
 import Link from "next/link";
 
-// Store header: brand, section links, and the live title-count pill.
-// It is NOT sticky — it scrolls away with the page; only the category
-// chip rail (rendered separately by the store layout) stays pinned
-// (owner decision, 2026-12-02). There is deliberately no search box
-// here — the hero carries the store's one search.
-// The pill counts the two storefronts separately (platform split,
-// 2026-12-04): PC titles and Android apps are different catalogues,
-// and the pill says so instead of one mixed number.
-export default function Header({ siteName, pcCount = 0, androidCount = 0, gamesCount = 0 }) {
+// Store header: brand and section links. It is NOT sticky — it scrolls
+// away with the page; only the category chip rail (rendered separately
+// by the store layout) stays pinned (owner decision, 2026-12-02).
+// There is deliberately no search box here — the hero carries the
+// store's one search — and no title-count pill: the owner asked for
+// the counts announcement to go (2026-12-04), so the header stays
+// clean and lets the shelves speak for themselves.
+export default function Header({ siteName }) {
   const [first, ...rest] = (siteName || "SoftBazaar").split(/(?<=^.{4})/);
   return (
     <header className="site-header">
@@ -29,11 +28,6 @@ export default function Header({ siteName, pcCount = 0, androidCount = 0, gamesC
           <Link href="/#top-shelves">Top shelves</Link>
           <Link href="/about">About</Link>
         </nav>
-        <Link className="header-pill" href="/all"
-          aria-label={`Browse all ${pcCount} PC titles, ${androidCount} Android apps and ${gamesCount} games`}
-        >
-          <strong>{pcCount}</strong>&nbsp;PC titles · <strong>{androidCount}</strong>&nbsp;Android apps · <strong>{gamesCount}</strong>&nbsp;games
-        </Link>
       </div>
     </header>
   );

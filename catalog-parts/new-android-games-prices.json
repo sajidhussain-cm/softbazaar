@@ -1,0 +1,32 @@
+{
+  "dead-cells": {
+    "priceText": "$8.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "geometry-dash": {
+    "priceText": "$3.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "monument-valley": {
+    "priceText": "$3.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.ustwo.monumentvalley",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "papers-please": {
+    "priceText": "$4.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.llc3909.papersplease",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "slay-the-spire": {
+    "priceText": "$9.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.humble.SlayTheSpire",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  },
+  "terraria-android": {
+    "priceText": "$4.99",
+    "pricingUrl": "https://play.google.com/store/apps/details?id=com.and.games505.TerrariaPaid",
+    "note": "Price read from itemprop=\"price\" on the official Google Play listing (hl=en_US, gl=US) on 2026-12-04."
+  }
+}

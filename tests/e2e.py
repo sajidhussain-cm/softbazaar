@@ -32,7 +32,8 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
-    check("home shows the PC title count 217", "217" in page.content())
+    check("home header announces no title counts (pill removed, 2026-12-04)",
+          page.locator(".header-pill").count() == 0 and page.locator(".hero-stats").count() == 0)
     page.screenshot(path=f"{SHOTS}/home-1440.png", full_page=False)
 
     # Hero search for a known title (the header carries no search box

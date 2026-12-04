@@ -39,7 +39,6 @@ export default async function AndroidGamesPage() {
   const settings = await getSettings();
   const all = await getActiveSoftware();
   const games = all.filter(isAndroidGame);
-  const freeCount = games.filter((g) => g.license === "Free").length;
   const shelves = ANDROID_GAME_CATEGORIES.map((c) => ({
     cat: c,
     entries: games.filter((s) => s.gameCategory === c.slug),
@@ -50,7 +49,6 @@ export default async function AndroidGamesPage() {
       <section className="hero">
         <div className="wrap hero-inner">
           <PlatformSwitch active="android" />
-          <div><TypeSwitch active="games" softwareLabel="Apps" softwareHref="/android" gamesHref="/android/games" /></div>
           <p className="hero-eyebrow">Android games, from the source</p>
           <h1>
             Games for your phone.<br />
@@ -67,11 +65,9 @@ export default async function AndroidGamesPage() {
           <div className="hero-search">
             <SearchBox />
           </div>
-          <div className="hero-stats">
-            <span><strong>{games.length}</strong> Android games</span>
-            <span><strong>{freeCount}</strong> free to play</span>
-            <span><strong>{shelves.length}</strong> genres</span>
-          </div>
+          {/* Type switch directly under the search bar; the counts
+              line that sat here is gone (owner, 2026-12-04). */}
+          <div><TypeSwitch active="games" softwareLabel="Apps" softwareHref="/android" gamesHref="/android/games" /></div>
         </div>
       </section>
 

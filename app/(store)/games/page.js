@@ -40,7 +40,6 @@ export default async function PcGamesPage() {
   const settings = await getSettings();
   const all = await getActiveSoftware();
   const games = all.filter(isPcGame);
-  const freeCount = games.filter((g) => g.license === "Free").length;
   const shelves = PC_GAME_CATEGORIES.map((c) => ({
     cat: c,
     entries: games.filter((s) => s.gameCategory === c.slug),
@@ -51,7 +50,6 @@ export default async function PcGamesPage() {
       <section className="hero">
         <div className="wrap hero-inner">
           <PlatformSwitch active="pc" />
-          <div><TypeSwitch active="games" softwareHref="/" gamesHref="/games" /></div>
           <p className="hero-eyebrow">PC games, from the source</p>
           <h1>
             The games everyone<br />
@@ -69,11 +67,9 @@ export default async function PcGamesPage() {
           <div className="hero-search">
             <SearchBox />
           </div>
-          <div className="hero-stats">
-            <span><strong>{games.length}</strong> PC games</span>
-            <span><strong>{freeCount}</strong> free to play</span>
-            <span><strong>{shelves.length}</strong> genres</span>
-          </div>
+          {/* Type switch directly under the search bar; the counts
+              line that sat here is gone (owner, 2026-12-04). */}
+          <div><TypeSwitch active="games" softwareHref="/" gamesHref="/games" /></div>
         </div>
       </section>
 

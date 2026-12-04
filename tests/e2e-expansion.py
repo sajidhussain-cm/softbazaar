@@ -61,7 +61,12 @@ with sync_playwright() as pw:
     page.goto(BASE + "/android", wait_until="networkidle")
     check("android page 1280 overflow 0px", overflow(page) == 0)
     ac = page.content()
-    check("android page shows its 32 apps", "32" in ac and "Android apps" in ac)
+    # The hero used to announce "32 Android apps" — that counts line
+    # is gone (owner, 2026-12-04); the page now proves its apps by
+    # shelving them: every category shelf head and its cards render.
+    check("android page shows its apps on shelves",
+          "Communication" in ac and "Productivity" in ac
+          and ac.count("/software/") >= 32, f"{ac.count('/software/')} detail links")
     check("android page carries Android shelves",
           "/software/whatsapp-android" in ac and "Communication" in ac)
     and_hrefs = page.locator("a[href^='/software/']").evaluate_all(
@@ -149,7 +154,7 @@ with sync_playwright() as pw:
     # ── Sitemap ──────────────────────────────────────────────────
     sm = page.request.get(BASE + "/sitemap.xml").text()
     check("sitemap carries the split catalogue",
-          sm.count("/software/") == 298 and "/free-games" in sm
+          sm.count("/software/") == 446 and "/free-games" in sm
           and "/android" in sm and "/android/category/communication" in sm
           and "/category/browser-extensions" in sm
           and "/category/web-tools" not in sm and "/category/android-apps" not in sm

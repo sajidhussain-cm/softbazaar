@@ -16,6 +16,11 @@ Verifies the owner's 2026-12-04 games order:
   games storefronts, and keep alternatives inside the games shelves.
 - 0px overflow at 1280 + 390 on home, /games, /android/games, a game
   detail page. No GTA VI anywhere.
+- Expansion + owner corrections (2026-12-04): >=100 PC games and >=55
+  Android games live, new genres (Horror, Survival, Indie,
+  MOBA & Strategy) stocked; no counts pill in the header and no counts
+  line in any hero; the type switch sits directly below the search
+  bar on the hero pages.
 Run with the Vibe Builder venv python."""
 import json
 import os
@@ -56,6 +61,18 @@ def card_slugs(page):
     return [h.split("/")[2] for h in hrefs if h.count("/") == 2]
 
 
+def show_all(page):
+    # The catalogue browser paginates ("Show more titles") — with 100+
+    # games a view spans several batches, so open them all before
+    # collecting card slugs.
+    for _ in range(12):
+        btn = page.locator("button.load-more")
+        if btn.count() == 0:
+            break
+        btn.first.click()
+        page.wait_for_timeout(250)
+
+
 with sync_playwright() as pw:
     browser = pw.chromium.launch()
     errors = []
@@ -70,14 +87,31 @@ with sync_playwright() as pw:
     check("/games shows only PC games", slugs and slugs <= PC_GAMES,
           f"{len(slugs)} cards, foreign: {sorted(slugs - PC_GAMES)[:4]}")
     body = page.inner_text("body")
-    genres = [g for g in ("Battle Royale", "Action & Shooters", "RPG", "MOBA & Strategy",
-                          "Sports & Racing", "Sandbox & Life Sim", "Casual & Party")
+    genres = [g for g in ("Battle Royale", "Action & Shooters", "RPG", "Survival", "Horror",
+                          "MOBA & Strategy", "Sports & Racing", "Sandbox & Life Sim",
+                          "Indie", "Casual & Party")
               if g in body]
     check("/games carries >=4 genre shelves", len(genres) >= 4, f"{len(genres)} genres")
     check("/games carries the honest GTA VI warning",
           "GTA VI" in body and "has not been released" in body)
-    check("/games hero counts are truthful",
-          f"{len(PC_GAMES)} PC games" in body)
+    # Owner corrections (2026-12-04): no counts line in the hero, no
+    # counts pill in the header, and the type switch sits directly
+    # below the search bar.
+    check("/games hero carries no counts line", page.locator(".hero-stats").count() == 0)
+    check("header carries no counts pill", page.locator(".header-pill").count() == 0)
+    boxes = page.evaluate("""() => {
+      const s = document.querySelector('.hero-search').getBoundingClientRect();
+      const t = document.querySelector('.hero .type-switch').getBoundingClientRect();
+      const p = document.querySelector('.hero .platform-switch').getBoundingClientRect();
+      return {searchBottom: s.bottom, typeTop: t.top, typeBottom: t.bottom, platformBottom: p.bottom};
+    }""")
+    check("type switch sits directly below the search bar on /games",
+          boxes["platformBottom"] < boxes["searchBottom"] and
+          0 <= boxes["typeTop"] - boxes["searchBottom"] < 48,
+          str(boxes))
+    check("expanded PC games catalogue is live (>=100 titles)",
+          len(PC_GAMES) >= 100 and "the-witcher-3-wild-hunt" in PC_GAMES
+          and "halo-infinite" in PC_GAMES, f"{len(PC_GAMES)} pc games")
     check("no GTA VI listing card anywhere on /games",
           not any("gta-vi" in s or "grand-theft-auto-vi" in s for s in slugs))
     page.screenshot(path=f"{SHOTS}/games-1280.png", full_page=False)
@@ -89,8 +123,10 @@ with sync_playwright() as pw:
     check("/android/games shows only Android games", slugs and slugs <= ANDROID_GAMES,
           f"{len(slugs)} cards, foreign: {sorted(slugs - ANDROID_GAMES)[:4]}")
     body = page.inner_text("body")
-    check("/android/games hero counts are truthful",
-          f"{len(ANDROID_GAMES)} Android games" in body)
+    check("/android/games hero carries no counts line", page.locator(".hero-stats").count() == 0)
+    check("expanded Android games catalogue is live (>=55 titles)",
+          len(ANDROID_GAMES) >= 55 and "mobile-legends-bang-bang" in ANDROID_GAMES
+          and "honor-of-kings" in ANDROID_GAMES, f"{len(ANDROID_GAMES)} android games")
     check("/android/games warns against APK sites", "APK" in body)
 
     # ── Genre pages hold only their genre ────────────────────────
@@ -104,6 +140,17 @@ with sync_playwright() as pw:
     expect = {s for s in ANDROID_GAMES if BY_SLUG[s].get("gameCategory") == "battle-royale"}
     check("android battle-royale page holds exactly its genre", slugs == expect,
           f"{sorted(slugs)} vs {sorted(expect)}")
+    # New genres from the expansion (2026-12-04): PC horror + indie +
+    # survival, Android moba-strategy — each shelf stocked >=2.
+    for path, pool, genre in (("/games/category/horror", PC_GAMES, "horror"),
+                              ("/games/category/survival", PC_GAMES, "survival"),
+                              ("/games/category/indie", PC_GAMES, "indie"),
+                              ("/android/games/category/moba-strategy", ANDROID_GAMES, "moba-strategy")):
+        page.goto(BASE + path, wait_until="networkidle")
+        slugs = set(card_slugs(page))
+        expect = {s for s in pool if BY_SLUG[s].get("gameCategory") == genre}
+        check(f"{path} holds exactly its genre (>={2})", slugs == expect and len(expect) >= 2,
+              f"{len(slugs)} cards vs {len(expect)} expected")
 
     # ── Old category URLs redirect to the games storefronts ──────
     resp = page.request.get(BASE + "/category/pc-games", max_redirects=0)
@@ -124,8 +171,15 @@ with sync_playwright() as pw:
           "dota-2" not in slugs and "terraria" not in slugs and
           not (slugs & ANDROID_GAMES) and not (slugs & ANDROID_APPS),
           f"foreign: {sorted((slugs & ANDROID_GAMES) | (slugs & ANDROID_APPS))[:4]}")
-    check("home header pill counts games",
-          f"{len(PC_GAMES) + len(ANDROID_GAMES)}" in body and "games" in body)
+    check("home header announces no counts (pill removed, 2026-12-04)",
+          page.locator(".header-pill").count() == 0 and page.locator(".hero-stats").count() == 0)
+    boxes = page.evaluate("""() => {
+      const s = document.querySelector('.hero-search').getBoundingClientRect();
+      const t = document.querySelector('.hero .type-switch').getBoundingClientRect();
+      return {searchBottom: s.bottom, typeTop: t.top};
+    }""")
+    check("type switch sits directly below the search bar on home",
+          0 <= boxes["typeTop"] - boxes["searchBottom"] < 48, str(boxes))
 
     # Type switch navigates home -> /games
     page.get_by_role("tab", name="Games", exact=True).first.click()
@@ -164,15 +218,17 @@ with sync_playwright() as pw:
     check("/all default shows PC software only",
           slugs and slugs <= PC_SOFTWARE, f"foreign: {sorted(slugs - PC_SOFTWARE)[:4]}")
     page.goto(BASE + "/all?type=games", wait_until="networkidle")
+    show_all(page)
     slugs = set(card_slugs(page))
     check("/all?type=games shows PC games only",
-          "fortnite" in slugs and not (slugs & PC_SOFTWARE) and not (slugs & ANDROID_GAMES),
-          f"foreign: {sorted((slugs & PC_SOFTWARE) | (slugs & ANDROID_GAMES))[:4]}")
+          "fortnite" in slugs and slugs == PC_GAMES,
+          f"{len(slugs)} cards vs {len(PC_GAMES)} pc games; foreign: {sorted((slugs & PC_SOFTWARE) | (slugs & ANDROID_GAMES))[:4]}")
     page.goto(BASE + "/all?platform=android&type=games", wait_until="networkidle")
+    show_all(page)
     slugs = set(card_slugs(page))
     check("/all android games view shows Android games only",
-          "pubg-mobile" in slugs and not (slugs & ANDROID_APPS) and not (slugs & PC_GAMES),
-          f"foreign: {sorted((slugs & ANDROID_APPS) | (slugs & PC_GAMES))[:4]}")
+          "pubg-mobile" in slugs and slugs == ANDROID_GAMES,
+          f"{len(slugs)} cards vs {len(ANDROID_GAMES)} android games; foreign: {sorted((slugs & ANDROID_APPS) | (slugs & PC_GAMES))[:4]}")
     page.goto(BASE + "/all?platform=android", wait_until="networkidle")
     slugs = set(card_slugs(page))
     check("/all android view shows apps only, no games",
@@ -225,7 +281,9 @@ with sync_playwright() as pw:
     # ── /get/ gateways 302 to the official stores ────────────────
     for slug, expect_host in (("fortnite", "store.epicgames.com"),
                               ("grand-theft-auto-v", "store.steampowered.com"),
-                              ("pubg-mobile", "play.google.com")):
+                              ("pubg-mobile", "play.google.com"),
+                              ("halo-infinite", "store.steampowered.com"),
+                              ("mobile-legends-bang-bang", "play.google.com")):
         resp = page.request.get(BASE + f"/get/{slug}", max_redirects=0)
         loc = resp.headers.get("location", "")
         check(f"/get/{slug} 302s to the official store",

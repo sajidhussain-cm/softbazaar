@@ -1,0 +1,520 @@
+{
+  "halo-infinite": {
+    "url": "https://store.steampowered.com/app/1240440/Halo_Infinite/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1240440/?cc=US&l=en",
+    "pass": true
+  },
+  "brawlhalla": {
+    "url": "https://store.steampowered.com/app/291550/Brawlhalla/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/291550/?cc=US&l=en",
+    "pass": true
+  },
+  "paladins": {
+    "url": "https://store.steampowered.com/app/444090/Paladins/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/444090/?cc=US&l=en",
+    "pass": true
+  },
+  "smite": {
+    "url": "https://store.steampowered.com/app/386360/SMITE/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/386360/?cc=US&l=en",
+    "pass": true
+  },
+  "albion-online": {
+    "url": "https://store.steampowered.com/app/761890/Albion_Online/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/761890/?cc=US&l=en",
+    "pass": true
+  },
+  "guild-wars-2": {
+    "url": "https://store.steampowered.com/app/1284210/Guild_Wars_2/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1284210/?cc=US&l=en",
+    "pass": true
+  },
+  "eve-online": {
+    "url": "https://store.steampowered.com/app/8500/EVE_Online/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/8500/?cc=US&l=en",
+    "pass": true
+  },
+  "runescape": {
+    "url": "https://store.steampowered.com/app/1343400/RuneScape/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1343400/?cc=US&l=en",
+    "pass": true
+  },
+  "the-first-descendant": {
+    "url": "https://store.steampowered.com/app/2074920/The_First_Descendant/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2074920/?cc=US&l=en",
+    "pass": true,
+    "note": "Candidate list gave appid 2073850, which is actually THE FINALS; corrected to The First Descendant's real appid 2074920 via Steam store search, page title verified."
+  },
+  "once-human": {
+    "url": "https://store.steampowered.com/app/2139460/Once_Human/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2139460/?cc=US&l=en",
+    "pass": true
+  },
+  "warface": {
+    "url": "https://store.steampowered.com/app/291480/Warface/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/291480/?cc=US&l=en",
+    "pass": true
+  },
+  "splitgate": {
+    "url": "https://store.steampowered.com/app/677620/Splitgate/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/677620/?cc=US&l=en",
+    "pass": true
+  },
+  "efootball-pc": {
+    "url": "https://store.steampowered.com/app/1665460/eFootball/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1665460/?cc=US&l=en",
+    "pass": true
+  },
+  "final-fantasy-xiv-online": {
+    "url": "https://store.steampowered.com/app/39210/Final_Fantasy_XIV_Online/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/39210/?cc=US&l=en",
+    "pass": true
+  },
+  "unturned": {
+    "url": "https://store.steampowered.com/app/304930/Unturned/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/304930/?cc=US&l=en",
+    "pass": true
+  },
+  "maplestory": {
+    "url": "https://store.steampowered.com/app/216150/MapleStory/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/216150/?cc=US&l=en",
+    "pass": true
+  },
+  "black-desert": {
+    "url": "https://store.steampowered.com/app/582660/Black_Desert/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/582660/?cc=US&l=en",
+    "pass": true
+  },
+  "the-witcher-3-wild-hunt": {
+    "url": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/292030/?cc=US&l=en",
+    "pass": true
+  },
+  "skyrim-special-edition": {
+    "url": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/489830/?cc=US&l=en",
+    "pass": true
+  },
+  "grand-theft-auto-iv-complete-edition": {
+    "url": "https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/12210/?cc=US&l=en",
+    "pass": true
+  },
+  "hogwarts-legacy": {
+    "url": "https://store.steampowered.com/app/990080/Hogwarts_Legacy/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/990080/?cc=US&l=en",
+    "pass": true
+  },
+  "god-of-war": {
+    "url": "https://store.steampowered.com/app/1593500/God_of_War/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1593500/?cc=US&l=en",
+    "pass": true
+  },
+  "marvels-spider-man-remastered": {
+    "url": "https://store.steampowered.com/app/1817070/Marvel_s_Spider_Man_Remastered/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1817070/?cc=US&l=en",
+    "pass": true
+  },
+  "horizon-zero-dawn-complete-edition": {
+    "url": "https://store.steampowered.com/app/1151640/Horizon_Zero_Dawn_Complete_Edition/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1151640/?cc=US&l=en",
+    "pass": true
+  },
+  "forza-horizon-5": {
+    "url": "https://store.steampowered.com/app/1551360/Forza_Horizon_5/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1551360/?cc=US&l=en",
+    "pass": true
+  },
+  "microsoft-flight-simulator": {
+    "url": "https://store.steampowered.com/app/1250410/Microsoft_Flight_Simulator/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1250410/?cc=US&l=en",
+    "pass": true
+  },
+  "sid-meiers-civilization-vi": {
+    "url": "https://store.steampowered.com/app/289070/Sid_Meier_s_Civilization_VI/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/289070/?cc=US&l=en",
+    "pass": true
+  },
+  "cities-skylines": {
+    "url": "https://store.steampowered.com/app/255710/Cities_Skylines/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/255710/?cc=US&l=en",
+    "pass": true
+  },
+  "starfield": {
+    "url": "https://store.steampowered.com/app/1716740/Starfield/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1716740/?cc=US&l=en",
+    "pass": true
+  },
+  "diablo-iv": {
+    "url": "https://store.steampowered.com/app/2344520/Diablo_IV/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2344520/?cc=US&l=en",
+    "pass": true
+  },
+  "helldivers-2": {
+    "url": "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/553850/?cc=US&l=en",
+    "pass": true
+  },
+  "palworld": {
+    "url": "https://store.steampowered.com/app/1623730/Palworld/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1623730/?cc=US&l=en",
+    "pass": true
+  },
+  "lethal-company": {
+    "url": "https://store.steampowered.com/app/1966720/Lethal_Company/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1966720/?cc=US&l=en",
+    "pass": true
+  },
+  "valheim": {
+    "url": "https://store.steampowered.com/app/892970/Valheim/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/892970/?cc=US&l=en",
+    "pass": true
+  },
+  "rust": {
+    "url": "https://store.steampowered.com/app/252490/Rust/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/252490/?cc=US&l=en",
+    "pass": true
+  },
+  "phasmophobia": {
+    "url": "https://store.steampowered.com/app/739630/Phasmophobia/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/739630/?cc=US&l=en",
+    "pass": true
+  },
+  "dead-by-daylight": {
+    "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/381210/?cc=US&l=en",
+    "pass": true
+  },
+  "resident-evil-4": {
+    "url": "https://store.steampowered.com/app/2050650/Resident_Evil_4/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2050650/?cc=US&l=en",
+    "pass": true
+  },
+  "hollow-knight": {
+    "url": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/367520/?cc=US&l=en",
+    "pass": true
+  },
+  "hades": {
+    "url": "https://store.steampowered.com/app/1145360/Hades/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1145360/?cc=US&l=en",
+    "pass": true
+  },
+  "cuphead": {
+    "url": "https://store.steampowered.com/app/268910/Cuphead/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/268910/?cc=US&l=en",
+    "pass": true
+  },
+  "undertale": {
+    "url": "https://store.steampowered.com/app/391540/Undertale/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/391540/?cc=US&l=en",
+    "pass": true
+  },
+  "vampire-survivors": {
+    "url": "https://store.steampowered.com/app/1794680/Vampire_Survivors/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1794680/?cc=US&l=en",
+    "pass": true
+  },
+  "balatro": {
+    "url": "https://store.steampowered.com/app/2379780/Balatro/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2379780/?cc=US&l=en",
+    "pass": true
+  },
+  "need-for-speed-heat": {
+    "url": "https://store.steampowered.com/app/1222680/Need_for_Speed_Heat/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1222680/?cc=US&l=en",
+    "pass": true
+  },
+  "the-crew-motorfest": {
+    "url": "https://store.steampowered.com/app/2698940/The_Crew_Motorfest/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2698940/?cc=US&l=en",
+    "pass": true
+  },
+  "assetto-corsa": {
+    "url": "https://store.steampowered.com/app/244210/Assetto_Corsa/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/244210/?cc=US&l=en",
+    "pass": true
+  },
+  "nba-2k26": {
+    "url": "https://store.steampowered.com/app/3472040/NBA_2K26/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/3472040/?cc=US&l=en",
+    "pass": true
+  },
+  "wwe-2k25": {
+    "url": "https://store.steampowered.com/app/2878960/WWE_2K25/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2878960/?cc=US&l=en",
+    "pass": true
+  },
+  "f1-25": {
+    "url": "https://store.steampowered.com/app/3059520/F1_25/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/3059520/?cc=US&l=en",
+    "pass": true
+  },
+  "ark-survival-evolved": {
+    "url": "https://store.steampowered.com/app/346110/ARK_Survival_Evolved/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/346110/?cc=US&l=en",
+    "pass": true
+  },
+  "dayz": {
+    "url": "https://store.steampowered.com/app/221100/DayZ/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/221100/?cc=US&l=en",
+    "pass": true
+  },
+  "sons-of-the-forest": {
+    "url": "https://store.steampowered.com/app/1326470/Sons_of_the_Forest/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1326470/?cc=US&l=en",
+    "pass": true
+  },
+  "it-takes-two": {
+    "url": "https://store.steampowered.com/app/1426210/It_Takes_Two/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1426210/?cc=US&l=en",
+    "pass": true
+  },
+  "portal-2": {
+    "url": "https://store.steampowered.com/app/620/Portal_2/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/620/?cc=US&l=en",
+    "pass": true
+  },
+  "left-4-dead-2": {
+    "url": "https://store.steampowered.com/app/550/Left_4_Dead_2/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/550/?cc=US&l=en",
+    "pass": true
+  },
+  "garrys-mod": {
+    "url": "https://store.steampowered.com/app/4000/Garry_s_Mod/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/4000/?cc=US&l=en",
+    "pass": true
+  },
+  "euro-truck-simulator-2": {
+    "url": "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/227300/?cc=US&l=en",
+    "pass": true
+  },
+  "football-manager-2024": {
+    "url": "https://store.steampowered.com/app/2252570/Football_Manager_2024/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2252570/?cc=US&l=en",
+    "pass": true
+  },
+  "crusader-kings-iii": {
+    "url": "https://store.steampowered.com/app/1158310/Crusader_Kings_III/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1158310/?cc=US&l=en",
+    "pass": true
+  },
+  "hearts-of-iron-iv": {
+    "url": "https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/394360/?cc=US&l=en",
+    "pass": true
+  },
+  "total-war-warhammer-iii": {
+    "url": "https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1142710/?cc=US&l=en",
+    "pass": true
+  },
+  "age-of-empires-iv-anniversary-edition": {
+    "url": "https://store.steampowered.com/app/1466860/Age_of_Empires_IV_Anniversary_Edition/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1466860/?cc=US&l=en",
+    "pass": true
+  },
+  "deep-rock-galactic": {
+    "url": "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/548430/?cc=US&l=en",
+    "pass": true
+  },
+  "satisfactory": {
+    "url": "https://store.steampowered.com/app/526870/Satisfactory/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/526870/?cc=US&l=en",
+    "pass": true
+  },
+  "factorio": {
+    "url": "https://store.steampowered.com/app/427520/Factorio/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/427520/?cc=US&l=en",
+    "pass": true
+  },
+  "rimworld": {
+    "url": "https://store.steampowered.com/app/294100/RimWorld/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/294100/?cc=US&l=en",
+    "pass": true
+  },
+  "project-zomboid": {
+    "url": "https://store.steampowered.com/app/108600/Project_Zomboid/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/108600/?cc=US&l=en",
+    "pass": true
+  },
+  "the-forest": {
+    "url": "https://store.steampowered.com/app/242760/The_Forest/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/242760/?cc=US&l=en",
+    "pass": true
+  },
+  "subnautica": {
+    "url": "https://store.steampowered.com/app/264710/Subnautica/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/264710/?cc=US&l=en",
+    "pass": true
+  },
+  "persona-5-royal": {
+    "url": "https://store.steampowered.com/app/1687950/Persona_5_Royal/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1687950/?cc=US&l=en",
+    "pass": true
+  },
+  "tekken-8": {
+    "url": "https://store.steampowered.com/app/1778820/TEKKEN_8/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1778820/?cc=US&l=en",
+    "pass": true
+  },
+  "street-fighter-6": {
+    "url": "https://store.steampowered.com/app/1364780/Street_Fighter_6/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1364780/?cc=US&l=en",
+    "pass": true
+  },
+  "mortal-kombat-1": {
+    "url": "https://store.steampowered.com/app/1971870/Mortal_Kombat_1/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1971870/?cc=US&l=en",
+    "pass": true
+  },
+  "sekiro-shadows-die-twice": {
+    "url": "https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/814380/?cc=US&l=en",
+    "pass": true
+  },
+  "dark-souls-iii": {
+    "url": "https://store.steampowered.com/app/374320/DARK_SOULS_III/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/374320/?cc=US&l=en",
+    "pass": true
+  },
+  "lies-of-p": {
+    "url": "https://store.steampowered.com/app/1627720/Lies_of_P/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1627720/?cc=US&l=en",
+    "pass": true
+  },
+  "ghost-of-tsushima-directors-cut": {
+    "url": "https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTOR_S_CUT/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2215430/?cc=US&l=en",
+    "pass": true
+  },
+  "the-last-of-us-part-i": {
+    "url": "https://store.steampowered.com/app/1888930/The_Last_of_Us_Part_I/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1888930/?cc=US&l=en",
+    "pass": true
+  },
+  "days-gone": {
+    "url": "https://store.steampowered.com/app/1259420/Days_Gone/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1259420/?cc=US&l=en",
+    "pass": true
+  },
+  "detroit-become-human": {
+    "url": "https://store.steampowered.com/app/1222140/Detroit_Become_Human/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1222140/?cc=US&l=en",
+    "pass": true
+  },
+  "dying-light-2-stay-human": {
+    "url": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/534380/?cc=US&l=en",
+    "pass": true
+  },
+  "far-cry-6": {
+    "url": "https://store.steampowered.com/app/2369390/Far_Cry_6/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2369390/?cc=US&l=en",
+    "pass": true
+  },
+  "assassins-creed-valhalla": {
+    "url": "https://store.steampowered.com/app/2208920/Assassin_s_Creed_Valhalla/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/2208920/?cc=US&l=en",
+    "pass": true
+  },
+  "battlefield-2042": {
+    "url": "https://store.steampowered.com/app/1517290/Battlefield_2042/",
+    "status": 200,
+    "finalUrl": "https://store.steampowered.com/app/1517290/?cc=US&l=en",
+    "pass": true
+  },
+  "escape-from-tarkov": {
+    "url": "https://www.escapefromtarkov.com/preorder-page",
+    "status": 200,
+    "finalUrl": "https://www.escapefromtarkov.com/purchase",
+    "pass": true,
+    "note": "Preorder page redirects to the official purchase page; site root also returned 200 with title 'Escape from Tarkov official page' (checked 2026-12-04). No price recorded — editions are sold only on the official site."
+  }
+}

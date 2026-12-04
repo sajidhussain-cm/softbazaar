@@ -1,0 +1,1440 @@
+[
+  {
+    "slug": "mobile-legends-bang-bang",
+    "name": "Mobile Legends: Bang Bang",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The 5v5 MOBA that defined mobile esports",
+    "description": "Mobile Legends: Bang Bang is a free-to-play 5v5 MOBA built for phones: two teams pick from a roster of over a hundred heroes and battle across three lanes to destroy the enemy base. Matches are designed to finish in about ten minutes, with simple two-thumb controls and matchmaking that finds a game in seconds. It is one of the most-watched mobile esports in the world, especially across Southeast Asia.",
+    "features": [
+      "5v5 MOBA matches in about 10 minutes",
+      "100+ heroes across tank, mage, marksman and more",
+      "Ranked ladder and pro esports scene",
+      "Quick matchmaking and smooth low-spec performance"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "MOONTON",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.mobile.legends",
+    "accentColor": "#1E5AA8",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "honor-of-kings",
+    "name": "Honor of Kings",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The world's most-played mobile MOBA, now global",
+    "description": "Honor of Kings is TiMi Studio's 5v5 MOBA and one of the most popular mobile games on the planet: teams of five heroes fight across lanes, jungle and team fights to take down the enemy crystal. The global version published by Level Infinite brings polished controls, short matches and a deep hero roster with distinct roles and builds. Regular seasons, skins and esports events keep the meta moving.",
+    "features": [
+      "5v5 lane battles with 100+ heroes",
+      "Matches designed for around 15 minutes",
+      "Ranked play and a major esports circuit",
+      "High production values and frequent events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Level Infinite",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal",
+    "accentColor": "#B8860B",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "league-of-legends-wild-rift",
+    "name": "League of Legends: Wild Rift",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "League of Legends, rebuilt for mobile",
+    "description": "Wild Rift is Riot's version of League of Legends designed from the ground up for phones: 5v5 MOBA matches on a smaller, faster map with twin-stick controls and matches that run 15–20 minutes. Champions from the PC roster are reworked for touch, and the game shares League's ranked structure, skins and esports ambitions. It is free to play, with purchases limited to cosmetics.",
+    "features": [
+      "Authentic League champions reworked for touch",
+      "15–20 minute 5v5 matches",
+      "Ranked ladder and ARAM mode",
+      "Cosmetics-only purchases, no pay-to-win"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Riot Games, Inc",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrift",
+    "accentColor": "#0AC8B9",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "diablo-immortal",
+    "name": "Diablo Immortal",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "Blizzard's dark action RPG, made for mobile",
+    "description": "Diablo Immortal is a free-to-play action RPG set between Diablo II and III: choose from classes like Barbarian, Wizard, Necromancer and the newer Blood Knight, then hack through demons in story zones, dungeons and raids. It plays like a proper Diablo — loot, builds and Paragon progression — with MMO features like clans, PvP battlegrounds and cross-play with the PC version. Optional purchases exist, but the full campaign is free.",
+    "features": [
+      "Full Diablo story campaign on mobile",
+      "Six-plus classes with deep build options",
+      "Dungeons, raids and clan play",
+      "Cross-play and cross-progression with PC"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Blizzard Entertainment, Inc.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.blizzard.diablo.immortal",
+    "accentColor": "#8B0000",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "8-ball-pool",
+    "name": "8 Ball Pool",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "The world's biggest mobile pool game",
+    "description": "8 Ball Pool is Miniclip's online pool game: play 1-on-1 matches and tournaments against real players, betting in-game coins on tables from London to Tokyo as you climb the leagues. Shots are aimed with a simple guideline system, and winnings unlock better cues with different power, spin and aim stats. It has been the standard mobile pool game for over a decade.",
+    "features": [
+      "Real-time 1-on-1 pool against real players",
+      "Tournaments and league progression",
+      "Collectable cues with different stats",
+      "9-ball and minigame modes included"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Miniclip.com",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.miniclip.eightballpool",
+    "accentColor": "#0E7A3D",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "ludo-king",
+    "name": "Ludo King",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "The classic board game, on your phone",
+    "description": "Ludo King brings the board game of Ludo to Android: roll the dice, race four tokens around the board and knock opponents back to start, just like the tabletop original. It supports online multiplayer, local pass-and-play for up to six players, and offline play against the computer, plus variants like Snakes & Ladders. Simple, colourful and hugely popular for family games.",
+    "features": [
+      "Online, local and offline Ludo modes",
+      "Up to 6 players in local multiplayer",
+      "Snakes & Ladders and Quick mode included",
+      "Voice chat and emojis in online games"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Gametion",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.ludo.king",
+    "accentColor": "#D32F2F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "carrom-pool",
+    "name": "Carrom Pool",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "Smooth multiplayer carrom disc game",
+    "description": "Carrom Pool is Miniclip's take on carrom: flick the striker to pot discs into the corner pockets in real-time matches against players worldwide. It follows classic carrom and pool-style rules across two modes, with unlockable strikers and pucks and smooth, physics-driven shots. Matches are quick, and the game works well on modest phones and connections.",
+    "features": [
+      "Real-time carrom matches against real players",
+      "Carrom and Disc Pool modes",
+      "Unlockable strikers, pucks and tables",
+      "Lightweight and quick to play"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Miniclip.com",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.miniclip.carrom",
+    "accentColor": "#7B4B2A",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "temple-run-2",
+    "name": "Temple Run 2",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "The endless runner sequel with new worlds",
+    "description": "Temple Run 2 is the sequel to the game that popularised the endless runner: swipe to turn, jump and slide as you escape with a cursed idol through cliffs, mines, rivers and sky-high temples. Each map adds new obstacles, zip lines and mine carts, and characters and power-ups can be upgraded with collected coins. Runs are short, tense and endlessly replayable.",
+    "features": [
+      "Endless running across multiple themed maps",
+      "Zip lines, mine carts and river rapids",
+      "Unlockable characters and power-ups",
+      "Simple swipe and tilt controls"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Imangi Studios",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.imangi.templerun2",
+    "accentColor": "#C05621",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "hill-climb-racing-2",
+    "name": "Hill Climb Racing 2",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Physics racing with online leagues",
+    "description": "Hill Climb Racing 2 is a physics-based driving game where you race quirky vehicles over absurdly hilly tracks, balancing throttle and brake to avoid flipping while collecting coins and fuel. The sequel adds real-time multiplayer races, leagues, team events and deep vehicle tuning with custom parts. Its simple two-pedal controls hide a genuinely skill-based driving model.",
+    "features": [
+      "Real-time multiplayer races and leagues",
+      "Dozens of vehicles to tune and customise",
+      "Physics driving that rewards balance",
+      "Daily events and team competitions"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Fingersoft",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.fingersoft.hcr2",
+    "accentColor": "#4C9A2A",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "dream-league-soccer",
+    "name": "Dream League Soccer 2027",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Build your club and take on the world",
+    "description": "Dream League Soccer is First Touch Games' football game where you build your own club from lower divisions to the top: sign real FIFPRO-licensed players, develop them, design your stadium and kits, and play full matches with fluid touch controls. The current edition (listed on Google Play as Dream League Soccer 2027) adds refreshed squads and online Dream League Live matches against other players' teams. It is free to play with optional purchases.",
+    "features": [
+      "Build and manage your own club",
+      "Licensed real players to sign and train",
+      "Full matches with touch or controller play",
+      "Online Dream League Live mode"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "First Touch Games Ltd.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.firsttouchgames.dls7",
+    "accentColor": "#0057B8",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "shadow-fight-3",
+    "name": "Shadow Fight 3",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "Martial-arts RPG fighting with real 3D graphics",
+    "description": "Shadow Fight 3 is Nekki's fighting RPG: duel opponents in best-of-three martial-arts bouts using weapons, armour sets and shadow abilities earned through a story campaign. Unlike its silhouette-style predecessor it uses full 3D graphics, and three fighting factions — Legion, Dynasty and Heralds — each bring distinct styles and gear. Regular events and duels against other players' characters round it out.",
+    "features": [
+      "Story-driven martial-arts duels",
+      "Three factions with unique fighting styles",
+      "Weapons, armour sets and shadow abilities",
+      "Events and asynchronous player duels"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "NEKKI",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.nekki.shadowfight3",
+    "accentColor": "#374151",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "standoff-2",
+    "name": "Standoff 2",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "Competitive mobile FPS in the Counter-Strike mould",
+    "description": "Standoff 2 is a free multiplayer first-person shooter built around skill-based gunplay: plant or defuse the bomb in Defuse mode, or fight in Team Deathmatch, Arms Race and seasonal modes. It is often compared to Counter-Strike for its round economy, recoil patterns and ranked ladder, and it runs well on mid-range phones. Weapon skins are traded on an in-game market, but purchases are cosmetic only.",
+    "features": [
+      "Defuse, Team Deathmatch and Arms Race modes",
+      "Ranked competitive ladder",
+      "Cosmetic skin market, no pay-to-win",
+      "Optimised for smooth performance"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "AXLEBOLT LTD",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2",
+    "accentColor": "#5B6B3F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "honkai-star-rail",
+    "name": "Honkai: Star Rail",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "HoYoverse's turn-based space fantasy RPG",
+    "description": "Honkai: Star Rail is a free-to-play turn-based RPG from HoYoverse: ride the Astral Express between worlds, build a team of four characters and fight with an element-and-weakness system that rewards planning over reflexes. Its story, voice acting and production values are console-grade, and regular updates add planets, characters and events. Characters and Light Cones are obtained through the warp (gacha) system.",
+    "features": [
+      "Turn-based combat with team synergy",
+      "Console-quality story and voice acting",
+      "New worlds and characters in regular updates",
+      "Cross-save with PC and console"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "COGNOSPHERE PTE. LTD.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea",
+    "accentColor": "#3B4A8C",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "zenless-zone-zero",
+    "name": "Zenless Zone Zero",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "Stylish urban action RPG from HoYoverse",
+    "description": "Zenless Zone Zero is HoYoverse's urban fantasy action RPG: as a Proxy guiding agents through hostile dimensions called Hollows, you fight in fast, combo-heavy real-time combat with character switching and chain attacks. Its comic-book presentation, music and city life in New Eridu give it a style unlike other gacha RPGs. Agents are obtained through the signal search system, and the story expands with regular updates.",
+    "features": [
+      "Fast real-time combat with squad switching",
+      "Distinctive urban art and music style",
+      "Story chapters and regular new agents",
+      "Cross-save across mobile, PC and console"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "COGNOSPHERE PTE. LTD.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.HoYoverse.Nap",
+    "accentColor": "#E86A17",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "wuthering-waves",
+    "name": "Wuthering Waves",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "Open-world action RPG with fluid combat",
+    "description": "Wuthering Waves is Kuro Games' free-to-play open-world action RPG set in a post-apocalyptic world being rebuilt after the Lament. Its combat is fast and technical — dodges, parries and intro/outro skills — and defeated monsters can be captured as Echoes that grant abilities in battle. Exploration, a growing roster of Resonators and frequent updates make it a strong rival to Genshin Impact.",
+    "features": [
+      "Open world with fluid, skill-based combat",
+      "Echo system: capture monsters for abilities",
+      "Deep character builds and team rotations",
+      "Regular story and region updates"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "HK KURO GAMES LIMITED",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.kurogame.wutheringwaves.global",
+    "accentColor": "#2E6E6A",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "marvel-snap",
+    "name": "MARVEL SNAP",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Three-minute Marvel card battles",
+    "description": "MARVEL SNAP is a fast collectible card game from Second Dinner: build a 12-card deck of Marvel heroes and villains and fight over three locations in matches that last about three minutes. The Snap mechanic lets you double the stakes when you are confident, adding poker-style bluffing to short, sharp matches. New cards and locations arrive constantly, and there are no long energy timers blocking play.",
+    "features": [
+      "Matches in about three minutes",
+      "12-card decks and 50+ game-changing locations",
+      "Snap mechanic for bluffing and stakes",
+      "Cross-platform play with PC"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Second Dinner",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.nvsgames.snap",
+    "accentColor": "#7C3AED",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "pokemon-unite",
+    "name": "Pokémon UNITE",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Pokémon team battles in a 5v5 arena",
+    "description": "Pokémon UNITE is a free-to-play 5v5 MOBA where teams score points by defeating wild and opponent Pokémon and dunking Aeos energy in goal zones. Matches run ten minutes, Pokémon evolve and learn new moves mid-game, and roles like Attacker, Defender and Speedster keep team composition important. It is beginner-friendly for a MOBA and shares cross-play with the Nintendo Switch version.",
+    "features": [
+      "5v5 matches in ten minutes",
+      "Pokémon evolve and learn moves in-game",
+      "Cross-play with Nintendo Switch",
+      "Regular new Pokémon and events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "The Pokémon Company",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=jp.pokemon.pokemonunite",
+    "accentColor": "#3D5AFE",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "altos-odyssey",
+    "name": "Alto's Odyssey",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "A serene endless sandboarding journey",
+    "description": "Alto's Odyssey is a beautiful endless runner about sandboarding through an endless desert of dunes, canyons and temples. One-touch controls handle jumps, grinds and backflips, while changing weather, day-night cycles and a calming soundtrack make it as relaxing as it is challenging. A Zen mode removes scoring entirely for pure atmosphere. It is free on Android with ads and optional purchases.",
+    "features": [
+      "One-touch sandboarding across endless dunes",
+      "Dynamic weather and day-night cycle",
+      "Zen mode with no scores or failures",
+      "Award-winning art and soundtrack"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Noodlecake",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.noodlecake.altosodyssey",
+    "accentColor": "#C77D3F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "jetpack-joyride",
+    "name": "Jetpack Joyride",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "Barry Steakfries and the machine-gun jetpack",
+    "description": "Jetpack Joyride is Halfbrick's classic one-touch arcade game: steal a machine-gun jetpack and fly as far as you can through a secret laboratory, dodging zappers, lasers and missiles. Coins collected mid-flight buy new jetpacks, outfits and gadgets, and vehicles like the Profit Bird and Crazy Freaking Teleporter keep runs varied. Missions give every run a goal beyond distance.",
+    "features": [
+      "One-touch endless flying action",
+      "Dozens of jetpacks, vehicles and gadgets",
+      "Mission system with ranks to earn",
+      "From the makers of Fruit Ninja"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Halfbrick Studios",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.halfbrick.jetpackjoyride",
+    "accentColor": "#D97706",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "world-cricket-championship-3",
+    "name": "World Cricket Championship 3",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Full-featured 3D cricket with career mode",
+    "description": "World Cricket Championship 3 (WCC3) is a 3D cricket game with a proper career mode: create a player, rise through domestic and international cricket, and play T20, ODI and test-style formats with motion-captured batting and bowling animations. Commentary, realistic stadiums and multiplayer matches — including online and local play — make it one of the most complete cricket games on Android. It is free with optional purchases.",
+    "features": [
+      "Career mode from club to country",
+      "T20, ODI and longer formats",
+      "Online and local multiplayer",
+      "Motion-captured shots and commentary"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Nextwave Multimedia",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.nextwave.wcc3",
+    "accentColor": "#166534",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "real-cricket-24",
+    "name": "Real Cricket 24",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Authentic mobile cricket simulation",
+    "description": "Real Cricket 24 is the cricket simulation from Nautilus Mobile, now published by KRAFTON and listed on Google Play as Real Cricket: Cricket Games. It focuses on realism: hundreds of batting shots, real stadiums, tournament modes including the RCPL league, and multiplayer matches against real opponents. Updated rosters and kits keep it current with the real cricket calendar.",
+    "features": [
+      "Hundreds of batting shots and real stadiums",
+      "Tournament and league modes including RCPL",
+      "Real-time multiplayer matches",
+      "Regular roster and event updates"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "KRAFTON, Inc.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.nautilus.realcricket",
+    "accentColor": "#0B6E4F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "mini-militia",
+    "name": "Mini Militia - War.io",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "Chaotic 2D dual-stick multiplayer shooter",
+    "description": "Mini Militia - War.io (the game long known as Mini Militia 2 / Doodle Army 2) is a 2D multiplayer shooter where up to six players battle with jetpacks and dual-stick aiming in small, chaotic arenas. Online, local Wi-Fi and survival modes are included, with a wide spread of weapons from snipers to flamethrowers. Its simple art and frantic matches have made it a long-running favourite for quick games with friends.",
+    "features": [
+      "Up to 6 players online or local Wi-Fi",
+      "Jetpacks and dual-stick shooting",
+      "Survival co-op mode",
+      "Huge weapon variety"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Miniclip.com",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.appsomniacs.da2",
+    "accentColor": "#6D8C3F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "critical-ops",
+    "name": "Critical Ops",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "Skill-based tactical FPS for mobile",
+    "description": "Critical Ops is a competitive multiplayer FPS designed purely around skill: play bomb-defusal, team deathmatch and gun game modes where purchases are cosmetic only and nothing gives a competitive advantage. Its maps, recoil and ranked system are built for esports-style play, and it is lightweight enough to run smoothly on a wide range of phones. Regular updates add maps, modes and seasonal events.",
+    "features": [
+      "Defuse, Deathmatch and Gun Game modes",
+      "Ranked competitive play",
+      "No pay-to-win purchases, ever",
+      "Lightweight and widely compatible"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Critical Force Ltd.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.criticalforceentertainment.criticalops",
+    "accentColor": "#334155",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "tower-of-fantasy",
+    "name": "Tower of Fantasy",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "Anime open-world RPG on planet Aida",
+    "description": "Tower of Fantasy is a free-to-play open-world action RPG set on the alien planet Aida: explore, climb and glide across its regions, fight with switchable weapons that change your combat style, and team up with other players for world bosses and dungeons. Characters (Simulacra) and weapons come through the gacha system, and the game is published globally by Level Infinite. Cross-play with PC is supported.",
+    "features": [
+      "Large open world with climbing and gliding",
+      "Weapon-switching combat system",
+      "Co-op world bosses and dungeons",
+      "Cross-play with PC"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Perfect World Games",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.levelinfinite.hotta.gp",
+    "accentColor": "#7C5CBF",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "hay-day",
+    "name": "Hay Day",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Supercell's friendly farming game",
+    "description": "Hay Day is Supercell's farming game: grow crops, raise animals, bake, fish and fill orders by truck, boat and town visitors to expand your farm. Trading with neighbours, joining neighbourhoods and taking part in derbies give it a gentle social side, and seasonal events decorate the farm through the year. It is free to play and designed to be relaxing rather than demanding.",
+    "features": [
+      "Grow, craft and trade farm produce",
+      "Neighbourhoods and derby competitions",
+      "Fishing, town and sanctuary areas",
+      "Seasonal events and decorations"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Supercell",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.supercell.hayday",
+    "accentColor": "#65A30D",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "boom-beach",
+    "name": "Boom Beach",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Storm the beaches in Supercell's strategy game",
+    "description": "Boom Beach is Supercell's base-building strategy game with a tropical war theme: build a coastal base, train troops and use landing craft and a gunboat to attack enemy and Blackguard bases across an archipelago. Planning troop combinations and gunboat abilities for each island is the core skill, and Task Forces let players team up for operations. It shares Clash of Clans' polish in a very different setting.",
+    "features": [
+      "Base building and troop strategy",
+      "Island-hopping campaign map",
+      "Task Force co-op operations",
+      "Gunboat abilities that turn battles"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Supercell",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.supercell.boombeach",
+    "accentColor": "#0369A1",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "township",
+    "name": "Township",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Build a town, run its farms and factories",
+    "description": "Township is Playrix's city-builder mixed with farming: grow crops, process them in factories, fill train, plane and helicopter orders, and grow a small settlement into a town with houses, cinemas, a zoo and decorations. Co-ops let players help each other and race in regattas, and regular events add mini-games and themed content. It is free to play with optional purchases.",
+    "features": [
+      "Farming, factories and city building combined",
+      "Trains, planes and a zoo to manage",
+      "Co-op play and regatta races",
+      "Frequent events and mini-games"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Playrix",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.playrix.township",
+    "accentColor": "#B45309",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "gardenscapes",
+    "name": "Gardenscapes",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "Match-3 puzzles that restore a garden",
+    "description": "Gardenscapes is Playrix's match-3 game built around restoring a neglected garden: solve swap-and-match levels to earn stars, then choose how to rebuild each area with butler Austin and a cast of characters. Thousands of levels, boosters and seasonal events keep it fresh, and the renovation story gives the puzzles a purpose beyond scores. It is free to play with optional purchases.",
+    "features": [
+      "Thousands of match-3 levels",
+      "Restore and decorate a garden area by area",
+      "Story with Austin and friends",
+      "Seasonal events and competitions"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Playrix",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes",
+    "accentColor": "#2F9E44",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "royal-match",
+    "name": "Royal Match",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "The ad-free match-3 hit in King Robert's castle",
+    "description": "Royal Match is Dream Games' match-3 phenomenon: solve colour-matching puzzles to renovate King Robert's castle room by room, with boosters, obstacle-filled levels and team competitions. It is famous for having no ads at all, short snappy levels and constant events like King's Nightmare bonus stages. Progress is generous, making it one of the most popular casual games in the world.",
+    "features": [
+      "Thousands of match-3 levels, no ads",
+      "Renovate a castle room by room",
+      "Teams, leagues and live events",
+      "Frequent new areas and level packs"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Dream Games, Ltd.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch",
+    "accentColor": "#9333EA",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "coin-master",
+    "name": "Coin Master",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "Spin, raid and build your Viking village",
+    "description": "Coin Master is Moon Active's social slot-and-strategy game: spin a slot machine to earn coins, attack and raid other players' villages, then spend your haul building and upgrading your own village through themed worlds. Collectible card sets, pets that boost rewards and constant events drive the loop, and playing with friends adds trading and friendly raids. It is free to play with optional purchases.",
+    "features": [
+      "Slot spins fund attacks, raids and building",
+      "Build villages across themed worlds",
+      "Collectible cards and helpful pets",
+      "Social play with friends and teams"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Moon Active",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.moonactive.coinmaster",
+    "accentColor": "#CA8A04",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "rise-of-kingdoms",
+    "name": "Rise of Kingdoms",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Real-time strategy with real civilisations",
+    "description": "Rise of Kingdoms is Lilith's real-time strategy MMO: choose one of 14 civilisations, build a city, train troops and march armies across a seamless world map in battles you control in real time. Historical commanders like Julius Caesar and Joan of Arc lead your forces, and alliances fight over territory in huge kingdom-versus-kingdom seasons. It is free to play with optional purchases.",
+    "features": [
+      "14 civilisations and historical commanders",
+      "Real-time battles on a seamless map",
+      "Alliance warfare and KvK seasons",
+      "City building and technology research"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "LilithGames",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.lilithgame.roc.gp",
+    "accentColor": "#92400E",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "state-of-survival",
+    "name": "State of Survival",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Zombie strategy with a story campaign",
+    "description": "State of Survival is a post-apocalyptic strategy game: rebuild a settlement after a zombie outbreak, rescue and recruit heroes with their own stories, and expand your territory while fighting infected hordes. A story campaign sits alongside the usual base-building and alliance warfare, and PvP and co-op events run constantly. It is free to play with optional purchases.",
+    "features": [
+      "Story campaign plus base building",
+      "Heroes with abilities to recruit and upgrade",
+      "Alliance wars and survival events",
+      "Regular new seasons and heroes"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "FunPlus International AG",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.kingsgroup.sos",
+    "accentColor": "#78350F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "whiteout-survival",
+    "name": "Whiteout Survival",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Survive the frozen apocalypse, one furnace at a time",
+    "description": "Whiteout Survival is a strategy game set in a frozen apocalypse: keep your town's furnace burning, assign survivors to gather wood, food and coal, and expand into the snow while competing with other towns. Heroes lead expeditions and battles, and alliance events and state-versus-state wars provide the long game. Its survival-management twist made it one of the biggest strategy hits of recent years.",
+    "features": [
+      "Survival management around a central furnace",
+      "Heroes, expeditions and territory battles",
+      "Alliance and state-vs-state events",
+      "Charming miniature art style"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Century Games PTE. LTD.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.gof.global",
+    "accentColor": "#0E7490",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "last-war-survival",
+    "name": "Last War: Survival",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "Dodge-and-shoot runners feeding a strategy war",
+    "description": "Last War: Survival mixes quick dodge-and-shoot runner levels — where you pick up upgrades and grow your squad mid-run — with a full base-building strategy game about surviving a zombie apocalypse. Heroes, alliances and server wars sit behind the simple mini-game front, and it has become one of the most downloaded strategy games in the world. It is free to play with optional purchases.",
+    "features": [
+      "Runner mini-games with mid-run choices",
+      "Base building and hero collection",
+      "Alliance and server-wide wars",
+      "Very easy to pick up"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "FUNFLY PTE. LTD.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp",
+    "accentColor": "#991B1B",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "evony-the-kings-return",
+    "name": "Evony: The King's Return",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "City-building strategy with puzzle ads made real",
+    "description": "Evony: The King's Return is a long-running city-building strategy MMO: develop your city, train troops across four troop types, recruit historical generals and join an alliance to fight for territory and wonders. It also includes the pull-the-pin style puzzle levels used in its famous advertising as a side mode. Huge alliance wars and cross-server events are the long-term draw.",
+    "features": [
+      "City building with historical generals",
+      "Four troop types and large alliance wars",
+      "Puzzle mini-levels included",
+      "Cross-server competitions and events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "TG Inc.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.topgamesinc.evony",
+    "accentColor": "#6B21A8",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "hearthstone",
+    "name": "Hearthstone",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Blizzard's Warcraft card game",
+    "description": "Hearthstone is Blizzard's collectible card game set in the Warcraft universe: build a deck around one of eleven classes and duel other players with minions, spells and hero powers in matches that mix planning and swingy fun. Beyond ranked ladder play it includes the auto-battler Battlegrounds mode, single-player adventures and the Mercenaries mode. New expansions arrive several times a year, and it is free to play with card pack purchases.",
+    "features": [
+      "Ranked card duels across 11 classes",
+      "Battlegrounds auto-battler included",
+      "Solo adventures and events",
+      "Cross-play with PC, progress shared"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Blizzard Entertainment, Inc.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.blizzard.wtcg.hearthstone",
+    "accentColor": "#B45309",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "teamfight-tactics",
+    "name": "Teamfight Tactics",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "Riot's League auto-battler",
+    "description": "Teamfight Tactics is Riot's auto-battler: draft League of Legends champions from a shared shop, position them on a board and watch them fight automatic rounds against seven other players, building trait synergies and item combinations as you go. Sets rotate every few months with new champions and mechanics, keeping the puzzle fresh. It is free to play with cosmetic purchases, and shares cross-play with PC.",
+    "features": [
+      "8-player auto-battler matches",
+      "Trait synergies and item crafting",
+      "New sets with fresh mechanics regularly",
+      "Cross-play and shared progression with PC"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Riot Games, Inc",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.riotgames.league.teamfighttactics",
+    "accentColor": "#0F766E",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "legends-of-runeterra",
+    "name": "Legends of Runeterra",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The generous League of Legends card game",
+    "description": "Legends of Runeterra is Riot's strategy card game set in the League of Legends world: build decks mixing champions and regions, and play with a back-and-forth spell system that lets both players react in every round. It is known for being unusually generous — cards are earned through play and weekly vaults rather than bought in random packs. The Path of Champions mode adds a full single-player roguelike campaign.",
+    "features": [
+      "Interactive card combat with spell responses",
+      "Champion and region deck-building",
+      "Generous free card progression",
+      "Path of Champions single-player mode"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Riot Games, Inc",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.riotgames.legendsofruneterra",
+    "accentColor": "#1D4ED8",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "mario-kart-tour",
+    "name": "Mario Kart Tour",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Mario Kart racing built for phones",
+    "description": "Mario Kart Tour is Nintendo's official Mario Kart for mobile: race classic and city-inspired courses from around the world with Mario characters, using simple swipe steering and items like shells and bananas. Tours rotate every two weeks with new courses and challenges, and multiplayer races support up to eight players. It is free to start, with optional purchases and a Gold Pass subscription.",
+    "features": [
+      "Real Mario Kart courses and characters",
+      "Simple one-thumb steering",
+      "New tours every two weeks",
+      "8-player multiplayer races"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Nintendo Co., Ltd.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.nintendo.zaka",
+    "accentColor": "#DC2626",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "yu-gi-oh-master-duel",
+    "name": "Yu-Gi-Oh! Master Duel",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The full Yu-Gi-Oh! card game, faithfully recreated",
+    "description": "Yu-Gi-Oh! Master Duel is Konami's complete digital version of the Yu-Gi-Oh! trading card game: over 10,000 cards, the official rules, ranked duels, tournaments and a solo mode that teaches deck archetypes through story gates. Decks are built with crafting rather than only packs, and cross-play covers mobile, console and PC. It is the definitive way to play modern Yu-Gi-Oh! online.",
+    "features": [
+      "10,000+ cards with official rules",
+      "Ranked duels and tournament events",
+      "Solo mode teaching archetypes",
+      "Cross-play across all platforms"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "KONAMI",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=jp.konami.masterduel",
+    "accentColor": "#4338CA",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "sky-children-of-the-light",
+    "name": "Sky: Children of the Light",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "A gentle social adventure from the makers of Journey",
+    "description": "Sky: Children of the Light is thatgamecompany's social adventure game: fly through seven beautiful realms, solve light puzzles and meet other players in a world built around kindness and cooperation rather than competition. Seasonal events add new areas, spirits and cosmetics, and the game supports playing instruments, holding hands and flying together. It is free to play with optional cosmetic purchases.",
+    "features": [
+      "Seven hand-crafted realms to explore",
+      "Cooperative, non-competitive multiplayer",
+      "Seasons with new spirits and stories",
+      "Playable instruments and expressive emotes"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "thatgamecompany inc",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.tgc.sky.android",
+    "accentColor": "#38BDF8",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "archero",
+    "name": "Archero",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "One-thumb archery roguelike",
+    "description": "Archero is Habby's one-thumb action roguelike: move with one finger to dodge, stand still to shoot, and clear room after room of monsters while choosing new abilities — multishot, ricochet, elemental arrows — that stack into wild builds each run. Chapters, gear upgrades and events add long-term progression on top of the run-based core. It defined the mobile roguelike genre it spawned.",
+    "features": [
+      "One-thumb move, stand-still-to-shoot combat",
+      "Stackable abilities create new builds each run",
+      "Gear, talents and chapter progression",
+      "Events and co-op modes"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Habby",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.habby.archero",
+    "accentColor": "#16A34A",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "survivor-io",
+    "name": "Survivor.io",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "Survive waves of zombies, one thumb at a time",
+    "description": "Survivor.io is Habby's wave-survival action game inspired by Vampire Survivors: move with one thumb while your weapons fire automatically, level up mid-run and stack skills into screen-clearing builds as zombie waves grow denser. Runs last up to 15 minutes, and gear, survivors and chapters add progression between them. Simple to start, hard to put down.",
+    "features": [
+      "One-thumb controls, auto-firing weapons",
+      "Level-up choices build your run",
+      "Gear and survivor progression",
+      "Chapters, trials and events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Habby",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.dxx.firenow",
+    "accentColor": "#EA580C",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "war-robots",
+    "name": "War Robots",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "6v6 mech battles with huge customisable robots",
+    "description": "War Robots is a 6v6 multiplayer mech shooter: pilot giant robots with different abilities — jumps, dashes, shields, stealth — and swap between several mechs in your hangar during a battle. Weapons and robots are upgraded over time, and modes range from beacon control to free-for-all. It has run for a decade with a large, active player base.",
+    "features": [
+      "6v6 team mech battles",
+      "Multiple robots per hangar, swap mid-battle",
+      "Huge weapon and module customisation",
+      "Clans, leagues and events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "MYGAMES MENA FZ LLC",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.pixonic.wwr",
+    "accentColor": "#475569",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "world-of-tanks-blitz",
+    "name": "World of Tanks Blitz",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "7v7 tank battles in under seven minutes",
+    "description": "World of Tanks Blitz is Wargaming's mobile tank game: command historically inspired tanks from several nations in 7v7 battles designed to finish in under seven minutes. More than 400 vehicles across tank destroyers, lights, mediums and heavies can be researched and upgraded, and positioning, armour angles and map knowledge decide matches. It is free to play with optional purchases.",
+    "features": [
+      "7v7 tank battles in minutes",
+      "400+ vehicles across four classes",
+      "Research trees and crew skills",
+      "Cross-play with PC version"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Wargaming Group",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=net.wargaming.wot.blitz",
+    "accentColor": "#556B2F",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "modern-combat-5",
+    "name": "Modern Combat 5",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "Gameloft's military FPS with campaign and multiplayer",
+    "description": "Modern Combat 5 is Gameloft's mobile military shooter: play a story campaign across locations like Venice and Tokyo, then take nine soldier classes into multiplayer modes including team battle, capture the flag and battle royale. Customisable controls, controller support and squad play make it one of the more complete FPS packages on Android. It is free to play with optional purchases.",
+    "features": [
+      "Story campaign plus full multiplayer",
+      "Nine soldier classes with skill trees",
+      "Controller support and custom HUD",
+      "Squad battles and events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Gameloft SE",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftM5HM",
+    "accentColor": "#1F2937",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "csr-racing-2",
+    "name": "CSR Racing 2",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Drag racing with stunning licensed cars",
+    "description": "CSR Racing 2 is a drag racing game focused on timing: perfect launches and shifts decide quarter-mile races against AI crews and live opponents. It features licensed cars from Ferrari, Lamborghini, McLaren and others rendered in detail, with deep visual customisation and tuning, plus AR showroom features. Crew battles and live race events provide the long-term competition.",
+    "features": [
+      "Licensed supercars in high detail",
+      "Timing-based drag racing",
+      "Deep tuning and visual customisation",
+      "Crew battles and live events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Zynga",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.naturalmotion.customstreetracer2",
+    "accentColor": "#7F1D1D",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "need-for-speed-no-limits",
+    "name": "Need for Speed: No Limits",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "Street racing through Blackridge",
+    "description": "Need for Speed: No Limits is EA's mobile street racer: build a reputation in the underground scene of Blackridge by winning short, intense races, evading police and collecting blueprints to unlock and customise real cars from makers like Lamborghini, McLaren and Hennessey. Live events add limited-time cars, and the campaign is structured for quick sessions. It is free to play with optional purchases.",
+    "features": [
+      "Underground street racing campaign",
+      "Blueprint system to unlock real cars",
+      "Deep visual and performance customisation",
+      "Limited-time live events"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "ELECTRONIC ARTS",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row",
+    "accentColor": "#111827",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "head-ball-2",
+    "name": "Head Ball 2",
+    "category": "android-games",
+    "gameCategory": "sports-racing",
+    "tagline": "1v1 big-head football duels",
+    "description": "Head Ball 2 is a fast 1v1 football game where big-headed characters duel in 90-second matches: jump, dash and use super powers to outscore a real opponent in real time. Characters, boots and accessories can be upgraded and collected, and leagues, tournaments and clubs add structure beyond quick matches. It is simple, silly and very competitive.",
+    "features": [
+      "Real-time 1v1 football matches",
+      "90-second games, easy to pick up",
+      "Super powers and upgradeable characters",
+      "Leagues, tournaments and clubs"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Masomo Gaming",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.masomo.headball2",
+    "accentColor": "#0284C7",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "farlight-84",
+    "name": "Farlight 84",
+    "category": "android-games",
+    "gameCategory": "battle-royale",
+    "tagline": "Hero battle royale with jetpacks and vehicles",
+    "description": "Farlight 84 is a free hero battle royale set in a colourful post-apocalyptic future: drop into large maps, loot weapons and gear, and fight with heroes whose abilities include jetpacks, shields and turrets. Transforming vehicles, a revival system for teammates and fast movement keep matches lively, and cross-play with PC is supported. Note the Google Play package changed publisher accounts; the current listing is the one linked here.",
+    "features": [
+      "Hero abilities in a battle royale",
+      "Jetpacks and transforming vehicles",
+      "Teammate revival system",
+      "Cross-play with PC"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "FARLIGHT",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.miraclegames.farlight84",
+    "accentColor": "#0891B2",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "blood-strike",
+    "name": "Blood Strike",
+    "category": "android-games",
+    "gameCategory": "battle-royale",
+    "tagline": "Fast, light battle royale FPS from NetEase",
+    "description": "Blood Strike is NetEase's battle royale FPS built to run smoothly even on low-end phones: drop into maps like Shutter Island, fight with customisable weapons and Strikers with active abilities, and respawn mechanics keep the action flowing. Beyond battle royale it offers squad and hot-zone modes, and frequent collaboration events refresh the content. Matches are short and movement is fast.",
+    "features": [
+      "Battle royale tuned for low-end devices",
+      "Strikers with active abilities",
+      "Customisable weapon loadouts",
+      "Frequent events and collaborations"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "NetEase Games",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.netease.newspike",
+    "accentColor": "#B91C1C",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "arena-breakout",
+    "name": "Arena Breakout",
+    "category": "android-games",
+    "gameCategory": "battle-royale",
+    "tagline": "Hardcore extraction shooter: loot, fight, extract",
+    "description": "Arena Breakout is Level Infinite's extraction looter-shooter: enter a warzone map with your gear, fight players and AI for valuable loot, and escape through extraction points — die and you lose what you carried. Detailed gunsmith customisation, realistic injury and healing systems, and high-stakes raids make it the most hardcore shooter on mobile. It is free to play with optional purchases.",
+    "features": [
+      "High-stakes extraction raids",
+      "Deep gunsmith with hundreds of parts",
+      "Realistic health and injury system",
+      "Multiple maps and raid modes"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Level Infinite",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.proximabeta.mf.uamo",
+    "accentColor": "#3F6212",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "delta-force",
+    "name": "Delta Force",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "Large-scale warfare and extraction, free to play",
+    "description": "Delta Force is Level Infinite's free-to-play tactical FPS reviving the classic series: fight in Warfare mode with 32v32 battles, vehicles and destructible environments, or play Operations, an extraction mode where squads loot and escape. Operators with distinct gadgets anchor both modes, and progression is shared with the PC version through cross-play. Seasonal updates add maps, operators and weapons.",
+    "features": [
+      "32v32 Warfare with vehicles",
+      "Operations extraction mode",
+      "Operators with unique gadgets",
+      "Cross-progression with PC"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Level Infinite",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.proxima.dfm",
+    "accentColor": "#365314",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "solo-leveling-arise",
+    "name": "Solo Leveling: Arise",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "The hit anime and webtoon as an action RPG",
+    "description": "Solo Leveling: Arise is Netmarble's action RPG adaptation of the hit webtoon and anime: play as Sung Jinwoo, the weakest hunter who levels up without limit, and fight through story dungeons with fast, combo-based combat. Other hunters, shadow soldiers and weapons are collected through draws, and modes include story, gates, raids and time-attack trials. Regular updates follow the source story.",
+    "features": [
+      "Story mode following Sung Jinwoo's rise",
+      "Fast action combat with shadow army",
+      "Collect hunters and weapons",
+      "Raids, gates and trial modes"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Netmarble",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.netmarble.sololv",
+    "accentColor": "#4C1D95",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "afk-journey",
+    "name": "AFK Journey",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "A beautiful idle RPG in the world of Esperia",
+    "description": "AFK Journey is Farlight's idle RPG set in Esperia, the world of AFK Arena: your heroes keep fighting and earning rewards while you are away, while story exploration, seasonal content and tactical battles — where positioning and terrain matter — fill your active play. Its storybook art style and voice acting stand out in the genre. Heroes are collected through gacha, and progress is shared across devices.",
+    "features": [
+      "Idle rewards while offline",
+      "Story exploration with tactical battles",
+      "Storybook art and full voice acting",
+      "Seasonal stories and new heroes"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "FARLIGHT",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.farlightgames.igame.gp",
+    "accentColor": "#0D9488",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "reverse-1999",
+    "name": "Reverse: 1999",
+    "category": "android-games",
+    "gameCategory": "rpg-adventure",
+    "tagline": "A time-travelling story RPG with striking art",
+    "description": "Reverse: 1999 is Bluepoch's story-driven RPG: as the Timekeeper Vertin, you recruit Arcanists from different eras of the 20th century and fight turn-based card-influenced battles while a mysterious Storm erases history. It is praised for its writing, voice acting in multiple languages and distinctive art blending real historical settings with magic. Characters are obtained through gacha banners.",
+    "features": [
+      "Acclaimed time-travel story",
+      "Turn-based battles with incantation cards",
+      "Striking art across historical eras",
+      "Full English and Japanese voice acting"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Bluepoch Co.,Ltd.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999",
+    "accentColor": "#7C2D12",
+    "featured": false,
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "geometry-dash",
+    "name": "Geometry Dash",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "The rhythm platformer that tests your patience",
+    "description": "Geometry Dash is RobTop's rhythm-based platformer: tap to jump and fly a cube through spike-filled levels synced to electronic music, dying and restarting instantly until every obstacle is memorised. It includes a level editor and millions of community-made levels, plus icons and ships to unlock. This is the full paid version with no ads; a free Lite version also exists.",
+    "features": [
+      "Rhythm platforming with instant restarts",
+      "Level editor and millions of user levels",
+      "Practice mode with checkpoints",
+      "No ads in the full version"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "RobTop Games",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump",
+    "accentColor": "#2563EB",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$3.99",
+    "priceUrl": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump"
+  },
+  {
+    "slug": "terraria-android",
+    "name": "Terraria",
+    "category": "android-games",
+    "gameCategory": "strategy-sandbox",
+    "tagline": "The full 2D sandbox adventure on Android",
+    "description": "Terraria on Android is the complete 2D sandbox adventure: dig, build and fight through a procedurally generated world, crafting hundreds of items and facing a long ladder of bosses up to the Moon Lord. The mobile version has been rebuilt with touch controls, a customisable interface and full content parity, including multiplayer for up to eight players. One purchase, no ads.",
+    "features": [
+      "Fully destructible generated worlds",
+      "30+ bosses and hundreds of items",
+      "Online multiplayer for up to 8",
+      "Rebuilt touch controls and UI"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "505 Games Srl",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.and.games505.TerrariaPaid",
+    "accentColor": "#5A8F3C",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$4.99",
+    "priceUrl": "https://play.google.com/store/apps/details?id=com.and.games505.TerrariaPaid"
+  },
+  {
+    "slug": "dead-cells",
+    "name": "Dead Cells",
+    "category": "android-games",
+    "gameCategory": "action",
+    "tagline": "The award-winning roguevania, faithfully ported",
+    "description": "Dead Cells is Playdigious' mobile port of Motion Twin's roguevania: explore a shifting castle, fight with dozens of weapons and mutations, and die repeatedly — each run unlocking new blueprints and paths. The port includes the DLC content, customisable touch controls and controller support, with an auto-hit mode for accessibility. One purchase with no ads or free-to-play mechanics.",
+    "features": [
+      "Roguelite runs with permanent unlocks",
+      "Dozens of weapons, skills and mutations",
+      "DLC content included",
+      "Controller support and auto-hit mode"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Playdigious",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile",
+    "accentColor": "#9333EA",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$8.99",
+    "priceUrl": "https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile"
+  },
+  {
+    "slug": "slay-the-spire",
+    "name": "Slay the Spire",
+    "category": "android-games",
+    "gameCategory": "moba-strategy",
+    "tagline": "The deck-building roguelike that started a genre",
+    "description": "Slay the Spire is Mega Crit's single-player deck-building roguelike: climb a shifting spire, fight monsters with a hand of cards, and build a deck run by run from hundreds of cards and relics with powerful synergies. Four characters with distinct card pools and a daily climb mode give it huge replay value. The Android version is the complete game in one purchase.",
+    "features": [
+      "Deck-building with hundreds of cards",
+      "Four characters with unique pools",
+      "Relics and events reshape every run",
+      "Complete game, one purchase"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Balor Games",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.humble.SlayTheSpire",
+    "accentColor": "#7F1D1D",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$9.99",
+    "priceUrl": "https://play.google.com/store/apps/details?id=com.humble.SlayTheSpire"
+  },
+  {
+    "slug": "monument-valley",
+    "name": "Monument Valley",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "Impossible architecture, beautifully puzzled",
+    "description": "Monument Valley is ustwo's celebrated puzzle game: guide Princess Ida through monuments of impossible geometry, rotating and sliding structures inspired by M.C. Escher to reveal hidden paths. Each chapter is a short, meditative puzzle with a distinctive art style and ambient sound. This listing is the original game; its sequel is sold separately.",
+    "features": [
+      "Impossible-geometry puzzles",
+      "Award-winning art and sound design",
+      "Short, meditative chapters",
+      "No ads or in-app purchases"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "ustwo games",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.ustwo.monumentvalley",
+    "accentColor": "#DB2777",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$3.99",
+    "priceUrl": "https://play.google.com/store/apps/details?id=com.ustwo.monumentvalley"
+  },
+  {
+    "slug": "papers-please",
+    "name": "Papers, Please",
+    "category": "android-games",
+    "gameCategory": "casual-puzzle",
+    "tagline": "Glory to Arstotzka: the dystopian document thriller",
+    "description": "Papers, Please is Lucas Pope's acclaimed puzzle simulation: work as an immigration inspector on the border of fictional Arstotzka, checking passports and documents against ever-changing rules while deciding who enters — and how to feed your family on your wages. Its story unfolds through the people at your window across 31 days, with 20 possible endings. The Android version is the full game, adapted for touch.",
+    "features": [
+      "Document-checking gameplay with moral choices",
+      "Branching story with 20 endings",
+      "Full campaign across 31 days",
+      "Touch-adapted interface"
+    ],
+    "license": "Paid",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "3909",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.llc3909.papersplease",
+    "accentColor": "#57534E",
+    "featured": false,
+    "added": "2026-12-04",
+    "price": "$4.99",
+    "priceUrl": "https://play.google.com/store/apps/details?id=com.llc3909.papersplease"
+  }
+]

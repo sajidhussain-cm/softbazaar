@@ -263,11 +263,10 @@ export default async function HomePage() {
   // games are filtered out of every shelf and count here and live behind
   // the type switch, with one curated shelf below pointing at /games.
   const pc = all.filter((e) => isPcEntry(e) && !isGameEntry(e));
-  const androidCount = all.filter(isAndroidEntry).length;
   const pcGames = all.filter(isPcGame);
   const topGames = [
-    "fortnite", "counter-strike-2", "minecraft", "valorant",
-    "grand-theft-auto-v", "roblox", "apex-legends", "elden-ring",
+    "fortnite", "grand-theft-auto-v", "minecraft", "the-witcher-3-wild-hunt",
+    "counter-strike-2", "valorant", "halo-infinite", "elden-ring",
   ].map((slug) => pcGames.find((g) => g.slug === slug)).filter(Boolean);
   const pcCategories = CATEGORIES.filter(
     (c) => !["android-apps", "pc-games", "android-games"].includes(c.slug)
@@ -285,7 +284,6 @@ export default async function HomePage() {
       <section className="hero">
         <div className="wrap hero-inner">
           <PlatformSwitch active="pc" />
-          <div><TypeSwitch active="software" softwareHref="/" gamesHref="/games" /></div>
           <p className="hero-eyebrow">The software store for PC</p>
           <h1>
             Software for your PC.<br />
@@ -301,11 +299,10 @@ export default async function HomePage() {
           <div className="hero-search">
             <SearchBox />
           </div>
-          <div className="hero-stats">
-            <span><strong>{pc.length}</strong> PC titles — free &amp; paid</span>
-            <span><strong>{pcCategories.length}</strong> categories</span>
-            <span><strong>{androidCount}</strong> Android apps in their own store</span>
-          </div>
+          {/* The type switch sits directly under the search bar, in the
+              spot the counts line used to occupy (owner, 2026-12-04:
+              the counts line goes, the switch moves down here). */}
+          <div><TypeSwitch active="software" softwareHref="/" gamesHref="/games" /></div>
         </div>
 
         {trending.length ? (
