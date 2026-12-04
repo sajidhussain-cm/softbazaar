@@ -8,11 +8,12 @@ import PickRail from "../../components/PickRail";
 import PlatformSwitch from "../../components/PlatformSwitch";
 import TypeSwitch from "../../components/TypeSwitch";
 import TrendingTape from "../../components/TrendingTape";
+import HeroVideo from "../../components/HeroVideo";
 import AdSlot from "../../components/AdSlot";
 import ContactBand from "../../components/ContactBand";
 import NewsletterForm from "../../components/NewsletterForm";
 import SoftwareCard from "../../components/SoftwareCard";
-import { CATEGORIES } from "../../lib/categories";
+import { pcCategoriesInShelfOrder } from "../../lib/categories";
 import { isAndroidEntry, isPcEntry } from "../../lib/android-categories";
 import { isGameEntry, isPcGame } from "../../lib/game-categories";
 import { getActiveSoftware, getFeatured, getTrending, pickNewlyAdded } from "../../lib/software";
@@ -216,9 +217,11 @@ export default async function HomePage() {
     "fortnite", "grand-theft-auto-v", "minecraft", "the-witcher-3-wild-hunt",
     "counter-strike-2", "valorant", "halo-infinite", "elden-ring",
   ].map((slug) => pcGames.find((g) => g.slug === slug)).filter(Boolean);
-  const pcCategories = CATEGORIES.filter(
-    (c) => !["android-apps", "pc-games", "android-games"].includes(c.slug)
-  );
+  // Shelf order is the famous-first display order (owner, 2026-12-04):
+  // the shelves a visitor scrolls through open with Video Editing and
+  // Development, and Browsers — the shelf everyone already has — sits
+  // down the page with the chip rail in the same sequence.
+  const pcCategories = pcCategoriesInShelfOrder();
   const featured = (await getFeatured()).filter((e) => isPcEntry(e) && !isGameEntry(e));
   const trending = (await getTrending()).filter((e) => isPcEntry(e) && !isGameEntry(e));
   const newlyAdded = pickNewlyAdded(pc);
@@ -230,6 +233,11 @@ export default async function HomePage() {
   return (
     <>
       <section className="hero">
+        {/* The promo video lives only in this hero's top band and
+            fades into the Sky wash below the headline (owner,
+            2026-12-04). Removing this line (and the .hero-video CSS)
+            restores the plain-gradient hero exactly. */}
+        <HeroVideo />
         <div className="wrap hero-inner">
           <PlatformSwitch active="pc" />
           <p className="hero-eyebrow">The software store for PC</p>

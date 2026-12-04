@@ -135,6 +135,22 @@ Wikimedia → GitHub → favicon service), stored locally in `public/icons/`.
   (Featured titles first — owner-controlled in /admin/software — then
   well-known fillers); /android runs the same tape over
   `getTrendingAndroid()`.
+  **Hero promo video** (owner-approved, 2026-12-04; homepage hero
+  only): the site's 28s promo (`public/videos/hero-promo.mp4`, CRF-28
+  re-encode of the approved cut) plays behind the switch, eyebrow and
+  headline inside a 352px top band (292px mobile) and dissolves into
+  the Sky wash below the headline via a CSS mask (solid to 52%,
+  transparent at 88%) plus a pale Sky veil, so the lower hero reads
+  exactly like the plain-gradient hero. Poster = the video's opening
+  frame; reduced-motion visitors get the still frame, never motion.
+  One-line revert: remove `<HeroVideo />` from the homepage.
+  **Shelf order — famous first** (owner, 2026-12-04): homepage
+  shelves and the chip rail share `PC_SHELF_ORDER` (Video Editing →
+  Programming → Photo & Design → … → Browsers 11th → Gaming last);
+  /android shelves and its rail share `ANDROID_SHELF_ORDER`
+  (Communication → Social → Finance → … → Browsers & App Stores
+  last). The canonical category arrays keep their order for footer,
+  sitemap, admin and filters — the reorder is display-only.
 - **Featured shelf — the Pick Rail** (owner pick F2, 2026-12-02): one
   horizontal scroll-snap rail of rich vertical cards (64px tile, name,
   two-line tagline, license badge, pill action) with edge fades and

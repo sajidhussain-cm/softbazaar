@@ -877,3 +877,31 @@ two of its three items were over-applied:
   features 53/53, games 71/71, platform-split 37/37, expansion 40/40,
   retest 29/29, deals 23/23, gateway 21/21, e2e 12/12. Full report:
   ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-badge-fix.md
+
+## Addendum — Hero promo video + famous-first shelf order (2026-12-04)
+
+The approved promo video now plays in the homepage hero's top band
+only (352px desktop / 292px mobile), behind the switch, eyebrow and
+headline, dissolving into the Sky wash below the "Straight from the
+developer" line via a CSS mask (solid to 52%, transparent at 88%)
+plus a pale Sky veil; poster = the opening frame; reduced-motion
+visitors get the still. The file shipped is a CRF-28 re-encode of the
+approved cut: 4.14 MB → 2.40 MB at the same 720p, frame-compared
+against the original (no visible loss under the veil). Other heroes
+(/android, /games, /android/games) stay plain. Revert is one line:
+remove `<HeroVideo />` from app/(store)/page.js.
+
+Shelf order is now famous-first on both storefronts, display-only:
+homepage shelves + chip rail share PC_SHELF_ORDER from
+lib/categories.js (Video Editing first, Browsers 11th, Gaming last;
+Browser Extensions rides behind Browsers); /android shelves + rail
+share ANDROID_SHELF_ORDER from lib/android-categories.js
+(Communication first, Browsers & App Stores last). Canonical category
+arrays, slugs, footer, sitemap, admin and filters are untouched.
+
+Tests (actual): unit 20,599/0 (6 new guards); new e2e-hero-video
+22/22 (video present/playing/masked on home only, band heights,
+reduced-motion still, exact shelf + rail sequences on both
+storefronts, 0px overflow); all 13 pre-existing e2e suites green with
+zero expectation changes. Full report:
+~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-hero-video.md

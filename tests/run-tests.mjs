@@ -242,6 +242,54 @@ check("chip rail carries the #categories anchor",
   srcOf("components/ChipRail.js").includes('id="categories"') &&
   srcOf("components/Header.js").includes('href="/#categories"'));
 
+// ── Hero video + famous-first shelves (owner, 2026-12-04) ───────────
+// The promo plays only in the homepage hero's top band and dissolves
+// into the Sky wash below the headline (mask + veil in globals.css);
+// the other storefronts' heroes stay plain. Shelves and the chip rail
+// share one famous-first display order per platform, read from the
+// lib helpers — Browsers no longer opens either surface, and the
+// canonical category lists keep their own order everywhere else.
+const heroVideoSrc = srcOf("components/HeroVideo.js");
+check("hero video: homepage-only player, approved file + treatment",
+  homeSrc.includes("<HeroVideo />") &&
+  !srcOf("app/(store)/android/page.js").includes("HeroVideo") &&
+  !srcOf("app/(store)/games/page.js").includes("HeroVideo") &&
+  !srcOf("app/(store)/android/games/page.js").includes("HeroVideo") &&
+  heroVideoSrc.includes('src="/videos/hero-promo.mp4"') &&
+  heroVideoSrc.includes('poster="/videos/hero-promo-poster.jpg"') &&
+  heroVideoSrc.includes("autoPlay") && heroVideoSrc.includes("muted") &&
+  heroVideoSrc.includes("loop") && heroVideoSrc.includes("playsInline") &&
+  existsSync(path.join(root, "public/videos/hero-promo.mp4")) &&
+  existsSync(path.join(root, "public/videos/hero-promo-poster.jpg")));
+check("hero video CSS: top band, mask fade, veil, reduced-motion still",
+  /\.hero-video \{[^}]*position: absolute/.test(gcss) &&
+  /\.hero-video \{[^}]*mask-image: linear-gradient\(180deg, #000 0, #000 52%, transparent 88%\)/.test(gcss) &&
+  gcss.includes(".hero-video-veil") &&
+  /@media \(prefers-reduced-motion: reduce\) \{\s*\.hero-video-el \{ display: none; \}/.test(gcss));
+{
+  const { PC_SHELF_ORDER, pcCategoriesInShelfOrder, CATEGORIES: cats } =
+    await import("../lib/categories.js");
+  const { ANDROID_SHELF_ORDER, androidCategoriesInShelfOrder } =
+    await import("../lib/android-categories.js");
+  const pcOrder = pcCategoriesInShelfOrder().map((c) => c.slug);
+  const androidOrder = androidCategoriesInShelfOrder().map((c) => c.slug);
+  check("PC shelf order is the famous-first sequence, complete",
+    JSON.stringify(pcOrder) === JSON.stringify(PC_SHELF_ORDER) &&
+    pcOrder.length === 16 && pcOrder[0] === "video-editing" &&
+    pcOrder.indexOf("browsers") > pcOrder.indexOf("pdf-tools"));
+  check("Android shelf order is the famous-first sequence, complete",
+    JSON.stringify(androidOrder) === JSON.stringify(ANDROID_SHELF_ORDER) &&
+    androidOrder.length === 12 && androidOrder[0] === "communication" &&
+    androidOrder[androidOrder.length - 1] === "browsers-stores");
+  check("canonical category lists keep their own order (display-only change)",
+    cats[0].slug === "browsers");
+  check("rail and shelves read the shared display order",
+    srcOf("components/ChipRail.js").includes("pcCategoriesInShelfOrder()") &&
+    srcOf("components/ChipRail.js").includes("androidCategoriesInShelfOrder()") &&
+    homeSrc.includes("pcCategoriesInShelfOrder()") &&
+    srcOf("app/(store)/android/page.js").includes("androidCategoriesInShelfOrder()"));
+}
+
 // ── Release guards (download gateway + direct-file audit, 2026-12-02) ──
 // Free titles download through SoftBazaar's own /get/<slug> gateway; paid
 // titles keep honest "Get from official site" buttons. The audit TSV is

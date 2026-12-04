@@ -155,6 +155,45 @@ img { max-width: 100%; }
 .hero-search .search-box button { padding: 11px 24px; font-size: 15px; }
 .hero-search .search-box input { font-size: 15.5px; }
 
+/* ── Hero promo video (owner-approved, 2026-12-04) ── */
+/* The promo plays ONLY in the top band of the homepage hero, behind
+   the platform switch, eyebrow and headline — never down the page.
+   The wrapper is as tall as that band, and a mask dissolves it into
+   the Sky wash exactly where the plain gradient used to melt: fully
+   present over the headline, fully gone below the "Straight from the
+   developer" line, so the sub-paragraph and everything under it sit
+   on the same white as before. A pale Sky veil rides over the frames
+   so the headline's contrast feels identical to the gradient hero.
+   The still frame (.hero-video-img, the video's poster) is the
+   reduced-motion show. Revert = delete this block, the <HeroVideo />
+   line in app/(store)/page.js and public/videos/. */
+.hero-video {
+  position: absolute; top: 0; left: 0; right: 0; height: 352px;
+  overflow: hidden; pointer-events: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 0, #000 52%, transparent 88%);
+  mask-image: linear-gradient(180deg, #000 0, #000 52%, transparent 88%);
+}
+.hero-video-el, .hero-video-img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center 32%;
+}
+.hero-video-img { display: none; }
+.hero-video-veil {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg,
+    rgba(220, 238, 255, .55) 0,
+    rgba(233, 243, 252, .66) 55%,
+    rgba(255, 255, 255, .9) 100%);
+}
+.hero-inner { position: relative; z-index: 1; }
+@media (max-width: 640px) {
+  .hero-video { height: 292px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-video-el { display: none; }
+  .hero-video-img { display: block; }
+}
+
 /* ── Platform switch (platform split, 2026-12-04) ── */
 /* The segmented control that keeps the two storefronts apart: a pale
    track, the active side a solid ink pill. Sits in the hero of both

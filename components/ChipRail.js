@@ -2,36 +2,18 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { CATEGORIES } from "../lib/categories";
-import { ANDROID_CATEGORIES } from "../lib/android-categories";
+import { pcCategoriesInShelfOrder } from "../lib/categories";
+import { androidCategoriesInShelfOrder } from "../lib/android-categories";
 import { ANDROID_GAME_CATEGORIES, PC_GAME_CATEGORIES } from "../lib/game-categories";
 
-// Rail display order (owner decision, 2026-12-02): the shelves people
-// actually come for first — video editing, development, design — and
-// Browsers last, since everyone already has one. This orders ONLY the
-// chip rail; lib/categories.js keeps the canonical list for the rest
-// of the site (footer, sitemap, shelves).
-const RAIL_ORDER = [
-  "video-editing",
-  "programming-development",
-  "photo-design",
-  "office-productivity",
-  "screen-recording-streaming",
-  "gaming",
-  "pdf-tools",
-  "security-antivirus",
-  "communication",
-  "system-utilities",
-  "audio-music",
-  "media-players",
-  "browser-extensions",
-  "download-internet",
-  "cloud-backup",
-  "browsers",
-];
-const railCategories = RAIL_ORDER.map((slug) =>
-  CATEGORIES.find((c) => c.slug === slug)
-).filter(Boolean);
+// Rail display order = the famous-first shelf order (owner,
+// 2026-12-04): the rail and the homepage shelves read the SAME
+// sequence from lib/categories.js, so the chips a visitor sees are
+// the shelves in the order they will meet them — Video Editing first,
+// Browsers down the line. The canonical CATEGORIES list keeps its own
+// order for the rest of the site (footer, sitemap, admin).
+const railCategories = pcCategoriesInShelfOrder();
+const androidRailCategories = androidCategoriesInShelfOrder();
 
 // The category chip rail. Platform split (2026-12-04): the rail shows
 // the shelves of the storefront the visitor is standing in — PC
@@ -84,7 +66,7 @@ export default function ChipRail() {
       active = pathname.split("/")[3] || null;
   } else if (onAndroid) {
     firstChip = { href: "/android", label: "All Android apps" };
-    chips = ANDROID_CATEGORIES.map((c) => ({
+    chips = androidRailCategories.map((c) => ({
       slug: c.slug,
       name: c.name,
       href: `/android/category/${c.slug}`,

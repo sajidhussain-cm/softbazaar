@@ -6,7 +6,7 @@ import TypeSwitch from "../../../components/TypeSwitch";
 import TrendingTape from "../../../components/TrendingTape";
 import AdSlot from "../../../components/AdSlot";
 import ContactBand from "../../../components/ContactBand";
-import { ANDROID_CATEGORIES, isAndroidEntry, isPcEntry } from "../../../lib/android-categories";
+import { androidCategoriesInShelfOrder, isAndroidEntry, isPcEntry } from "../../../lib/android-categories";
 import { isAndroidGame, isGameEntry } from "../../../lib/game-categories";
 import { getActiveSoftware, getTrendingAndroid } from "../../../lib/software";
 import { getSettings } from "../../../lib/settings";
@@ -48,7 +48,9 @@ export default async function AndroidPage() {
     "pubg-mobile", "mobile-legends-bang-bang", "honor-of-kings", "free-fire-max",
     "call-of-duty-mobile", "roblox-android", "minecraft-android", "brawl-stars",
   ].map((slug) => androidGames.find((g) => g.slug === slug)).filter(Boolean);
-  const shelves = ANDROID_CATEGORIES.map((c) => ({
+  // Famous-first display order (owner, 2026-12-04) — the same
+  // sequence the chip rail shows on this storefront.
+  const shelves = androidCategoriesInShelfOrder().map((c) => ({
     cat: c,
     entries: apps.filter((s) => s.androidCategory === c.slug),
   })).filter((s) => s.entries.length);
