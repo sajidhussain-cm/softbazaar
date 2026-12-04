@@ -5,8 +5,8 @@ Checks the 2026-12-02 paid integration: 22 honestly-labelled paid titles
 live alongside the free ones — paid badges on cards and detail pages, the
 plain paid note by the download button, no counts announced in the
 header or hero (owner removed the pill and the counts line, 2026-12-04),
-the trending chart carrying the top 5 of the trending set,
-alias search (excel / ms office / photoshop / idm), the sitemap
+the trending row carrying the newly featured famous
+names, alias search (excel / ms office / photoshop / idm), the sitemap
 grown by 22, and zero console errors / 0px overflow at 1440 + 390.
 Screenshots land in screenshots/. Run with the Vibe Builder venv python.
 """
@@ -43,17 +43,10 @@ with sync_playwright() as pw:
     check("home H1 no longer claims free software", "Free software for your PC" not in content)
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
-    # Trending chart (owner, 2026-12-04): the tape is gone; the chart
-    # shows the top 5 of the same trending set, ranked 1-5. Microsoft
-    # 365 and Photoshop stay Featured (they ride the pick rail below),
-    # but a top-5 chart no longer carries the whole featured set.
-    check("trending chart shows exactly five ranked titles",
-          page.locator(".trend-chart .trend-item").count() == 5,
-          f"{page.locator('.trend-chart .trend-item').count()} items")
-    check("trending chart ranks read 1 to 5",
-          page.locator(".trend-chart .trend-rank").all_inner_texts() == ["1", "2", "3", "4", "5"],
-          str(page.locator(".trend-chart .trend-rank").all_inner_texts()))
-    check("no ticker tape left on the homepage", page.locator(".tape-track").count() == 0)
+    # Trending tape: the two newly featured famous names ride the ticker.
+    check("trending tape carries Microsoft 365", page.locator(".tape-track a[href='/software/microsoft-365']").count() >= 1)
+    check("trending tape carries Adobe Photoshop", page.locator(".tape-track a[href='/software/adobe-photoshop']").count() >= 1)
+    check("no static trending chart on the homepage", page.locator(".trend-chart").count() == 0)
     # Featured shelf rows show the trial badge family, not a free badge.
     check("featured pick badge for Microsoft 365 is the trial badge",
           page.locator("#featured .pick .badge.trial", has_text="Paid · Free Trial").count() >= 1)

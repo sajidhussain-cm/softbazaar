@@ -853,3 +853,27 @@ else from the preview was taken):
   deals 23, expansion 40, features 53, games 71, gateway 21,
   platform-split 37, retest 29, e2e 12). Full report:
   ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-badges-trending.md
+
+## Addendum — Badge correction + ticker tape restored (2026-12-04)
+
+Owner correction to the addendum above, implemented the same day —
+two of its three items were over-applied:
+- **Licence badges reverted.** The solid green badge is gone. Every
+  licence label is back to its original styling (Open Source soft
+  green tint, Free version tangerine tint, Paid ink, trial outline);
+  the ONLY change is that the label whose text is exactly "Free"
+  prints its text in green (`.badge.freetext { color: var(--good) }`
+  — colour only, no fill, no shape change), via the shared
+  LicenseBadge, so every surface agrees.
+- **Ticker Tape restored.** The static Trending chart is retired
+  again. The T5 tape (markup, CSS and 46s sideways loop restored
+  verbatim) is back on the homepage via the shared
+  components/TrendingTape.js, and /android now runs the same moving
+  tape over getTrendingAndroid() (its five apps repeat inside the
+  track so the loop stays seamless). The NEW pill is unchanged.
+- Tests: unit 20,593/0; e2e-badges-trending rewritten for the
+  corrected behaviour 35/35 (computed styles + measurable slide on
+  both tapes); paid 38/38, sticky 15/15, sections 29/29, sky 35/35,
+  features 53/53, games 71/71, platform-split 37/37, expansion 40/40,
+  retest 29/29, deals 23/23, gateway 21/21, e2e 12/12. Full report:
+  ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-badge-fix.md

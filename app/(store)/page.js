@@ -7,7 +7,7 @@ import CardGrid from "../../components/CardGrid";
 import PickRail from "../../components/PickRail";
 import PlatformSwitch from "../../components/PlatformSwitch";
 import TypeSwitch from "../../components/TypeSwitch";
-import TrendingChart from "../../components/TrendingChart";
+import TrendingTape from "../../components/TrendingTape";
 import AdSlot from "../../components/AdSlot";
 import ContactBand from "../../components/ContactBand";
 import NewsletterForm from "../../components/NewsletterForm";
@@ -254,8 +254,8 @@ export default async function HomePage() {
         </div>
 
         {trending.length ? (
-          <TrendingChart
-            entries={trending.slice(0, 5)}
+          <TrendingTape
+            entries={trending}
             siteName={settings.siteName}
             label="Trending software"
           />

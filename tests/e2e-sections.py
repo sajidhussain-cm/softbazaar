@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""SoftBazaar sections release gate (owner picks F2 + shelves
-removal, 2026-12-02; trending chart, 2026-12-04) — Playwright,
-headless Chromium against the production server on :3100.
+"""SoftBazaar sections release gate (owner picks T5 + F2 + shelves
+removal, 2026-12-02) — Playwright, headless Chromium against the
+production server on :3100.
 
 Verifies:
-- Trending is the ranked chart (owner, 2026-12-04 — the T5 Ticker
-  Tape is retired): one compact band with 3px double rules, exactly
-  five titles ranked 1-5 with the app NAME printed beside each tile,
-  and the band measurably does NOT move
+- Trending is the T5 Ticker Tape (restored 2026-12-04 at the owner's
+  word): one slim strip with 3px double rules, the trending set twice
+  (20 x 2 ticks) with the app NAME printed beside each tile, tangerine
+  dot separators, and the tape measurably sliding sideways
 - Featured is the F2 Pick Rail: every featured title is a pick card in
   one horizontal scroll-snap rail; the arrows page it; mouse drag
   scrolls it; free picks say "Download" via /get/<slug>, paid picks
@@ -15,7 +15,7 @@ Verifies:
 - "Browse the shelves" is gone from the homepage, and the header
   Categories link lands on the chip rail (id="categories"), no dead
   anchor
-- reduced motion keeps the full chart and stills the NEW badge shine
+- reduced motion keeps the full tape and stills the NEW badge shine
 - 0px overflow and zero console/page errors at 1440 + 390
 Screenshots land in screenshots/ with the sections- prefix.
 Run with the Vibe Builder venv python.
@@ -52,42 +52,37 @@ with sync_playwright() as pw:
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
 
-    # ── Trending chart (owner, 2026-12-04 — replaces the T5 tape) ──
-    check("trending chart present", page.locator(".trend-chart").count() == 1)
-    check("no ticker tape left on the homepage", page.locator(".tape-track").count() == 0)
-    check("trending label rides above the chart",
-          "Trending on SoftBazaar" in page.locator(".trend-label").inner_text())
+    # ── Ticker Tape ───────────────────────────────────────────────
+    check("ticker tape strip present", page.locator(".tape-strip").count() == 1)
+    check("no static trending chart on the homepage", page.locator(".trend-chart").count() == 0)
+    check("trending label rides at the tape's start",
+          "Trending on SoftBazaar" in page.locator(".tape-label").inner_text())
     border = page.evaluate("""() => {
-      const s = getComputedStyle(document.querySelector('.trend-chart'));
+      const s = getComputedStyle(document.querySelector('.tape-strip'));
       return { w: s.borderTopWidth, style: s.borderTopStyle };
     }""")
-    check("chart band keeps the thin double rules", border["w"] == "3px" and border["style"] == "double", str(border))
-    items = page.locator(".trend-chart .trend-item")
-    check("chart holds exactly five titles", items.count() == 5, f"{items.count()}")
-    item_info = items.evaluate_all("""els => els.map(e => {
-      const a = e.querySelector('a.trend-link');
-      return {
-        rank: (e.querySelector('.trend-rank') || {}).textContent || '',
-        href: a ? a.getAttribute('href') : '',
-        name: (e.querySelector('.trend-name') || {}).textContent || '',
-        tile: e.querySelector('.tile') ? e.querySelector('.tile').getBoundingClientRect().width : 0,
-      };
-    })""")
-    check("chart ranks read 1 to 5",
-          [t["rank"].strip() for t in item_info] == ["1", "2", "3", "4", "5"],
-          str([t["rank"] for t in item_info]))
-    check("every chart item links to its title page",
-          all(t["href"] and t["href"].startswith("/software/") for t in item_info), str(item_info[:2]))
-    check("every chart item prints the app name beside the tile",
-          all(t["name"].strip() for t in item_info), str([t["name"] for t in item_info[:3]]))
-    check("chart tiles are the small 38px size",
-          all(36 <= t["tile"] <= 40 for t in item_info), f"first={item_info[0]['tile']:.0f}px")
-    b1 = items.first.bounding_box()
+    check("tape strip has thin double rules", border["w"] == "3px" and border["style"] == "double", str(border))
+    ticks = page.locator(".tape-track .tick")
+    check("tape holds the trending set twice (20 x 2)", ticks.count() == 40, f"{ticks.count()}")
+    tick_info = ticks.evaluate_all("""els => els.slice(0, 20).map(e => ({
+      href: e.getAttribute('href'),
+      name: (e.querySelector('.tick-name') || {}).textContent || '',
+      tile: e.querySelector('.tile') ? e.querySelector('.tile').getBoundingClientRect().width : 0,
+    }))""")
+    check("every tick links to its title page",
+          all(t["href"] and t["href"].startswith("/software/") for t in tick_info), str(tick_info[:2]))
+    check("every tick prints the app name beside the tile",
+          all(t["name"].strip() for t in tick_info), str([t["name"] for t in tick_info[:3]]))
+    check("tape tiles are the small 38px size",
+          all(36 <= t["tile"] <= 40 for t in tick_info), f"first={tick_info[0]['tile']:.0f}px")
+    dots = page.locator(".tape-track .tick-dot").count()
+    check("tangerine dot separators between ticks", dots == 40, f"{dots}")
+    b1 = ticks.first.bounding_box()
     page.wait_for_timeout(1200)
-    b2 = items.first.bounding_box()
-    moved = abs((b1["x"] - b2["x"]) if b1 and b2 else 999)
-    check("chart is static (nothing slides)", moved == 0, f"moved {moved:.0f}px in 1.2s")
-    page.locator(".trend-zone").screenshot(path=f"{SHOTS}/sections-trending-chart-1440.png")
+    b2 = ticks.first.bounding_box()
+    moved = (b1["x"] - b2["x"]) if b1 and b2 else 0
+    check("tape is measurably sliding", moved > 10, f"moved {moved:.0f}px in 1.2s")
+    page.locator(".tape-zone").screenshot(path=f"{SHOTS}/sections-tape-1440.png")
     page.screenshot(path=f"{SHOTS}/sections-home-top-1440.png")
 
     # ── Pick Rail ─────────────────────────────────────────────────
@@ -156,14 +151,14 @@ with sync_playwright() as pw:
 
     page.screenshot(path=f"{SHOTS}/sections-home-full-1440.png", full_page=True)
 
-    # ── Reduced motion: chart complete, NEW shine stilled ─────────
+    # ── Reduced motion: tape complete, NEW shine stilled ──────────
     ctx = browser.new_context(viewport={"width": 1440, "height": 900}, reduced_motion="reduce")
     rm = ctx.new_page()
     watch(rm)
     rm.goto(BASE + "/", wait_until="networkidle")
     rm.wait_for_timeout(400)
-    check("reduced motion: chart still shows all five titles",
-          rm.locator(".trend-chart .trend-item").count() == 5)
+    check("reduced motion: tape still shows the full set twice",
+          rm.locator(".tape-track .tick").count() == 40)
     anim = rm.evaluate("""() => {
       const el = document.querySelector('.badge-new');
       return el ? getComputedStyle(el, '::after').animationName : 'missing';
@@ -178,7 +173,7 @@ with sync_playwright() as pw:
     mob.wait_for_timeout(500)
     mo = mob.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 390 overflow 0px", mo == 0, f"{mo}px")
-    check("mobile chart holds all five titles", mob.locator(".trend-chart .trend-item").count() == 5)
+    check("mobile tape holds the trending set twice", mob.locator(".tape-track .tick").count() == 40)
     check("mobile pick rail present", mob.locator("#featured .pick").count() == n_label)
     mob.screenshot(path=f"{SHOTS}/sections-home-390.png")
 

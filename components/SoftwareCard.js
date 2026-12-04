@@ -10,11 +10,12 @@ export function isPaidLicense(license) {
 }
 
 export function LicenseBadge({ license }) {
-  // Free licences wear a solid green badge — white on the site's green
-  // (owner, 2026-12-04: "Free" must read green, not colourless). Paid
-  // titles get solid/outline ink badges (see DESIGN.md) — visually a
-  // different family from the green free badges, so a paid title can
-  // never be mistaken for a free one at a glance.
+  // Paid titles get solid/outline ink badges (see DESIGN.md) — visually
+  // a different family from the soft-tinted free badges, so a paid title
+  // can never be mistaken for a free one at a glance. The one tweak on
+  // the original family (owner correction, 2026-12-04): the label whose
+  // text is exactly "Free" prints its TEXT in green — colour only, no
+  // fill, no shape change; every other label is untouched.
   const cls =
     license === "Open Source"
       ? "badge oss"
@@ -24,7 +25,9 @@ export function LicenseBadge({ license }) {
           ? "badge paid"
           : license === "Paid · Free Trial"
             ? "badge trial"
-            : "badge free";
+            : license === "Free"
+              ? "badge freetext"
+              : "badge";
   return <span className={cls}>{license}</span>;
 }
 

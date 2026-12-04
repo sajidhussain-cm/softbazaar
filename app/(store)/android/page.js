@@ -3,7 +3,7 @@ import SearchBox from "../../../components/SearchBox";
 import CardGrid from "../../../components/CardGrid";
 import PlatformSwitch from "../../../components/PlatformSwitch";
 import TypeSwitch from "../../../components/TypeSwitch";
-import TrendingChart from "../../../components/TrendingChart";
+import TrendingTape from "../../../components/TrendingTape";
 import AdSlot from "../../../components/AdSlot";
 import ContactBand from "../../../components/ContactBand";
 import { ANDROID_CATEGORIES, isAndroidEntry, isPcEntry } from "../../../lib/android-categories";
@@ -79,7 +79,7 @@ export default async function AndroidPage() {
         </div>
 
         {trending.length ? (
-          <TrendingChart
+          <TrendingTape
             entries={trending}
             siteName={settings.siteName}
             label="Trending Android apps"

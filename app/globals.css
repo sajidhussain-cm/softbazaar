@@ -193,14 +193,16 @@ img { max-width: 100%; }
 }
 .search-group-head .count { color: var(--ink-faint); font-size: 13.5px; font-weight: 600; }
 
-/* ── Trending chart (owner pick, 2026-12-04 — replaces the T5 tape) ── */
-/* The trending set as a ranked chart: a slim band under the hero with
-   thin double rules top and bottom, big rank numbers 1–5 and exactly
-   five titles in one row. The row wraps into stacked rows on small
-   screens, but the band never scrolls, slides or loads in — it is
-   fully present in the first paint. */
-.trend-zone { margin: 28px 0 42px; text-align: left; }
-.trend-label { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 9px; }
+/* ── Trending tape (owner pick T5 "Ticker Tape", 2026-12-02) ── */
+/* A slim full-bleed ticker under the hero: small tiles with the app's
+   name printed beside each one, tangerine dot separators, and thin
+   double rules top and bottom. One row, sliding sideways forever —
+   the track holds the trending set twice; translating it -50% loops
+   seamlessly. Hover or keyboard focus pauses the tape so a title can
+   be clicked. (Restored 2026-12-04 at the owner's word — the static
+   ranked chart that briefly replaced it is retired.) */
+.tape-zone { margin: 28px 0 42px; text-align: left; }
+.tape-label { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 9px; }
 .wall-title {
   font-family: var(--font-display); font-weight: 600; font-size: 14.5px;
   color: var(--ink-soft);
@@ -208,35 +210,33 @@ img { max-width: 100%; }
 }
 .wall-title .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--tang); flex: none; }
 .wall-note { font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); }
-.trend-chart {
+.tape-strip {
   border-top: 3px double var(--line-dark); border-bottom: 3px double var(--line-dark);
-  background: rgba(255, 255, 255, .45); padding: 14px 18px;
+  background: rgba(255, 255, 255, .45); padding: 9px 0;
 }
-.trend-list {
-  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 10px 20px; margin: 0; padding: 0; list-style: none;
+.tape-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
 }
-.trend-item { display: flex; align-items: center; gap: 11px; min-width: 0; }
-.trend-rank {
-  font-family: var(--font-display); font-weight: 800; font-size: 32px;
-  line-height: 1; color: var(--tang-deep); flex: none; min-width: 28px;
+.tape-track {
+  display: flex; align-items: center; width: max-content;
+  animation: mq-scroll 46s linear infinite;
 }
-.trend-link {
-  display: inline-flex; align-items: center; gap: 9px;
-  text-decoration: none; min-width: 0;
+.tape-strip:hover .tape-track,
+.tape-strip:focus-within .tape-track { animation-play-state: paused; }
+@keyframes mq-scroll { to { transform: translateX(-50%); } }
+.tick {
+  display: inline-flex; align-items: center; gap: 10px;
+  text-decoration: none; flex: none; padding: 2px 0;
 }
-.trend-link .tile.sm { width: 38px; height: 38px; font-size: 14px; border-radius: 11px; }
-.trend-name {
+.tick .tile.sm { width: 38px; height: 38px; font-size: 14px; border-radius: 11px; }
+.tick-name {
   font-family: var(--font-display); font-weight: 600; font-size: 14.5px;
-  letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  letter-spacing: -0.01em; white-space: nowrap;
 }
-.trend-link:hover .trend-name, .trend-link:focus-visible .trend-name { color: var(--tang-deep); text-decoration: underline; }
-@media (max-width: 900px) {
-  .trend-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 520px) {
-  .trend-list { grid-template-columns: minmax(0, 1fr); }
-}
+.tick:hover .tick-name, .tick:focus-visible .tick-name { color: var(--tang-deep); text-decoration: underline; }
+.tick-dot { flex: none; margin: 0 16px; color: var(--tang); font-size: 13px; }
 
 /* ── Icon tiles ───────────────────────────────── */
 .tile {
@@ -308,9 +308,11 @@ main [id] { scroll-margin-top: 84px; }
   padding: 4px 9px; border-radius: 999px; background: var(--paper-deep); color: var(--ink-soft);
   white-space: nowrap;
 }
-.badge.free { background: var(--good); color: #fff; }
-.badge.oss { background: var(--good); color: #fff; }
-.badge.freever { background: var(--good); color: #fff; }
+.badge.oss { background: #e7f3ea; color: var(--good); }
+.badge.freever { background: var(--tang-wash); color: var(--tang-deep); }
+/* "Free" prints green TEXT only (owner correction, 2026-12-04) — the
+   badge keeps the base .badge ground and shape; no fill, no border. */
+.badge.freetext { color: var(--good); }
 .badge.paid { background: var(--ink); color: #fff; }
 .badge.game { background: rgba(124, 58, 237, .13); color: #6d28d9; }
 .badge.trial { background: var(--card); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
@@ -741,6 +743,9 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
   html { scroll-behavior: auto; }
   .card, .dl-btn, .search-box button, .rail-arrow { transition: none; }
   .card:hover { transform: none; }
+  /* The trending tape stops sliding and becomes a swipeable strip. */
+  .tape-marquee { overflow-x: auto; }
+  .tape-track { animation: none; }
   /* The NEW pill's shine sweep stills. */
   .badge-new::after { animation: none; }
   .skel { animation: none; }
@@ -759,7 +764,7 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
   .header-links { display: none; }
   .hero-inner { padding-top: 36px; }
   .hero h1 { font-size: 36px; }
-  .trend-zone { margin: 24px 0 32px; }
+  .tape-zone { margin: 24px 0 32px; }
   .pick { width: 212px; padding: 16px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 12px; }
   .card { padding: 14px; }
