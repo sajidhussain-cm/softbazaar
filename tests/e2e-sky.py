@@ -54,9 +54,9 @@ with sync_playwright() as pw:
           page.locator("header input").count() == 0 and page.locator("header .search-box").count() == 0)
     nav_texts = page.locator(".header-links a").all_inner_texts()
     check("header nav links present",
-          nav_texts == ["All software", "Categories", "Featured", "Top shelves", "About"], str(nav_texts))
+          nav_texts == ["All software", "Android apps", "Categories", "Featured", "Top shelves", "About"], str(nav_texts))
     pill = page.locator(".header-pill").inner_text()
-    check("header pill shows the live title count", "260" in pill and "titles" in pill and "free" not in pill.lower(), pill.strip())
+    check("header pill shows the per-platform counts", "217" in pill and "32" in pill and "titles" in pill and "free" not in pill.lower(), pill.strip())
 
     grad = page.evaluate("getComputedStyle(document.body).backgroundImage")
     check("body ground is the sky gradient", "linear-gradient" in grad and "220,238,255" in grad.replace(" ", ""), grad[:80])
@@ -174,7 +174,7 @@ with sync_playwright() as pw:
     # ── Detail page (Lightworks): tile, sidebar slot off, no lit chip
     page.goto(BASE + "/software/lightworks", wait_until="networkidle")
     page.wait_for_timeout(400)
-    check("detail page has the honest line", "Official download from the developer" in page.content())
+    check("detail page carries the support note", "may earn a small commission" in page.content())
     ads_d = page.evaluate("document.querySelectorAll('.ad-slot, ins.adsbygoogle').length")
     check("no ad containers on detail page", ads_d == 0, f"{ads_d}")
     check("FIX B detail: no chip is lit", page.locator(".chip-rail .chip.on").count() == 0)

@@ -29,7 +29,11 @@ export default async function StoreLayout({ children }) {
       <Suspense fallback={null}>
         <NavProgress />
       </Suspense>
-      <Header siteName={settings.siteName} totalCount={all.length} />
+      <Header
+        siteName={settings.siteName}
+        pcCount={all.filter((s) => s.category !== "android-apps").length}
+        androidCount={all.filter((s) => s.category === "android-apps").length}
+      />
       <ChipRail />
       <main>{children}</main>
       <div className="wrap">

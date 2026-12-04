@@ -9,8 +9,8 @@ Verifies:
   separators, and the tape measurably slides; hover pauses it
 - Featured is the F2 Pick Rail: every featured title is a pick card in
   one horizontal scroll-snap rail; the arrows page it; mouse drag
-  scrolls it; free picks download via /get/<slug>, paid picks say
-  "Get from official site"
+  scrolls it; free picks say "Download" via /get/<slug>, paid picks
+  say "Get" and lead to the detail page
 - "Browse the shelves" is gone from the homepage, and the header
   Categories link lands on the chip rail (id="categories"), no dead
   anchor
@@ -95,12 +95,12 @@ with sync_playwright() as pw:
     btns = page.locator("#featured .pick a.dl-btn")
     labels = btns.evaluate_all("els => els.map(e => ({ href: e.getAttribute('href'), text: e.textContent.trim() }))")
     free_ok = all(b["href"].startswith("/get/")
-                  for b in labels if b["text"].startswith("Download "))
-    paid = [b for b in labels if b["text"].startswith("Get ") and "on the official site" in b["text"]]
-    paid_ok = all(b["href"].startswith("http") and "/get/" not in b["href"] for b in paid)
+                  for b in labels if b["text"] == "Download")
+    paid = [b for b in labels if b["text"] == "Get"]
+    paid_ok = all(b["href"].startswith("/software/") for b in paid)
     check("free picks download through /get/<slug>", free_ok and len(labels) - len(paid) > 0,
           f"{len(labels) - len(paid)} free buttons")
-    check("paid picks say Get <Name> and link straight out",
+    check("paid picks say Get and lead to the detail page",
           paid_ok and len(paid) > 0, f"{len(paid)} paid buttons")
     badges = page.locator("#featured .pick .badge").count()
     check("every pick carries its licence badge", badges == picks.count(), f"{badges} badges")

@@ -32,7 +32,7 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
-    check("home shows catalog count 260", "260" in page.content())
+    check("home shows the PC title count 217", "217" in page.content())
     page.screenshot(path=f"{SHOTS}/home-1440.png", full_page=False)
 
     # Hero search for a known title (the header carries no search box
@@ -46,7 +46,7 @@ with sync_playwright() as pw:
 
     # ── Detail page ───────────────────────────────────────────────
     page.goto(BASE + "/software/mozilla-firefox", wait_until="networkidle")
-    check("detail page has the honest line", "Official download from the developer" in page.content())
+    check("detail page carries the support note", "may earn a small commission" in page.content())
     dl = page.locator("a.dl-btn.big")
     check("detail download button goes through the SoftBazaar gateway",
           (dl.get_attribute("href") or "") == "/get/mozilla-firefox",

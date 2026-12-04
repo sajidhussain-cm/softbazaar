@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import { CATEGORIES } from "../../lib/categories";
+import { ANDROID_CATEGORIES } from "../../lib/android-categories";
 
 const LICENSES = ["Open Source", "Free", "Free version", "Paid", "Paid · Free Trial"];
 const emptyForm = {
@@ -8,6 +9,7 @@ const emptyForm = {
   features: "", license: "Free", platforms: "Windows", developer: "",
   downloadUrl: "", accentColor: "#171512", featured: false, active: true,
   version: "", fileSize: "", windowsVersions: "",
+  androidCategory: "", affiliateUrl: "",
 };
 
 function toForm(e) {
@@ -140,8 +142,18 @@ export default function SoftwareManager() {
             <div className="field"><label>Version (only if the maker states it)</label><input type="text" value={form.version || ""} onChange={set("version")} placeholder="e.g. 3.0.24" /></div>
             <div className="field"><label>Download size (only if the maker states it)</label><input type="text" value={form.fileSize || ""} onChange={set("fileSize")} placeholder="e.g. 44 MB" /></div>
             <div className="field full"><label>Windows versions (only if the maker states them)</label><input type="text" value={form.windowsVersions || ""} onChange={set("windowsVersions")} placeholder="e.g. Windows 10 or later" /></div>
+            {form.category === "android-apps" ? (
+              <div className="field"><label>Android shelf</label>
+                <select value={form.androidCategory || ""} onChange={set("androidCategory")}>
+                  <option value="">— choose a shelf —</option>
+                  {ANDROID_CATEGORIES.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
+                </select>
+              </div>
+            ) : null}
             <div className="field full"><label>Official download URL</label><input type="url" value={form.downloadUrl} onChange={set("downloadUrl")} required />
               <span className="hint">Must be the developer&apos;s own download link — nothing else is allowed on the shelves.</span></div>
+            <div className="field full"><label>Affiliate URL (optional — leave empty)</label><input type="url" value={form.affiliateUrl || ""} onChange={set("affiliateUrl")} placeholder="Only when a partner program exists" />
+              <span className="hint">When set, the download gateway sends visitors here instead of the official URL. Empty = the official URL is used, as always.</span></div>
           </div>
           <div className="row-actions" style={{ marginBottom: 14 }}>
             <label className="check"><input type="checkbox" checked={!!form.featured} onChange={set("featured")} /> Featured on home page</label>

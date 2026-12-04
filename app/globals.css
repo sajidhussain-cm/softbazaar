@@ -167,6 +167,39 @@ img { max-width: 100%; }
 }
 .hero-stats strong { color: var(--ink); font-weight: 700; font-size: 15px; margin-right: 5px }
 
+/* ── Platform switch (platform split, 2026-12-04) ── */
+/* The segmented control that keeps the two storefronts apart: a pale
+   track, the active side a solid ink pill. Sits in the hero of both
+   storefronts and above the catalogue on /all. */
+.platform-switch {
+  display: inline-flex; gap: 4px; padding: 4px; margin: 0 auto 26px;
+  background: rgba(255, 255, 255, .78); border: 1px solid var(--line);
+  border-radius: 999px; box-shadow: var(--shadow-rest);
+}
+.ps-opt {
+  padding: 9px 22px; border-radius: 999px; text-decoration: none;
+  font-weight: 700; font-size: 14.5px; color: var(--ink-soft);
+  transition: background 160ms var(--ease), color 160ms var(--ease);
+}
+.ps-opt:hover { color: var(--ink); }
+.ps-opt.on { background: var(--ink); color: #fff; }
+.ps-opt:focus-visible { outline: 3px solid var(--tang); outline-offset: 2px; }
+.all-switch { display: flex; justify-content: center; padding-top: 26px; }
+.all-switch .platform-switch { margin-bottom: 0; }
+
+/* The commission/support line on detail pages: small, quiet, honest. */
+.support-note {
+  margin: 12px 0 0; font-size: 12.5px; line-height: 1.55;
+  color: var(--ink-faint); text-align: left;
+}
+
+/* Search results are grouped by platform so the two storefronts never
+   blur into one list (platform split, 2026-12-04). */
+.search-group-head {
+  display: flex; align-items: baseline; gap: 12px; margin-bottom: 4px;
+}
+.search-group-head .count { color: var(--ink-faint); font-size: 13.5px; font-weight: 600; }
+
 /* ── Trending tape (owner pick T5 "Ticker Tape", 2026-12-02) ── */
 /* A slim full-bleed ticker under the hero: small tiles with the app's
    name printed beside each one, tangerine dot separators, and thin
@@ -567,22 +600,14 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
 }
 
 /* ── Retest fixes (2026-12-02) ────────────────── */
-/* Download button: one line, short label, official-site subtext,
-   fixed height, click-feedback note (#8 + #18). */
+/* Download button: one line, one word ("Download" / "Get" — owner
+   wording pass 2026-12-04 removed the name and the official-site
+   subtext), click-feedback note (#8 + #18). */
 .dl-wrap { display: block; min-width: 0; }
-.dl-btn.stacked {
-  margin-left: 0; width: 100%; min-height: 54px;
-  flex-direction: column; align-items: center; justify-content: center; gap: 1px;
-  padding: 8px 14px; white-space: normal; text-align: center;
-}
-.dl-btn.stacked .dl-line { display: inline-flex; align-items: center; gap: 7px; max-width: 100%; }
-.dl-btn.stacked .dl-name {
+.dl-btn .dl-line { display: inline-flex; align-items: center; gap: 7px; max-width: 100%; }
+.dl-btn .dl-name {
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
 }
-.dl-btn.stacked .dl-sub { font-size: 11px; font-weight: 500; letter-spacing: .02em; opacity: .88; }
-.dl-btn.big.stacked { min-height: 66px; }
-.dl-btn.big.stacked .dl-name { font-size: 16.5px; }
-.dl-btn.big.stacked .dl-sub { font-size: 12px; }
 .dl-note { display: block; font-size: 12.5px; line-height: 1.5; color: var(--ink-soft); margin-top: 8px; }
 .dl-note a { color: var(--tang-deep); font-weight: 600; }
 .dl-card .dl-note { text-align: center; }
@@ -717,6 +742,11 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
 @media (max-width: 640px) {
   .wrap { padding: 0 16px; }
   .header-links { display: none; }
+  /* The pill now carries both platform counts ("217 PC titles · 32
+     Android apps") and no longer fits beside the brand on a phone —
+     let the header row wrap so the pill drops to its own line at
+     full, honest width instead of pushing the page sideways. */
+  .header-row { flex-wrap: wrap; gap: 10px 16px; }
   .header-pill { font-size: 12.5px; padding: 8px 13px; }
   .hero-inner { padding-top: 36px; }
   .hero h1 { font-size: 36px; }

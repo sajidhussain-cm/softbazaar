@@ -15,7 +15,7 @@ export default function Footer({ settings }) {
         <nav aria-label="Categories">
           <h3>Categories</h3>
           <ul className="footer-cats">
-            {CATEGORIES.map((c) => (
+            {CATEGORIES.filter((c) => c.slug !== "android-apps").map((c) => (
               <li key={c.slug}>
                 <Link href={`/category/${c.slug}`}>{c.name}</Link>
               </li>
@@ -26,6 +26,7 @@ export default function Footer({ settings }) {
           <h3>Site</h3>
           <ul>
             <li><Link href="/all">All software</Link></li>
+            <li><Link href="/android">Android apps</Link></li>
             <li><Link href="/about">About</Link></li>
             <li><Link href="/free-games">Free games</Link></li>
             <li><Link href="/guides">Guides</Link></li>

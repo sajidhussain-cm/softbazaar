@@ -463,14 +463,6 @@
   "verified": true,
   "width": 100
  },
- "deepl-web": {
-  "detail": "https://www.deepl.com/icon?29370e53abcc4a3b",
-  "file": "/icons/deepl-web.svg",
-  "height": "svg",
-  "source": "vendor",
-  "verified": true,
-  "width": "svg"
- },
  "deluge": {
   "detail": "deluge",
   "file": "/icons/deluge.svg",
@@ -494,14 +486,6 @@
   "source": "google-play",
   "verified": true,
   "width": 512
- },
- "drawio-web": {
-  "detail": "https://app.diagrams.net/images/apple-touch-icon.png",
-  "file": "/icons/drawio-web.png",
-  "height": 180,
-  "source": "vendor",
-  "verified": true,
-  "width": 180
  },
  "dropbox": {
   "detail": "dropbox",
@@ -598,14 +582,6 @@
   "source": "swap3",
   "verified": true,
   "width": "svg"
- },
- "excalidraw-web": {
-  "detail": "https://excalidraw.com/apple-touch-icon.png",
-  "file": "/icons/excalidraw-web.png",
-  "height": 180,
-  "source": "vendor",
-  "verified": true,
-  "width": 180
  },
  "facebook-container-extension": {
   "detail": "https://addons.mozilla.org/user-media/addon_icons/954/954390-128.png",
@@ -806,14 +782,6 @@
   "source": "google-favicon",
   "verified": true,
   "width": 128
- },
- "ilovepdf-web": {
-  "detail": "https://www.ilovepdf.com/img/app-icon.png",
-  "file": "/icons/ilovepdf-web.png",
-  "height": 114,
-  "source": "vendor",
-  "verified": true,
-  "width": 114
  },
  "inkscape": {
   "detail": "inkscape",
@@ -1407,14 +1375,6 @@
   "verified": true,
   "width": 128
  },
- "photopea-web": {
-  "detail": "https://www.photopea.com/promo/icon512.png",
-  "file": "/icons/photopea-web.png",
-  "height": 512,
-  "source": "vendor",
-  "verified": true,
-  "width": 512
- },
  "pidgin": {
   "detail": "https://pidgin.im/favicon/favicon-192.png",
   "file": "/icons/pidgin.png",
@@ -1430,14 +1390,6 @@
   "source": "google-favicon",
   "verified": true,
   "width": 128
- },
- "pixlr-web": {
-  "detail": "https://pixlr.com/apple-touch-icon.png",
-  "file": "/icons/pixlr-web.png",
-  "height": 180,
-  "source": "vendor",
-  "verified": true,
-  "width": 180
  },
  "playnite": {
   "detail": "fix-pass: https://playnite.link/applogo.png",
@@ -1663,14 +1615,6 @@
   "verified": true,
   "width": 128
  },
- "speedtest-web": {
-  "detail": "https://r.cdnst.net/assets/favicon-CCUn3ywk.svg",
-  "file": "/icons/speedtest-web.svg",
-  "height": "svg",
-  "source": "vendor",
-  "verified": true,
-  "width": "svg"
- },
  "sponsorblock-extension": {
   "detail": "https://lh3.googleusercontent.com/oSoXDpjLX_iytl11_ROa1thmFI0xPk9pL8ttEtnFkBI8Cie0Ge8KxVFaokgBRscvUR1cXH4bVeG_C_Fl6kBw3A3_=s128-rj-sc0x00ffffff",
   "file": "/icons/sponsorblock-extension.png",
@@ -1694,14 +1638,6 @@
   "source": "google-play",
   "verified": true,
   "width": 512
- },
- "squoosh-web": {
-  "detail": "https://squoosh.app/c/icon-large-maskable-c2078ced.png",
-  "file": "/icons/squoosh-web.png",
-  "height": 1024,
-  "source": "vendor",
-  "verified": true,
-  "width": 1024
  },
  "standard-notes": {
   "detail": "https://standardnotes.com/apple-touch-icon.png",
@@ -1871,14 +1807,6 @@
   "verified": true,
   "width": 128
  },
- "virustotal-web": {
-  "detail": "https://www.virustotal.com:443/gui/images/favicon.svg",
-  "file": "/icons/virustotal-web.svg",
-  "height": "svg",
-  "source": "vendor",
-  "verified": true,
-  "width": "svg"
- },
  "visual-studio-code": {
   "detail": "https://code.visualstudio.com/assets/apple-touch-icon.png",
   "file": "/icons/visual-studio-code.png",
@@ -1943,14 +1871,6 @@
   "verified": true,
   "width": "svg"
  },
- "wetransfer-web": {
-  "detail": "https://wetransfer.com/apple-touch-icon-180x180.png",
-  "file": "/icons/wetransfer-web.png",
-  "height": 180,
-  "source": "vendor",
-  "verified": true,
-  "width": 180
- },
  "whatsapp-android": {
   "detail": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA",
   "file": "/icons/whatsapp-android.png",
@@ -2010,14 +1930,6 @@
  "wireshark": {
   "detail": "wireshark",
   "file": "/icons/wireshark.svg",
-  "height": "svg",
-  "source": "simple-icons",
-  "verified": true,
-  "width": "svg"
- },
- "wolframalpha-web": {
-  "detail": "wolfram",
-  "file": "/icons/wolframalpha-web.svg",
   "height": "svg",
   "source": "simple-icons",
   "verified": true,

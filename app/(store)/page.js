@@ -5,11 +5,13 @@ import SearchBox from "../../components/SearchBox";
 import AppTile from "../../components/AppTile";
 import CardGrid from "../../components/CardGrid";
 import PickRail from "../../components/PickRail";
+import PlatformSwitch from "../../components/PlatformSwitch";
 import AdSlot from "../../components/AdSlot";
 import ContactBand from "../../components/ContactBand";
 import NewsletterForm from "../../components/NewsletterForm";
 import SoftwareCard from "../../components/SoftwareCard";
 import { CATEGORIES } from "../../lib/categories";
+import { isPcEntry } from "../../lib/android-categories";
 import { getActiveSoftware, getFeatured, getTrending } from "../../lib/software";
 import { getSettings } from "../../lib/settings";
 
@@ -178,26 +180,10 @@ function NewlyAdded({ entries }) {
   );
 }
 
-// The Android spotlight (expansion, 2026-12-04): the store grew a
-// phone shelf, and the homepage says so right under the Featured
-// rail — a hand-picked eight from the Android category, with the
-// shelf's true total on the label like every other shelf.
-const ANDROID_SPOTLIGHT = [
-  "whatsapp-android",
-  "telegram-android",
-  "firefox-android",
-  "spotify-android",
-  "vlc-android",
-  "capcut-android",
-  "signal-android",
-  "newpipe-android",
-];
-
-// The beyond-the-PC band (expansion, 2026-12-04): three doors into
-// the parts of the store that are not PC downloads at all — the
-// extension shelf, the web tools that install nothing, and the
-// free-games hubs page. Sits with the shelves; the promise band
-// still closes the page.
+// The beyond-the-PC band: three doors out of the PC shelves — the
+// Android storefront (its own front door since the platform split,
+// 2026-12-04), the extension shelf, and the free-games hubs page.
+// Sits with the shelves; the promise band still closes the page.
 function ExploreBand() {
   return (
     <section className="shelf wrap">
@@ -206,20 +192,21 @@ function ExploreBand() {
         <span className="count">More corners of the store</span>
       </div>
       <div className="guide-grid">
+        <Link className="guide-card" href="/android">
+          <span className="guide-kicker">For your phone</span>
+          <h2>Android apps</h2>
+          <p>
+            The apps your phone deserves live in their own storefront —
+            famous names and open-source picks, each from its official
+            listing.
+          </p>
+        </Link>
         <Link className="guide-card" href="/category/browser-extensions">
           <span className="guide-kicker">Add-ons</span>
           <h2>Browser extensions</h2>
           <p>
             Blockers, password vaults and little superpowers for Chrome
             and Firefox — each from its official store page.
-          </p>
-        </Link>
-        <Link className="guide-card" href="/category/web-tools">
-          <span className="guide-kicker">Nothing to install</span>
-          <h2>Web tools</h2>
-          <p>
-            Photo editors, PDF tools and testers that run entirely in
-            your browser. Open the page — the tool is already there.
           </p>
         </Link>
         <Link className="guide-card" href="/free-games">
@@ -259,41 +246,44 @@ function NewsletterStrip() {
 export default async function HomePage() {
   const settings = await getSettings();
   const all = await getActiveSoftware();
-  const featured = await getFeatured();
-  const trending = await getTrending();
-  const newlyAdded = pickNewlyAdded(all);
-  const bySlug = new Map(all.map((s) => [s.slug, s]));
-  const androidAll = all.filter((s) => s.category === "android-apps");
-  const androidPicks = ANDROID_SPOTLIGHT.map((slug) => bySlug.get(slug)).filter(Boolean);
-  const shelves = CATEGORIES.map((c) => ({
+  // The homepage is the PC storefront (platform split, 2026-12-04):
+  // every shelf, rail and count below is PC-only. Android apps live
+  // behind the platform switch, in their own storefront at /android.
+  const pc = all.filter(isPcEntry);
+  const androidCount = all.length - pc.length;
+  const pcCategories = CATEGORIES.filter((c) => c.slug !== "android-apps");
+  const featured = (await getFeatured()).filter(isPcEntry);
+  const trending = (await getTrending()).filter(isPcEntry);
+  const newlyAdded = pickNewlyAdded(pc);
+  const shelves = pcCategories.map((c) => ({
     cat: c,
-    entries: all.filter((s) => s.category === c.slug),
+    entries: pc.filter((s) => s.category === c.slug),
   })).filter((s) => s.entries.length);
 
   return (
     <>
       <section className="hero">
         <div className="wrap hero-inner">
-          <p className="hero-eyebrow">The software store for PC &amp; Android</p>
+          <PlatformSwitch active="pc" />
+          <p className="hero-eyebrow">The software store for PC</p>
           <h1>
-            Software for your PC and phone.<br />
+            Software for your PC.<br />
             <span className="tang">Straight from the developer.</span>
           </h1>
           <p className="hero-sub">
             The best free software — open source, freeware and official free
             versions — shelved next to the big paid names, every title
-            clearly labelled. Now with Android apps, browser extensions
-            and web tools too, each linked to its official home. Every
-            download comes directly from the developer&apos;s own
-            servers. No bundles, no repacked installers, no tricks.
+            clearly labelled. Every download comes directly from the
+            developer&apos;s own servers. No bundles, no repacked
+            installers, no tricks.
           </p>
           <div className="hero-search">
             <SearchBox />
           </div>
           <div className="hero-stats">
-            <span><strong>{all.length}</strong> titles — free &amp; paid</span>
-            <span><strong>{CATEGORIES.length}</strong> categories</span>
-            <span><strong>100%</strong> official downloads</span>
+            <span><strong>{pc.length}</strong> PC titles — free &amp; paid</span>
+            <span><strong>{pcCategories.length}</strong> categories</span>
+            <span><strong>{androidCount}</strong> Android apps in their own store</span>
           </div>
         </div>
 
@@ -336,15 +326,6 @@ export default async function HomePage() {
             <PickCard key={e.slug} entry={e} />
           ))}
         </PickRail>
-      ) : null}
-
-      {androidPicks.length ? (
-        <Shelf
-          title="Now on Android too"
-          entries={androidPicks}
-          total={androidAll.length}
-          href="/category/android-apps"
-        />
       ) : null}
 
       <div id="top-shelves">

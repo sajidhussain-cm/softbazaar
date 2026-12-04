@@ -4,9 +4,14 @@ import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
 import SoftwareCard, { LicenseBadge, isPaidLicense, entryButtonProps } from "../../../../components/SoftwareCard";
 import DownloadButton from "../../../../components/DownloadButton";
+import SupportNote from "../../../../components/SupportNote";
 import ReviewSection from "../../../../components/ReviewSection";
 import ShareRow from "../../../../components/ShareRow";
 import { categoryBySlug } from "../../../../lib/categories";
+import {
+  androidCategoryBySlug,
+  isAndroidEntry,
+} from "../../../../lib/android-categories";
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
 import { getApprovedReviews } from "../../../../lib/store";
 import { rivalsFor } from "../../../../lib/rivals";
@@ -17,24 +22,19 @@ export async function generateMetadata({ params }) {
   if (!entry) return {};
   const paid = isPaidLicense(entry.license);
   const trial = entry.license === "Paid · Free Trial";
-  const webTool = entry.category === "web-tools";
   const storeApp =
     entry.category === "android-apps" || entry.category === "browser-extensions";
   return {
     title: paid
       ? `${entry.name} — official download`
-      : webTool
-        ? `${entry.name} — free online tool`
-        : storeApp
-          ? `${entry.name} — official listing`
-          : `${entry.name} — free download`,
+      : storeApp
+        ? `${entry.name} — official listing`
+        : `${entry.name} — free download`,
     description: paid
       ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page — paid software${trial ? ", free trial available" : ""}.`
-      : webTool
-        ? `${entry.tagline} ${entry.description.split(". ")[0]}. Use ${entry.name} free in your browser — nothing to download.`
-        : storeApp
-          ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
-          : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
+      : storeApp
+        ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
+        : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
     alternates: { canonical: `/software/${entry.slug}` },
   };
 }
@@ -46,15 +46,32 @@ export default async function SoftwarePage({ params }) {
   ]);
   if (!entry) notFound();
   const cat = categoryBySlug(entry.category);
+  const android = isAndroidEntry(entry);
+  const androidCat = android ? androidCategoryBySlug(entry.androidCategory) : null;
   const all = await getActiveSoftware();
   const bySlug = new Map(all.map((s) => [s.slug, s]));
   // Alternatives: hand-mapped genuine rivals first, then the rest of the
-  // category — real catalog titles only, never the title itself.
+  // category — real catalog titles only, never the title itself. For an
+  // Android app the "rest of the category" is its own Android shelf
+  // first, then the wider Android store — never PC titles.
   const rivalSlugs = rivalsFor(entry.slug).filter((s) => bySlug.has(s));
   const seen = new Set([entry.slug, ...rivalSlugs]);
   const alternatives = [
     ...rivalSlugs.map((s) => bySlug.get(s)),
-    ...all.filter((s) => s.category === entry.category && !seen.has(s.slug)),
+    ...all.filter(
+      (s) =>
+        !seen.has(s.slug) &&
+        (android
+          ? isAndroidEntry(s) && s.androidCategory === entry.androidCategory
+          : s.category === entry.category)
+    ),
+    ...all.filter(
+      (s) =>
+        !seen.has(s.slug) &&
+        (android
+          ? isAndroidEntry(s) && s.androidCategory !== entry.androidCategory
+          : false)
+    ),
   ].slice(0, 8);
   const average = reviews.length
     ? reviews.reduce((a, r) => a + r.rating, 0) / reviews.length
@@ -86,12 +103,28 @@ export default async function SoftwarePage({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <p className="crumb">
-        <Link href="/">Home</Link>
-        {cat ? (
+        {android ? (
           <>
-            {" "}› <Link href={`/category/${cat.slug}`}>{cat.name}</Link>
+            <Link href="/android">Android apps</Link>
+            {androidCat ? (
+              <>
+                {" "}›{" "}
+                <Link href={`/android/category/${androidCat.slug}`}>
+                  {androidCat.name}
+                </Link>
+              </>
+            ) : null}
           </>
-        ) : null}
+        ) : (
+          <>
+            <Link href="/">Home</Link>
+            {cat ? (
+              <>
+                {" "}› <Link href={`/category/${cat.slug}`}>{cat.name}</Link>
+              </>
+            ) : null}
+          </>
+        )}
         {" "}› {entry.name}
       </p>
 
@@ -126,14 +159,8 @@ export default async function SoftwarePage({ params }) {
           ) : null}
         </div>
         <aside className="dl-card" aria-label={`Download ${entry.name}`}>
-          <DownloadButton {...entryButtonProps(entry)} big />
-          <p className="honest">
-            {entry.category === "web-tools"
-              ? "Runs entirely in your browser — nothing to download, nothing to install."
-              : entry.category === "android-apps" || entry.category === "browser-extensions"
-                ? "This button takes you to the official store listing — always the latest safe version, from the maker."
-                : "Official download from the developer — always the latest safe version."}
-          </p>
+          <DownloadButton {...entryButtonProps(entry, "detail")} big />
+          <SupportNote />
           {isPaidLicense(entry.license) ? (
             <p className="paid-note">
               <strong>{entry.name} is paid software.</strong>{" "}
@@ -173,7 +200,17 @@ export default async function SoftwarePage({ params }) {
               <dt>Platforms</dt>
               <dd>{entry.platforms.join(", ")}</dd>
             </div>
-            {cat ? (
+            {android && androidCat ? (
+              <div>
+                <dt>Category</dt>
+                <dd>
+                  <Link href={`/android/category/${androidCat.slug}`}>
+                    {androidCat.name}
+                  </Link>{" "}
+                  · <Link href="/android">Android apps</Link>
+                </dd>
+              </div>
+            ) : cat ? (
               <div>
                 <dt>Category</dt>
                 <dd>
@@ -230,7 +267,13 @@ export default async function SoftwarePage({ params }) {
         <section className="shelf">
           <div className="shelf-head">
             <h2>Alternatives to {entry.name}</h2>
-            {cat ? <Link href={`/category/${cat.slug}`}>See all {cat.name}</Link> : null}
+            {android && androidCat ? (
+              <Link href={`/android/category/${androidCat.slug}`}>
+                See all {androidCat.name}
+              </Link>
+            ) : cat ? (
+              <Link href={`/category/${cat.slug}`}>See all {cat.name}</Link>
+            ) : null}
           </div>
           <div className="grid">
             {alternatives.map((e) => (

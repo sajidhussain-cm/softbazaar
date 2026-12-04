@@ -5226,7 +5226,8 @@
     "developer": "VideoLAN",
     "downloadUrl": "https://f-droid.org/en/packages/org.videolan.vlc/",
     "accentColor": "#FF7900",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "media-entertainment"
   },
   {
     "slug": "newpipe-android",
@@ -5247,7 +5248,8 @@
     "developer": "NewPipe Team",
     "downloadUrl": "https://f-droid.org/en/packages/org.schabi.newpipe/",
     "accentColor": "#CD201F",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "media-entertainment"
   },
   {
     "slug": "antennapod-android",
@@ -5268,7 +5270,8 @@
     "developer": "AntennaPod Contributors",
     "downloadUrl": "https://f-droid.org/en/packages/de.danoeh.antennapod/",
     "accentColor": "#3E7CB1",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "media-entertainment"
   },
   {
     "slug": "k9-mail-android",
@@ -5289,7 +5292,8 @@
     "developer": "Thunderbird",
     "downloadUrl": "https://f-droid.org/en/packages/com.fsck.k9/",
     "accentColor": "#1E88A8",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "communication"
   },
   {
     "slug": "osmand-android",
@@ -5310,7 +5314,8 @@
     "developer": "OsmAnd",
     "downloadUrl": "https://f-droid.org/en/packages/net.osmand.plus/",
     "accentColor": "#FF8800",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "maps-travel"
   },
   {
     "slug": "organic-maps-android",
@@ -5331,7 +5336,8 @@
     "developer": "Organic Maps",
     "downloadUrl": "https://f-droid.org/en/packages/app.organicmaps/",
     "accentColor": "#4CAF50",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "maps-travel"
   },
   {
     "slug": "keepassdx-android",
@@ -5352,7 +5358,8 @@
     "developer": "Kunzisoft",
     "downloadUrl": "https://f-droid.org/en/packages/com.kunzisoft.keepass.libre/",
     "accentColor": "#5B9A4C",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "tools-utilities"
   },
   {
     "slug": "termux-android",
@@ -5373,7 +5380,8 @@
     "developer": "Termux",
     "downloadUrl": "https://f-droid.org/en/packages/com.termux/",
     "accentColor": "#3C3C3C",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "tools-utilities"
   },
   {
     "slug": "aegis-android",
@@ -5394,7 +5402,8 @@
     "developer": "Aegis Contributors",
     "downloadUrl": "https://f-droid.org/en/packages/com.beemdevelopment.aegis/",
     "accentColor": "#2E7D6B",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "tools-utilities"
   },
   {
     "slug": "nextcloud-android",
@@ -5415,7 +5424,8 @@
     "developer": "Nextcloud",
     "downloadUrl": "https://f-droid.org/en/packages/com.nextcloud.client/",
     "accentColor": "#0082C9",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "productivity"
   },
   {
     "slug": "element-android",
@@ -5436,7 +5446,8 @@
     "developer": "Element",
     "downloadUrl": "https://f-droid.org/en/packages/im.vector.app/",
     "accentColor": "#0DBD8B",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "communication"
   },
   {
     "slug": "wikipedia-android",
@@ -5457,7 +5468,8 @@
     "developer": "Wikimedia Foundation",
     "downloadUrl": "https://f-droid.org/en/packages/org.wikipedia/",
     "accentColor": "#54595D",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "productivity"
   },
   {
     "slug": "proton-vpn-android",
@@ -5478,7 +5490,8 @@
     "developer": "Proton",
     "downloadUrl": "https://f-droid.org/en/packages/ch.protonvpn.android/",
     "accentColor": "#6D4AFF",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "tools-utilities"
   },
   {
     "slug": "bitwarden-android",
@@ -5499,7 +5512,8 @@
     "developer": "Bitwarden",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden",
     "accentColor": "#175DDC",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "tools-utilities"
   },
   {
     "slug": "fdroid-android",
@@ -5520,7 +5534,8 @@
     "developer": "F-Droid Limited",
     "downloadUrl": "https://f-droid.org/en/packages/org.fdroid.fdroid/",
     "accentColor": "#1976D2",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "browsers-stores"
   },
   {
     "slug": "localsend-android",
@@ -5541,7 +5556,8 @@
     "developer": "LocalSend Contributors",
     "downloadUrl": "https://f-droid.org/en/packages/org.localsend.localsend_app/",
     "accentColor": "#009688",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "tools-utilities"
   },
   {
     "slug": "material-files-android",
@@ -5562,7 +5578,8 @@
     "developer": "Hai Zhang",
     "downloadUrl": "https://f-droid.org/en/packages/me.zhanghai.android.files/",
     "accentColor": "#607D8B",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "tools-utilities"
   },
   {
     "slug": "feeder-android",
@@ -5583,7 +5600,8 @@
     "developer": "Feeder Contributors",
     "downloadUrl": "https://f-droid.org/en/packages/com.nononsenseapps.feeder.play/",
     "accentColor": "#FF9800",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "media-entertainment"
   },
   {
     "slug": "davx5-android",
@@ -5604,7 +5622,8 @@
     "developer": "bitfire web engineering",
     "downloadUrl": "https://f-droid.org/en/packages/at.bitfire.davdroid/",
     "accentColor": "#F57C00",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "tools-utilities"
   },
   {
     "slug": "signal-android",
@@ -5625,7 +5644,8 @@
     "developer": "Signal Foundation",
     "downloadUrl": "https://signal.org/android/",
     "accentColor": "#3A76F0",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "communication"
   },
   {
     "slug": "capcut-android",
@@ -5646,7 +5666,8 @@
     "developer": "Bytedance",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas",
     "accentColor": "#111111",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "photo-video"
   },
   {
     "slug": "canva-android",
@@ -5667,7 +5688,8 @@
     "developer": "Canva",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.canva.editor",
     "accentColor": "#00C4CC",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "photo-video"
   },
   {
     "slug": "chatgpt-android",
@@ -5688,7 +5710,8 @@
     "developer": "OpenAI",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.openai.chatgpt",
     "accentColor": "#10A37F",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "productivity"
   },
   {
     "slug": "instagram-android",
@@ -5709,7 +5732,8 @@
     "developer": "Meta",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.instagram.android",
     "accentColor": "#E1306C",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "social"
   },
   {
     "slug": "tiktok-android",
@@ -5730,7 +5754,8 @@
     "developer": "TikTok",
     "downloadUrl": "https://www.tiktok.com/download",
     "accentColor": "#000000",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "social"
   },
   {
     "slug": "duolingo-android",
@@ -5751,7 +5776,8 @@
     "developer": "Duolingo",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
     "accentColor": "#58CC02",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "productivity"
   },
   {
     "slug": "discord-android",
@@ -5772,7 +5798,8 @@
     "developer": "Discord",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.discord",
     "accentColor": "#5865F2",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "communication"
   },
   {
     "slug": "reddit-android",
@@ -5793,7 +5820,8 @@
     "developer": "Reddit",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
     "accentColor": "#FF4500",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "social"
   },
   {
     "slug": "adblock-plus-extension",
@@ -5964,153 +5992,6 @@
     "added": "2026-12-04"
   },
   {
-    "slug": "ilovepdf-web",
-    "name": "iLovePDF",
-    "category": "web-tools",
-    "tagline": "Every everyday PDF job in one browser tab.",
-    "description": "iLovePDF gathers the PDF tasks people actually need — merge, split, compress, convert to and from Word and JPG, rotate, sign and watermark — into one free web tool. Files are processed online and deleted after a couple of hours; a premium tier raises limits for heavy users. Nothing is installed.",
-    "features": [
-      "Merge, split and compress PDFs",
-      "Convert PDF to Word, JPG and more",
-      "Sign, rotate and watermark",
-      "Free tier; files auto-deleted after processing"
-    ],
-    "license": "Free version",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "iLovePDF",
-    "downloadUrl": "https://www.ilovepdf.com/",
-    "accentColor": "#E5322D",
-    "added": "2026-12-04"
-  },
-  {
-    "slug": "pixlr-web",
-    "name": "Pixlr",
-    "category": "web-tools",
-    "tagline": "Quick photo editing in the browser, no signup to start.",
-    "description": "Pixlr is a long-running online photo editor: crop, retouch, add filters and text, remove backgrounds, and export — all in the browser, with an express editor for fast jobs and a fuller editor when you need layers. The free tier covers everyday edits; premium unlocks the full asset library.",
-    "features": [
-      "Express and advanced editors in the browser",
-      "Background remover and AI tools",
-      "Filters, overlays and text",
-      "Free tier; premium unlocks more"
-    ],
-    "license": "Free version",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "Pixlr",
-    "downloadUrl": "https://pixlr.com/",
-    "accentColor": "#8E44AD",
-    "added": "2026-12-04"
-  },
-  {
-    "slug": "virustotal-web",
-    "name": "VirusTotal",
-    "category": "web-tools",
-    "tagline": "Check a file or link with 70+ antivirus engines at once.",
-    "description": "VirusTotal, run by Google, analyses suspicious files and URLs with more than seventy antivirus engines and threat-intelligence sources, free in the browser. Before you open an unknown attachment or trust a strange link, this is the check the professionals run first. Uploads are shared with security researchers — do not submit personal documents.",
-    "features": [
-      "Scans files and URLs with 70+ engines",
-      "Instant, free, no install",
-      "Detailed reports and community votes",
-      "Run by Google"
-    ],
-    "license": "Free",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "Google",
-    "downloadUrl": "https://www.virustotal.com/",
-    "accentColor": "#0B57D0",
-    "added": "2026-12-04"
-  },
-  {
-    "slug": "speedtest-web",
-    "name": "Speedtest by Ookla",
-    "category": "web-tools",
-    "tagline": "The internet speed test everyone trusts.",
-    "description": "Speedtest measures your connection's download and upload speeds and ping against nearby servers, in the browser, in about thirty seconds. It is the standard first step when Wi-Fi feels slow or an internet plan is underdelivering, and results can be saved and compared over time.",
-    "features": [
-      "Download, upload and ping in seconds",
-      "Nearby servers worldwide",
-      "History of your past tests",
-      "Free, runs in the browser"
-    ],
-    "license": "Free",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "Ookla",
-    "downloadUrl": "https://www.speedtest.net/",
-    "accentColor": "#141526",
-    "added": "2026-12-04"
-  },
-  {
-    "slug": "wolframalpha-web",
-    "name": "WolframAlpha",
-    "category": "web-tools",
-    "tagline": "Ask a factual question, get a computed answer.",
-    "description": "WolframAlpha answers factual questions by computing them: maths problems step by step, unit conversions, chemistry, dates, nutrition, geography and more, drawn from curated data rather than web pages. Students and engineers have used it as a pocket oracle for over a decade; the free tier answers a great deal.",
-    "features": [
-      "Step-by-step maths solutions",
-      "Conversions, data and facts computed live",
-      "Covers science, maths, society and everyday life",
-      "Free tier with a Pro upgrade"
-    ],
-    "license": "Free version",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "Wolfram Research",
-    "downloadUrl": "https://www.wolframalpha.com/",
-    "accentColor": "#DD1100",
-    "added": "2026-12-04"
-  },
-  {
-    "slug": "deepl-web",
-    "name": "DeepL Translator",
-    "category": "web-tools",
-    "tagline": "Translations that read like a person wrote them.",
-    "description": "DeepL is widely considered the most natural machine translator: paste text or drop a document and get translations in 30+ languages that respect tone and idiom far better than older tools. The free web version handles everyday translation; Pro removes limits and adds data protection guarantees.",
-    "features": [
-      "30+ languages with natural phrasing",
-      "Translate documents (Word, PDF, PPT)",
-      "Formality control in supported languages",
-      "Free tier; Pro for unlimited use"
-    ],
-    "license": "Free version",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "DeepL",
-    "downloadUrl": "https://www.deepl.com/en/translator",
-    "accentColor": "#0F2B46",
-    "added": "2026-12-04"
-  },
-  {
-    "slug": "drawio-web",
-    "name": "diagrams.net (draw.io)",
-    "category": "web-tools",
-    "tagline": "Serious flowcharts and diagrams, free in the browser.",
-    "description": "diagrams.net — long known as draw.io — is a free, full diagramming tool for flowcharts, org charts, network diagrams and floor plans. It runs in the browser, saves to your device or cloud drive in open formats, and asks for no account. It is the quiet default in countless offices and classrooms.",
-    "features": [
-      "Flowcharts, org charts and network diagrams",
-      "Saves to device, Drive or OneDrive",
-      "No account required",
-      "Completely free"
-    ],
-    "license": "Free",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "JGraph",
-    "downloadUrl": "https://app.diagrams.net/",
-    "accentColor": "#F08705",
-    "added": "2026-12-04"
-  },
-  {
     "slug": "whatsapp-android",
     "name": "WhatsApp",
     "category": "android-apps",
@@ -6129,7 +6010,8 @@
     "developer": "Meta",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.whatsapp",
     "accentColor": "#25D366",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "communication"
   },
   {
     "slug": "ublock-origin-extension",
@@ -6153,27 +6035,6 @@
     "added": "2026-12-04"
   },
   {
-    "slug": "photopea-web",
-    "name": "Photopea",
-    "category": "web-tools",
-    "tagline": "A Photoshop-class photo editor that runs in your browser.",
-    "description": "Photopea is a full photo and graphics editor that runs entirely in the browser and opens PSD, AI, XD and Sketch files alongside JPG and PNG. Layers, masks, smart objects and CMYK are all here, free with ads or cheap to upgrade — no download and nothing to install, on any computer you sit down at.",
-    "features": [
-      "Opens and edits PSD files in the browser",
-      "Layers, masks and smart objects",
-      "Works on any computer, nothing to install",
-      "Free with ads; inexpensive premium"
-    ],
-    "license": "Free version",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "Photopea",
-    "downloadUrl": "https://www.photopea.com/",
-    "accentColor": "#1E9E8A",
-    "added": "2026-12-04"
-  },
-  {
     "slug": "telegram-android",
     "name": "Telegram",
     "category": "android-apps",
@@ -6192,7 +6053,8 @@
     "developer": "Telegram",
     "downloadUrl": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
     "accentColor": "#229ED9",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "communication"
   },
   {
     "slug": "bitwarden-extension",
@@ -6216,27 +6078,6 @@
     "added": "2026-12-04"
   },
   {
-    "slug": "excalidraw-web",
-    "name": "Excalidraw",
-    "category": "web-tools",
-    "tagline": "Sketch diagrams and whiteboards with a hand-drawn feel.",
-    "description": "Excalidraw is an open-source virtual whiteboard for sketching diagrams, wireframes and flowcharts that look hand-drawn and stay editable. It runs in the browser, needs no account for a quick board, and offers live collaboration links when you want to think together. Your drawings stay in your browser unless you choose to share them.",
-    "features": [
-      "Hand-drawn style diagrams and wireframes",
-      "Live collaboration by link",
-      "No account needed to start",
-      "Free and open source"
-    ],
-    "license": "Open Source",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "Excalidraw",
-    "downloadUrl": "https://excalidraw.com/",
-    "accentColor": "#6965DB",
-    "added": "2026-12-04"
-  },
-  {
     "slug": "spotify-android",
     "name": "Spotify",
     "category": "android-apps",
@@ -6255,7 +6096,8 @@
     "developer": "Spotify",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.spotify.music",
     "accentColor": "#1DB954",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "media-entertainment"
   },
   {
     "slug": "dark-reader-extension",
@@ -6279,27 +6121,6 @@
     "added": "2026-12-04"
   },
   {
-    "slug": "squoosh-web",
-    "name": "Squoosh",
-    "category": "web-tools",
-    "tagline": "Shrink images properly, right in the browser.",
-    "description": "Squoosh is Google's image compressor: drag in a photo and compare codecs (WebP, AVIF, MozJPEG and more) side by side with live file sizes before you download the result. Everything runs locally in your browser — images never leave your machine — and it is free and open source.",
-    "features": [
-      "Compare WebP, AVIF, JPEG side by side",
-      "Live before/after size preview",
-      "Images never leave your device",
-      "Free and open source, by Google"
-    ],
-    "license": "Open Source",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "Google",
-    "downloadUrl": "https://squoosh.app/",
-    "accentColor": "#FF4081",
-    "added": "2026-12-04"
-  },
-  {
     "slug": "firefox-android",
     "name": "Firefox for Android",
     "category": "android-apps",
@@ -6318,7 +6139,8 @@
     "developer": "Mozilla",
     "downloadUrl": "https://www.mozilla.org/en-US/firefox/android/",
     "accentColor": "#FF7139",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "androidCategory": "browsers-stores"
   },
   {
     "slug": "sponsorblock-extension",
@@ -6339,27 +6161,6 @@
     "developer": "Ajay Ramachandran",
     "downloadUrl": "https://chromewebstore.google.com/detail/sponsorblock-for-youtube/mnjggcdmjocbbbhaepdhchncahnbgone",
     "accentColor": "#D32F2F",
-    "added": "2026-12-04"
-  },
-  {
-    "slug": "wetransfer-web",
-    "name": "WeTransfer",
-    "category": "web-tools",
-    "tagline": "Send a big file with a link — no account, no fuss.",
-    "description": "WeTransfer is the simplest way to move a large file: upload up to 2 GB free, get a link, and anyone with the link can download it for a limited time. No account is needed to send or receive, which is why it became the default for sending videos, design files and photo sets that email refuses to carry.",
-    "features": [
-      "Send up to 2 GB free",
-      "No account for sender or receiver",
-      "Simple link-based sharing",
-      "Paid plans for bigger, longer transfers"
-    ],
-    "license": "Free version",
-    "platforms": [
-      "Web"
-    ],
-    "developer": "WeTransfer",
-    "downloadUrl": "https://wetransfer.com/",
-    "accentColor": "#409FFF",
     "added": "2026-12-04"
   }
 ]

@@ -50,8 +50,8 @@ with sync_playwright() as pw:
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
     check("contact band present", page.locator(".contact-band").count() == 1)
     check("newsletter strip present", page.locator(".nl-strip").count() == 1)
-    check("newly added shelf present with the newest titles (expansion batch)",
-          "Newly added" in page.content() and page.locator("a[href='/software/whatsapp-android']").count() >= 1)
+    check("newly added shelf present with the newest PC titles (extension batch)",
+          "Newly added" in page.content() and page.locator("a[href='/software/sponsorblock-extension']").count() >= 1)
 
     # Item 14 — VLC is a genuine direct file: same-tab gateway button.
     vlc_btn = page.locator("a.dl-btn[href='/get/vlc-media-player']").first
@@ -65,12 +65,15 @@ with sync_playwright() as pw:
     check("PAGE title button keeps target=_blank", lw_btn.get_attribute("target") == "_blank")
     check("PAGE title button still routes via the gateway",
           lw_btn.get_attribute("href") == "/get/lightworks")
-    # Paid: unchanged — direct external, new tab, honest label.
+    # Paid: routes via the gateway in a new tab, labelled "Get from the
+    # official website" (owner wording pass, 2026-12-04).
     page.goto(BASE + "/software/microsoft-365", wait_until="networkidle")
     ms_btn = page.locator("a.dl-btn.big").first
-    check("paid button keeps target=_blank + external href",
+    check("paid button keeps target=_blank and routes via the gateway",
           ms_btn.get_attribute("target") == "_blank"
-          and (ms_btn.get_attribute("href") or "").startswith("https://"))
+          and (ms_btn.get_attribute("href") or "") == "/get/microsoft-365")
+    check("paid button says 'Get from the official website'",
+          ms_btn.inner_text().strip() == "Get from the official website")
 
     # ── Detail page (VLC): fuller info, alternatives, share, reviews ──
     page.goto(BASE + "/software/vlc-media-player", wait_until="networkidle")

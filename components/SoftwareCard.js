@@ -25,16 +25,19 @@ export function LicenseBadge({ license }) {
   return <span className={cls}>{license}</span>;
 }
 
-// Where a title's action button points, and what it says. Free titles go
-// through SoftBazaar's own download gateway (/get/<slug>), which redirects
-// to the maker's official file — the download starts here, the file still
-// comes from the developer. Paid titles are never dressed up as downloads:
-// their button links straight to the maker's official page and says so.
+// Where a title's CARD button points, and what it says (owner wording
+// pass, 2026-12-04). Free titles: the button says only "Download" and
+// goes through SoftBazaar's own gateway (/get/<slug>), which redirects
+// to the maker's file — the download starts here, the file still comes
+// from the developer. Paid titles are never dressed up as downloads and
+// never link straight out from a card: their button says only "Get"
+// and leads to the title's own detail page on this site, where the full
+// details, the researched price and the way out live.
 export function downloadHref(entry) {
-  return isPaidLicense(entry.license) ? entry.downloadUrl : `/get/${entry.slug}`;
+  return isPaidLicense(entry.license) ? `/software/${entry.slug}` : `/get/${entry.slug}`;
 }
 
-// Which tab a title's button opens in — data-driven from the gateway
+// Which tab a gateway button opens in — data-driven from the gateway
 // audit's final classification, persisted on the entry as `directFile`.
 // A free title whose maker serves a genuine file: the /get/ gateway
 // answers with the file itself, so the button stays in the SAME tab —
@@ -54,20 +57,21 @@ export function downloadRel(entry) {
   return downloadTarget(entry) ? "noopener" : undefined;
 }
 
+// Card buttons carry ONE word (owner decision, 2026-12-04): "Download"
+// for free titles, "Get" for paid ones. No "from the official website"
+// phrasing on buttons — the site states its official-source promise
+// once, in the promise band, not on every control.
 export function downloadLabel(entry) {
-  return isPaidLicense(entry.license) ? "Get from official site" : "Download";
+  return isPaidLicense(entry.license) ? "Get" : "Download";
 }
 
-// The honest verb for a title's action button. PC software downloads;
-// store listings are "got" from their store; web tools are simply
-// opened — there is nothing to download. Paid titles keep their own
-// "Get" treatment via the paid flag.
-export function buttonVerb(entry) {
-  if (isPaidLicense(entry.license)) return null;
-  if (entry.category === "web-tools") return "Open";
-  if (entry.category === "browser-extensions" || entry.category === "android-apps")
-    return "Get";
-  return null;
+// The detail page's main action: free titles keep the same single word
+// ("Download", through the gateway); paid titles get the one full
+// action the owner asked for — "Get from the official website" — which
+// also leaves through the gateway, so an affiliate link can take over
+// there one day without any page changing.
+export function detailLabel(entry) {
+  return isPaidLicense(entry.license) ? "Get from the official website" : "Download";
 }
 
 // The platform badge on a card. PC titles need no label — the whole
@@ -81,17 +85,33 @@ export function PlatformBadge({ entry }) {
 }
 
 // The short one-line action for an entry, shared by the card, the
-// Featured rail, detail pages, guides and comparisons.
-export function entryButtonProps(entry) {
+// Featured rail, guides and comparisons (surface "card"), and by the
+// detail page's download card (surface "detail"). A paid card button
+// is an internal link to the detail page, so it carries no new-tab
+// target and no click note; every gateway button keeps both.
+export function entryButtonProps(entry, surface = "card") {
+  const paid = isPaidLicense(entry.license);
+  if (surface === "detail") {
+    return {
+      href: `/get/${entry.slug}`,
+      target: downloadTarget(entry),
+      rel: downloadRel(entry),
+      paid,
+      label: detailLabel(entry),
+      name: entry.name,
+      developer: entry.developer,
+      directUrl: entry.downloadUrl,
+    };
+  }
   return {
     href: downloadHref(entry),
-    target: downloadTarget(entry),
-    rel: downloadRel(entry),
-    paid: isPaidLicense(entry.license),
-    verb: buttonVerb(entry),
+    target: paid ? undefined : downloadTarget(entry),
+    rel: paid ? undefined : downloadRel(entry),
+    paid,
+    label: downloadLabel(entry),
     name: entry.name,
     developer: entry.developer,
-    directUrl: entry.downloadUrl,
+    directUrl: paid ? null : entry.downloadUrl,
   };
 }
 

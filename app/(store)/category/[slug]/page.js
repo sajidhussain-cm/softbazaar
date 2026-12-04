@@ -1,26 +1,28 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import CatalogBrowser from "../../../../components/CatalogBrowser";
 import { CATEGORIES, categoryBySlug } from "../../../../lib/categories";
 import { getByCategory } from "../../../../lib/software";
 import { SITE_NAME } from "../../../../lib/site";
 
 export function generateStaticParams() {
-  return CATEGORIES.map((c) => ({ slug: c.slug }));
+  // android-apps is data-only in CATEGORIES (it keys the catalog
+  // entries); its page is the /android storefront, reached by redirect.
+  return CATEGORIES.filter((c) => c.slug !== "android-apps").map((c) => ({
+    slug: c.slug,
+  }));
 }
 
 export async function generateMetadata({ params }) {
+  // Android apps have their own storefront (platform split, 2026-12-04).
+  if (params.slug === "android-apps") return {};
   const cat = categoryBySlug(params.slug);
   if (!cat) return {};
-  // The non-PC shelves (expansion, 2026-12-04) get honest metadata of
-  // their own — an Android app is not a "PC download".
+  // The extension shelf (expansion, 2026-12-04) gets honest metadata of
+  // its own — an add-on is not a "PC download" either.
   const lead = {
-    "android-apps":
-      "Get Android apps from their official listings — free and open-source titles, honestly labelled.",
     "browser-extensions":
       "Add browser extensions from their official store pages — free add-ons, honestly labelled.",
-    "web-tools":
-      "Use web tools free in your browser — nothing to download, nothing to install.",
   }[cat.slug];
   return {
     title: `${cat.name} — downloads`,
@@ -32,6 +34,8 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function CategoryPage({ params }) {
+  // The old mixed shelf URL now lands on the Android storefront.
+  if (params.slug === "android-apps") redirect("/android");
   const cat = categoryBySlug(params.slug);
   if (!cat) notFound();
   const entries = (await getByCategory(cat.slug)).map((e, i) => ({

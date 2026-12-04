@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { CATEGORIES } from "../lib/categories";
+import { ANDROID_CATEGORIES } from "../lib/android-categories";
 
 // Rail display order (owner decision, 2026-12-02): the shelves people
 // actually come for first — video editing, development, design — and
@@ -11,7 +12,6 @@ import { CATEGORIES } from "../lib/categories";
 // of the site (footer, sitemap, shelves).
 const RAIL_ORDER = [
   "video-editing",
-  "android-apps",
   "programming-development",
   "photo-design",
   "office-productivity",
@@ -24,7 +24,6 @@ const RAIL_ORDER = [
   "audio-music",
   "media-players",
   "browser-extensions",
-  "web-tools",
   "download-internet",
   "cloud-backup",
   "browsers",
@@ -33,14 +32,18 @@ const railCategories = RAIL_ORDER.map((slug) =>
   CATEGORIES.find((c) => c.slug === slug)
 ).filter(Boolean);
 
-// The category chip rail. Its active chip is derived from the live route
-// (usePathname), never from a value frozen at render time: "/" lights
-// "All software", "/category/<slug>" lights that category, and every
-// other route (search, detail, prose pages) lights nothing — no chip
-// claims a shelf the visitor is not on. The rail also carries the
-// #categories anchor: since the homepage's category-tile band was
-// removed (owner decision, 2026-12-02), the header's "Categories" link
-// lands here — the rail IS the category index.
+// The category chip rail. Platform split (2026-12-04): the rail shows
+// the shelves of the storefront the visitor is standing in — PC
+// categories everywhere, Android categories inside /android — so the
+// two platforms never mix in the navigation either. Its active chip is
+// derived from the live route (usePathname), never from a value frozen
+// at render time: "/" lights "All software", "/category/<slug>" lights
+// that category, "/android" lights "All Android apps", and every other
+// route lights nothing — no chip claims a shelf the visitor is not on.
+// The rail also carries the #categories anchor: since the homepage's
+// category-tile band was removed (owner decision, 2026-12-02), the
+// header's "Categories" link lands here — the rail IS the category
+// index.
 //
 // Retest #20 (2026-12-02): the row used to run off the right edge cut
 // hard, with no hint it scrolled. It now wears the Featured rail's
@@ -48,10 +51,29 @@ const railCategories = RAIL_ORDER.map((slug) =>
 // button hides when its direction has nothing left to show.
 export default function ChipRail() {
   const pathname = usePathname() || "/";
+  const onAndroid = pathname === "/android" || pathname.startsWith("/android/");
   let active = null;
-  if (pathname === "/") active = "home";
-  else if (pathname.startsWith("/category/"))
-    active = pathname.split("/")[2] || null;
+  let firstChip = { href: "/", label: "All software" };
+  let chips = railCategories.map((c) => ({
+    slug: c.slug,
+    name: c.name,
+    href: `/category/${c.slug}`,
+  }));
+  if (onAndroid) {
+    firstChip = { href: "/android", label: "All Android apps" };
+    chips = ANDROID_CATEGORIES.map((c) => ({
+      slug: c.slug,
+      name: c.name,
+      href: `/android/category/${c.slug}`,
+    }));
+    if (pathname === "/android") active = "home";
+    else if (pathname.startsWith("/android/category/"))
+      active = pathname.split("/")[3] || null;
+  } else {
+    if (pathname === "/") active = "home";
+    else if (pathname.startsWith("/category/"))
+      active = pathname.split("/")[2] || null;
+  }
 
   const rowRef = useRef(null);
   const [canLeft, setCanLeft] = useState(false);
@@ -91,14 +113,14 @@ export default function ChipRail() {
           ‹
         </button>
         <div className="chip-row" ref={rowRef}>
-          <Link className={`chip${active === "home" ? " on" : ""}`} href="/">
-            All software
+          <Link className={`chip${active === "home" ? " on" : ""}`} href={firstChip.href}>
+            {firstChip.label}
           </Link>
-          {railCategories.map((c) => (
+          {chips.map((c) => (
             <Link
               key={c.slug}
               className={`chip${active === c.slug ? " on" : ""}`}
-              href={`/category/${c.slug}`}
+              href={c.href}
             >
               {c.name}
             </Link>

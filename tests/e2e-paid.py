@@ -3,8 +3,8 @@
 Requires the production server on :3100 (`npm run build && npx next start -p 3100`).
 Checks the 2026-12-02 paid integration: 22 honestly-labelled paid titles
 live alongside the free ones — paid badges on cards and detail pages, the
-plain paid note by the download button, the true 260 total in the header
-pill and hero stats, the trending row carrying the newly featured famous
+plain paid note by the download button, the true per-platform counts
+(217 PC / 32 Android) in the header pill and hero stats, the trending row carrying the newly featured famous
 names, alias search (excel / ms office / photoshop / idm), the sitemap
 grown by 22, and zero console errors / 0px overflow at 1440 + 390.
 Screenshots land in screenshots/. Run with the Vibe Builder venv python.
@@ -35,10 +35,11 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     content = page.content()
     pill = page.locator(".header-pill").inner_text()
-    check("header pill shows the true total 260", "260" in pill, pill.strip())
+    check("header pill shows the per-platform counts 217 PC / 32 Android",
+          "217" in pill and "32" in pill, pill.strip())
     check("header pill no longer says 'free titles'", "free" not in pill.lower(), pill.strip())
     hero_stats = page.locator(".hero-stats").inner_text()
-    check("hero stats show 260 titles — free & paid", "260" in hero_stats and "paid" in hero_stats.lower(), hero_stats.strip().replace("\n", " "))
+    check("hero stats show 217 PC titles — free & paid", "217" in hero_stats and "paid" in hero_stats.lower(), hero_stats.strip().replace("\n", " "))
     check("home carries no 'genuinely free' claim", "genuinely free" not in content.lower())
     check("home H1 no longer claims free software", "Free software for your PC" not in content)
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
@@ -72,9 +73,15 @@ with sync_playwright() as pw:
     check("M365 detail mentions the free trial by the button", "offers a free trial" in c)
     check("M365 price row shows the researched official price", "from $9.99/month" in c and "checked Dec 2026" in c)
     dl = page.locator("a.dl-btn.big")
-    check("M365 download button is Microsoft's official page",
-          (dl.get_attribute("href") or "") == "https://www.microsoft.com/en-us/microsoft-365/try",
+    check("M365 detail button routes via the gateway (owner wording pass)",
+          (dl.get_attribute("href") or "") == "/get/microsoft-365",
           dl.get_attribute("href") or "")
+    check("M365 detail button says 'Get from the official website'",
+          dl.inner_text().strip() == "Get from the official website", dl.inner_text().strip())
+    resp = page.request.get(BASE + "/get/microsoft-365", max_redirects=0)
+    check("gateway 302s M365 to Microsoft's official page",
+          resp.status == 302 and (resp.headers.get("location") or "") == "https://www.microsoft.com/en-us/microsoft-365/try",
+          f"{resp.status} {resp.headers.get('location')}")
     check("M365 title tag does not claim a free download", "free download" not in page.title().lower(), page.title())
     page.screenshot(path=f"{SHOTS}/paid-detail-microsoft-365-1440.png")
 
@@ -100,7 +107,7 @@ with sync_playwright() as pw:
     # ── Sitemap grew by 22 (raw body via the request API — Chromium's
     # XML viewer duplicates text in page.content(), so never count there)
     sm = page.request.get(BASE + "/sitemap.xml").text()
-    check("sitemap lists all 260 software pages", sm.count("/software/") == 260, f"got {sm.count('/software/')}")
+    check("sitemap lists all 249 software pages", sm.count("/software/") == 249, f"got {sm.count('/software/')}")
     check("sitemap includes the paid detail pages",
           "/software/microsoft-365" in sm and "/software/adobe-photoshop" in sm and "/software/anydesk" in sm)
 

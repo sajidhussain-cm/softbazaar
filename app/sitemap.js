@@ -1,6 +1,7 @@
 export const dynamic = "force-dynamic";
 import { SITE_URL } from "../lib/site";
 import { CATEGORIES } from "../lib/categories";
+import { ANDROID_CATEGORIES } from "../lib/android-categories";
 import { getActiveSoftware } from "../lib/software";
 import { GUIDES } from "../lib/guides";
 import { COMPARISONS, comparisonSlug } from "../lib/comparisons";
@@ -17,7 +18,15 @@ export default async function sitemap() {
   return [
     entry("/", 1.0, "weekly"),
     entry("/all", 0.9, "weekly"),
-    ...CATEGORIES.map((c) => entry(`/category/${c.slug}`, 0.8, "weekly")),
+    // PC categories only — /category/android-apps is a redirect to the
+    // Android storefront, not a page (platform split, 2026-12-04).
+    ...CATEGORIES.filter((c) => c.slug !== "android-apps").map((c) =>
+      entry(`/category/${c.slug}`, 0.8, "weekly")
+    ),
+    entry("/android", 0.9, "weekly"),
+    ...ANDROID_CATEGORIES.map((c) =>
+      entry(`/android/category/${c.slug}`, 0.8, "weekly")
+    ),
     ...software.map((s) => entry(`/software/${s.slug}`, 0.7)),
     entry("/free-games", 0.6, "weekly"),
     entry("/guides", 0.6, "weekly"),

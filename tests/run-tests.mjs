@@ -50,7 +50,6 @@ for (const e of catalog) {
   const PLATFORM_BY_CATEGORY = {
     "android-apps": "Android",
     "browser-extensions": null, // Chrome or Firefox, per listing
-    "web-tools": "Web",
   };
   if (e.category === "browser-extensions") {
     check(`${id} platforms name a browser`,
@@ -220,17 +219,19 @@ check("gateway route exists and resolves via the catalog data layer",
   existsSync(path.join(root, "app/get/[slug]/route.js")) &&
   srcOf("app/get/[slug]/route.js").includes("getSoftwareBySlug"));
 check("gateway redirects 302 to the entry's official URL and 404s unknown slugs",
-  srcOf("app/get/[slug]/route.js").includes("NextResponse.redirect(entry.downloadUrl") &&
+  srcOf("app/get/[slug]/route.js").includes("NextResponse.redirect(target") &&
+  srcOf("app/get/[slug]/route.js").includes("entry.downloadUrl") &&
   srcOf("app/get/[slug]/route.js").includes("status: 302") &&
   srcOf("app/get/[slug]/route.js").includes("status: 404"));
 check("card buttons route free titles through the gateway",
   srcOf("components/SoftwareCard.js").includes("`/get/${entry.slug}`") &&
   !srcOf("components/SoftwareCard.js").includes("href={entry.downloadUrl}"));
 check("paid buttons are honestly labelled on cards",
-  srcOf("components/SoftwareCard.js").includes('"Get from official site"'));
+  srcOf("components/SoftwareCard.js").includes('? "Get" : "Download"') &&
+  srcOf("components/SoftwareCard.js").includes('"Get from the official website"'));
 check("detail page button uses the shared gateway helper",
-  srcOf("app/(store)/software/[slug]/page.js").includes("entryButtonProps(entry)") &&
-  srcOf("components/DownloadButton.js").includes("from the official site"));
+  srcOf("app/(store)/software/[slug]/page.js").includes('entryButtonProps(entry, "detail")') &&
+  srcOf("components/DownloadButton.js").includes("Get from the official website"));
 check("home featured rows use the shared gateway helper",
   srcOf("app/(store)/page.js").includes("entryButtonProps(entry)"));
 const auditTsv = readFileSync(path.join(root, "catalog-parts/download-audit.tsv"), "utf8").trim().split("\n");
@@ -420,7 +421,7 @@ check("compare-any-two tool is wired into /compare",
   existsSync(path.join(root, "components/ComparePicker.js")));
 check("download button carries click feedback + fallback link",
   srcOf("components/DownloadButton.js").includes("use this direct link") &&
-  srcOf("components/DownloadButton.js").includes("official download page"));
+  srcOf("components/DownloadButton.js").includes("download page"));
 check("header pill links to /all",
   srcOf("components/Header.js").includes('className="header-pill" href="/all"'));
 check("sitemap includes /all",
@@ -449,9 +450,9 @@ check("function region pinned near the database",
   const count = (slug) => catalog.filter((e) => e.category === slug).length;
   check("android shelf carries ~30 apps", count("android-apps") >= 28, `got ${count("android-apps")}`);
   check("extensions shelf carries ~12 add-ons", count("browser-extensions") >= 11, `got ${count("browser-extensions")}`);
-  check("web tools shelf carries ~10 tools", count("web-tools") >= 10, `got ${count("web-tools")}`);
   const newEntries = catalog.filter((e) => e.added === "2026-12-04");
-  check("expansion added 55 titles", newEntries.length === 55, `got ${newEntries.length}`);
+  check("expansion added 44 titles still listed (55 minus the removed web tools)",
+    newEntries.length === 44, `got ${newEntries.length}`);
   const OFFICIAL_HOST = /^(f-droid\.org|play\.google\.com|chromewebstore\.google\.com|addons\.mozilla\.org|signal\.org|www\.mozilla\.org|www\.tiktok\.com|www\.photopea\.com|excalidraw\.com|www\.ilovepdf\.com|pixlr\.com|www\.virustotal\.com|www\.speedtest\.net|www\.wolframalpha\.com|www\.deepl\.com|squoosh\.app|app\.diagrams\.net|wetransfer\.com)$/;
   for (const e of newEntries) {
     const host = (() => { try { return new URL(e.downloadUrl).hostname; } catch { return ""; } })();
@@ -464,16 +465,16 @@ check("function region pinned near the database",
     srcOf("app/(store)/free-games/page.js").includes("store.steampowered.com/genre/Free%20to%20Play/") &&
     srcOf("app/(store)/free-games/page.js").includes("www.gog.com/en/games?priceRange=0,0"));
   check("sitemap includes /free-games", srcOf("app/sitemap.js").includes('entry("/free-games"'));
-  check("homepage carries the Android spotlight shelf",
-    homeSrc.includes("Now on Android too") && homeSrc.includes("ANDROID_SPOTLIGHT"));
   check("homepage carries the beyond-the-PC band",
-    homeSrc.includes("Beyond the PC") && homeSrc.includes('href="/free-games"'));
+    homeSrc.includes("Beyond the PC") && homeSrc.includes('href="/free-games"') &&
+    homeSrc.includes('href="/android"'));
   check("cards label non-Windows platforms",
     srcOf("components/SoftwareCard.js").includes("PlatformBadge") &&
-    srcOf("components/SoftwareCard.js").includes("buttonVerb"));
+    srcOf("components/SoftwareCard.js").includes("downloadLabel") &&
+    srcOf("components/SoftwareCard.js").includes("detailLabel"));
   check("catalogue browser filters the new platforms",
     srcOf("components/CatalogBrowser.js").includes('"Android"') &&
-    srcOf("components/CatalogBrowser.js").includes('"Web"'));
+    !srcOf("components/CatalogBrowser.js").includes('"Web"'));
   // Search: the compound shelf must not hijack the plain one.
   const { searchSoftware } = await import(path.join(root, "lib/search.js"));
   const { categoryBySlug } = await import(path.join(root, "lib/categories.js"));
@@ -486,6 +487,56 @@ check("function region pinned near the database",
     andr.filter((e) => e.category === "android-apps").length >= 25 &&
     andr.slice(0, 3).some((e) => e.category === "android-apps"),
     `${andr.length} results`);
+}
+
+// ── Platform-split guards (PC/Android split + web-tools removal +
+// button wording + commission structure, 2026-12-04) ────────────────
+// The owner's corrections after reviewing the expansion live: the two
+// platforms never mix, web tools are gone entirely, buttons carry one
+// word, and the affiliate structure exists with every value empty.
+{
+  const { ANDROID_CATEGORIES } = await import("../lib/android-categories.js");
+  const androidSlugs = new Set(ANDROID_CATEGORIES.map((c) => c.slug));
+  check("catalog totals 249 after the web-tools removal", catalog.length === 249,
+    `got ${catalog.length}`);
+  check("no web-tools category survives",
+    !categorySlugs.has("web-tools") &&
+    catalog.every((e) => e.category !== "web-tools"));
+  check("no entry ships with an affiliateUrl set",
+    catalog.every((e) => !e.affiliateUrl));
+  const androidEntries = catalog.filter((e) => e.category === "android-apps");
+  check("every android app carries a valid android shelf",
+    androidEntries.every((e) => androidSlugs.has(e.androidCategory)));
+  const usedShelves = new Set(androidEntries.map((e) => e.androidCategory));
+  check("at least 4 android shelves are stocked", usedShelves.size >= 4,
+    `got ${usedShelves.size}`);
+  check("gateway prefers an affiliateUrl when one exists",
+    srcOf("app/get/[slug]/route.js").includes("entry.affiliateUrl"));
+  check("platform switch component exists and both storefronts use it",
+    srcExists("components/PlatformSwitch.js") &&
+    homeSrc.includes("PlatformSwitch") &&
+    srcOf("app/(store)/android/page.js").includes("PlatformSwitch") &&
+    srcOf("app/(store)/all/page.js").includes("PlatformSwitch"));
+  check("homepage is the PC storefront (no android shelf on it)",
+    !homeSrc.includes("ANDROID_SPOTLIGHT") && !homeSrc.includes("Now on Android too") &&
+    homeSrc.includes("isPcEntry"));
+  check("android storefront page exists with its own shelves",
+    srcExists("app/(store)/android/page.js") &&
+    srcExists("app/(store)/android/category/[slug]/page.js"));
+  check("support note exists with conditional wording and the detail page carries it",
+    srcExists("components/SupportNote.js") &&
+    srcOf("components/SupportNote.js").includes("may earn a small commission") &&
+    srcOf("components/SupportNote.js").includes("some partners") &&
+    srcOf("app/(store)/software/[slug]/page.js").includes("SupportNote"));
+  check("sitemap lists the android storefront, not the old mixed shelf",
+    srcOf("app/sitemap.js").includes('entry("/android"') &&
+    srcOf("app/sitemap.js").includes("ANDROID_CATEGORIES") &&
+    srcOf("app/sitemap.js").includes('c.slug !== "android-apps"'));
+  check("header pill counts the platforms separately",
+    srcOf("components/Header.js").includes("PC titles") &&
+    srcOf("components/Header.js").includes("Android apps"));
+  check("paid card buttons lead to the detail page, never straight out",
+    srcOf("components/SoftwareCard.js").includes("`/software/${entry.slug}`"));
 }
 
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
