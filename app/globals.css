@@ -208,7 +208,16 @@ img { max-width: 100%; }
   color: var(--ink-soft);
   display: flex; align-items: center; gap: 9px;
 }
-.wall-title .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--tang); flex: none; }
+/* The label dot blinks like a live indicator (owner's word, 2026-12-04):
+   a smooth opacity + scale pulse; stilled under reduced motion below. */
+.wall-title .dot {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--tang); flex: none;
+  animation: dot-blink 1.4s ease-in-out infinite;
+}
+@keyframes dot-blink {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .25; transform: scale(.78); }
+}
 .wall-note { font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); }
 .tape-strip {
   border-top: 3px double var(--line-dark); border-bottom: 3px double var(--line-dark);
@@ -748,6 +757,8 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
   .tape-track { animation: none; }
   /* The NEW pill's shine sweep stills. */
   .badge-new::after { animation: none; }
+  /* The trending label's live dot holds still. */
+  .wall-title .dot { animation: none; }
   .skel { animation: none; }
 }
 
