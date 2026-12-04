@@ -98,8 +98,8 @@ with sync_playwright() as pw:
     # ── /all toggle: strict per platform ─────────────────────────
     page.goto(BASE + "/all", wait_until="networkidle")
     check("/all 1280 overflow 0px", overflow(page) == 0)
-    check("/all defaults to PC (354 titles, no Android cards)",
-          "354 titles" in page.locator(".catalog-count").inner_text()
+    check("/all defaults to PC (358 titles, no Android cards)",
+          "358 titles" in page.locator(".catalog-count").inner_text()
           and page.locator("a[href^='/software/whatsapp']").count() == 0)
     page.goto(BASE + "/all?platform=android", wait_until="networkidle")
     check("/all?platform=android shows the 132 Android apps only",
@@ -125,9 +125,9 @@ with sync_playwright() as pw:
     free_btn = page.locator(".card a.dl-btn[href^='/get/']").first
     check("free card button text is exactly 'Download'",
           free_btn.inner_text().strip() == "Download", free_btn.inner_text().strip())
+    btn_texts = [t.strip() for t in page.locator(".card a.dl-btn").all_inner_texts()]
     check("no card anywhere on the page carries the old per-button phrasing",
-          "on the official site" not in page.content()
-          and "on the official store" not in page.content())
+          all("official" not in t for t in btn_texts), str(btn_texts[:4]))
     page.goto(BASE + "/category/office-productivity", wait_until="networkidle")
     paid_card = page.locator("article.card", has=page.locator("a[href='/software/microsoft-365']")).first
     paid_btn = paid_card.locator("a.dl-btn")
@@ -172,7 +172,7 @@ with sync_playwright() as pw:
     import re
     sm = page.request.get(BASE + "/sitemap.xml").text()
     urls = re.findall(r"<loc>([^<]+)</loc>", sm)
-    check("sitemap has ~751 URLs", 746 <= len(urls) <= 756, f"{len(urls)} URLs")
+    check("sitemap has ~759 URLs", 753 <= len(urls) <= 765, f"{len(urls)} URLs")
     check("sitemap carries /android and its categories",
           any(u.endswith("/android") for u in urls)
           and any("/android/category/" in u for u in urls))

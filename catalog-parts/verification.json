@@ -847,6 +847,20 @@
   "status": 200,
   "url": "https://www.onenote.com/download"
  },
+ "microsoft-outlook": {
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook",
+  "note": "official product page — verified via curl (HTTP 200), 2026-12-04. Classic desktop app is paid: delivered through a Microsoft 365 subscription or Office Home & Business 2024 via the Microsoft account; free web version at outlook.com.",
+  "pass": true,
+  "status": 200,
+  "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook"
+ },
+ "microsoft-powerpoint": {
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/powerpoint",
+  "note": "official product page — verified via curl (HTTP 200) and a rendered page check, 2026-12-04. Desktop app is paid: delivered through a Microsoft 365 subscription or an Office 2024 licence via the Microsoft account; free web version at office.com.",
+  "pass": true,
+  "status": 200,
+  "url": "https://www.microsoft.com/en-us/microsoft-365/powerpoint"
+ },
  "microsoft-powertoys": {
   "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/184456251/43fabf03-455b-4977-949f-80d4d3e86137?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T00%3A56%3A37Z&rscd=attachment%3B+filename%3DPowerToysUserSetup-0.102.3290.0-x64.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-01T23%3A56%3A10Z&ske=2026-12-02T00%3A56%3A37Z&sks=b&skv=2018-11-09&sig=1IT0%2F2VQvqKXFCiavGPAvkPfLUeKRsT1tg37DgGiRH4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjE3MzM1NCwibmJmIjoxNzk2MTY5NzU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sUk-Qp_Q0kYFRADL3-aTMm5E_ayBRZdhq2b_r2S5HI4&response-content-disposition=attachment%3B%20filename%3DPowerToysUserSetup-0.102.3290.0-x64.exe&response-content-type=application%2Foctet-stream",
   "pass": true,
@@ -1731,6 +1745,13 @@
   "status": 200,
   "url": "https://www.roblox.com/"
  },
+ "microsoft-word": {
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/word",
+  "note": "official product page — verified via curl (HTTP 200) and a rendered page check, 2026-12-04. Desktop app is paid: delivered through a Microsoft 365 subscription or an Office 2024 licence via the Microsoft account; free web version at office.com.",
+  "pass": true,
+  "status": 200,
+  "url": "https://www.microsoft.com/en-us/microsoft-365/word"
+ },
  "minecraft": {
   "finalUrl": "https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc",
   "pass": true,
@@ -2031,6 +2052,13 @@
   "status": 200,
   "finalUrl": "https://store.steampowered.com/app/1551360/?cc=US&l=en",
   "pass": true
+ },
+ "microsoft-excel": {
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/excel",
+  "note": "official product page — verified via curl (HTTP 200) and a rendered page check, 2026-12-04. Desktop app is paid: delivered through a Microsoft 365 subscription or an Office 2024 licence via the Microsoft account; free web version at office.com.",
+  "pass": true,
+  "status": 200,
+  "url": "https://www.microsoft.com/en-us/microsoft-365/excel"
  },
  "microsoft-flight-simulator": {
   "url": "https://store.steampowered.com/app/1250410/Microsoft_Flight_Simulator/",

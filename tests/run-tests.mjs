@@ -143,7 +143,7 @@ const paid = catalog.filter((e) => e.license === "Paid" || e.license === "Paid Â
 // Games sections (2026-12-04): the 22-title promise covers paid
 // SOFTWARE; paid games are counted separately in the games guards.
 const paidSoftware = paid.filter((e) => e.category !== "pc-games" && e.category !== "android-games");
-check("catalog carries exactly 67 paid software titles", paidSoftware.length === 67, `got ${paidSoftware.length}`);
+check("catalog carries exactly 71 paid software titles", paidSoftware.length === 71, `got ${paidSoftware.length}`);
 check("every paid title's download is the maker's official host",
   paid.every((e) => !/(uptobox|rapidgator|nitroflare|turbobit|mediafire)/i.test(e.downloadUrl)));
 for (const slug of ["microsoft-365", "adobe-photoshop"]) {
@@ -580,8 +580,8 @@ check("function region pinned near the database",
 {
   const { ANDROID_CATEGORIES } = await import("../lib/android-categories.js");
   const androidSlugs = new Set(ANDROID_CATEGORIES.map((c) => c.slug));
-  check("software + apps total 486 after the catalog-deals expansion",
-    catalog.filter((e) => e.category !== "pc-games" && e.category !== "android-games").length === 486,
+  check("software + apps total 490 after the catalog-deals expansion + office apps",
+    catalog.filter((e) => e.category !== "pc-games" && e.category !== "android-games").length === 490,
     `got ${catalog.filter((e) => e.category !== "pc-games" && e.category !== "android-games").length}`);
   check("no web-tools category survives",
     !categorySlugs.has("web-tools") &&
@@ -635,8 +635,8 @@ check("function region pinned near the database",
   const androidGames = catalog.filter((e) => e.category === "android-games");
   check("pc games shelf carries ~100 famous titles", pcGames.length >= 100, `got ${pcGames.length}`);
   check("android games shelf carries ~55 famous titles", androidGames.length >= 55, `got ${androidGames.length}`);
-  check("catalog totals 486 + all games with the games sections",
-    catalog.length === 486 + pcGames.length + androidGames.length, `got ${catalog.length}`);
+  check("catalog totals 490 + all games with the games sections",
+    catalog.length === 490 + pcGames.length + androidGames.length, `got ${catalog.length}`);
   check("every pc game carries a valid pc genre",
     pcGames.every((e) => pcGenres.has(e.gameCategory)));
   check("every android game carries a valid android genre",

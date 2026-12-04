@@ -150,7 +150,7 @@ with sync_playwright() as pw:
           "DaVinci Resolve" in page.content() and "Shotcut" in page.content())
     page.screenshot(path=f"{SHOTS}/features-guide-1440.png")
     page.goto(BASE + "/compare", wait_until="networkidle")
-    check("compare index lists six pairs", page.locator(".guide-card").count() == 6)
+    check("compare index lists ten pairs", page.locator(".guide-card").count() == 10)
     page.goto(BASE + "/compare/google-chrome-vs-mozilla-firefox", wait_until="networkidle")
     check("comparison renders facts + verdict",
           "The verdict" in page.content() and "Enhanced Tracking Protection" in page.content())

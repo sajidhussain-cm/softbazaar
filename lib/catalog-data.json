@@ -4685,6 +4685,110 @@
   "priceUrl": "https://www.microsoft.com/en-lc/microsoft-365/p/office-home-2024/cfq7ttc0pqvj"
  },
  {
+  "accentColor": "#217346",
+  "category": "office-productivity",
+  "description": "Microsoft Excel is the world's best-known spreadsheet app, used for everything from household budgets to financial models, with deep formula support, pivot tables, charts and data-analysis tools. The desktop app is paid software: it comes with a Microsoft 365 subscription or in the one-time Office 2024 editions, and Microsoft also sells standalone Excel licences in the Microsoft Store. A genuinely free web version, Excel for the web, runs in the browser at office.com with a free Microsoft account. This listing points to Microsoft's official Excel page, where plans are compared and the download is delivered through your Microsoft account.",
+  "developer": "Microsoft",
+  "downloadUrl": "https://www.microsoft.com/en-us/microsoft-365/excel",
+  "features": [
+   "Formulas, pivot tables and Power Query",
+   "Charts and conditional formatting",
+   "Real-time co-authoring via OneDrive",
+   "Free web version at office.com",
+   "Included in Microsoft 365 and Office 2024"
+  ],
+  "license": "Paid",
+  "name": "Microsoft Excel",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "microsoft-excel",
+  "tagline": "The spreadsheet standard — formulas, charts and data analysis.",
+  "featured": false,
+  "added": "2026-12-04",
+  "price": "from $9.99/month (Microsoft 365)",
+  "priceUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products?ocid=cmmm4l1q2s9"
+ },
+ {
+  "accentColor": "#0072C6",
+  "category": "office-productivity",
+  "description": "Microsoft Outlook brings email, calendar, contacts and tasks together in one app, with focused inbox sorting, meeting scheduling and deep integration with Microsoft 365 accounts and Exchange servers. The classic desktop app is paid software: it comes with a Microsoft 365 subscription or in the Office Home & Business 2024 one-time edition. A genuinely free web version runs in the browser at outlook.com and office.com with a free Microsoft account. This listing points to Microsoft's official Outlook page, where plans are compared and the download is delivered through your Microsoft account.",
+  "developer": "Microsoft",
+  "downloadUrl": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook",
+  "features": [
+   "Email, calendar, contacts and tasks together",
+   "Focused Inbox and scheduling assistant",
+   "Works with Microsoft 365 and Exchange",
+   "Free web version at outlook.com",
+   "Included in Microsoft 365"
+  ],
+  "license": "Paid",
+  "name": "Microsoft Outlook",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "microsoft-outlook",
+  "tagline": "Email, calendar and contacts in one organised inbox.",
+  "featured": false,
+  "added": "2026-12-04",
+  "price": "from $9.99/month (Microsoft 365)",
+  "priceUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products?ocid=cmmm4l1q2s9"
+ },
+ {
+  "accentColor": "#D24726",
+  "category": "office-productivity",
+  "description": "Microsoft PowerPoint is the best-known presentation app, with designer templates, transitions, charts and presenter tools for school, work and business decks. The desktop app is paid software: it comes with a Microsoft 365 subscription or in the one-time Office 2024 editions, and Microsoft also sells standalone PowerPoint licences in the Microsoft Store. A genuinely free web version, PowerPoint for the web, runs in the browser at office.com with a free Microsoft account. This listing points to Microsoft's official PowerPoint page, where plans are compared and the download is delivered through your Microsoft account.",
+  "developer": "Microsoft",
+  "downloadUrl": "https://www.microsoft.com/en-us/microsoft-365/powerpoint",
+  "features": [
+   "Designer templates and ideas",
+   "Transitions, animations and charts",
+   "Presenter view and rehearsal tools",
+   "Free web version at office.com",
+   "Included in Microsoft 365 and Office 2024"
+  ],
+  "license": "Paid",
+  "name": "Microsoft PowerPoint",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "microsoft-powerpoint",
+  "tagline": "The presentation standard for slides that look professional.",
+  "featured": false,
+  "added": "2026-12-04",
+  "price": "from $9.99/month (Microsoft 365)",
+  "priceUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products?ocid=cmmm4l1q2s9"
+ },
+ {
+  "accentColor": "#2B579A",
+  "category": "office-productivity",
+  "description": "Microsoft Word is the standard word processor for letters, essays, reports and long documents, with precise formatting control, tracked changes, referencing tools and real-time collaboration. The desktop app is paid software: it comes with a Microsoft 365 subscription or in the one-time Office 2024 editions, and Microsoft also sells standalone Word licences in the Microsoft Store. A genuinely free web version, Word for the web, runs in the browser at office.com with a free Microsoft account. This listing points to Microsoft's official Word page, where plans are compared and the download is delivered through your Microsoft account.",
+  "developer": "Microsoft",
+  "downloadUrl": "https://www.microsoft.com/en-us/microsoft-365/word",
+  "features": [
+   "Precise document formatting and styles",
+   "Track changes and comments for review",
+   "Real-time co-authoring via OneDrive",
+   "Free web version at office.com",
+   "Included in Microsoft 365 and Office 2024"
+  ],
+  "license": "Paid",
+  "name": "Microsoft Word",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "slug": "microsoft-word",
+  "tagline": "The word processor behind most of the world's documents.",
+  "featured": false,
+  "added": "2026-12-04",
+  "price": "from $9.99/month (Microsoft 365)",
+  "priceUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products?ocid=cmmm4l1q2s9"
+ },
+ {
   "accentColor": "#31A8FF",
   "category": "photo-design",
   "description": "Photoshop is Adobe's flagship editor for photos, raster graphics and digital art \u2014 layers, masks, retouching, compositing and, in recent versions, generative AI tools for removing objects and extending images. It is paid software sold by subscription; Adobe's official page offers a 7-day free trial, and the download installs through Adobe Creative Cloud so it is always the genuine, up-to-date app.",

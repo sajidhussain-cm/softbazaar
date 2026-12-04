@@ -84,6 +84,16 @@
   "priceText": "$143.99 one-time",
   "pricingUrl": "https://www.microsoft.com/en-lc/microsoft-365/p/office-home-2024/cfq7ttc0pqvj"
  },
+ "microsoft-outlook": {
+  "note": "Classic desktop Outlook is paid software: it ships with Microsoft 365 (Personal from .99/month on Microsoft's compare-plans page, as recorded for microsoft-365) or in the Office Home & Business 2024 one-time edition — the buy page fetched on 2026-12-04 printed prices for Office Home 2024 and the 365 plans but not a standalone Outlook figure, so the listing prices the subscription route. Free web version at outlook.com.",
+  "priceText": "from .99/month (Microsoft 365)",
+  "pricingUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products?ocid=cmmm4l1q2s9"
+ },
+ "microsoft-powerpoint": {
+  "note": "Desktop PowerPoint is paid software. Microsoft 365 Personal runs .99/month on Microsoft's compare-plans page (as recorded for microsoft-365); the one-time route is Office Home 2024 at 79.99, read on Microsoft's official Office 2024 buy page on 2026-12-04. Microsoft's support FAQ confirms standalone PowerPoint licences are sold in the Microsoft Store, but no standalone price is printed on the product page, so the listing prices the subscription route. Free web version at office.com.",
+  "priceText": "from .99/month (Microsoft 365)",
+  "pricingUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products?ocid=cmmm4l1q2s9"
+ },
  "microsoft-visio": {
   "note": "Visio Plan 1 (web app), $5.00 per user/month paid yearly, price does not include tax, as listed on Microsoft's official Visio page on microsoft.com. Visio Plan 2, which adds the desktop app (the edition linked in the SoftBazaar catalog), is $15.00 per user/month paid yearly on the same page.",
   "priceText": "from $5.00/user/month (paid yearly)",
@@ -169,6 +179,11 @@
   "priceText": "$4.99",
   "pricingUrl": "https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley"
  },
+ "microsoft-word": {
+  "note": "Desktop Word is paid software. Microsoft 365 Personal runs .99/month on Microsoft's compare-plans page (as recorded for microsoft-365); the one-time route is Office Home 2024 at 79.99, read on Microsoft's official Office 2024 buy page on 2026-12-04. Microsoft's support FAQ confirms standalone Word licences are sold in the Microsoft Store, but no standalone price is printed on the product page, so the listing prices the subscription route. Free web version at office.com.",
+  "priceText": "from .99/month (Microsoft 365)",
+  "pricingUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products?ocid=cmmm4l1q2s9"
+ },
  "minecraft": {
   "note": "No price recorded: the official minecraft.net store page does not expose a machine-readable price in its page text (checked 2026-12-04), so Minecraft is listed without a price rather than with an unverified one.",
   "priceText": null,
@@ -213,6 +228,11 @@
   "priceText": "$59.99",
   "pricingUrl": "https://store.steampowered.com/app/1551360/Forza_Horizon_5/",
   "note": "Base-game price on the official Steam store page (checked 2026-12-04)."
+ },
+ "microsoft-excel": {
+  "note": "Desktop Excel is paid software. Microsoft 365 Personal runs .99/month on Microsoft's compare-plans page (as recorded for microsoft-365); the one-time route is Office Home 2024 at 79.99, read on Microsoft's official Office 2024 buy page on 2026-12-04. Microsoft's support FAQ confirms standalone Excel licences are sold in the Microsoft Store, but no standalone price is printed on the product page, so the listing prices the subscription route. Free web version at office.com.",
+  "priceText": "from .99/month (Microsoft 365)",
+  "pricingUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products?ocid=cmmm4l1q2s9"
  },
  "microsoft-flight-simulator": {
   "priceText": "$59.99",

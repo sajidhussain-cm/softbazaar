@@ -48,7 +48,7 @@ with sync_playwright() as pw:
     # ── /all catalogue ────────────────────────────────────────────
     page.goto(BASE + "/all", wait_until="networkidle")
     check("/all shows the full PC count (platform split default)",
-          "354 titles" in page.locator(".catalog-count").inner_text(),
+          "358 titles" in page.locator(".catalog-count").inner_text(),
           page.locator(".catalog-count").inner_text())
     n0 = page.locator(".grid .card").count()
     page.click(".load-more")
@@ -58,7 +58,7 @@ with sync_playwright() as pw:
     page.select_option(".catalog-filters select >> nth=1", "paid")
     page.wait_for_timeout(300)
     cnt = page.locator(".catalog-count").inner_text()
-    check("/all licence filter narrows to the paid shelf", "64 titles" in cnt, cnt)
+    check("/all licence filter narrows to the paid shelf", "68 titles" in cnt, cnt)
     page.select_option(".catalog-filters select >> nth=1", "all")
     page.select_option(".catalog-filters select >> nth=3", "newest")
     page.wait_for_timeout(300)

@@ -1071,6 +1071,22 @@
   "verified": true,
   "width": "svg"
  },
+ "microsoft-outlook": {
+  "detail": "https://res.cdn.office.net/files/fabric-cdn-prod_20251117.001/assets/brand-icons/product/svg/outlook_16x1.svg",
+  "file": "/icons/microsoft-outlook.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
+ "microsoft-powerpoint": {
+  "detail": "https://res.cdn.office.net/files/fabric-cdn-prod_20251117.001/assets/brand-icons/product/svg/powerpoint_16x1.svg",
+  "file": "/icons/microsoft-powerpoint.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
  "microsoft-powertoys": {
   "detail": "rejected in visual review; no genuine icon obtainable",
   "file": null,
@@ -2207,6 +2223,14 @@
   "verified": true,
   "width": 460
  },
+ "microsoft-word": {
+  "detail": "https://res.cdn.office.net/files/fabric-cdn-prod_20251117.001/assets/brand-icons/product/svg/word_16x1.svg",
+  "file": "/icons/microsoft-word.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
+ },
  "minecraft": {
   "detail": "Icon from the official Google Play listing (com.mojang.minecraftpe).",
   "file": "/icons/minecraft.png",
@@ -2694,6 +2718,14 @@
   "source": "steam-capsule",
   "verified": true,
   "width": 460
+ },
+ "microsoft-excel": {
+  "detail": "https://res.cdn.office.net/files/fabric-cdn-prod_20251117.001/assets/brand-icons/product/svg/excel_16x1.svg",
+  "file": "/icons/microsoft-excel.svg",
+  "height": "svg",
+  "source": "vendor",
+  "verified": true,
+  "width": "svg"
  },
  "microsoft-flight-simulator": {
   "detail": "Official Steam store header capsule art (app 1250410).",
