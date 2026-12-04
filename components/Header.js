@@ -23,6 +23,7 @@ export default function Header({ siteName }) {
           <Link href="/all">All software</Link>
           <Link href="/android">Android apps</Link>
           <Link href="/games">PC games</Link>
+          <Link href="/deals">Free Deals</Link>
           <Link href="/#categories">Categories</Link>
           <Link href="/#featured">Featured</Link>
           <Link href="/#top-shelves">Top shelves</Link>

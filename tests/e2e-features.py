@@ -51,7 +51,7 @@ with sync_playwright() as pw:
     check("contact band present", page.locator(".contact-band").count() == 1)
     check("newsletter strip present", page.locator(".nl-strip").count() == 1)
     check("newly added shelf present with the newest PC titles (extension batch)",
-          "Newly added" in page.content() and page.locator("a[href='/software/sponsorblock-extension']").count() >= 1)
+          "Newly added" in page.content() and page.locator("a[href='/software/pcloud']").count() >= 1)
 
     # Item 14 — VLC is a genuine direct file: same-tab gateway button.
     vlc_btn = page.locator("a.dl-btn[href='/get/vlc-media-player']").first

@@ -143,7 +143,7 @@ const paid = catalog.filter((e) => e.license === "Paid" || e.license === "Paid �
 // Games sections (2026-12-04): the 22-title promise covers paid
 // SOFTWARE; paid games are counted separately in the games guards.
 const paidSoftware = paid.filter((e) => e.category !== "pc-games" && e.category !== "android-games");
-check("catalog carries exactly 22 paid software titles", paidSoftware.length === 22, `got ${paidSoftware.length}`);
+check("catalog carries exactly 67 paid software titles", paidSoftware.length === 67, `got ${paidSoftware.length}`);
 check("every paid title's download is the maker's official host",
   paid.every((e) => !/(uptobox|rapidgator|nitroflare|turbobit|mediafire)/i.test(e.downloadUrl)));
 for (const slug of ["microsoft-365", "adobe-photoshop"]) {
@@ -396,7 +396,7 @@ check("root layout links the manifest and registers the worker",
     `${ve.length} results`);
   const br = searchSoftware(catalog, "browser", nameOf);
   check("search 'browser' leads with real browsers and trims the noise tail",
-    br.length <= 16 && br.slice(0, 5).every((e) => e.category === "browsers"),
+    br.length <= 16 && br.slice(0, 5).every((e) => e.category === "browsers" || e.androidCategory === "browsers-stores"),
     `${br.length} results`);
   const av = searchSoftware(catalog, "antivirus", nameOf);
   check("search 'antivirus' leads with the Security & Antivirus shelf",
@@ -447,7 +447,7 @@ check("function region pinned near the database",
 // ── Expansion guards (Android + extensions + web tools, 2026-12-04) ──
 // The store grew beyond PC software. These guards hold the expansion's
 // promises: the new shelves exist at honest sizes, no new title is
-// paid (the paid count stays the 22 verified in the paid round), every
+// paid (the paid-count guard lives in the paid round above), every
 // new title links to an official store/listing host (never a file
 // host or mirror), the free-games hubs page exists and is in the
 // sitemap, and the homepage carries the Android spotlight + band.
@@ -459,8 +459,8 @@ check("function region pinned near the database",
   // added the same day (2026-12-04) and carry their own guards below.
   const newEntries = catalog.filter((e) => e.added === "2026-12-04" &&
     (e.category === "android-apps" || e.category === "browser-extensions"));
-  check("expansion added 44 titles still listed (55 minus the removed web tools)",
-    newEntries.length === 44, `got ${newEntries.length}`);
+  check("expansion batches still listed (44 original + the 2026-12-04 catalog fill)",
+    newEntries.length >= 44, `got ${newEntries.length}`);
   const OFFICIAL_HOST = /^(f-droid\.org|play\.google\.com|chromewebstore\.google\.com|addons\.mozilla\.org|signal\.org|www\.mozilla\.org|www\.tiktok\.com|www\.photopea\.com|excalidraw\.com|www\.ilovepdf\.com|pixlr\.com|www\.virustotal\.com|www\.speedtest\.net|www\.wolframalpha\.com|www\.deepl\.com|squoosh\.app|app\.diagrams\.net|wetransfer\.com)$/;
   for (const e of newEntries) {
     const host = (() => { try { return new URL(e.downloadUrl).hostname; } catch { return ""; } })();
@@ -505,8 +505,8 @@ check("function region pinned near the database",
 {
   const { ANDROID_CATEGORIES } = await import("../lib/android-categories.js");
   const androidSlugs = new Set(ANDROID_CATEGORIES.map((c) => c.slug));
-  check("software + apps still total 249 after the web-tools removal",
-    catalog.filter((e) => e.category !== "pc-games" && e.category !== "android-games").length === 249,
+  check("software + apps total 486 after the catalog-deals expansion",
+    catalog.filter((e) => e.category !== "pc-games" && e.category !== "android-games").length === 486,
     `got ${catalog.filter((e) => e.category !== "pc-games" && e.category !== "android-games").length}`);
   check("no web-tools category survives",
     !categorySlugs.has("web-tools") &&
@@ -560,8 +560,8 @@ check("function region pinned near the database",
   const androidGames = catalog.filter((e) => e.category === "android-games");
   check("pc games shelf carries ~100 famous titles", pcGames.length >= 100, `got ${pcGames.length}`);
   check("android games shelf carries ~55 famous titles", androidGames.length >= 55, `got ${androidGames.length}`);
-  check("catalog totals 249 + all games with the games sections",
-    catalog.length === 249 + pcGames.length + androidGames.length, `got ${catalog.length}`);
+  check("catalog totals 486 + all games with the games sections",
+    catalog.length === 486 + pcGames.length + androidGames.length, `got ${catalog.length}`);
   check("every pc game carries a valid pc genre",
     pcGames.every((e) => pcGenres.has(e.gameCategory)));
   check("every android game carries a valid android genre",
@@ -643,6 +643,36 @@ check("function region pinned near the database",
   check("search 'minecraft' finds the pc and android listings",
     mc.some((e) => e.slug === "minecraft") && mc.some((e) => e.slug === "minecraft-android"),
     `${mc.length} results`);
+}
+
+// ── Deals guards (catalog expansion + /deals, 2026-12-04) ──────────
+// The /deals page lists only verified, dated, official giveaways.
+// These guards hold its structure: the data lib and page exist, every
+// deal is fully formed with a parseable end moment, the header links
+// it, the homepage carries the strip, and the sitemap lists it. No
+// assertion depends on a deal still being live — offers expire.
+{
+  const { DEALS } = await import("../lib/deals.js");
+  check("deals lib lists at least one verified deal", Array.isArray(DEALS) && DEALS.length >= 1,
+    `got ${DEALS && DEALS.length}`);
+  for (const d of DEALS) {
+    check(`deal "${d.title}" is fully formed`,
+      !!d.title && !!d.store && /^https:\/\//.test(d.storeUrl) && !!d.normalPrice &&
+      !Number.isNaN(Date.parse(d.endsAtISO)) && !!d.endsLabel && !!d.blurb);
+    check(`deal "${d.title}" links to its official store`,
+      /(epicgames\.com|gog\.com|steampowered\.com|play\.google\.com)/.test(d.storeUrl), d.storeUrl);
+    if (d.catalogSlug) {
+      check(`deal "${d.title}" reuses its catalog slug`,
+        catalog.some((e) => e.slug === d.catalogSlug), d.catalogSlug);
+    }
+  }
+  check("deals page exists with the honesty line",
+    srcExists("app/(store)/deals/page.js") &&
+    srcOf("app/(store)/deals/page.js").includes("expired deals are removed"));
+  check("header links Free Deals", srcOf("components/Header.js").includes('href="/deals"'));
+  check("homepage carries the deals strip",
+    homeSrc.includes("deals-strip") && homeSrc.includes('href="/deals"'));
+  check("sitemap includes /deals", srcOf("app/sitemap.js").includes('entry("/deals"'));
 }
 
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);

@@ -98,13 +98,13 @@ with sync_playwright() as pw:
     # ── /all toggle: strict per platform ─────────────────────────
     page.goto(BASE + "/all", wait_until="networkidle")
     check("/all 1280 overflow 0px", overflow(page) == 0)
-    check("/all defaults to PC (217 titles, no Android cards)",
-          "217 titles" in page.locator(".catalog-count").inner_text()
+    check("/all defaults to PC (354 titles, no Android cards)",
+          "354 titles" in page.locator(".catalog-count").inner_text()
           and page.locator("a[href^='/software/whatsapp']").count() == 0)
     page.goto(BASE + "/all?platform=android", wait_until="networkidle")
-    check("/all?platform=android shows the 32 Android apps only",
-          "32 titles" in page.locator(".catalog-count").inner_text()
-          and page.locator("a[href='/software/instagram-android']").count() >= 1
+    check("/all?platform=android shows the 132 Android apps only",
+          "132 titles" in page.locator(".catalog-count").inner_text()
+          and page.locator("a[href='/software/daraz-android']").count() >= 1
           and page.locator("a[href='/software/vlc-media-player']").count() == 0,
           page.locator(".catalog-count").inner_text().strip())
 
@@ -172,7 +172,7 @@ with sync_playwright() as pw:
     import re
     sm = page.request.get(BASE + "/sitemap.xml").text()
     urls = re.findall(r"<loc>([^<]+)</loc>", sm)
-    check("sitemap has ~509 URLs", 504 <= len(urls) <= 514, f"{len(urls)} URLs")
+    check("sitemap has ~751 URLs", 746 <= len(urls) <= 756, f"{len(urls)} URLs")
     check("sitemap carries /android and its categories",
           any(u.endswith("/android") for u in urls)
           and any("/android/category/" in u for u in urls))

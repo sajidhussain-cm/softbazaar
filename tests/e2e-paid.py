@@ -97,8 +97,8 @@ with sync_playwright() as pw:
     card = page.locator("article.card", has=page.locator("a[href='/software/microsoft-365']")).first
     check("office category shows Microsoft 365 card", card.count() >= 1)
     check("M365 card carries the trial badge", card.locator(".badge.trial").count() >= 1)
-    check("office category renders all 17 cards (14 free + 3 paid)",
-          page.locator("article.card").count() == 17, f"got {page.locator('article.card').count()}")
+    check("office category renders all 28 cards (23 free + 5 paid)",
+          page.locator("article.card").count() == 28, f"got {page.locator('article.card').count()}")
     overflow_c = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("category 1440 overflow 0px", overflow_c == 0, f"{overflow_c}px")
     page.screenshot(path=f"{SHOTS}/paid-category-office-1440.png", full_page=False)
@@ -106,7 +106,7 @@ with sync_playwright() as pw:
     # ── Sitemap grew by 22 (raw body via the request API — Chromium's
     # XML viewer duplicates text in page.content(), so never count there)
     sm = page.request.get(BASE + "/sitemap.xml").text()
-    check("sitemap lists all 446 software pages", sm.count("/software/") == 446, f"got {sm.count('/software/')}")
+    check("sitemap lists all 683 software pages", sm.count("/software/") == 683, f"got {sm.count('/software/')}")
     check("sitemap includes the paid detail pages",
           "/software/microsoft-365" in sm and "/software/adobe-photoshop" in sm and "/software/anydesk" in sm)
 

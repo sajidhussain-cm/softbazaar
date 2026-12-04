@@ -48,7 +48,7 @@ with sync_playwright() as pw:
     # ── /all catalogue ────────────────────────────────────────────
     page.goto(BASE + "/all", wait_until="networkidle")
     check("/all shows the full PC count (platform split default)",
-          "217 titles" in page.locator(".catalog-count").inner_text(),
+          "354 titles" in page.locator(".catalog-count").inner_text(),
           page.locator(".catalog-count").inner_text())
     n0 = page.locator(".grid .card").count()
     page.click(".load-more")
@@ -58,13 +58,13 @@ with sync_playwright() as pw:
     page.select_option(".catalog-filters select >> nth=1", "paid")
     page.wait_for_timeout(300)
     cnt = page.locator(".catalog-count").inner_text()
-    check("/all licence filter narrows to the paid shelf", "22 titles" in cnt, cnt)
+    check("/all licence filter narrows to the paid shelf", "64 titles" in cnt, cnt)
     page.select_option(".catalog-filters select >> nth=1", "all")
     page.select_option(".catalog-filters select >> nth=3", "newest")
     page.wait_for_timeout(300)
     first_name = page.locator(".grid .card .card-name").first.inner_text()
     check("/all sort 'newest' puts a latest addition first",
-          first_name in ("SponsorBlock", "Dark Reader", "Bitwarden", "uBlock Origin", "Facebook Container"),
+          first_name in ("pCloud", "SponsorBlock", "Dark Reader", "Bitwarden", "uBlock Origin", "Facebook Container"),
           first_name)
 
     # ── Category page furniture ───────────────────────────────────
@@ -72,7 +72,7 @@ with sync_playwright() as pw:
     crumb = page.locator(".crumb").inner_text()
     check("category page has a breadcrumb", "Home" in crumb and "All software" in crumb, crumb.strip())
     check("category page shows its total",
-          "12 titles" in page.locator(".catalog-count").inner_text(),
+          "13 titles" in page.locator(".catalog-count").inner_text(),
           page.locator(".catalog-count").inner_text())
 
     # ── Homepage: shelf totals, pill, newly added, chip arrows ────
@@ -80,7 +80,7 @@ with sync_playwright() as pw:
     shelf_counts = page.locator("#top-shelves .shelf-head .count").evaluate_all(
         "els => els.map(e => e.textContent.trim())")
     check("homepage shelf labels show category totals (12 for Browsers)",
-          "12 titles" in shelf_counts, str(shelf_counts[:4]))
+          "13 titles" in shelf_counts, str(shelf_counts[:4]))
     check("header carries no counts pill (owner removed it, 2026-12-04)",
           page.locator("a.header-pill").count() == 0)
     newly = page.locator("section.shelf", has_text="Newly added")

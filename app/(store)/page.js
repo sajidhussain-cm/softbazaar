@@ -16,6 +16,7 @@ import { isAndroidEntry, isPcEntry } from "../../lib/android-categories";
 import { isGameEntry, isPcGame } from "../../lib/game-categories";
 import { getActiveSoftware, getFeatured, getTrending } from "../../lib/software";
 import { getSettings } from "../../lib/settings";
+import { DEALS } from "../../lib/deals";
 
 export const metadata = { alternates: { canonical: "/" } };
 
@@ -337,6 +338,26 @@ export default async function HomePage() {
       <div className="wrap">
         <AdSlot variant="leaderboard" />
       </div>
+
+      {/* The deals strip: today's verified free-to-keep offers, with
+          their end dates, straight under the hero (2026-12-04). The
+          full dated list lives at /deals. */}
+      {DEALS.length ? (
+        <div className="wrap">
+          <Link className="deals-strip" href="/deals">
+            <span className="ds-kicker">Free deals</span>
+            <span className="ds-title">
+              {DEALS[0].title} — normally {DEALS[0].normalPrice}, free now
+            </span>
+            <span className="ds-ends">{DEALS[0].endsLabel}</span>
+            {DEALS.length > 1 ? (
+              <span className="ds-more">+ {DEALS.length - 1} more live deal{DEALS.length > 2 ? "s" : ""} →</span>
+            ) : (
+              <span className="ds-more">See the deal →</span>
+            )}
+          </Link>
+        </div>
+      ) : null}
 
       {featured.length ? (
         <PickRail count={featured.length}>

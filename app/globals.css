@@ -755,3 +755,18 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
   .footer-legal { padding: 15px 16px 20px; }
   .shelf-head h2 { font-size: 24px; }
 }
+
+/* ── Free deals (2026-12-04) ────────────────────────────────────────
+   Deal cards reuse the guide-card shell; the additions are the price
+   line (struck normal price + free), the end-date line, and the slim
+   homepage strip that surfaces the top live deal under the hero. */
+.deal-card .deal-price { font-size: 16px; color: var(--ink); }
+.deal-card .deal-price s { color: var(--ink-faint); margin-right: 6px; }
+.deal-card .deal-price strong { color: var(--tang-deep); }
+.deal-card .deal-ends { font-weight: 600; color: var(--ink); font-size: 14px; }
+.deals-strip { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; border: 1px solid var(--line); border-left: 4px solid var(--tang); border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow-rest); padding: 14px 20px; margin-top: 22px; text-decoration: none; color: inherit; }
+.deals-strip:hover { box-shadow: var(--shadow-lift); }
+.deals-strip .ds-kicker { font-weight: 700; color: var(--tang-deep); letter-spacing: 0.04em; text-transform: uppercase; font-size: 12px; }
+.deals-strip .ds-title { font-weight: 600; }
+.deals-strip .ds-ends { color: var(--ink-soft); font-size: 14px; }
+.deals-strip .ds-more { color: var(--ink-faint); font-size: 14px; }
