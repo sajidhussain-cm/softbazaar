@@ -1,4 +1,6 @@
 import Link from "next/link";
+import OnwardBand from "../../../../../components/OnwardBand";
+import { socialMeta } from "../../../../../lib/site";
 import { notFound } from "next/navigation";
 import CatalogBrowser from "../../../../../components/CatalogBrowser";
 import {
@@ -16,10 +18,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const cat = pcGameCategoryBySlug(params.slug);
   if (!cat) return {};
+  const title = `${cat.name} — PC games`;
+  const description = `Get ${cat.name.toLowerCase()} games for PC from their official store pages — Steam, Epic and the publishers' own sites, honestly labelled. ${cat.blurb}`;
   return {
-    title: `${cat.name} — PC games`,
-    description: `Get ${cat.name.toLowerCase()} games for PC from their official store pages — Steam, Epic and the publishers' own sites, honestly labelled. ${cat.blurb}`,
+    title,
+    description,
     alternates: { canonical: `/games/category/${cat.slug}` },
+    ...socialMeta(`${title} | SoftBazaar`, description, `/games/category/${cat.slug}`),
   };
 }
 
@@ -50,6 +55,14 @@ export default async function PcGameCategoryPage({ params }) {
           </p>
         )}
       </section>
+      <OnwardBand
+        cards={[
+          { href: "/free-games", kicker: "Free to keep", title: "Free games", blurb: "Where the genuinely free games live: Epic's weekly giveaway, Steam's free-to-play shelves and GOG's free corner." },
+          { href: "/deals", kicker: "Ending soon", title: "Free deals", blurb: "Paid games that are free to keep right now — each with its normal price and the moment the offer ends." },
+          { href: "/games", kicker: "Everything", title: "All PC games", blurb: "Every genre shelf in the PC games storefront, from battle royale to strategy." },
+          { href: "/", kicker: "Not just games", title: "PC software", blurb: "Editors, browsers, players and tools — the software shelves that fill the rest of the store." },
+        ]}
+      />
     </div>
   );
 }

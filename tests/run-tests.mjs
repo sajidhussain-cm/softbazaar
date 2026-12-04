@@ -367,7 +367,7 @@ for (const g of GUIDES) {
   for (const p of g.picks) check(`guide pick exists: ${g.slug} -> ${p.slug}`, slugSet.has(p.slug));
 }
 const { COMPARISONS, comparisonSlug } = await import("../lib/comparisons.js");
-check("six written comparisons", COMPARISONS.length === 6, `got ${COMPARISONS.length}`);
+check("ten written comparisons", COMPARISONS.length === 10, `got ${COMPARISONS.length}`);
 for (const c of COMPARISONS) {
   check(`comparison titles exist: ${comparisonSlug(c)}`, slugSet.has(c.a) && slugSet.has(c.b) && c.a !== c.b);
 }

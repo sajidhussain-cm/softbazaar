@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { socialMeta } from "../../../lib/site";
 import SearchBox from "../../../components/SearchBox";
 import CardGrid from "../../../components/CardGrid";
 import PlatformSwitch from "../../../components/PlatformSwitch";
@@ -14,6 +15,7 @@ export const metadata = {
   description:
     "The PC games everyone is looking for — Fortnite, GTA V, Minecraft, VALORANT, Counter-Strike 2 and more — each linked to its official store page on Steam, Epic, Riot or the publisher's own site. SoftBazaar never hosts game files.",
   alternates: { canonical: "/games" },
+  ...socialMeta("PC games — the famous titles, from their official stores | SoftBazaar", "The PC games everyone is looking for — Fortnite, GTA V, Minecraft, VALORANT, Counter-Strike 2 and more — each linked to its official store page on Steam, Epic, Riot or the publisher's own site. SoftBazaar never hosts game files.", "/games"),
 };
 
 function Shelf({ title, entries, href, total }) {

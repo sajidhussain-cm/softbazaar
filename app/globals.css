@@ -519,6 +519,10 @@ main [id] { scroll-margin-top: 84px; }
 /* When the homepage's ink promise band closes the page, it sits flush
    against the ink footer — one continuous bookend, no white stripe. */
 body:has(> main .promise) > .site-footer { margin-top: 0; }
+/* The footer letter band sits on the ink footer itself, so the panel
+   trades the strip's shadow for a hairline and a whisper of lift. */
+.footer-nl { padding-top: 42px; }
+.footer-nl-inner { box-shadow: none; border: 1px solid rgba(255, 255, 255, 0.16); background: rgba(255, 255, 255, 0.05); }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 2.2fr 0.7fr; gap: 30px; padding: 46px 24px 30px; }
 .footer-grid ul.footer-cats { display: block; columns: 3; column-gap: 26px; }
 .footer-cats li { break-inside: avoid; margin-bottom: 8px; }

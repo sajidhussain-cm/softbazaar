@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { socialMeta } from "../../../lib/site";
 
 export const metadata = {
   title: "Free games — the official giveaway hubs",
   description:
     "Where the genuinely free games live: Epic's weekly giveaways, Steam's free-to-play library and GOG's DRM-free free games — every link straight to the official store. SoftBazaar never hosts games.",
   alternates: { canonical: "/free-games" },
+  ...socialMeta("Free games — the official giveaway hubs | SoftBazaar", "Where the genuinely free games live: Epic's weekly giveaways, Steam's free-to-play library and GOG's DRM-free free games — every link straight to the official store. SoftBazaar never hosts games.", "/free-games"),
 };
 
 // ── Free games (expansion, 2026-12-04) ─────────────────────────────────

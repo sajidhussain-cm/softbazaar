@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { socialMeta } from "../../../lib/site";
 import { GUIDES } from "../../../lib/guides";
 
 export const metadata = {
@@ -6,6 +7,7 @@ export const metadata = {
   description:
     "SoftBazaar guides: shortlists of the best free software for a job, every pick a real title on this store, every claim drawn from its own facts.",
   alternates: { canonical: "/guides" },
+  ...socialMeta("Guides — honest shortlists, drawn from the shelves | SoftBazaar", "SoftBazaar guides: shortlists of the best free software for a job, every pick a real title on this store, every claim drawn from its own facts.", "/guides"),
 };
 
 export default function GuidesIndex() {

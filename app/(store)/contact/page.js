@@ -1,4 +1,5 @@
 import { getSettings } from "../../../lib/settings";
+import { socialMeta } from "../../../lib/site";
 import ContactBand from "../../../components/ContactBand";
 import NewsletterForm from "../../../components/NewsletterForm";
 
@@ -6,6 +7,7 @@ export const metadata = {
   title: "Contact",
   description: "Get in touch with SoftBazaar — suggest a title, report a broken link, or ask a question.",
   alternates: { canonical: "/contact" },
+  ...socialMeta("Contact SoftBazaar", "Get in touch with SoftBazaar — suggest a title, report a broken link, or ask a question.", "/contact"),
 };
 
 export default async function ContactPage() {

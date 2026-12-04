@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { socialMeta } from "../../../../lib/site";
 import SearchBox from "../../../../components/SearchBox";
 import CardGrid from "../../../../components/CardGrid";
 import PlatformSwitch from "../../../../components/PlatformSwitch";
@@ -14,6 +15,7 @@ export const metadata = {
   description:
     "The Android games everyone is looking for — PUBG Mobile, Free Fire MAX, Roblox, Call of Duty: Mobile and more — each linked to its official Google Play listing. SoftBazaar never hosts APKs or game files.",
   alternates: { canonical: "/android/games" },
+  ...socialMeta("Android games — the famous titles, from Google Play | SoftBazaar", "The Android games everyone is looking for — PUBG Mobile, Free Fire MAX, Roblox, Call of Duty: Mobile and more — each linked to its official Google Play listing. SoftBazaar never hosts APKs or game files.", "/android/games"),
 };
 
 function Shelf({ title, entries, href, total }) {

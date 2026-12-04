@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { socialMeta } from "../../../lib/site";
 import { DEALS, dealsCheckedLabel } from "../../../lib/deals";
 
 export const metadata = {
@@ -6,6 +7,7 @@ export const metadata = {
   description:
     "The paid games that are free to keep right now on the official stores — Epic's weekly giveaway and GOG's giveaway, each with its normal price and the exact moment the offer ends. Verified live; expired deals are removed.",
   alternates: { canonical: "/deals" },
+  ...socialMeta("Free deals — paid games free to keep, right now | SoftBazaar", "The paid games that are free to keep right now on the official stores — Epic's weekly giveaway and GOG's giveaway, each with its normal price and the exact moment the offer ends. Verified live; expired deals are removed.", "/deals"),
 };
 
 // ── Free deals (catalog expansion, 2026-12-04) ───────────────────────

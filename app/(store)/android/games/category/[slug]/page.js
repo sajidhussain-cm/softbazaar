@@ -1,4 +1,6 @@
 import Link from "next/link";
+import OnwardBand from "../../../../../../components/OnwardBand";
+import { socialMeta } from "../../../../../../lib/site";
 import { notFound } from "next/navigation";
 import CatalogBrowser from "../../../../../../components/CatalogBrowser";
 import {
@@ -16,10 +18,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const cat = androidGameCategoryBySlug(params.slug);
   if (!cat) return {};
+  const title = `${cat.name} — Android games`;
+  const description = `Get ${cat.name.toLowerCase()} games for Android from their official Google Play listings — free and paid titles, honestly labelled. ${cat.blurb}`;
   return {
-    title: `${cat.name} — Android games`,
-    description: `Get ${cat.name.toLowerCase()} games for Android from their official Google Play listings — free and paid titles, honestly labelled. ${cat.blurb}`,
+    title,
+    description,
     alternates: { canonical: `/android/games/category/${cat.slug}` },
+    ...socialMeta(`${title} | SoftBazaar`, description, `/android/games/category/${cat.slug}`),
   };
 }
 
@@ -50,6 +55,14 @@ export default async function AndroidGameCategoryPage({ params }) {
           </p>
         )}
       </section>
+      <OnwardBand
+        cards={[
+          { href: "/free-games", kicker: "Free to keep", title: "Free games", blurb: "Where the genuinely free games live: Epic's weekly giveaway, Steam's free-to-play shelves and GOG's free corner." },
+          { href: "/deals", kicker: "Ending soon", title: "Free deals", blurb: "Paid games that are free to keep right now — each with its normal price and the moment the offer ends." },
+          { href: "/android", kicker: "Not just games", title: "Android apps", blurb: "The apps your phone deserves — famous names and open-source picks, each from its official listing." },
+          { href: "/android/games", kicker: "Everything", title: "All Android games", blurb: "Every genre shelf in the Android games storefront, from battle royale to racing." },
+        ]}
+      />
     </div>
   );
 }

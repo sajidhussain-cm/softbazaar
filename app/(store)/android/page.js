@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { socialMeta } from "../../../lib/site";
 import SearchBox from "../../../components/SearchBox";
 import CardGrid from "../../../components/CardGrid";
 import PlatformSwitch from "../../../components/PlatformSwitch";
@@ -16,6 +17,7 @@ export const metadata = {
   description:
     "Android apps on SoftBazaar, in their own storefront: famous names from Google Play and open-source picks from F-Droid, every one linked to its official listing. Nothing is hosted or mirrored here.",
   alternates: { canonical: "/android" },
+  ...socialMeta("Android apps — the phone storefront | SoftBazaar", "Android apps on SoftBazaar, in their own storefront: famous names from Google Play and open-source picks from F-Droid, every one linked to its official listing. Nothing is hosted or mirrored here.", "/android"),
 };
 
 function Shelf({ title, entries, href, total }) {

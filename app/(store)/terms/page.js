@@ -1,8 +1,11 @@
 import { getSettings } from "../../../lib/settings";
+import { socialMeta } from "../../../lib/site";
 
 export const metadata = {
   title: "Terms of Use",
+  description: "The terms for using SoftBazaar: what the store is, how downloads work, and the plain rules that keep every listing honest.",
   alternates: { canonical: "/terms" },
+  ...socialMeta("Terms of Use | SoftBazaar", "The terms for using SoftBazaar: what the store is, how downloads work, and the plain rules that keep every listing honest.", "/terms"),
 };
 
 export default async function TermsPage() {

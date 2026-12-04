@@ -1,9 +1,10 @@
 import Link from "next/link";
+import OnwardBand from "../../../../components/OnwardBand";
 import { notFound, redirect } from "next/navigation";
 import CatalogBrowser from "../../../../components/CatalogBrowser";
 import { CATEGORIES, categoryBySlug } from "../../../../lib/categories";
 import { getByCategory } from "../../../../lib/software";
-import { SITE_NAME } from "../../../../lib/site";
+import { SITE_NAME, socialMeta } from "../../../../lib/site";
 
 export function generateStaticParams() {
   // android-apps is data-only in CATEGORIES (it keys the catalog
@@ -30,12 +31,15 @@ export async function generateMetadata({ params }) {
     "browser-extensions":
       "Add browser extensions from their official store pages — free add-ons, honestly labelled.",
   }[cat.slug];
+  const title = `${cat.name} — downloads`;
+  const description = lead
+    ? `${lead} ${cat.blurb}`
+    : `Download ${cat.name.toLowerCase()} software for your PC — free and paid titles, honestly labelled. ${cat.blurb} Every download comes directly from the developer.`;
   return {
-    title: `${cat.name} — downloads`,
-    description: lead
-      ? `${lead} ${cat.blurb}`
-      : `Download ${cat.name.toLowerCase()} software for your PC — free and paid titles, honestly labelled. ${cat.blurb} Every download comes directly from the developer.`,
+    title,
+    description,
     alternates: { canonical: `/category/${cat.slug}` },
+    ...socialMeta(`${title} | SoftBazaar`, description, `/category/${cat.slug}`),
   };
 }
 
@@ -73,6 +77,14 @@ export default async function CategoryPage({ params }) {
           </p>
         )}
       </section>
+      <OnwardBand
+        cards={[
+          { href: "/deals", kicker: "Free to keep", title: "Free deals", blurb: "Paid games that are free to keep right now on the official stores — checked daily, gone when they end." },
+          { href: "/compare", kicker: "Head to head", title: "Comparisons", blurb: "The famous rivals side by side — the facts, and a plain verdict on which one to pick." },
+          { href: "/all", kicker: "Everything", title: "All software", blurb: "The whole PC catalogue on one page — free and paid, honestly labelled, straight from the developers." },
+          { href: "/games", kicker: "Play", title: "PC games", blurb: "Fortnite, GTA V, Minecraft and the rest of the famous names, each linked to its official store." },
+        ]}
+      />
     </div>
   );
 }

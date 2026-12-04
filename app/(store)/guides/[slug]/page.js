@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { socialMeta } from "../../../../lib/site";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import { LicenseBadge, entryButtonProps } from "../../../../components/SoftwareCard";
@@ -34,6 +35,7 @@ export async function generateMetadata({ params }) {
     title: guide.title,
     description: guide.description,
     alternates: { canonical: `/guides/${guide.slug}` },
+    ...socialMeta(`${guide.title} | SoftBazaar`, guide.description, `/guides/${guide.slug}`),
   };
 }
 

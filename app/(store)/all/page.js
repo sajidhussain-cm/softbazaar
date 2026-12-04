@@ -1,4 +1,5 @@
 import CatalogBrowser from "../../../components/CatalogBrowser";
+import { socialMeta } from "../../../lib/site";
 import PlatformSwitch from "../../../components/PlatformSwitch";
 import TypeSwitch from "../../../components/TypeSwitch";
 import { CATEGORIES } from "../../../lib/categories";
@@ -21,6 +22,7 @@ export const metadata = {
   description:
     "Every title on SoftBazaar in one place — free and paid, honestly labelled. Sort A–Z, newest or free first; filter by licence, platform and category. Every download comes directly from the developer.",
   alternates: { canonical: "/all" },
+  ...socialMeta("All software — the full catalogue | SoftBazaar", "Every title on SoftBazaar in one place — free and paid, honestly labelled. Sort A–Z, newest or free first; filter by licence, platform and category. Every download comes directly from the developer.", "/all"),
 };
 
 // The full catalogue on one page (retest #6), split by platform

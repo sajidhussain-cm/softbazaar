@@ -1,8 +1,11 @@
 import { getSettings } from "../../../lib/settings";
+import { socialMeta } from "../../../lib/site";
 
 export const metadata = {
   title: "Privacy Policy",
+  description: "How SoftBazaar handles your data: what is collected when you browse, subscribe or get in touch, and what is never done with it.",
   alternates: { canonical: "/privacy" },
+  ...socialMeta("Privacy Policy | SoftBazaar", "How SoftBazaar handles your data: what is collected when you browse, subscribe or get in touch, and what is never done with it.", "/privacy"),
 };
 
 export default async function PrivacyPage() {

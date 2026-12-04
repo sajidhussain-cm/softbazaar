@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { socialMeta } from "../../../../lib/site";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import { LicenseBadge, entryButtonProps } from "../../../../components/SoftwareCard";
@@ -14,10 +15,12 @@ export async function generateMetadata({ params }) {
   const a = await getSoftwareBySlug(c.a);
   const b = await getSoftwareBySlug(c.b);
   if (!a || !b) return {};
+  const title = `${a.name} vs ${b.name} — which should you download?`;
   return {
-    title: `${a.name} vs ${b.name} — which should you download?`,
+    title,
     description: c.intro,
     alternates: { canonical: `/compare/${comparisonSlug(c)}` },
+    ...socialMeta(`${title} | SoftBazaar`, c.intro, `/compare/${comparisonSlug(c)}`),
   };
 }
 

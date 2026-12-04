@@ -1,9 +1,27 @@
 import Link from "next/link";
 import { CATEGORIES } from "../lib/categories";
+import NewsletterForm from "./NewsletterForm";
 
 export default function Footer({ settings }) {
   return (
     <footer className="site-footer">
+      {/* The footer letter band (polish round, 2026-12-04): the signup
+          used to live only on the homepage strip and the contact page.
+          It now closes every page, on the same /api/subscribe backend
+          and the same admin Subscribers list — one list, one system. */}
+      <div className="wrap footer-nl">
+        <div className="nl-inner footer-nl-inner">
+          <div>
+            <h2>The weekly shelf letter</h2>
+            <p>
+              One short email a week: the best new titles shelved here,
+              and nothing else. No spam, no selling your address — leave
+              any time with one click in the letter itself.
+            </p>
+          </div>
+          <NewsletterForm source="footer" />
+        </div>
+      </div>
       <div className="wrap footer-grid">
         <div className="footer-brand">
           <span className="brand" style={{ marginBottom: 12 }}>
@@ -31,6 +49,7 @@ export default function Footer({ settings }) {
             <li><Link href="/android/games">Android games</Link></li>
             <li><Link href="/about">About</Link></li>
             <li><Link href="/free-games">Free games</Link></li>
+            <li><Link href="/deals">Free deals</Link></li>
             <li><Link href="/guides">Guides</Link></li>
             <li><Link href="/compare">Comparisons</Link></li>
             <li><Link href="/contact">Contact</Link></li>

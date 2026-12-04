@@ -1,4 +1,5 @@
 import { getSettings } from "../../../lib/settings";
+import { socialMeta } from "../../../lib/site";
 import { getActiveSoftware } from "../../../lib/software";
 import { CATEGORIES } from "../../../lib/categories";
 
@@ -6,6 +7,7 @@ export const metadata = {
   title: "About",
   description: "What SoftBazaar is, what earns a place on its shelves, and how downloads work.",
   alternates: { canonical: "/about" },
+  ...socialMeta("About SoftBazaar", "What SoftBazaar is, what earns a place on its shelves, and how downloads work.", "/about"),
 };
 
 export default async function AboutPage() {

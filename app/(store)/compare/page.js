@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { socialMeta } from "../../../lib/site";
 import AppTile from "../../../components/AppTile";
 import ComparePicker from "../../../components/ComparePicker";
 import { COMPARISONS, comparisonSlug } from "../../../lib/comparisons";
@@ -9,6 +10,7 @@ export const metadata = {
   description:
     "Honest head-to-head comparisons between real titles on SoftBazaar — the facts side by side, and a plain verdict on who should pick which.",
   alternates: { canonical: "/compare" },
+  ...socialMeta("Comparisons — head-to-head, from the shelves | SoftBazaar", "Honest head-to-head comparisons between real titles on SoftBazaar — the facts side by side, and a plain verdict on who should pick which.", "/compare"),
 };
 
 export default async function CompareIndex({ searchParams }) {

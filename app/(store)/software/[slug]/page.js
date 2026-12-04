@@ -21,7 +21,8 @@ import {
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
 import { getApprovedReviews } from "../../../../lib/store";
 import { rivalsFor } from "../../../../lib/rivals";
-import { SITE_URL } from "../../../../lib/site";
+import { SITE_URL, socialMeta } from "../../../../lib/site";
+import { DEALS } from "../../../../lib/deals";
 
 export async function generateMetadata({ params }) {
   const entry = await getSoftwareBySlug(params.slug);
@@ -31,20 +32,24 @@ export async function generateMetadata({ params }) {
   const game = isGameEntry(entry);
   const storeApp =
     entry.category === "android-apps" || entry.category === "browser-extensions";
-  return {
-    title: paid && !game
+  const title =
+    paid && !game
       ? `${entry.name} — official download`
       : storeApp || game
         ? `${entry.name} — official listing`
-        : `${entry.name} — free download`,
-    description: game
-      ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store page — SoftBazaar never hosts game files.`
-      : paid
-        ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page — paid software${trial ? ", free trial available" : ""}.`
-        : storeApp
-          ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
-          : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
+        : `${entry.name} — free download`;
+  const description = game
+    ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store page — SoftBazaar never hosts game files.`
+    : paid
+      ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page — paid software${trial ? ", free trial available" : ""}.`
+      : storeApp
+        ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
+        : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`;
+  return {
+    title,
+    description,
     alternates: { canonical: `/software/${entry.slug}` },
+    ...socialMeta(`${title} | SoftBazaar`, description, `/software/${entry.slug}`),
   };
 }
 
@@ -352,6 +357,25 @@ export default async function SoftwarePage({ params }) {
             ))}
           </div>
         </section>
+      ) : null}
+
+      {/* The deals door (polish round, 2026-12-04): the same strip the
+          homepage carries, closing the detail page too — a reader who
+          came for one title leaves with the week's free-to-keep offers
+          in view. Renders only while a verified deal is live. */}
+      {DEALS.length ? (
+        <Link className="deals-strip" href="/deals" style={{ marginTop: 36 }}>
+          <span className="ds-kicker">Free deals</span>
+          <span className="ds-title">
+            {DEALS[0].title} — normally {DEALS[0].normalPrice}, free now
+          </span>
+          <span className="ds-ends">{DEALS[0].endsLabel}</span>
+          {DEALS.length > 1 ? (
+            <span className="ds-more">+ {DEALS.length - 1} more live deal{DEALS.length > 2 ? "s" : ""} →</span>
+          ) : (
+            <span className="ds-more">See the deal →</span>
+          )}
+        </Link>
       ) : null}
     </div>
   );

@@ -1,4 +1,6 @@
 import Link from "next/link";
+import OnwardBand from "../../../../../components/OnwardBand";
+import { socialMeta } from "../../../../../lib/site";
 import { notFound } from "next/navigation";
 import CatalogBrowser from "../../../../../components/CatalogBrowser";
 import {
@@ -16,10 +18,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const cat = androidCategoryBySlug(params.slug);
   if (!cat) return {};
+  const title = `${cat.name} — Android apps`;
+  const description = `Get ${cat.name.toLowerCase()} apps for Android from their official listings — free and open-source titles, honestly labelled. ${cat.blurb}`;
   return {
-    title: `${cat.name} — Android apps`,
-    description: `Get ${cat.name.toLowerCase()} apps for Android from their official listings — free and open-source titles, honestly labelled. ${cat.blurb}`,
+    title,
+    description,
     alternates: { canonical: `/android/category/${cat.slug}` },
+    ...socialMeta(`${title} | SoftBazaar`, description, `/android/category/${cat.slug}`),
   };
 }
 
@@ -50,6 +55,14 @@ export default async function AndroidCategoryPage({ params }) {
           </p>
         )}
       </section>
+      <OnwardBand
+        cards={[
+          { href: "/android/games", kicker: "Play", title: "Android games", blurb: "PUBG Mobile, Free Fire MAX and the rest of the famous titles, from their official Google Play listings." },
+          { href: "/all?platform=android", kicker: "Everything", title: "All Android apps", blurb: "The whole Android catalogue on one page — famous names and open-source picks, honestly labelled." },
+          { href: "/deals", kicker: "Free to keep", title: "Free deals", blurb: "Paid games that are free to keep right now on the official stores — checked daily, gone when they end." },
+          { href: "/", kicker: "For your PC", title: "PC software", blurb: "The same store, for the bigger screen: the best free software and the big paid names for Windows, Mac and Linux." },
+        ]}
+      />
     </div>
   );
 }
