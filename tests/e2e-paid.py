@@ -3,7 +3,7 @@
 Requires the production server on :3100 (`npm run build && npx next start -p 3100`).
 Checks the 2026-12-02 paid integration: 22 honestly-labelled paid titles
 live alongside the free ones — paid badges on cards and detail pages, the
-plain paid note by the download button, the true 205 total in the header
+plain paid note by the download button, the true 260 total in the header
 pill and hero stats, the trending row carrying the newly featured famous
 names, alias search (excel / ms office / photoshop / idm), the sitemap
 grown by 22, and zero console errors / 0px overflow at 1440 + 390.
@@ -35,10 +35,10 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     content = page.content()
     pill = page.locator(".header-pill").inner_text()
-    check("header pill shows the true total 205", "205" in pill, pill.strip())
+    check("header pill shows the true total 260", "260" in pill, pill.strip())
     check("header pill no longer says 'free titles'", "free" not in pill.lower(), pill.strip())
     hero_stats = page.locator(".hero-stats").inner_text()
-    check("hero stats show 205 titles — free & paid", "205" in hero_stats and "paid" in hero_stats.lower(), hero_stats.strip().replace("\n", " "))
+    check("hero stats show 260 titles — free & paid", "260" in hero_stats and "paid" in hero_stats.lower(), hero_stats.strip().replace("\n", " "))
     check("home carries no 'genuinely free' claim", "genuinely free" not in content.lower())
     check("home H1 no longer claims free software", "Free software for your PC" not in content)
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
@@ -100,7 +100,7 @@ with sync_playwright() as pw:
     # ── Sitemap grew by 22 (raw body via the request API — Chromium's
     # XML viewer duplicates text in page.content(), so never count there)
     sm = page.request.get(BASE + "/sitemap.xml").text()
-    check("sitemap lists all 205 software pages", sm.count("/software/") == 205, f"got {sm.count('/software/')}")
+    check("sitemap lists all 260 software pages", sm.count("/software/") == 260, f"got {sm.count('/software/')}")
     check("sitemap includes the paid detail pages",
           "/software/microsoft-365" in sm and "/software/adobe-photoshop" in sm and "/software/anydesk" in sm)
 

@@ -12,9 +12,21 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const cat = categoryBySlug(params.slug);
   if (!cat) return {};
+  // The non-PC shelves (expansion, 2026-12-04) get honest metadata of
+  // their own — an Android app is not a "PC download".
+  const lead = {
+    "android-apps":
+      "Get Android apps from their official listings — free and open-source titles, honestly labelled.",
+    "browser-extensions":
+      "Add browser extensions from their official store pages — free add-ons, honestly labelled.",
+    "web-tools":
+      "Use web tools free in your browser — nothing to download, nothing to install.",
+  }[cat.slug];
   return {
     title: `${cat.name} — downloads`,
-    description: `Download ${cat.name.toLowerCase()} software for your PC — free and paid titles, honestly labelled. ${cat.blurb} Every download comes directly from the developer.`,
+    description: lead
+      ? `${lead} ${cat.blurb}`
+      : `Download ${cat.name.toLowerCase()} software for your PC — free and paid titles, honestly labelled. ${cat.blurb} Every download comes directly from the developer.`,
     alternates: { canonical: `/category/${cat.slug}` },
   };
 }

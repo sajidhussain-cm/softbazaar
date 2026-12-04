@@ -13,7 +13,7 @@ const LICENCES = [
   { value: "free", label: "Free & open source" },
   { value: "paid", label: "Paid" },
 ];
-const PLATFORMS = ["Windows", "macOS", "Linux"];
+const PLATFORMS = ["Windows", "macOS", "Linux", "Android", "Chrome", "Firefox", "Web"];
 const SORTS = [
   { value: "az", label: "A – Z" },
   { value: "newest", label: "Newest first" },

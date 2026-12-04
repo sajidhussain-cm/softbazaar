@@ -44,7 +44,23 @@ for (const e of catalog) {
   check(`${id} features 3–5`, Array.isArray(e.features) && e.features.length >= 3 && e.features.length <= 5);
   check(`${id} description 2+ sentences`, typeof e.description === "string" && e.description.split(". ").length >= 2);
   check(`${id} accentColor is hex`, /^#[0-9a-fA-F]{6}$/.test(e.accentColor || ""));
-  check(`${id} platforms include Windows`, Array.isArray(e.platforms) && e.platforms.includes("Windows"));
+  // Platform honesty (expansion, 2026-12-04): PC titles must run on
+  // Windows; the new shelves must declare the platform they actually
+  // live on — an Android app may not claim Windows, and vice versa.
+  const PLATFORM_BY_CATEGORY = {
+    "android-apps": "Android",
+    "browser-extensions": null, // Chrome or Firefox, per listing
+    "web-tools": "Web",
+  };
+  if (e.category === "browser-extensions") {
+    check(`${id} platforms name a browser`,
+      Array.isArray(e.platforms) && (e.platforms.includes("Chrome") || e.platforms.includes("Firefox")));
+  } else if (PLATFORM_BY_CATEGORY[e.category]) {
+    check(`${id} platforms include ${PLATFORM_BY_CATEGORY[e.category]}`,
+      Array.isArray(e.platforms) && e.platforms.includes(PLATFORM_BY_CATEGORY[e.category]));
+  } else {
+    check(`${id} platforms include Windows`, Array.isArray(e.platforms) && e.platforms.includes("Windows"));
+  }
   let urlOk = false;
   try { urlOk = new URL(e.downloadUrl).protocol === "https:"; } catch { /* stays false */ }
   check(`${id} downloadUrl is https URL`, urlOk);
@@ -271,7 +287,7 @@ for (const g of GUIDES) {
   for (const p of g.picks) check(`guide pick exists: ${g.slug} -> ${p.slug}`, slugSet.has(p.slug));
 }
 const { COMPARISONS, comparisonSlug } = await import("../lib/comparisons.js");
-check("three starter comparisons", COMPARISONS.length === 3, `got ${COMPARISONS.length}`);
+check("six written comparisons", COMPARISONS.length === 6, `got ${COMPARISONS.length}`);
 for (const c of COMPARISONS) {
   check(`comparison titles exist: ${comparisonSlug(c)}`, slugSet.has(c.a) && slugSet.has(c.b) && c.a !== c.b);
 }
@@ -421,6 +437,56 @@ check("document reads carry the TTL cache (perf fix)",
 check("function region pinned near the database",
   existsSync(path.join(root, "vercel.json")) &&
   readFileSync(path.join(root, "vercel.json"), "utf8").includes("\"bom1\""));
+
+// ── Expansion guards (Android + extensions + web tools, 2026-12-04) ──
+// The store grew beyond PC software. These guards hold the expansion's
+// promises: the new shelves exist at honest sizes, no new title is
+// paid (the paid count stays the 22 verified in the paid round), every
+// new title links to an official store/listing host (never a file
+// host or mirror), the free-games hubs page exists and is in the
+// sitemap, and the homepage carries the Android spotlight + band.
+{
+  const count = (slug) => catalog.filter((e) => e.category === slug).length;
+  check("android shelf carries ~30 apps", count("android-apps") >= 28, `got ${count("android-apps")}`);
+  check("extensions shelf carries ~12 add-ons", count("browser-extensions") >= 11, `got ${count("browser-extensions")}`);
+  check("web tools shelf carries ~10 tools", count("web-tools") >= 10, `got ${count("web-tools")}`);
+  const newEntries = catalog.filter((e) => e.added === "2026-12-04");
+  check("expansion added 55 titles", newEntries.length === 55, `got ${newEntries.length}`);
+  const OFFICIAL_HOST = /^(f-droid\.org|play\.google\.com|chromewebstore\.google\.com|addons\.mozilla\.org|signal\.org|www\.mozilla\.org|www\.tiktok\.com|www\.photopea\.com|excalidraw\.com|www\.ilovepdf\.com|pixlr\.com|www\.virustotal\.com|www\.speedtest\.net|www\.wolframalpha\.com|www\.deepl\.com|squoosh\.app|app\.diagrams\.net|wetransfer\.com)$/;
+  for (const e of newEntries) {
+    const host = (() => { try { return new URL(e.downloadUrl).hostname; } catch { return ""; } })();
+    check(`${e.slug} links to an official store/listing host`, OFFICIAL_HOST.test(host), host);
+    check(`${e.slug} carries no directFile flag (store pages are PAGE class)`, !e.directFile);
+  }
+  check("free-games page exists with the three official hubs",
+    srcExists("app/(store)/free-games/page.js") &&
+    srcOf("app/(store)/free-games/page.js").includes("store.epicgames.com/en-US/free-games") &&
+    srcOf("app/(store)/free-games/page.js").includes("store.steampowered.com/genre/Free%20to%20Play/") &&
+    srcOf("app/(store)/free-games/page.js").includes("www.gog.com/en/games?priceRange=0,0"));
+  check("sitemap includes /free-games", srcOf("app/sitemap.js").includes('entry("/free-games"'));
+  check("homepage carries the Android spotlight shelf",
+    homeSrc.includes("Now on Android too") && homeSrc.includes("ANDROID_SPOTLIGHT"));
+  check("homepage carries the beyond-the-PC band",
+    homeSrc.includes("Beyond the PC") && homeSrc.includes('href="/free-games"'));
+  check("cards label non-Windows platforms",
+    srcOf("components/SoftwareCard.js").includes("PlatformBadge") &&
+    srcOf("components/SoftwareCard.js").includes("buttonVerb"));
+  check("catalogue browser filters the new platforms",
+    srcOf("components/CatalogBrowser.js").includes('"Android"') &&
+    srcOf("components/CatalogBrowser.js").includes('"Web"'));
+  // Search: the compound shelf must not hijack the plain one.
+  const { searchSoftware } = await import(path.join(root, "lib/search.js"));
+  const { categoryBySlug } = await import(path.join(root, "lib/categories.js"));
+  const nameOf = (slug) => categoryBySlug(slug)?.name || slug;
+  const ext = searchSoftware(catalog, "browser extension", nameOf);
+  check("search 'browser extension' leads with the extensions shelf",
+    ext.length >= 8 && ext[0].category === "browser-extensions", `${ext.length} results`);
+  const andr = searchSoftware(catalog, "android", nameOf);
+  check("search 'android' surfaces the Android shelf at the top",
+    andr.filter((e) => e.category === "android-apps").length >= 25 &&
+    andr.slice(0, 3).some((e) => e.category === "android-apps"),
+    `${andr.length} results`);
+}
 
 console.log(`\nSoftBazaar catalog tests: ${pass} passed, ${fail} failed (${catalog.length} entries, ${iconCount} real icons)`);
 if (failures.length) {

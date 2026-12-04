@@ -56,7 +56,7 @@ with sync_playwright() as pw:
     check("header nav links present",
           nav_texts == ["All software", "Categories", "Featured", "Top shelves", "About"], str(nav_texts))
     pill = page.locator(".header-pill").inner_text()
-    check("header pill shows the live title count", "205" in pill and "titles" in pill and "free" not in pill.lower(), pill.strip())
+    check("header pill shows the live title count", "260" in pill and "titles" in pill and "free" not in pill.lower(), pill.strip())
 
     grad = page.evaluate("getComputedStyle(document.body).backgroundImage")
     check("body ground is the sky gradient", "linear-gradient" in grad and "220,238,255" in grad.replace(" ", ""), grad[:80])

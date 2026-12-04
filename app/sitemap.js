@@ -19,6 +19,7 @@ export default async function sitemap() {
     entry("/all", 0.9, "weekly"),
     ...CATEGORIES.map((c) => entry(`/category/${c.slug}`, 0.8, "weekly")),
     ...software.map((s) => entry(`/software/${s.slug}`, 0.7)),
+    entry("/free-games", 0.6, "weekly"),
     entry("/guides", 0.6, "weekly"),
     ...GUIDES.map((g) => entry(`/guides/${g.slug}`, 0.6)),
     entry("/compare", 0.6, "weekly"),

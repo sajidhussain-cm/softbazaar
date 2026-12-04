@@ -50,8 +50,8 @@ with sync_playwright() as pw:
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
     check("contact band present", page.locator(".contact-band").count() == 1)
     check("newsletter strip present", page.locator(".nl-strip").count() == 1)
-    check("newly added shelf present with the newest title (AnyDesk)",
-          "Newly added" in page.content() and page.locator("a[href='/software/anydesk']").count() >= 1)
+    check("newly added shelf present with the newest titles (expansion batch)",
+          "Newly added" in page.content() and page.locator("a[href='/software/whatsapp-android']").count() >= 1)
 
     # Item 14 — VLC is a genuine direct file: same-tab gateway button.
     vlc_btn = page.locator("a.dl-btn[href='/get/vlc-media-player']").first
@@ -147,7 +147,7 @@ with sync_playwright() as pw:
           "DaVinci Resolve" in page.content() and "Shotcut" in page.content())
     page.screenshot(path=f"{SHOTS}/features-guide-1440.png")
     page.goto(BASE + "/compare", wait_until="networkidle")
-    check("compare index lists three pairs", page.locator(".guide-card").count() == 3)
+    check("compare index lists six pairs", page.locator(".guide-card").count() == 6)
     page.goto(BASE + "/compare/google-chrome-vs-mozilla-firefox", wait_until="networkidle")
     check("comparison renders facts + verdict",
           "The verdict" in page.content() and "Enhanced Tracking Protection" in page.content())

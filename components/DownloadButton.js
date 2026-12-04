@@ -32,13 +32,31 @@ export default function DownloadButton({
   target,
   rel,
   paid = false,
+  verb = null,
   name,
   developer,
   directUrl,
   big = false,
 }) {
   const [sent, setSent] = useState(false);
-  const label = paid ? `Get ${name}` : `Download ${name}`;
+  // The verb follows what the button actually does (expansion,
+  // 2026-12-04): store listings are "got" from their official store,
+  // web tools are "opened" (nothing downloads), PC software downloads.
+  const label = paid ? `Get ${name}` : verb ? `${verb} ${name}` : `Download ${name}`;
+  const sub = paid
+    ? "on the official site"
+    : verb === "Open"
+      ? "runs in your browser"
+      : verb === "Get"
+        ? "on the official store"
+        : "from the official site";
+  const ariaLabel = paid
+    ? `Get ${name} from the official site`
+    : verb === "Open"
+      ? `Open ${name} in your browser`
+      : verb === "Get"
+        ? `Get ${name} from the official store`
+        : `Download ${name} from the developer`;
   return (
     <span className={big ? "dl-wrap big" : "dl-wrap"}>
       <a
@@ -46,26 +64,24 @@ export default function DownloadButton({
         href={href}
         target={target}
         rel={rel}
-        aria-label={
-          paid
-            ? `Get ${name} from the official site`
-            : `Download ${name} from the developer`
-        }
+        aria-label={ariaLabel}
         onClick={() => setSent(true)}
       >
         <span className="dl-line">
           <DownloadArrow />
           <span className="dl-name">{label}</span>
         </span>
-        <span className="dl-sub">
-          {paid ? "on the official site" : "from the official site"}
-        </span>
+        <span className="dl-sub">{sub}</span>
       </a>
       {sent ? (
         <span className="dl-note" role="status">
-          {paid ? (
+          {paid || verb === "Get" ? (
             <>
               Opening {developer}&rsquo;s official page&hellip;{" "}
+            </>
+          ) : verb === "Open" ? (
+            <>
+              Opening {name} in your browser&hellip;{" "}
             </>
           ) : (
             <>

@@ -48,7 +48,7 @@ with sync_playwright() as pw:
     # ── /all catalogue ────────────────────────────────────────────
     page.goto(BASE + "/all", wait_until="networkidle")
     check("/all shows the full count",
-          "205 titles" in page.locator(".catalog-count").inner_text(),
+          "260 titles" in page.locator(".catalog-count").inner_text(),
           page.locator(".catalog-count").inner_text())
     n0 = page.locator(".grid .card").count()
     page.click(".load-more")
@@ -64,7 +64,7 @@ with sync_playwright() as pw:
     page.wait_for_timeout(300)
     first_name = page.locator(".grid .card .card-name").first.inner_text()
     check("/all sort 'newest' puts a latest addition first",
-          first_name in ("VLC Media Player", "AnyDesk", "Microsoft Visio", "Ableton Live"),
+          first_name in ("VLC Media Player", "AnyDesk", "Microsoft Visio", "Ableton Live", "WeTransfer"),
           first_name)
 
     # ── Category page furniture ───────────────────────────────────

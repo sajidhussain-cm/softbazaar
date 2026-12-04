@@ -17,11 +17,24 @@ export async function generateMetadata({ params }) {
   if (!entry) return {};
   const paid = isPaidLicense(entry.license);
   const trial = entry.license === "Paid · Free Trial";
+  const webTool = entry.category === "web-tools";
+  const storeApp =
+    entry.category === "android-apps" || entry.category === "browser-extensions";
   return {
-    title: paid ? `${entry.name} — official download` : `${entry.name} — free download`,
+    title: paid
+      ? `${entry.name} — official download`
+      : webTool
+        ? `${entry.name} — free online tool`
+        : storeApp
+          ? `${entry.name} — official listing`
+          : `${entry.name} — free download`,
     description: paid
       ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page — paid software${trial ? ", free trial available" : ""}.`
-      : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
+      : webTool
+        ? `${entry.tagline} ${entry.description.split(". ")[0]}. Use ${entry.name} free in your browser — nothing to download.`
+        : storeApp
+          ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
+          : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`,
     alternates: { canonical: `/software/${entry.slug}` },
   };
 }
@@ -115,7 +128,11 @@ export default async function SoftwarePage({ params }) {
         <aside className="dl-card" aria-label={`Download ${entry.name}`}>
           <DownloadButton {...entryButtonProps(entry)} big />
           <p className="honest">
-            Official download from the developer — always the latest safe version.
+            {entry.category === "web-tools"
+              ? "Runs entirely in your browser — nothing to download, nothing to install."
+              : entry.category === "android-apps" || entry.category === "browser-extensions"
+                ? "This button takes you to the official store listing — always the latest safe version, from the maker."
+                : "Official download from the developer — always the latest safe version."}
           </p>
           {isPaidLicense(entry.license) ? (
             <p className="paid-note">

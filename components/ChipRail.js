@@ -11,6 +11,7 @@ import { CATEGORIES } from "../lib/categories";
 // of the site (footer, sitemap, shelves).
 const RAIL_ORDER = [
   "video-editing",
+  "android-apps",
   "programming-development",
   "photo-design",
   "office-productivity",
@@ -22,6 +23,8 @@ const RAIL_ORDER = [
   "system-utilities",
   "audio-music",
   "media-players",
+  "browser-extensions",
+  "web-tools",
   "download-internet",
   "cloud-backup",
   "browsers",

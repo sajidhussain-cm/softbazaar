@@ -1,0 +1,1157 @@
+[
+  {
+    "slug": "vlc-android",
+    "name": "VLC for Android",
+    "category": "android-apps",
+    "tagline": "The player that opens anything, in your pocket.",
+    "description": "VLC for Android plays virtually every video and audio format without extra codecs, exactly like its desktop sibling — MKV, FLAC, network streams and disc images included. It is completely free, carries no ads, and its F-Droid listing is the fully open-source build straight from the VideoLAN project.",
+    "features": [
+      "Plays every common video and audio format",
+      "Network streams and local media library",
+      "Subtitles and multi-audio track support",
+      "No ads, no in-app purchases"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "VideoLAN",
+    "downloadUrl": "https://f-droid.org/en/packages/org.videolan.vlc/",
+    "accentColor": "#FF7900",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "newpipe-android",
+    "name": "NewPipe",
+    "category": "android-apps",
+    "tagline": "A lightweight, private front-end for streaming video.",
+    "description": "NewPipe is an open-source Android app for watching online video without the official apps' tracking and clutter. It plays audio in the background, supports downloads for offline viewing, keeps subscriptions and history on your device only, and never asks for an account. It is distributed through F-Droid, the open-source app store.",
+    "features": [
+      "Background and picture-in-picture playback",
+      "Downloads for offline viewing",
+      "Subscriptions stored locally, no account needed",
+      "No ads and no tracking"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "NewPipe Team",
+    "downloadUrl": "https://f-droid.org/en/packages/org.schabi.newpipe/",
+    "accentColor": "#CD201F",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "antennapod-android",
+    "name": "AntennaPod",
+    "category": "android-apps",
+    "tagline": "A podcast player that respects your attention and your data.",
+    "description": "AntennaPod is a free, open-source podcast manager and player for Android with over ten million episodes available through open podcast directories. It downloads episodes for offline listening, syncs positions between devices if you want it to, and contains no ads and no account wall — your subscriptions stay yours.",
+    "features": [
+      "Millions of podcasts via open directories",
+      "Offline downloads and variable-speed playback",
+      "Sleep timer and automatic cleanup",
+      "No ads, no account required"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "AntennaPod Contributors",
+    "downloadUrl": "https://f-droid.org/en/packages/de.danoeh.antennapod/",
+    "accentColor": "#3E7CB1",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "k9-mail-android",
+    "name": "K-9 Mail",
+    "category": "android-apps",
+    "tagline": "A powerful open-source email client for every account you own.",
+    "description": "K-9 Mail is a long-standing open-source email app for Android, now developed under the Thunderbird project. It handles multiple accounts with a unified inbox, supports IMAP, POP3 and Exchange, and offers proper push notifications, encryption support and deep customisation — without ads or tracking.",
+    "features": [
+      "Multiple accounts with a unified inbox",
+      "IMAP push notifications",
+      "OpenPGP encryption support",
+      "No ads and no tracking"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Thunderbird",
+    "downloadUrl": "https://f-droid.org/en/packages/com.fsck.k9/",
+    "accentColor": "#1E88A8",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "osmand-android",
+    "name": "OsmAnd",
+    "category": "android-apps",
+    "tagline": "Offline maps and navigation built on OpenStreetMap.",
+    "description": "OsmAnd gives you detailed worldwide maps that work fully offline, using the community-built OpenStreetMap data. It offers turn-by-turn navigation for driving, cycling and walking, contour lines and hill shading for hikers, and trip recording — all without depending on a connection or a big tech account.",
+    "features": [
+      "Fully offline maps and navigation",
+      "Car, cycling and walking routes",
+      "Contour lines and terrain for hiking",
+      "No account needed"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "OsmAnd",
+    "downloadUrl": "https://f-droid.org/en/packages/net.osmand.plus/",
+    "accentColor": "#FF8800",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "organic-maps-android",
+    "name": "Organic Maps",
+    "category": "android-apps",
+    "tagline": "Fast offline maps that never track you.",
+    "description": "Organic Maps is a privacy-first maps and navigation app built by the original Maps.me founders on OpenStreetMap data. Maps download once and work entirely offline, the app contains no ads and no trackers, and it is designed to sip battery on long trips — a favourite of hikers, cyclists and travellers.",
+    "features": [
+      "Offline maps for the whole world",
+      "No ads, no trackers, no account",
+      "Walking, cycling and driving navigation",
+      "Battery-friendly on long trips"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Organic Maps",
+    "downloadUrl": "https://f-droid.org/en/packages/app.organicmaps/",
+    "accentColor": "#4CAF50",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "keepassdx-android",
+    "name": "KeePassDX",
+    "category": "android-apps",
+    "tagline": "Your passwords in an encrypted vault that never leaves your phone.",
+    "description": "KeePassDX is an open-source password manager for Android that opens the same KeePass vault files as the desktop programs. Your database is encrypted on the device and can be unlocked with a password or your fingerprint; there is no cloud account and no subscription — the vault is simply a file you control.",
+    "features": [
+      "Opens standard KeePass vault files",
+      "Fingerprint unlock",
+      "Works completely offline",
+      "No account and no subscription"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Kunzisoft",
+    "downloadUrl": "https://f-droid.org/en/packages/com.kunzisoft.keepass.libre/",
+    "accentColor": "#5B9A4C",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "termux-android",
+    "name": "Termux",
+    "category": "android-apps",
+    "tagline": "A real Linux terminal and package world on Android.",
+    "description": "Termux turns an Android phone into a capable Linux environment: a proper terminal, bash and zsh shells, and thousands of installable packages including Python, Git, SSH and text editors. Developers use it to run scripts and servers from a pocket; the curious use it to learn how Linux actually works.",
+    "features": [
+      "Full terminal with bash and zsh",
+      "Thousands of Linux packages (apt)",
+      "Python, Git, SSH and editors included",
+      "No root required"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Termux",
+    "downloadUrl": "https://f-droid.org/en/packages/com.termux/",
+    "accentColor": "#3C3C3C",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "aegis-android",
+    "name": "Aegis Authenticator",
+    "category": "android-apps",
+    "tagline": "Two-factor codes in an encrypted, offline vault.",
+    "description": "Aegis is a free, open-source two-factor authentication app for Android. Your one-time codes live in an encrypted vault unlocked by password or fingerprint, everything works offline, and backups can be exported encrypted — so your 2FA setup is never hostage to one phone or one company's cloud.",
+    "features": [
+      "Encrypted vault for 2FA codes",
+      "Fingerprint unlock",
+      "Works fully offline",
+      "Encrypted backup export"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Aegis Contributors",
+    "downloadUrl": "https://f-droid.org/en/packages/com.beemdevelopment.aegis/",
+    "accentColor": "#2E7D6B",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "nextcloud-android",
+    "name": "Nextcloud",
+    "category": "android-apps",
+    "tagline": "Your own cloud — files, photos and calendars on your server.",
+    "description": "The Nextcloud app connects your phone to a Nextcloud server — your own, your company's, or a hosted provider you choose — for file sync, automatic photo backup, calendars and contacts. It is the Android half of the leading open-source alternative to the big cloud drives, and no Nextcloud account with the project itself is needed.",
+    "features": [
+      "File sync with your own server",
+      "Automatic photo and video backup",
+      "Calendar and contacts sync",
+      "End-to-end encryption options"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Nextcloud",
+    "downloadUrl": "https://f-droid.org/en/packages/com.nextcloud.client/",
+    "accentColor": "#0082C9",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "element-android",
+    "name": "Element",
+    "category": "android-apps",
+    "tagline": "Secure messaging on the open Matrix network.",
+    "description": "Element is the flagship app for Matrix, the open, decentralised messaging network — think email, but for chat. It offers end-to-end encrypted direct messages and group rooms, voice and video calls, and the freedom to use any server, including your own, instead of one company's cloud.",
+    "features": [
+      "End-to-end encrypted chats and rooms",
+      "Voice and video calls",
+      "Decentralised — works with any Matrix server",
+      "No phone number required"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Element",
+    "downloadUrl": "https://f-droid.org/en/packages/im.vector.app/",
+    "accentColor": "#0DBD8B",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "wikipedia-android",
+    "name": "Wikipedia",
+    "category": "android-apps",
+    "tagline": "The free encyclopedia, beautifully pocket-sized.",
+    "description": "The official Wikipedia app gives you fast, clean access to more than 60 million articles in hundreds of languages. It saves articles for offline reading, builds personal reading lists, and surfaces nearby places and on-this-day history — with no ads, ever, from the non-profit Wikimedia Foundation.",
+    "features": [
+      "60+ million articles in 300+ languages",
+      "Save articles for offline reading",
+      "Reading lists and nearby places",
+      "No ads, run by a non-profit"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Wikimedia Foundation",
+    "downloadUrl": "https://f-droid.org/en/packages/org.wikipedia/",
+    "accentColor": "#54595D",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "proton-vpn-android",
+    "name": "Proton VPN",
+    "category": "android-apps",
+    "tagline": "A trustworthy free VPN tier from the Proton privacy suite.",
+    "description": "Proton VPN's Android app is open source, independently audited, and offers a genuinely free tier with no data limits and no logs — rare honesty in the VPN world. The F-Droid build comes straight from Proton, and paid plans add the full server network and top speeds for those who want them.",
+    "features": [
+      "Free tier with no data cap",
+      "Open-source, independently audited apps",
+      "Strict no-logs policy (Swiss based)",
+      "Paid plans unlock all servers and speeds"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Proton",
+    "downloadUrl": "https://f-droid.org/en/packages/ch.protonvpn.android/",
+    "accentColor": "#6D4AFF",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "bitwarden-android",
+    "name": "Bitwarden",
+    "category": "android-apps",
+    "tagline": "The open-source password manager, free for personal use.",
+    "description": "Bitwarden's Android app stores unlimited passwords in an encrypted vault that syncs across all your devices, fills logins in apps and browsers, and generates strong passwords on the spot. The core is free and the code is open source; an inexpensive premium tier adds extras like built-in 2FA codes.",
+    "features": [
+      "Unlimited passwords on the free tier",
+      "Autofill in apps and browsers",
+      "Open-source and independently audited",
+      "Syncs with Bitwarden everywhere"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Bitwarden",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden",
+    "accentColor": "#175DDC",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "fdroid-android",
+    "name": "F-Droid",
+    "category": "android-apps",
+    "tagline": "The app store for free and open-source Android software.",
+    "description": "F-Droid is a community-run store that distributes only free and open-source Android apps, each built from publicly available source code. Installing F-Droid unlocks a whole second catalogue beyond this shelf — including many of the Android apps listed here — with clear notes on any anti-features before you install.",
+    "features": [
+      "Only free and open-source apps",
+      "Apps built from published source code",
+      "Clear warnings about tracking features",
+      "No account and no ads"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "F-Droid Limited",
+    "downloadUrl": "https://f-droid.org/en/packages/org.fdroid.fdroid/",
+    "accentColor": "#1976D2",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "localsend-android",
+    "name": "LocalSend",
+    "category": "android-apps",
+    "tagline": "Send files to any nearby device — no internet, no account.",
+    "description": "LocalSend moves files and messages between phones and computers over your local Wi-Fi, with no cloud, no cables and no sign-up. It works across Android, Windows, macOS, Linux and iOS, encrypts transfers, and has quietly become the standard answer to 'how do I get this file onto my laptop?'",
+    "features": [
+      "Transfers over local Wi-Fi, no internet needed",
+      "Works with Windows, Mac, Linux and iOS",
+      "Encrypted transfers",
+      "No account and no file-size fuss"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "LocalSend Contributors",
+    "downloadUrl": "https://f-droid.org/en/packages/org.localsend.localsend_app/",
+    "accentColor": "#009688",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "material-files-android",
+    "name": "Material Files",
+    "category": "android-apps",
+    "tagline": "A clean, honest file manager for Android.",
+    "description": "Material Files is an open-source file manager that follows Android's own design language: fast browsing, root and SD-card support, archive handling and an FTP server built in. It asks for no unnecessary permissions, shows no ads, and weighs almost nothing — the file manager many stock phones should have shipped with.",
+    "features": [
+      "Clean Material design, very lightweight",
+      "Archives, SD card and root browsing",
+      "Built-in FTP server for PC transfers",
+      "No ads and no tracking"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Hai Zhang",
+    "downloadUrl": "https://f-droid.org/en/packages/me.zhanghai.android.files/",
+    "accentColor": "#607D8B",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "feeder-android",
+    "name": "Feeder",
+    "category": "android-apps",
+    "tagline": "A calm RSS reader for following sites without algorithms.",
+    "description": "Feeder is an open-source RSS reader for Android: add the sites and blogs you care about and read their new articles in one clean, chronological list. It works offline, supports notifications for must-not-miss feeds, and has no account, no ads and no algorithmic timeline deciding what you see.",
+    "features": [
+      "Chronological reading, no algorithms",
+      "Offline reading with full text",
+      "Per-feed notifications",
+      "No account and no ads"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Feeder Contributors",
+    "downloadUrl": "https://f-droid.org/en/packages/com.nononsenseapps.feeder.play/",
+    "accentColor": "#FF9800",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "davx5-android",
+    "name": "DAVx⁵",
+    "category": "android-apps",
+    "tagline": "Sync calendars and contacts with your own server.",
+    "description": "DAVx⁵ is the bridge between Android and CalDAV/CardDAV servers such as Nextcloud, letting your calendars and contacts sync with infrastructure you control instead of a big cloud account. It is a small, one-off-purchase utility with a free build on F-Droid, and it quietly powers many self-hosted setups.",
+    "features": [
+      "CalDAV calendar and CardDAV contacts sync",
+      "Works with Nextcloud and most servers",
+      "Two-way sync with conflict handling",
+      "Free build on F-Droid"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "bitfire web engineering",
+    "downloadUrl": "https://f-droid.org/en/packages/at.bitfire.davdroid/",
+    "accentColor": "#F57C00",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "signal-android",
+    "name": "Signal",
+    "category": "android-apps",
+    "tagline": "Private messaging built by a non-profit that wants nothing from you.",
+    "description": "Signal is the gold standard for private messaging: state-of-the-art end-to-end encryption on every message and call, disappearing messages, and a non-profit foundation behind it with no ads, no trackers and no data to sell. This listing links to Signal's own Android page, which offers the official Play listing and Signal's own signed copy.",
+    "features": [
+      "End-to-end encryption everywhere",
+      "Disappearing messages and safety numbers",
+      "No ads, no trackers, non-profit run",
+      "Group chats and voice/video calls"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Signal Foundation",
+    "downloadUrl": "https://signal.org/android/",
+    "accentColor": "#3A76F0",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "capcut-android",
+    "name": "CapCut",
+    "category": "android-apps",
+    "tagline": "The free editor behind half the clips on your feed.",
+    "description": "CapCut is ByteDance's free video editor for Android: quick trims, captions generated automatically, effects, filters, music and templates tuned for short-form video. Most features are free; a Pro tier adds premium effects and cloud space. This listing links to its official Google Play page.",
+    "features": [
+      "Auto captions and background removal",
+      "Effects, filters and trending templates",
+      "Built for TikTok and Reels formats",
+      "Free core with an optional Pro tier"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Bytedance",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas",
+    "accentColor": "#111111",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "canva-android",
+    "name": "Canva",
+    "category": "android-apps",
+    "tagline": "Design anything from your phone — posts, posters, presentations.",
+    "description": "Canva's Android app puts its drag-and-drop design studio in your pocket: social posts, posters, logos, resumes and presentations from thousands of templates, with your designs syncing to the desktop version. The free tier is generous; Pro unlocks the full library and brand tools.",
+    "features": [
+      "Thousands of ready templates",
+      "Syncs with Canva on desktop",
+      "Photo editor and background tools",
+      "Free tier with an optional Pro plan"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Canva",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.canva.editor",
+    "accentColor": "#00C4CC",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "chatgpt-android",
+    "name": "ChatGPT",
+    "category": "android-apps",
+    "tagline": "OpenAI's assistant in your pocket — chat, voice and images.",
+    "description": "The official ChatGPT app brings OpenAI's assistant to Android: type or talk, ask about photos, draft, brainstorm and learn in conversation. The free tier covers everyday use; paid plans raise limits and unlock the newest models. This listing links to the official Google Play page — beware lookalike apps with similar names.",
+    "features": [
+      "Chat, voice conversations and image questions",
+      "Writing, coding and study help",
+      "Free tier included",
+      "History syncs with ChatGPT on the web"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "OpenAI",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.openai.chatgpt",
+    "accentColor": "#10A37F",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "instagram-android",
+    "name": "Instagram",
+    "category": "android-apps",
+    "tagline": "Photos, Reels and stories from the people you follow.",
+    "description": "Instagram is Meta's photo and video platform: a feed of posts, short Reels, disappearing stories and direct messages, used by over two billion people. This listing links to its official Google Play page — the only safe source for the app.",
+    "features": [
+      "Feed, Reels and stories in one app",
+      "Direct messages and group chats",
+      "Creator and business tools",
+      "Free with your Instagram account"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Meta",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.instagram.android",
+    "accentColor": "#E1306C",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "tiktok-android",
+    "name": "TikTok",
+    "category": "android-apps",
+    "tagline": "The short-video feed that rewired social media.",
+    "description": "TikTok is the short-form video platform built around an endlessly personalised For You feed, with creation tools, effects, sounds and live streaming built in. This listing links to TikTok's own official download page, which routes you to the right store for your device and region.",
+    "features": [
+      "Personalised For You feed",
+      "In-app video creation and effects",
+      "Live streaming and duets",
+      "Free with a TikTok account"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "TikTok",
+    "downloadUrl": "https://www.tiktok.com/download",
+    "accentColor": "#000000",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "duolingo-android",
+    "name": "Duolingo",
+    "category": "android-apps",
+    "tagline": "Language lessons that feel like a game.",
+    "description": "Duolingo teaches 40+ languages in small daily lessons that feel like a game — streaks, leagues and a famously persistent owl keep you coming back. The free tier covers full courses with ads; Super removes ads and adds personalised practice. This listing links to the official Google Play page.",
+    "features": [
+      "40+ languages in bite-size lessons",
+      "Streaks and leagues keep you consistent",
+      "Listening, speaking and reading practice",
+      "Free courses with an optional Super plan"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Duolingo",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
+    "accentColor": "#58CC02",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "discord-android",
+    "name": "Discord",
+    "category": "android-apps",
+    "tagline": "Voice, video and text for communities and gaming groups.",
+    "description": "Discord's Android app brings its servers, channels and famously good voice chat to your phone: hop into a voice channel with your gaming group, share your screen, or run a whole community. The core is free; Nitro adds bigger uploads and extras. This listing links to the official Google Play page.",
+    "features": [
+      "High-quality group voice chat",
+      "Servers and channels for communities",
+      "Screen sharing and video",
+      "Free core with an optional Nitro plan"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Discord",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.discord",
+    "accentColor": "#5865F2",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "reddit-android",
+    "name": "Reddit",
+    "category": "android-apps",
+    "tagline": "Communities for everything — ask, learn, laugh, argue.",
+    "description": "The official Reddit app puts thousands of communities (subreddits) in your pocket: ask questions, follow hobbies, read AMAs and join discussions on anything from personal finance to local news. It is free with ads; Reddit Premium removes them. This listing links to the official Google Play page.",
+    "features": [
+      "Thousands of topic communities",
+      "Ask and answer with real people",
+      "Text, image and video posts",
+      "Free with ads; Premium removes them"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Reddit",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "accentColor": "#FF4500",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "adblock-plus-extension",
+    "name": "Adblock Plus",
+    "category": "browser-extensions",
+    "tagline": "The original ad blocker, still blocking.",
+    "description": "Adblock Plus is one of the oldest and most widely used ad blockers: it removes banners, pop-ups and video ads, blocks tracking, and by default allows only ads that meet its Acceptable Ads standard — which you can switch off entirely. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Blocks banners, pop-ups and video ads",
+      "Tracking protection built in",
+      "Acceptable Ads can be turned off",
+      "Free with optional contributions"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "eyeo",
+    "downloadUrl": "https://chromewebstore.google.com/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb",
+    "accentColor": "#E63946",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "privacy-badger-extension",
+    "name": "Privacy Badger",
+    "category": "browser-extensions",
+    "tagline": "The EFF's tracker blocker that learns as you browse.",
+    "description": "Privacy Badger, from the Electronic Frontier Foundation, watches for trackers that follow you across sites and blocks them automatically — no filter lists to configure. It also sends Global Privacy Control signals telling sites not to sell your data. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Learns and blocks cross-site trackers",
+      "Sends Do Not Sell (GPC) signals",
+      "From the non-profit EFF",
+      "Free and open source"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "Electronic Frontier Foundation",
+    "downloadUrl": "https://chromewebstore.google.com/detail/privacy-badger/pkehgijcmpdhfbdbbnkijodmdjhbjlgp",
+    "accentColor": "#EC7B23",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "grammarly-extension",
+    "name": "Grammarly",
+    "category": "browser-extensions",
+    "tagline": "Writing help everywhere you type in Chrome.",
+    "description": "Grammarly's extension checks spelling, grammar and clarity in Gmail, Docs, social media and almost every text box on the web, and now adds generative writing assistance. The free tier covers the essentials; Premium adds tone, rewrites and plagiarism checks. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Grammar and spelling checks everywhere",
+      "Tone and clarity suggestions",
+      "Works in Gmail, Docs and social apps",
+      "Free tier with an optional Premium plan"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "Grammarly",
+    "downloadUrl": "https://chromewebstore.google.com/detail/grammarly-ai-writing-and/kbfnbcaeplbcioakkpcpgfkobkghlhen",
+    "accentColor": "#11A683",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "momentum-extension",
+    "name": "Momentum",
+    "category": "browser-extensions",
+    "tagline": "A calm, beautiful new-tab page with one focus for the day.",
+    "description": "Momentum replaces Chrome's new tab with a serene photo, the time, weather, and a single daily focus you set yourself, plus a gentle to-do list. It is a small daily ritual millions use to start browsing with intent. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Daily photo, quote and focus",
+      "Simple to-do list and links",
+      "Weather and time at a glance",
+      "Free tier with an optional Plus plan"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "Momentum Dash",
+    "downloadUrl": "https://chromewebstore.google.com/detail/momentum/laookkfknpbbblfpciffpaejjkokdgca",
+    "accentColor": "#2B6CB0",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "onetab-extension",
+    "name": "OneTab",
+    "category": "browser-extensions",
+    "tagline": "Collapse 40 tabs into one tidy list.",
+    "description": "OneTab converts all your open tabs into a single list with one click, freeing memory and ending tab chaos; restore them individually or all at once when you need them. It is free, private (your lists stay on your machine), and a lifesaver on modest laptops. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "One click collapses all tabs",
+      "Frees memory and reduces clutter",
+      "Restore tabs one by one or together",
+      "Free; lists stay on your device"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "OneTab",
+    "downloadUrl": "https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall",
+    "accentColor": "#1976D2",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "honey-extension",
+    "name": "PayPal Honey",
+    "category": "browser-extensions",
+    "tagline": "Coupon codes tried automatically at checkout.",
+    "description": "Honey watches for coupon codes while you shop and tries them all at checkout with one click, and its Droplist feature alerts you when prices drop on items you are watching. It is free — Honey earns a share from stores, not from you. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Auto-applies coupon codes at checkout",
+      "Price-drop alerts (Droplist)",
+      "Works on thousands of stores",
+      "Free; owned by PayPal"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "PayPal",
+    "downloadUrl": "https://chromewebstore.google.com/detail/paypal-honey-automatic-c/bmnlcjabgnpnenekpadlanbbkooimhnj",
+    "accentColor": "#F2A900",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "video-speed-controller-extension",
+    "name": "Video Speed Controller",
+    "category": "browser-extensions",
+    "tagline": "Speed up or slow down any HTML5 video with your keyboard.",
+    "description": "Video Speed Controller adds keyboard shortcuts to speed up, slow down, rewind and advance almost any web video — lectures at 1.75×, tutorials frame by frame. It works far beyond YouTube, on any site using HTML5 video. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Keyboard control of playback speed",
+      "Works on any HTML5 video site",
+      "Rewind and advance shortcuts",
+      "Free and open source"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "Video Speed Controller Contributors",
+    "downloadUrl": "https://chromewebstore.google.com/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk",
+    "accentColor": "#455A64",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "facebook-container-extension",
+    "name": "Facebook Container",
+    "category": "browser-extensions",
+    "tagline": "Mozilla's fence that keeps Facebook in its own box.",
+    "description": "Facebook Container isolates your Facebook identity in a separate Firefox container, making it much harder for Facebook to track you across the rest of the web with its like buttons and pixels. It is made by Mozilla itself and takes seconds to install. This listing links to its official Firefox Add-ons page.",
+    "features": [
+      "Isolates Facebook from other browsing",
+      "Blocks Facebook trackers on other sites",
+      "Made by Mozilla",
+      "Free and open source"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Firefox"
+    ],
+    "developer": "Mozilla",
+    "downloadUrl": "https://addons.mozilla.org/en-US/firefox/addon/facebook-container/",
+    "accentColor": "#1877F2",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "ilovepdf-web",
+    "name": "iLovePDF",
+    "category": "web-tools",
+    "tagline": "Every everyday PDF job in one browser tab.",
+    "description": "iLovePDF gathers the PDF tasks people actually need — merge, split, compress, convert to and from Word and JPG, rotate, sign and watermark — into one free web tool. Files are processed online and deleted after a couple of hours; a premium tier raises limits for heavy users. Nothing is installed.",
+    "features": [
+      "Merge, split and compress PDFs",
+      "Convert PDF to Word, JPG and more",
+      "Sign, rotate and watermark",
+      "Free tier; files auto-deleted after processing"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "iLovePDF",
+    "downloadUrl": "https://www.ilovepdf.com/",
+    "accentColor": "#E5322D",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "pixlr-web",
+    "name": "Pixlr",
+    "category": "web-tools",
+    "tagline": "Quick photo editing in the browser, no signup to start.",
+    "description": "Pixlr is a long-running online photo editor: crop, retouch, add filters and text, remove backgrounds, and export — all in the browser, with an express editor for fast jobs and a fuller editor when you need layers. The free tier covers everyday edits; premium unlocks the full asset library.",
+    "features": [
+      "Express and advanced editors in the browser",
+      "Background remover and AI tools",
+      "Filters, overlays and text",
+      "Free tier; premium unlocks more"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "Pixlr",
+    "downloadUrl": "https://pixlr.com/",
+    "accentColor": "#8E44AD",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "virustotal-web",
+    "name": "VirusTotal",
+    "category": "web-tools",
+    "tagline": "Check a file or link with 70+ antivirus engines at once.",
+    "description": "VirusTotal, run by Google, analyses suspicious files and URLs with more than seventy antivirus engines and threat-intelligence sources, free in the browser. Before you open an unknown attachment or trust a strange link, this is the check the professionals run first. Uploads are shared with security researchers — do not submit personal documents.",
+    "features": [
+      "Scans files and URLs with 70+ engines",
+      "Instant, free, no install",
+      "Detailed reports and community votes",
+      "Run by Google"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "Google",
+    "downloadUrl": "https://www.virustotal.com/",
+    "accentColor": "#0B57D0",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "speedtest-web",
+    "name": "Speedtest by Ookla",
+    "category": "web-tools",
+    "tagline": "The internet speed test everyone trusts.",
+    "description": "Speedtest measures your connection's download and upload speeds and ping against nearby servers, in the browser, in about thirty seconds. It is the standard first step when Wi-Fi feels slow or an internet plan is underdelivering, and results can be saved and compared over time.",
+    "features": [
+      "Download, upload and ping in seconds",
+      "Nearby servers worldwide",
+      "History of your past tests",
+      "Free, runs in the browser"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "Ookla",
+    "downloadUrl": "https://www.speedtest.net/",
+    "accentColor": "#141526",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "wolframalpha-web",
+    "name": "WolframAlpha",
+    "category": "web-tools",
+    "tagline": "Ask a factual question, get a computed answer.",
+    "description": "WolframAlpha answers factual questions by computing them: maths problems step by step, unit conversions, chemistry, dates, nutrition, geography and more, drawn from curated data rather than web pages. Students and engineers have used it as a pocket oracle for over a decade; the free tier answers a great deal.",
+    "features": [
+      "Step-by-step maths solutions",
+      "Conversions, data and facts computed live",
+      "Covers science, maths, society and everyday life",
+      "Free tier with a Pro upgrade"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "Wolfram Research",
+    "downloadUrl": "https://www.wolframalpha.com/",
+    "accentColor": "#DD1100",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "deepl-web",
+    "name": "DeepL Translator",
+    "category": "web-tools",
+    "tagline": "Translations that read like a person wrote them.",
+    "description": "DeepL is widely considered the most natural machine translator: paste text or drop a document and get translations in 30+ languages that respect tone and idiom far better than older tools. The free web version handles everyday translation; Pro removes limits and adds data protection guarantees.",
+    "features": [
+      "30+ languages with natural phrasing",
+      "Translate documents (Word, PDF, PPT)",
+      "Formality control in supported languages",
+      "Free tier; Pro for unlimited use"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "DeepL",
+    "downloadUrl": "https://www.deepl.com/en/translator",
+    "accentColor": "#0F2B46",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "drawio-web",
+    "name": "diagrams.net (draw.io)",
+    "category": "web-tools",
+    "tagline": "Serious flowcharts and diagrams, free in the browser.",
+    "description": "diagrams.net — long known as draw.io — is a free, full diagramming tool for flowcharts, org charts, network diagrams and floor plans. It runs in the browser, saves to your device or cloud drive in open formats, and asks for no account. It is the quiet default in countless offices and classrooms.",
+    "features": [
+      "Flowcharts, org charts and network diagrams",
+      "Saves to device, Drive or OneDrive",
+      "No account required",
+      "Completely free"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "JGraph",
+    "downloadUrl": "https://app.diagrams.net/",
+    "accentColor": "#F08705",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "whatsapp-android",
+    "name": "WhatsApp",
+    "category": "android-apps",
+    "tagline": "The world's default messenger — messages, calls and groups.",
+    "description": "WhatsApp is the messaging app most of the planet already uses: end-to-end encrypted chats, voice and video calls, group conversations, voice notes and document sharing, all tied to your phone number. This listing links to its official Google Play page — the only safe place to get it.",
+    "features": [
+      "End-to-end encrypted chats and calls",
+      "Groups, channels and communities",
+      "Voice notes, photos and documents",
+      "Free to use with your phone number"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Meta",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.whatsapp",
+    "accentColor": "#25D366",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "ublock-origin-extension",
+    "name": "uBlock Origin",
+    "category": "browser-extensions",
+    "tagline": "The blocker that makes the web quiet again.",
+    "description": "uBlock Origin is a free, open-source content blocker for Chrome that stops ads, trackers and malware domains with far less memory than rival blockers. It works out of the box, and power users can write their own filters. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Blocks ads, trackers and badware domains",
+      "Light on memory and CPU",
+      "Custom filters and element picker",
+      "Free and open source"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "Raymond Hill",
+    "downloadUrl": "https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm",
+    "accentColor": "#A00000",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "photopea-web",
+    "name": "Photopea",
+    "category": "web-tools",
+    "tagline": "A Photoshop-class photo editor that runs in your browser.",
+    "description": "Photopea is a full photo and graphics editor that runs entirely in the browser and opens PSD, AI, XD and Sketch files alongside JPG and PNG. Layers, masks, smart objects and CMYK are all here, free with ads or cheap to upgrade — no download and nothing to install, on any computer you sit down at.",
+    "features": [
+      "Opens and edits PSD files in the browser",
+      "Layers, masks and smart objects",
+      "Works on any computer, nothing to install",
+      "Free with ads; inexpensive premium"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "Photopea",
+    "downloadUrl": "https://www.photopea.com/",
+    "accentColor": "#1E9E8A",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "telegram-android",
+    "name": "Telegram",
+    "category": "android-apps",
+    "tagline": "Fast cloud messaging with huge groups and channels.",
+    "description": "Telegram is a cloud-based messenger known for speed: chats sync instantly across phone, tablet and PC, groups can hold 200,000 members, and channels broadcast to unlimited audiences. Files up to 2 GB can be shared, and bots and stickers give it a playful side its rivals keep copying.",
+    "features": [
+      "Instant sync across all your devices",
+      "Groups up to 200,000 members",
+      "File sharing up to 2 GB",
+      "Channels, bots and stickers"
+    ],
+    "license": "Free",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Telegram",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
+    "accentColor": "#229ED9",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "bitwarden-extension",
+    "name": "Bitwarden",
+    "category": "browser-extensions",
+    "tagline": "Your password vault, right inside Chrome.",
+    "description": "The Bitwarden extension fills logins, cards and identities as you browse, generates strong passwords at signup, and unlocks with your fingerprint where supported. It pairs with the free Bitwarden account and apps, and the code is open source. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Autofill logins, cards and identities",
+      "Password generator at signup",
+      "Syncs with Bitwarden everywhere",
+      "Free for personal use"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "Bitwarden",
+    "downloadUrl": "https://chromewebstore.google.com/detail/bitwarden-password-manag/nngceckbapebfimnlniiiahkandclblb",
+    "accentColor": "#175DDC",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "excalidraw-web",
+    "name": "Excalidraw",
+    "category": "web-tools",
+    "tagline": "Sketch diagrams and whiteboards with a hand-drawn feel.",
+    "description": "Excalidraw is an open-source virtual whiteboard for sketching diagrams, wireframes and flowcharts that look hand-drawn and stay editable. It runs in the browser, needs no account for a quick board, and offers live collaboration links when you want to think together. Your drawings stay in your browser unless you choose to share them.",
+    "features": [
+      "Hand-drawn style diagrams and wireframes",
+      "Live collaboration by link",
+      "No account needed to start",
+      "Free and open source"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "Excalidraw",
+    "downloadUrl": "https://excalidraw.com/",
+    "accentColor": "#6965DB",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "spotify-android",
+    "name": "Spotify",
+    "category": "android-apps",
+    "tagline": "Music and podcasts streaming, free tier included.",
+    "description": "Spotify's Android app streams a catalogue of over a hundred million songs plus millions of podcasts and audiobooks. The free tier plays music with ads and shuffle limits on mobile; Premium removes the ads, unlocks downloads and full on-demand playback. This listing links to the official Google Play page.",
+    "features": [
+      "100+ million songs and podcasts",
+      "Free tier with ads",
+      "Playlists, discovery and lyrics",
+      "Premium adds downloads and offline mode"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Spotify",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.spotify.music",
+    "accentColor": "#1DB954",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "dark-reader-extension",
+    "name": "Dark Reader",
+    "category": "browser-extensions",
+    "tagline": "A careful dark mode for every website.",
+    "description": "Dark Reader generates a dark theme for every site you visit, with controls for brightness, contrast and sepia so pages stay readable instead of merely inverted. Per-site toggles let you exempt pages that already have a good dark mode. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Dark theme for every website",
+      "Brightness, contrast and font controls",
+      "Per-site enable/disable lists",
+      "Free and open source"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "Dark Reader",
+    "downloadUrl": "https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh",
+    "accentColor": "#1B1B2F",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "squoosh-web",
+    "name": "Squoosh",
+    "category": "web-tools",
+    "tagline": "Shrink images properly, right in the browser.",
+    "description": "Squoosh is Google's image compressor: drag in a photo and compare codecs (WebP, AVIF, MozJPEG and more) side by side with live file sizes before you download the result. Everything runs locally in your browser — images never leave your machine — and it is free and open source.",
+    "features": [
+      "Compare WebP, AVIF, JPEG side by side",
+      "Live before/after size preview",
+      "Images never leave your device",
+      "Free and open source, by Google"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "Google",
+    "downloadUrl": "https://squoosh.app/",
+    "accentColor": "#FF4081",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "firefox-android",
+    "name": "Firefox for Android",
+    "category": "android-apps",
+    "tagline": "Mozilla's browser on your phone — private by default.",
+    "description": "Firefox for Android is Mozilla's mobile browser, built on the same independent engine as the desktop version rather than Chromium. It blocks trackers and fingerprinting by default, syncs bookmarks and passwords with Firefox on your PC, and supports a growing library of mobile extensions.",
+    "features": [
+      "Enhanced Tracking Protection on by default",
+      "Syncs with Firefox on desktop",
+      "Mobile add-ons supported",
+      "Private browsing mode with extra protections"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "Mozilla",
+    "downloadUrl": "https://www.mozilla.org/en-US/firefox/android/",
+    "accentColor": "#FF7139",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "sponsorblock-extension",
+    "name": "SponsorBlock",
+    "category": "browser-extensions",
+    "tagline": "Skip the sponsor segment — the crowd already marked it.",
+    "description": "SponsorBlock is a crowdsourced extension that skips sponsor segments, intros, self-promotion and other filler in YouTube videos, using timestamps submitted by millions of viewers. You can auto-skip, get a warning, or just see segments highlighted. This listing links to its official Chrome Web Store page.",
+    "features": [
+      "Skips sponsors, intros and filler",
+      "Crowdsourced by millions of users",
+      "Choose skip, warn or highlight per type",
+      "Free and open source"
+    ],
+    "license": "Open Source",
+    "platforms": [
+      "Chrome"
+    ],
+    "developer": "Ajay Ramachandran",
+    "downloadUrl": "https://chromewebstore.google.com/detail/sponsorblock-for-youtube/mnjggcdmjocbbbhaepdhchncahnbgone",
+    "accentColor": "#D32F2F",
+    "added": "2026-12-04"
+  },
+  {
+    "slug": "wetransfer-web",
+    "name": "WeTransfer",
+    "category": "web-tools",
+    "tagline": "Send a big file with a link — no account, no fuss.",
+    "description": "WeTransfer is the simplest way to move a large file: upload up to 2 GB free, get a link, and anyone with the link can download it for a limited time. No account is needed to send or receive, which is why it became the default for sending videos, design files and photo sets that email refuses to carry.",
+    "features": [
+      "Send up to 2 GB free",
+      "No account for sender or receiver",
+      "Simple link-based sharing",
+      "Paid plans for bigger, longer transfers"
+    ],
+    "license": "Free version",
+    "platforms": [
+      "Web"
+    ],
+    "developer": "WeTransfer",
+    "downloadUrl": "https://wetransfer.com/",
+    "accentColor": "#409FFF",
+    "added": "2026-12-04"
+  }
+]

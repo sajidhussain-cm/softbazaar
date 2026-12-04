@@ -178,6 +178,63 @@ function NewlyAdded({ entries }) {
   );
 }
 
+// The Android spotlight (expansion, 2026-12-04): the store grew a
+// phone shelf, and the homepage says so right under the Featured
+// rail — a hand-picked eight from the Android category, with the
+// shelf's true total on the label like every other shelf.
+const ANDROID_SPOTLIGHT = [
+  "whatsapp-android",
+  "telegram-android",
+  "firefox-android",
+  "spotify-android",
+  "vlc-android",
+  "capcut-android",
+  "signal-android",
+  "newpipe-android",
+];
+
+// The beyond-the-PC band (expansion, 2026-12-04): three doors into
+// the parts of the store that are not PC downloads at all — the
+// extension shelf, the web tools that install nothing, and the
+// free-games hubs page. Sits with the shelves; the promise band
+// still closes the page.
+function ExploreBand() {
+  return (
+    <section className="shelf wrap">
+      <div className="shelf-head">
+        <h2>Beyond the PC</h2>
+        <span className="count">More corners of the store</span>
+      </div>
+      <div className="guide-grid">
+        <Link className="guide-card" href="/category/browser-extensions">
+          <span className="guide-kicker">Add-ons</span>
+          <h2>Browser extensions</h2>
+          <p>
+            Blockers, password vaults and little superpowers for Chrome
+            and Firefox — each from its official store page.
+          </p>
+        </Link>
+        <Link className="guide-card" href="/category/web-tools">
+          <span className="guide-kicker">Nothing to install</span>
+          <h2>Web tools</h2>
+          <p>
+            Photo editors, PDF tools and testers that run entirely in
+            your browser. Open the page — the tool is already there.
+          </p>
+        </Link>
+        <Link className="guide-card" href="/free-games">
+          <span className="guide-kicker">Free to keep</span>
+          <h2>Free games</h2>
+          <p>
+            Epic gives a game away every week; Steam and GOG keep whole
+            shelves at zero. Here is where, and how each one works.
+          </p>
+        </Link>
+      </div>
+    </section>
+  );
+}
+
 // The newsletter strip: one honest line about the letter and the
 // signup form. The list is the asset — addresses are stored for the
 // owner; no mail is sent by the site itself.
@@ -205,6 +262,9 @@ export default async function HomePage() {
   const featured = await getFeatured();
   const trending = await getTrending();
   const newlyAdded = pickNewlyAdded(all);
+  const bySlug = new Map(all.map((s) => [s.slug, s]));
+  const androidAll = all.filter((s) => s.category === "android-apps");
+  const androidPicks = ANDROID_SPOTLIGHT.map((slug) => bySlug.get(slug)).filter(Boolean);
   const shelves = CATEGORIES.map((c) => ({
     cat: c,
     entries: all.filter((s) => s.category === c.slug),
@@ -214,17 +274,18 @@ export default async function HomePage() {
     <>
       <section className="hero">
         <div className="wrap hero-inner">
-          <p className="hero-eyebrow">The software store for PC</p>
+          <p className="hero-eyebrow">The software store for PC &amp; Android</p>
           <h1>
-            Software for your PC.<br />
+            Software for your PC and phone.<br />
             <span className="tang">Straight from the developer.</span>
           </h1>
           <p className="hero-sub">
             The best free software — open source, freeware and official free
             versions — shelved next to the big paid names, every title
-            clearly labelled. Every download comes directly from the
-            developer&apos;s own servers. No bundles, no repacked
-            installers, no tricks.
+            clearly labelled. Now with Android apps, browser extensions
+            and web tools too, each linked to its official home. Every
+            download comes directly from the developer&apos;s own
+            servers. No bundles, no repacked installers, no tricks.
           </p>
           <div className="hero-search">
             <SearchBox />
@@ -277,6 +338,15 @@ export default async function HomePage() {
         </PickRail>
       ) : null}
 
+      {androidPicks.length ? (
+        <Shelf
+          title="Now on Android too"
+          entries={androidPicks}
+          total={androidAll.length}
+          href="/category/android-apps"
+        />
+      ) : null}
+
       <div id="top-shelves">
         {shelves.map((s) => (
           <Shelf
@@ -290,6 +360,8 @@ export default async function HomePage() {
       </div>
 
       <NewlyAdded entries={newlyAdded} />
+
+      <ExploreBand />
 
       <ContactBand />
 

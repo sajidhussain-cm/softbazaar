@@ -2,7 +2,7 @@
   "name": "softbazaar",
   "version": "1.0.0",
   "private": true,
-  "description": "SoftBazaar — the software store for PC. Every download straight from the developer.",
+  "description": "SoftBazaar — the software store for PC & Android. Every download straight from the developer.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

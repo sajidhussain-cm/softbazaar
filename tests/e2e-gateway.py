@@ -45,7 +45,10 @@ with sync_playwright() as pw:
 
     # ── Home: free cards + featured rows use the gateway ──────────
     page.goto(BASE + "/", wait_until="networkidle")
-    free_btn = page.locator(".card a.dl-btn[href^='/get/']").first
+    # A PC free title specifically: since the 2026-12-04 expansion the
+    # first card on the page is an Android store listing, whose button
+    # honestly says "Get … on the official store" instead.
+    free_btn = page.locator(".card a.dl-btn[href='/get/brave-browser']").first
     check("home free card button points at /get/<slug>", free_btn.count() == 1)
     check("home free card button still says Download",
           free_btn.inner_text().strip().startswith("Download ") and

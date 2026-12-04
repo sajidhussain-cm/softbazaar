@@ -58,6 +58,28 @@ export function downloadLabel(entry) {
   return isPaidLicense(entry.license) ? "Get from official site" : "Download";
 }
 
+// The honest verb for a title's action button. PC software downloads;
+// store listings are "got" from their store; web tools are simply
+// opened — there is nothing to download. Paid titles keep their own
+// "Get" treatment via the paid flag.
+export function buttonVerb(entry) {
+  if (isPaidLicense(entry.license)) return null;
+  if (entry.category === "web-tools") return "Open";
+  if (entry.category === "browser-extensions" || entry.category === "android-apps")
+    return "Get";
+  return null;
+}
+
+// The platform badge on a card. PC titles need no label — the whole
+// store was PC-first — but a title that does NOT run on Windows must
+// say where it lives (Android, Chrome, the web) at a glance, so nobody
+// mistakes a phone app for a PC download.
+export function PlatformBadge({ entry }) {
+  const platforms = entry.platforms || [];
+  if (!platforms.length || platforms.includes("Windows")) return null;
+  return <span className="badge plat">{platforms.join(" · ")}</span>;
+}
+
 // The short one-line action for an entry, shared by the card, the
 // Featured rail, detail pages, guides and comparisons.
 export function entryButtonProps(entry) {
@@ -66,6 +88,7 @@ export function entryButtonProps(entry) {
     target: downloadTarget(entry),
     rel: downloadRel(entry),
     paid: isPaidLicense(entry.license),
+    verb: buttonVerb(entry),
     name: entry.name,
     developer: entry.developer,
     directUrl: entry.downloadUrl,
@@ -85,6 +108,7 @@ export default function SoftwareCard({ entry, addedLabel = null }) {
       <div className="card-bottom">
         <div className="card-meta-row">
           <LicenseBadge license={entry.license} />
+          <PlatformBadge entry={entry} />
           {entry.price ? (
             <span className="card-price">{entry.price}</span>
           ) : null}
