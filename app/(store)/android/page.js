@@ -3,11 +3,12 @@ import SearchBox from "../../../components/SearchBox";
 import CardGrid from "../../../components/CardGrid";
 import PlatformSwitch from "../../../components/PlatformSwitch";
 import TypeSwitch from "../../../components/TypeSwitch";
+import TrendingChart from "../../../components/TrendingChart";
 import AdSlot from "../../../components/AdSlot";
 import ContactBand from "../../../components/ContactBand";
 import { ANDROID_CATEGORIES, isAndroidEntry, isPcEntry } from "../../../lib/android-categories";
 import { isAndroidGame, isGameEntry } from "../../../lib/game-categories";
-import { getActiveSoftware } from "../../../lib/software";
+import { getActiveSoftware, getTrendingAndroid } from "../../../lib/software";
 import { getSettings } from "../../../lib/settings";
 
 export const metadata = {
@@ -40,6 +41,7 @@ function Shelf({ title, entries, href, total }) {
 export default async function AndroidPage() {
   const settings = await getSettings();
   const all = await getActiveSoftware();
+  const trending = await getTrendingAndroid(5);
   const apps = all.filter(isAndroidEntry);
   const androidGames = all.filter(isAndroidGame);
   const topGames = [
@@ -75,6 +77,14 @@ export default async function AndroidPage() {
               line that sat here is gone (owner, 2026-12-04). */}
           <div><TypeSwitch active="software" softwareLabel="Apps" softwareHref="/android" gamesHref="/android/games" /></div>
         </div>
+
+        {trending.length ? (
+          <TrendingChart
+            entries={trending}
+            siteName={settings.siteName}
+            label="Trending Android apps"
+          />
+        ) : null}
       </section>
 
       <div className="wrap">

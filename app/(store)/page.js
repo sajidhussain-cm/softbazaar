@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LicenseBadge, entryButtonProps, isPaidLicense } from "../../components/SoftwareCard";
+import { LicenseBadge, NewBadge, entryButtonProps } from "../../components/SoftwareCard";
 import DownloadButton from "../../components/DownloadButton";
 import SearchBox from "../../components/SearchBox";
 import AppTile from "../../components/AppTile";
@@ -7,6 +7,7 @@ import CardGrid from "../../components/CardGrid";
 import PickRail from "../../components/PickRail";
 import PlatformSwitch from "../../components/PlatformSwitch";
 import TypeSwitch from "../../components/TypeSwitch";
+import TrendingChart from "../../components/TrendingChart";
 import AdSlot from "../../components/AdSlot";
 import ContactBand from "../../components/ContactBand";
 import NewsletterForm from "../../components/NewsletterForm";
@@ -14,7 +15,7 @@ import SoftwareCard from "../../components/SoftwareCard";
 import { CATEGORIES } from "../../lib/categories";
 import { isAndroidEntry, isPcEntry } from "../../lib/android-categories";
 import { isGameEntry, isPcGame } from "../../lib/game-categories";
-import { getActiveSoftware, getFeatured, getTrending } from "../../lib/software";
+import { getActiveSoftware, getFeatured, getTrending, pickNewlyAdded } from "../../lib/software";
 import { getSettings } from "../../lib/settings";
 import { DEALS } from "../../lib/deals";
 
@@ -53,36 +54,11 @@ function PickCard({ entry }) {
       </Link>
       <div className="pick-bottom">
         <LicenseBadge license={entry.license} />
+        {entry.isNew ? <NewBadge /> : null}
         {entry.price ? <span className="card-price">{entry.price}</span> : null}
         <DownloadButton {...entryButtonProps(entry)} />
       </div>
     </article>
-  );
-}
-
-// One tick of the trending tape (owner pick T5 "Ticker Tape",
-// 2026-12-02): a small tile with the app's name printed beside it,
-// followed by a tangerine dot separator. The set is rendered twice for
-// the seamless loop; the second pass is hidden from assistive tech and
-// out of the tab order — it is pure motion dressing.
-function TapeTick({ entry, dup = false }) {
-  return (
-    <>
-      <Link
-        className="tick"
-        href={`/software/${entry.slug}`}
-        title={entry.name}
-        aria-label={dup ? undefined : entry.name}
-        aria-hidden={dup || undefined}
-        tabIndex={dup ? -1 : undefined}
-      >
-        <AppTile entry={entry} size="sm" />
-        <span className="tick-name">{entry.name}</span>
-      </Link>
-      <span className="tick-dot" aria-hidden="true">
-        •
-      </span>
-    </>
   );
 }
 
@@ -127,43 +103,14 @@ function PromiseBand({ siteName }) {
   );
 }
 
-// The newest shelf (retest #12): ordered by the date each title
-// entered the catalog (the `added` field — catalog order breaks ties,
-// newest appends last), every card badged "Added <date>". The newest
-// batch on the shelves right now is the paid expansion, so an honest
-// mix is enforced: if the latest dozen would be nearly all paid, the
-// newest FREE arrivals take some of the slots, so the shelf shows
-// what is fresh across the whole store, not one batch.
+// The newest shelf (retest #12): the set comes from pickNewlyAdded in
+// lib/software.js — the same set whose members carry the NEW badge on
+// every card — and every card here is also badged "Added <date>".
 function addedLabel(entry) {
   if (!entry.added) return null;
   const d = new Date(`${entry.added}T00:00:00`);
   if (Number.isNaN(d.getTime())) return null;
   return `Added ${d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}`;
-}
-
-function pickNewlyAdded(all, count = 12) {
-  const byNewest = all
-    .map((e, i) => ({ e, i }))
-    .sort((x, y) =>
-      String(y.e.added || "").localeCompare(String(x.e.added || "")) || y.i - x.i
-    )
-    .map(({ e }) => e);
-  const picked = byNewest.slice(0, count);
-  const freeIn = picked.filter((e) => !isPaidLicense(e.license)).length;
-  if (freeIn < 4) {
-    const pickedSlugs = new Set(picked.map((e) => e.slug));
-    const newestFree = byNewest.filter(
-      (e) => !isPaidLicense(e.license) && !pickedSlugs.has(e.slug)
-    );
-    let need = 4 - freeIn;
-    for (let i = picked.length - 1; i >= 0 && need > 0; i--) {
-      if (isPaidLicense(picked[i].license)) {
-        picked[i] = newestFree.shift();
-        need--;
-      }
-    }
-  }
-  return picked;
 }
 
 function NewlyAdded({ entries }) {
@@ -307,31 +254,11 @@ export default async function HomePage() {
         </div>
 
         {trending.length ? (
-          <div className="tape-zone">
-            <div className="wrap">
-              <div className="tape-label">
-                <span className="wall-title">
-                  <i className="dot" aria-hidden="true" />
-                  Trending on {settings.siteName}
-                </span>
-                <span className="wall-note">Updated weekly</span>
-              </div>
-            </div>
-            <section className="tape-strip" aria-label="Trending software">
-              <div className="wrap">
-                <div className="tape-marquee">
-                  <div className="tape-track">
-                    {trending.map((e) => (
-                      <TapeTick key={e.slug} entry={e} />
-                    ))}
-                    {trending.map((e) => (
-                      <TapeTick key={`dup-${e.slug}`} entry={e} dup />
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </section>
-          </div>
+          <TrendingChart
+            entries={trending.slice(0, 5)}
+            siteName={settings.siteName}
+            label="Trending software"
+          />
         ) : null}
       </section>
 

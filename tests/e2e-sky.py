@@ -5,9 +5,9 @@ Chromium against the production server on :3100.
 Verifies the owner's approved changes live:
 - header has NO search box; nav links + live count pill are present
 - the hero search (the page's one search) submits to /search
-- the trending tape is ONE sliding ticker: 2x ticks with the app name
-  printed beside each tile, links live, and the tape measurably moves;
-  hover pauses it
+- the trending chart (2026-12-04, replacing the ticker tape): exactly
+  five ranked titles with the app name printed beside each tile,
+  links live, and the band measurably does not move
 - the promise band is the LAST homepage section and carries the
   sharpened untouched-file claim
 - AdSense slots render NOTHING while no publisher ID is set
@@ -54,7 +54,7 @@ with sync_playwright() as pw:
           page.locator("header input").count() == 0 and page.locator("header .search-box").count() == 0)
     nav_texts = page.locator(".header-links a").all_inner_texts()
     check("header nav links present",
-          nav_texts == ["All software", "Android apps", "PC games", "Categories", "Featured", "Top shelves", "About"], str(nav_texts))
+          nav_texts == ["All software", "Android apps", "PC games", "Free Deals", "Categories", "Featured", "Top shelves", "About"], str(nav_texts))
     check("header carries no counts pill (owner removed it, 2026-12-04)",
           page.locator(".header-pill").count() == 0)
 
@@ -67,49 +67,26 @@ with sync_playwright() as pw:
     check("FIX B home: the lit chip is All software",
           on_home.count() == 1 and on_home.first.inner_text().strip() == "All software")
 
-    # The trending ticker tape.
-    tiles = page.locator(".tape-track .tick")
-    check("tape holds the trending set twice (20 x 2)", tiles.count() == 40, f"{tiles.count()}")
-    hrefs = tiles.evaluate_all("els => els.slice(0, 20).map(e => e.getAttribute('href'))")
-    check("tape ticks link to title pages",
+    # The trending chart (owner, 2026-12-04 — the ticker tape is
+    # retired): exactly five ranked titles, links live, names printed
+    # beside the tiles, and the band does not move.
+    items = page.locator(".trend-chart .trend-item")
+    check("chart holds exactly five titles", items.count() == 5, f"{items.count()}")
+    check("no ticker tape left on the homepage", page.locator(".tape-track").count() == 0)
+    hrefs = items.evaluate_all("els => els.map(e => e.querySelector('a.trend-link').getAttribute('href'))")
+    check("chart items link to title pages",
           all(h and h.startswith("/software/") for h in hrefs), str(hrefs[:3]))
-    names = tiles.evaluate_all("els => els.slice(0, 20).map(e => (e.querySelector('.tick-name') || {}).textContent || '')")
-    check("every tick prints the app name beside its tile",
+    names = items.evaluate_all("els => els.map(e => (e.querySelector('.trend-name') || {}).textContent || '')")
+    check("every chart item prints the app name beside its tile",
           all(n.strip() for n in names), str(names[:3]))
-    box1 = tiles.first.bounding_box()
+    ranks = items.evaluate_all("els => els.map(e => (e.querySelector('.trend-rank') || {}).textContent || '')")
+    check("chart ranks read 1 to 5",
+          [r.strip() for r in ranks] == ["1", "2", "3", "4", "5"], str(ranks))
+    box1 = items.first.bounding_box()
     page.wait_for_timeout(1200)
-    box2 = tiles.first.bounding_box()
-    moved = (box1["x"] - box2["x"]) if box1 and box2 else 0
-    check("tape is measurably sliding", moved > 10, f"moved {moved:.0f}px in 1.2s")
-    # Hover pauses the tape. Raw mouse only: the ticks are a moving
-    # target, so locator.hover() never sees them "stable". Park the
-    # pointer at the tape's centre — the track's transform must freeze
-    # while the pointer stays, and the tick passing under it carries
-    # its printed name.
-    page.locator(".tape-strip").scroll_into_view_if_needed()
-    page.wait_for_timeout(900)
-    mq = page.locator(".tape-marquee").bounding_box()
-    cx, cy = mq["x"] + mq["width"] / 2, mq["y"] + mq["height"] / 2
-    page.mouse.move(cx, cy, steps=10)
-    page.wait_for_timeout(500)
-    hov = page.evaluate("""([x, y]) => {
-      const el = document.elementFromPoint(x, y);
-      const tick = el && el.closest ? el.closest('.tick') : null;
-      const track = document.querySelector('.tape-track');
-      return {
-        play: getComputedStyle(track).animationPlayState,
-        transform: getComputedStyle(track).transform,
-        tickName: tick ? (tick.querySelector('.tick-name') || {}).textContent : null,
-      };
-    }""", [cx, cy])
-    check("hover pauses the tape", hov["play"] == "paused", str(hov["play"]))
-    check("the tick under the pointer shows its printed name",
-          bool(hov["tickName"] and hov["tickName"].strip()),
-          f"name {hov['tickName']}")
-    page.wait_for_timeout(900)
-    frozen = page.evaluate("getComputedStyle(document.querySelector('.tape-track')).transform")
-    check("tape stays parked while hovered", frozen == hov["transform"], f"{hov['transform']} -> {frozen}")
-    page.mouse.move(10, 10)
+    box2 = items.first.bounding_box()
+    moved = abs((box1["x"] - box2["x"]) if box1 and box2 else 999)
+    check("chart is static (nothing slides)", moved == 0, f"moved {moved:.0f}px in 1.2s")
 
     # Promise band: last section of main, sharpened copy.
     order = page.evaluate("""() => {
@@ -189,7 +166,7 @@ with sync_playwright() as pw:
     overflow_m = mob.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 390 overflow 0px", overflow_m == 0, f"{overflow_m}px")
     check("mobile header has no search input either", mob.locator("header input").count() == 0)
-    check("mobile tape ticks present", mob.locator(".tape-track .tick").count() == 40)
+    check("mobile chart holds all five titles", mob.locator(".trend-chart .trend-item").count() == 5)
     mob.screenshot(path=f"{SHOTS}/sky-home-390.png")
 
     # ── Admin: the AdSense field ──────────────────────────────────

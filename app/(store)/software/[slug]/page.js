@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
-import SoftwareCard, { LicenseBadge, TypeBadge, isPaidLicense, entryButtonProps } from "../../../../components/SoftwareCard";
+import SoftwareCard, { LicenseBadge, NewBadge, TypeBadge, isPaidLicense, entryButtonProps } from "../../../../components/SoftwareCard";
 import DownloadButton from "../../../../components/DownloadButton";
 import SupportNote from "../../../../components/SupportNote";
 import ReviewSection from "../../../../components/ReviewSection";
@@ -171,6 +171,7 @@ export default async function SoftwarePage({ params }) {
           <p className="detail-tag">{entry.tagline}</p>
           <div className="badge-row">
             <LicenseBadge license={entry.license} />
+            {entry.isNew ? <NewBadge /> : null}
             <TypeBadge entry={entry} />
             {entry.platforms.map((p) => (
               <span className="badge" key={p}>{p}</span>

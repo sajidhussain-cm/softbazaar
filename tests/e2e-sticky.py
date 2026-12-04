@@ -7,9 +7,9 @@ Owner fixes verified live:
   out of view, while the category chip rail stays pinned at top: 0
 - the rail's background is solid (content never shows through it)
 - header nav anchors (#featured etc.) land BELOW the rail, not under it
-- the trending row has NO white panel: .wall-panel is gone; since the
-  sections release it is the T5 ticker tape (double-ruled strip), and
-  the tape still measurably slides
+- the trending row has NO white panel: .wall-panel is gone; since
+  2026-12-04 it is the ranked Trending chart (double-ruled band,
+  five titles, static — the sliding T5 tape is retired)
 - 0px overflow and zero console/page errors at 1440 + 390
 Screenshots land in screenshots/ with the sticky- prefix.
 Run with the Vibe Builder venv python.
@@ -46,29 +46,31 @@ with sync_playwright() as pw:
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("home 1440 overflow 0px", overflow == 0, f"{overflow}px")
 
-    # Trending: no panel; the T5 ticker tape (double rules) still slides.
+    # Trending: no panel; the ranked chart band (double rules) is
+    # static — it replaced the sliding T5 tape (owner, 2026-12-04).
     check("no .wall-panel element exists", page.locator(".wall-panel").count() == 0)
-    check("ticker tape strip exists", page.locator(".tape-strip").count() == 1)
+    check("trending chart band exists", page.locator(".trend-chart").count() == 1)
+    check("no ticker tape left on the homepage", page.locator(".tape-track").count() == 0)
     strip_border = page.evaluate(
-        "getComputedStyle(document.querySelector('.tape-strip')).borderTopWidth")
-    check("tape strip carries its 3px double rule", strip_border == "3px", strip_border)
+        "getComputedStyle(document.querySelector('.trend-chart')).borderTopWidth")
+    check("chart band carries its 3px double rule", strip_border == "3px", strip_border)
     strip_style = page.evaluate(
-        "getComputedStyle(document.querySelector('.tape-strip')).borderTopStyle")
-    check("tape strip rule style is double", strip_style == "double", strip_style)
+        "getComputedStyle(document.querySelector('.trend-chart')).borderTopStyle")
+    check("chart band rule style is double", strip_style == "double", strip_style)
+    check("chart holds exactly five ranked titles",
+          page.locator(".trend-chart .trend-item").count() == 5 and
+          page.locator(".trend-chart .trend-rank").all_inner_texts() == ["1", "2", "3", "4", "5"])
 
-    def track_x():
-        return page.evaluate("""() => {
-          const t = document.querySelector('.tape-track');
-          const m = new DOMMatrixReadOnly(getComputedStyle(t).transform);
-          return m.e;
-        }""")
-    page.locator(".tape-strip").scroll_into_view_if_needed()
+    def first_item_x():
+        box = page.locator(".trend-chart .trend-item").first.bounding_box()
+        return box["x"] if box else -1
+    page.locator(".trend-chart").scroll_into_view_if_needed()
     page.wait_for_timeout(400)
-    x0 = track_x()
+    x0 = first_item_x()
     page.wait_for_timeout(1200)
-    x1 = track_x()
-    check("tape still slides", abs(x1 - x0) > 20, f"{x0:.0f}px -> {x1:.0f}px in 1.2s")
-    page.locator(".tape-strip").screenshot(path=f"{SHOTS}/sticky-trending-tape.png")
+    x1 = first_item_x()
+    check("chart band does not move", x0 == x1 and x0 >= 0, f"{x0:.0f}px -> {x1:.0f}px in 1.2s")
+    page.locator(".trend-chart").screenshot(path=f"{SHOTS}/sticky-trending-chart.png")
 
     page.goto(BASE + "/", wait_until="networkidle")
     page.wait_for_timeout(400)

@@ -10,9 +10,11 @@ export function isPaidLicense(license) {
 }
 
 export function LicenseBadge({ license }) {
-  // Paid titles get solid/outline ink badges (see DESIGN.md) — visually
-  // a different family from the soft-tinted free badges, so a paid title
-  // can never be mistaken for a free one at a glance.
+  // Free licences wear a solid green badge — white on the site's green
+  // (owner, 2026-12-04: "Free" must read green, not colourless). Paid
+  // titles get solid/outline ink badges (see DESIGN.md) — visually a
+  // different family from the green free badges, so a paid title can
+  // never be mistaken for a free one at a glance.
   const cls =
     license === "Open Source"
       ? "badge oss"
@@ -22,8 +24,16 @@ export function LicenseBadge({ license }) {
           ? "badge paid"
           : license === "Paid · Free Trial"
             ? "badge trial"
-            : "badge";
+            : "badge free";
   return <span className={cls}>{license}</span>;
+}
+
+// The NEW pill: titles in the newly-added set (lib/software.js flags
+// them `isNew` — the same set the homepage's Newly Added shelf shows)
+// carry this small tangerine pill with a slow shine sweep, styled
+// after the owner's approved preview (2026-12-04).
+export function NewBadge() {
+  return <span className="badge-new">NEW</span>;
 }
 
 // Where a title's CARD button points, and what it says (owner wording
@@ -137,6 +147,7 @@ export default function SoftwareCard({ entry, addedLabel = null }) {
       <div className="card-bottom">
         <div className="card-meta-row">
           <LicenseBadge license={entry.license} />
+          {entry.isNew ? <NewBadge /> : null}
           <TypeBadge entry={entry} />
           <PlatformBadge entry={entry} />
           {entry.price ? (

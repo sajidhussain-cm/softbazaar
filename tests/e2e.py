@@ -81,18 +81,25 @@ with sync_playwright() as pw:
     first_name = first_row.locator("strong").inner_text()
     toggle = first_row.locator(".toggle input").first
     was_checked = toggle.is_checked()
-    toggle.evaluate("el => el.click()")
-    adm.wait_for_timeout(900)
-    # Public site must reflect the toggle.
+    # Public site must reflect the toggle. Since the catalog expansion
+    # (2026-12-04) a second title can legitimately share the name —
+    # "Brave Browser" is both the PC browser and the Android app — so
+    # the check counts name mentions in search: toggling THIS title
+    # off must strictly reduce them, toggling back must restore them.
     pub = browser.new_page()
     pub.goto(BASE + "/search?q=" + first_name.split()[0], wait_until="networkidle")
-    gone = first_name not in pub.content() if was_checked else first_name in pub.content()
-    check(f"toggling '{first_name}' off removes it from the store", gone if was_checked else True)
+    n_on = pub.content().count(first_name)
+    toggle.evaluate("el => el.click()")
+    adm.wait_for_timeout(900)
+    pub.goto(BASE + "/search?q=" + first_name.split()[0], wait_until="networkidle")
+    n_off = pub.content().count(first_name)
+    check(f"toggling '{first_name}' off removes it from the store",
+          (n_off < n_on) if was_checked else True, f"{n_on} -> {n_off} mentions")
     # Toggle back to restore.
     toggle.evaluate("el => el.click()")
     adm.wait_for_timeout(900)
     pub.goto(BASE + "/search?q=" + first_name.split()[0], wait_until="networkidle")
-    check(f"toggling '{first_name}' back restores it", first_name in pub.content())
+    check(f"toggling '{first_name}' back restores it", pub.content().count(first_name) == n_on)
     pub.close()
 
     check("zero console/page errors across the pass", len(errors) == 0, "; ".join(errors[:4]))

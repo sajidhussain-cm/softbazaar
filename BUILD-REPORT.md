@@ -827,3 +827,29 @@ the search bar; and many more famous games.
   earlier admin pass) was removed before testing — production never
   had it. Full report:
   ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-games-expansion.md
+
+## Addendum — Green free badges, NEW pill, Trending chart (2026-12-04)
+
+Owner picks from the hero-ideas preview, implemented exactly (nothing
+else from the preview was taken):
+- **Free in green.** Every free licence (Free / Open Source / Free
+  version) now wears a solid green badge — white on the site's green
+  (--good #1e7b34, 5.25:1 on white text) — via the shared LicenseBadge,
+  so cards, pick rails, detail pages, search results and /all all
+  agree. Paid badges keep their ink styling; button wording unchanged.
+- **NEW pill.** The newly-added set (pickNewlyAdded moved into
+  lib/software.js; getActiveSoftware flags its 12 members `isNew`)
+  carries a small tangerine NEW pill with a slow shine sweep (CSS
+  transform only, stilled under prefers-reduced-motion) on cards and
+  detail pages. Nothing outside the set is badged.
+- **Trending chart.** The T5 ticker tape is retired. Homepage and
+  /android now show a ranked chart: big rank numbers 1–5, exactly
+  five titles in one compact band (same getTrending data, top 5;
+  Android runs the same mechanism via getTrendingAndroid — Featured
+  flags first, then famous fillers). No sliding, no scroll-reveal,
+  no late loading; the band wraps into stacked rows on mobile.
+- Tests: unit 20,593/0; new e2e-badges-trending 29/29; all twelve
+  other suites green (sections 29, sky 33, sticky 16, paid 38,
+  deals 23, expansion 40, features 53, games 71, gateway 21,
+  platform-split 37, retest 29, e2e 12). Full report:
+  ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-badges-trending.md

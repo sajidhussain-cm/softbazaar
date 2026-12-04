@@ -153,6 +153,21 @@ for (const slug of ["microsoft-365", "adobe-photoshop"]) {
 check("paid badges get their own classes in SoftwareCard",
   srcOf("components/SoftwareCard.js").includes('"badge paid"') &&
   srcOf("components/SoftwareCard.js").includes('"badge trial"'));
+// ── Badges pass (owner, 2026-12-04) ──
+// Free licences wear the solid green badge (white on --good) on every
+// surface; titles in the newly-added set carry the NEW pill.
+check("free licences get the solid green badge",
+  srcOf("components/SoftwareCard.js").includes('"badge free"') &&
+  /\.badge\.free \{[^}]*background: var\(--good\)[^}]*color: #fff/.test(srcOf("app/globals.css")) &&
+  /\.badge\.oss \{[^}]*background: var\(--good\)[^}]*color: #fff/.test(srcOf("app/globals.css")) &&
+  /\.badge\.freever \{[^}]*background: var\(--good\)[^}]*color: #fff/.test(srcOf("app/globals.css")));
+check("NEW badge rides only on the newly-added set",
+  srcOf("lib/software.js").includes("export function pickNewlyAdded") &&
+  srcOf("lib/software.js").includes("isNew: fresh.has(e.slug)") &&
+  srcOf("components/SoftwareCard.js").includes("entry.isNew ? <NewBadge />") &&
+  srcOf("app/(store)/software/[slug]/page.js").includes("entry.isNew ? <NewBadge />") &&
+  srcOf("app/globals.css").includes(".badge-new") &&
+  srcOf("app/globals.css").includes("@keyframes badge-shine"));
 check("detail page never hardcodes a Free price",
   !srcOf("app/(store)/software/[slug]/page.js").includes("<dd>Free</dd>"));
 const freeOnlySurfaces = [
@@ -185,17 +200,24 @@ check("trending strip has no panel",
   !srcOf("app/(store)/page.js").includes("wall-panel") && !gcss.includes(".wall-panel"));
 
 // ── Release guards (owner section picks T5 + F2 + shelves, 2026-12-02) ──
-// Trending is the Ticker Tape, Featured is the Pick Rail, and the
-// homepage category-tile band is gone — the chip rail is the category
-// index and carries the #categories anchor.
+// Trending was the Ticker Tape until the owner's 2026-12-04 pick
+// replaced it with the ranked chart (guards below); Featured is the
+// Pick Rail, and the homepage category-tile band is gone — the chip
+// rail is the category index and carries the #categories anchor.
 const homeSrc = srcOf("app/(store)/page.js");
-check("trending renders as the T5 ticker tape",
-  homeSrc.includes('className="tape-strip"') && homeSrc.includes('className="tick"') &&
-  homeSrc.includes('className="tick-name"') && homeSrc.includes('className="tick-dot"'));
-check("ticker tape CSS: double rules, 38px tiles, 46s loop",
-  gcss.includes(".tape-strip") && gcss.includes("3px double") &&
-  gcss.includes(".tape-track") && gcss.includes("46s") &&
-  /\.tick \.tile\.sm \{[^}]*width: 38px/.test(gcss));
+check("trending renders as the ranked chart, top 5 only",
+  homeSrc.includes("<TrendingChart") && homeSrc.includes("trending.slice(0, 5)") &&
+  srcOf("components/TrendingChart.js").includes("trend-rank") &&
+  srcOf("app/(store)/android/page.js").includes("<TrendingChart") &&
+  srcOf("app/(store)/android/page.js").includes("getTrendingAndroid(5)"));
+check("trending chart CSS: one row of five, big rank numbers",
+  gcss.includes(".trend-chart") && gcss.includes("3px double") &&
+  gcss.includes(".trend-list") && gcss.includes("repeat(5, minmax(0, 1fr))") &&
+  /\.trend-rank \{[^}]*font-size: 32px/.test(gcss) &&
+  /\.trend-link \.tile\.sm \{[^}]*width: 38px/.test(gcss));
+check("ticker tape is gone",
+  !homeSrc.includes("tape-strip") && !homeSrc.includes("TapeTick") &&
+  !gcss.includes(".tape-track") && !gcss.includes(".tick-dot") && !gcss.includes("mq-scroll"));
 check("old marquee classes are gone",
   !gcss.includes(".mq-tile") && !gcss.includes(".marquee {") && !homeSrc.includes("mq-tile"));
 check("featured renders as the F2 pick rail",

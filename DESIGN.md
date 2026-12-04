@@ -102,13 +102,13 @@ Wikimedia → GitHub → favicon service), stored locally in `public/icons/`.
   shadow. The icon sits inside at 82% with `object-fit: contain` — logos
   keep their own colours and shapes; the tile is a frame, not a paint job.
 - Sizes: 64px cards and featured pick cards · 120px detail · 44px
-  admin · 38px trending-tape ticks.
+  admin · 38px trending-chart tiles.
 - **Fallback:** only when no genuine icon could be obtained — the v1
   monogram (initials on the entry's accent colour), now treated as a
   designed placeholder with the same radius/shadow system, never the norm.
-- Trending tape: the catalogue in motion — small (38px) real icon
-  tiles, each with the app's name printed beside it, sliding sideways
-  in one slim ticker row (the set rendered twice for a seamless loop).
+- Trending chart: the catalogue at rest — small (38px) real icon
+  tiles, each with the app's name printed beside it, ranked 1–5 in
+  one compact row (the sliding Ticker Tape was retired 2026-12-04).
 
 ## Layout grammar
 
@@ -125,15 +125,16 @@ Wikimedia → GitHub → favicon service), stored locally in `public/icons/`.
   (second line tangerine), one honest sub-line, then **one long
   full-width search bar** spanning the content width, then the stat
   chips (translucent white pills: titles · categories · 100%
-  official). Below the hero copy, the **Ticker Tape** (owner pick T5,
-  2026-12-02): one slim full-bleed strip with thin double rules top
-  and bottom — 38px tiles with the app's name printed beside each,
-  tangerine dot separators, sliding sideways in a seamless loop
-  (set ×2, translateX(−50%), 46s/lap; hover/focus pauses; reduced
-  motion → static swipeable strip). A small "Trending on SoftBazaar"
-  label rides at the strip's start. Membership = `getTrending()`
-  (Featured titles first — owner-controlled in /admin/software — then
-  well-known fillers).
+  official). Below the hero copy, the **Trending chart** (owner pick,
+  2026-12-04 — replaces the T5 Ticker Tape): one compact band with
+  thin double rules top and bottom — big rank numbers 1–5, exactly
+  five titles in a single row (38px tiles with the app's name printed
+  beside each), wrapping into stacked rows on small screens. Nothing
+  slides or loads in. A small "Trending on SoftBazaar" label rides
+  above the band. Membership = `getTrending()` (Featured titles
+  first — owner-controlled in /admin/software — then well-known
+  fillers), top five only; /android runs the same chart over
+  `getTrendingAndroid()`.
 - **Featured shelf — the Pick Rail** (owner pick F2, 2026-12-02): one
   horizontal scroll-snap rail of rich vertical cards (64px tile, name,
   two-line tagline, license badge, pill action) with edge fades and
@@ -204,10 +205,11 @@ one master: `app/icon.png` 512, `app/favicon.ico` (16/24/32/48/64),
 
 Restrained (Taste discipline): hover lift 2px on cards, 1px press,
 160ms ease-out everywhere, focus ring = 2px tangerine at 2px offset shown
-immediately. No scroll effects, no parallax, no reveal fades. The one
-sanctioned exception is the trending row's 58s linear loop (pauses on
-hover/focus). `prefers-reduced-motion` removes the transforms and
-stills the row into a swipeable strip.
+immediately. No scroll effects, no parallax, no reveal fades. The
+trending row's old sliding loop is retired (2026-12-04) — the chart
+is static. The one sanctioned loop is the NEW pill's slow shine sweep
+(2.8s). `prefers-reduced-motion` removes the transforms and stills
+the shine.
 
 ## Hard rules
 
