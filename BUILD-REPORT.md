@@ -664,3 +664,42 @@ in phases A–F on top of the sections release (backup branch
   e2e-sections **28/28**. Screenshots `features-*.png` — reviewed
   client-eye.
 - **Not pushed** — parent verifies live by content after pushing.
+
+## Expansion round — beyond PC software (2026-12-04, commit eecd9f3, LIVE)
+
+Owner's order after a friend's review ("PC-only is not enough — everything
+in one place"): the store grew three new shelves and a free-games page,
+on the hard legal line — official sources only, nothing hosted/mirrored.
+
+- **Catalogue 205 → 260:** +32 Android Apps (20 F-Droid listings +
+  Mozilla/Signal official pages + 12 official Play/store listings),
+  +12 Browser Extensions (Chrome Web Store / Firefox Add-ons),
+  +11 Web Tools (official sites). Every URL script-verified HTTP 200;
+  verification.tsv/json + download-audit.tsv extended (all new rows
+  PAGE class — the gateway hands visitors to the official listing).
+  55/55 real icons (249/260 = 95.8% overall); Signal + Firefox-Android
+  icons replaced after a contact-sheet review caught bad scrapes.
+  Paid count unchanged (22), featured unchanged (18).
+- **Integration:** categories + chip rail (Android second), platform
+  badges on cards/details, platform filters, per-shelf metadata,
+  honest button verbs ("Get … on the official store" / "Open …" for
+  web tools), admin sees the new shelves through the same catalogue
+  flow; Neon untouched (catalogue document still not seeded, by design).
+  Search gained the closest-category-name rule ("browser" → Browsers,
+  "browser extension" → the new shelf).
+- **/free-games:** Epic / Steam / GOG official hubs + original
+  how-each-works guide; sitemap + footer. **Comparisons 3 → 6**
+  (Photoshop vs GIMP, Premiere Pro vs DaVinci Resolve, WinRAR vs 7-Zip).
+- **Homepage:** hero "Software for your PC and phone", "Now on Android
+  too" spotlight shelf, "Beyond the PC" band; promise band still last.
+- **Tests:** unit **7,859/0**; new tests/e2e-expansion.py **38/38**;
+  all existing suites green (e2e 12/12, features 52/52, sections 28/28,
+  gateway 21/21, paid 36/36, sky 34/34, retest 29/29, sticky 14/14).
+- **Live-verified by content:** pill 260; category counts 32/12/11;
+  /get/whatsapp-android → 302 Play; sitemap 297 URLs (260 software);
+  TTFB 0.68s. Full report:
+  ~/workspace/vibe-builder-library/execution-reports/2026-12-04-softbazaar-expansion.md
+- Skips: remove.bg dropped (redirects to a Canva sunset page) → Pixlr;
+  Bitwarden-Android via Play (F-Droid listing 404); Epic hub URL not
+  machine-verifiable from this network (403/tunnel) — canonical
+  official address linked as-is.
