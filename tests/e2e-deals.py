@@ -12,6 +12,10 @@ Verifies the 2026-12-04 catalog expansion + /deals order:
 - /get/ 302s to the official vendor for 2 new PC software titles and
   2 new Android apps.
 - 0px overflow at 1280 + 390 on home, /deals, /all, /android.
+Refresh 2026-12-05: the GOG giveaway "Overclocked: A History of
+Violence" expired 5 Dec 19:01 PKT and was removed — /deals must NOT
+show it, and the Epic card (Strange Antiquities, until 10 Dec) is
+the only live offer left.
 Run with the Vibe Builder venv python."""
 import json
 import os
@@ -58,17 +62,18 @@ with sync_playwright() as pw:
     body = page.content()
     check("/deals shows the Epic deal (Strange Antiquities)",
           "Strange Antiquities" in body and "Epic Games Store" in body)
-    check("/deals shows the GOG deal (Overclocked)",
-          "Overclocked: A History of Violence" in body and "GOG" in body)
-    check("/deals shows struck normal prices and Free now",
-          "$17.99" in body and "$14.99" in body and "Free now" in body)
-    check("/deals shows plain end dates",
-          "10 December 2026" in body and "5 December 2026" in body)
+    check("/deals does NOT show the expired GOG deal (Overclocked)",
+          "Overclocked" not in body and "A History of Violence" not in body)
+    check("/deals shows struck normal price and Free now",
+          "$17.99" in body and "Free now" in body and "$14.99" not in body)
+    check("/deals shows the live end date only",
+          "10 December 2026" in body and "Friday 5 December" not in body
+          and "7:01 pm" not in body)
     check("/deals carries the honesty line",
           "expired deals are removed" in body and "checked and updated regularly" in body)
-    check("/deals cards link to the official stores",
+    check("/deals cards link to the official store (Epic only now)",
           page.locator("a[href^='https://store.epicgames.com']").count() >= 1 and
-          page.locator("a[href^='https://www.gog.com']").count() >= 1)
+          page.locator("a[href^='https://www.gog.com']").count() == 0)
 
     # ── Nav + homepage strip ────────────────────────────────────────
     check("header nav links Free Deals",
