@@ -12,10 +12,11 @@ Verifies the 2026-12-04 catalog expansion + /deals order:
 - /get/ 302s to the official vendor for 2 new PC software titles and
   2 new Android apps.
 - 0px overflow at 1280 + 390 on home, /deals, /all, /android.
-Refresh 2026-12-05: the GOG giveaway "Overclocked: A History of
-Violence" expired 5 Dec 19:01 PKT and was removed — /deals must NOT
-show it, and the Epic card (Strange Antiquities, until 10 Dec) is
-the only live offer left.
+Refresh 2026-12-10: the Epic giveaway "Strange Antiquities" expired
+10 Dec 21:00 PKT and was removed — /deals must NOT show it, and the
+new Epic Holiday Sale mystery card (Skull and Bones Deluxe Edition,
+until 17 Dec 21:00 PKT) is the only live offer. GOG had no live
+homepage giveaway at this check.
 Run with the Vibe Builder venv python."""
 import json
 import os
@@ -60,15 +61,15 @@ with sync_playwright() as pw:
     resp = page.goto(BASE + "/deals", wait_until="networkidle")
     check("/deals returns 200", resp.status == 200, str(resp.status))
     body = page.content()
-    check("/deals shows the Epic deal (Strange Antiquities)",
-          "Strange Antiquities" in body and "Epic Games Store" in body)
-    check("/deals does NOT show the expired GOG deal (Overclocked)",
-          "Overclocked" not in body and "A History of Violence" not in body)
+    check("/deals shows the Epic deal (Skull and Bones Deluxe Edition)",
+          "Skull and Bones Deluxe Edition" in body and "Epic Games Store" in body)
+    check("/deals does NOT show the expired Epic deal (Strange Antiquities)",
+          "Strange Antiquities" not in body and "Overclocked" not in body)
     check("/deals shows struck normal price and Free now",
-          "$17.99" in body and "Free now" in body and "$14.99" not in body)
+          "$39.99" in body and "Free now" in body and "$17.99" not in body)
     check("/deals shows the live end date only",
-          "10 December 2026" in body and "Friday 5 December" not in body
-          and "7:01 pm" not in body)
+          "17 December 2026" in body and "9:00 pm Pakistan time" in body
+          and "10 December 2026, 9:00 pm" not in body)
     check("/deals carries the honesty line",
           "expired deals are removed" in body and "checked and updated regularly" in body)
     check("/deals cards link to the official store (Epic only now)",
@@ -81,8 +82,8 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     check("homepage carries the deals strip",
           page.locator(".deals-strip").count() == 1 and
-          "Strange Antiquities" in page.locator(".deals-strip").inner_text() and
-          "10 December 2026" in page.locator(".deals-strip").inner_text())
+          "Skull and Bones Deluxe Edition" in page.locator(".deals-strip").inner_text() and
+          "17 December 2026" in page.locator(".deals-strip").inner_text())
 
     # ── Quadrant counts from the shipped catalog ────────────────────
     check("PC software quadrant is full (>= 340 titles)", len(PC_SOFTWARE) >= 340,

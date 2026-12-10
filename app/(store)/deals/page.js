@@ -60,10 +60,11 @@ export default function DealsPage() {
       <div className="prose" style={{ maxWidth: 760, marginTop: 30 }}>
         <h2>Coming next</h2>
         <p>
-          Epic&apos;s free game changes every Thursday. The slot after
-          this week&apos;s is billed as a mystery game for the Holiday
-          Sale, unlocking on Thursday 10 December — worth a look on the
-          day. The standing free shelves never close:{" "}
+          Epic&apos;s Holiday Sale mystery games are running now: the
+          next slot is another mystery game, unlocking on Thursday 17
+          December at 9:00 pm Pakistan time and free for just 24
+          hours — worth a look on the day. The standing free shelves
+          never close:{" "}
           <Link href="/free-games">the free-games hubs page</Link>{" "}
           explains how Epic, Steam and GOG give games away all year.
         </p>
