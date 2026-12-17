@@ -1,0 +1,960 @@
+{
+ "source": "Google Play",
+ "checked": "2026-12-17",
+ "stats": {
+  "bitwarden-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "10M+",
+   "storeReviews": "196K"
+  },
+  "capcut-android": {
+   "storeRating": 3.5,
+   "storeDownloads": "1B+",
+   "storeReviews": "13.3M"
+  },
+  "canva-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "500M+",
+   "storeReviews": "28.2M"
+  },
+  "chatgpt-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "1B+",
+   "storeReviews": "72.1M"
+  },
+  "instagram-android": {
+   "storeRating": 4.0,
+   "storeDownloads": "5B+",
+   "storeReviews": "170M"
+  },
+  "duolingo-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "1B+",
+   "storeReviews": "52.8M"
+  },
+  "discord-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "500M+",
+   "storeReviews": "7.19M"
+  },
+  "reddit-android": {
+   "storeRating": 4.5,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.98M"
+  },
+  "whatsapp-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "10B+",
+   "storeReviews": "250M"
+  },
+  "telegram-android": {
+   "storeRating": 3.8,
+   "storeDownloads": "1B+",
+   "storeReviews": "17.5M"
+  },
+  "spotify-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "1B+",
+   "storeReviews": "36.8M"
+  },
+  "pubg-mobile": {
+   "storeRating": 4.3,
+   "storeDownloads": "1B+",
+   "storeReviews": "48.9M"
+  },
+  "free-fire-max": {
+   "storeRating": 4.5,
+   "storeDownloads": "500M+",
+   "storeReviews": "32.5M"
+  },
+  "stumble-guys": {
+   "storeRating": 4.8,
+   "storeDownloads": "100M+",
+   "storeReviews": "6.98M"
+  },
+  "call-of-duty-mobile": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "16.6M"
+  },
+  "brawl-stars": {
+   "storeRating": 4.2,
+   "storeDownloads": "500M+",
+   "storeReviews": "26.2M"
+  },
+  "genshin-impact-android": {
+   "storeRating": 3.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "5.26M"
+  },
+  "pokemon-go": {
+   "storeRating": 3.4,
+   "storeDownloads": "500M+",
+   "storeReviews": "15.4M"
+  },
+  "gta-san-andreas": {
+   "storeRating": 4.5,
+   "storeDownloads": "5M+",
+   "storeReviews": "1.04M"
+  },
+  "stardew-valley-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "5M+",
+   "storeReviews": "205K"
+  },
+  "candy-crush-saga": {
+   "storeRating": 4.6,
+   "storeDownloads": "1B+",
+   "storeReviews": "38.8M"
+  },
+  "subway-surfers": {
+   "storeRating": 4.6,
+   "storeDownloads": "1B+",
+   "storeReviews": "41.3M"
+  },
+  "among-us-android": {
+   "storeRating": 3.9,
+   "storeDownloads": "500M+",
+   "storeReviews": "13.7M"
+  },
+  "efootball": {
+   "storeRating": 4.1,
+   "storeDownloads": "100M+",
+   "storeReviews": "19.4M"
+  },
+  "ea-sports-fc-mobile": {
+   "storeRating": 4.6,
+   "storeDownloads": "500M+",
+   "storeReviews": "23.7M"
+  },
+  "asphalt-legends": {
+   "storeRating": 4.4,
+   "storeDownloads": "100M+",
+   "storeReviews": "2.87M"
+  },
+  "clash-of-clans": {
+   "storeRating": 4.5,
+   "storeDownloads": "500M+",
+   "storeReviews": "61.1M"
+  },
+  "clash-royale": {
+   "storeRating": 4.4,
+   "storeDownloads": "500M+",
+   "storeReviews": "41.9M"
+  },
+  "roblox-android": {
+   "storeRating": 4.2,
+   "storeDownloads": "1B+",
+   "storeReviews": "54.9M"
+  },
+  "minecraft-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "5.91M"
+  },
+  "honor-of-kings": {
+   "storeRating": 4.0,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.8M"
+  },
+  "league-of-legends-wild-rift": {
+   "storeRating": 3.2,
+   "storeDownloads": "50M+",
+   "storeReviews": "2.46M"
+  },
+  "diablo-immortal": {
+   "storeRating": 4.7,
+   "storeDownloads": "10M+",
+   "storeReviews": "2.1M"
+  },
+  "8-ball-pool": {
+   "storeRating": 4.8,
+   "storeDownloads": "1B+",
+   "storeReviews": "32.1M"
+  },
+  "ludo-king": {
+   "storeRating": 4.1,
+   "storeDownloads": "1B+",
+   "storeReviews": "10.3M"
+  },
+  "carrom-pool": {
+   "storeRating": 4.4,
+   "storeDownloads": "500M+",
+   "storeReviews": "8.12M"
+  },
+  "temple-run-2": {
+   "storeRating": 4.1,
+   "storeDownloads": "1B+",
+   "storeReviews": "9.75M"
+  },
+  "hill-climb-racing-2": {
+   "storeRating": 4.5,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.72M"
+  },
+  "dream-league-soccer": {
+   "storeRating": 4.5,
+   "storeDownloads": "100M+",
+   "storeReviews": "15.5M"
+  },
+  "shadow-fight-3": {
+   "storeRating": 4.6,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.54M"
+  },
+  "standoff-2": {
+   "storeRating": 4.2,
+   "storeDownloads": "100M+",
+   "storeReviews": "12.2M"
+  },
+  "honkai-star-rail": {
+   "storeRating": 3.7,
+   "storeDownloads": "10M+",
+   "storeReviews": "529K"
+  },
+  "zenless-zone-zero": {
+   "storeRating": 3.1,
+   "storeDownloads": "10M+",
+   "storeReviews": "172K"
+  },
+  "wuthering-waves": {
+   "storeRating": 4.4,
+   "storeDownloads": "10M+",
+   "storeReviews": "536K"
+  },
+  "marvel-snap": {
+   "storeRating": 3.5,
+   "storeDownloads": "10M+",
+   "storeReviews": "493K"
+  },
+  "pokemon-unite": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.87M"
+  },
+  "altos-odyssey": {
+   "storeDownloads": "10M+",
+   "storeReviews": "288K"
+  },
+  "jetpack-joyride": {
+   "storeRating": 4.4,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.7M"
+  },
+  "world-cricket-championship-3": {
+   "storeRating": 4.3,
+   "storeDownloads": "10M+",
+   "storeReviews": "556K"
+  },
+  "real-cricket-24": {
+   "storeRating": 4.1,
+   "storeDownloads": "50M+",
+   "storeReviews": "1.25M"
+  },
+  "mini-militia": {
+   "storeRating": 4.2,
+   "storeDownloads": "100M+",
+   "storeReviews": "3.99M"
+  },
+  "critical-ops": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "2.48M"
+  },
+  "tower-of-fantasy": {
+   "storeRating": 3.4,
+   "storeDownloads": "5M+",
+   "storeReviews": "172K"
+  },
+  "hay-day": {
+   "storeRating": 4.4,
+   "storeDownloads": "100M+",
+   "storeReviews": "13M"
+  },
+  "boom-beach": {
+   "storeRating": 4.4,
+   "storeDownloads": "100M+",
+   "storeReviews": "6.23M"
+  },
+  "township": {
+   "storeRating": 4.7,
+   "storeDownloads": "500M+",
+   "storeReviews": "13M"
+  },
+  "gardenscapes": {
+   "storeRating": 4.8,
+   "storeDownloads": "500M+",
+   "storeReviews": "13.4M"
+  },
+  "royal-match": {
+   "storeRating": 4.6,
+   "storeDownloads": "100M+",
+   "storeReviews": "11.1M"
+  },
+  "coin-master": {
+   "storeRating": 4.7,
+   "storeDownloads": "100M+",
+   "storeReviews": "10.4M"
+  },
+  "rise-of-kingdoms": {
+   "storeRating": 4.5,
+   "storeDownloads": "50M+",
+   "storeReviews": "2.55M"
+  },
+  "state-of-survival": {
+   "storeRating": 4.3,
+   "storeDownloads": "50M+",
+   "storeReviews": "2.31M"
+  },
+  "whiteout-survival": {
+   "storeRating": 4.1,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.59M"
+  },
+  "last-war-survival": {
+   "storeRating": 4.6,
+   "storeDownloads": "100M+",
+   "storeReviews": "2.06M"
+  },
+  "evony-the-kings-return": {
+   "storeRating": 4.0,
+   "storeDownloads": "100M+",
+   "storeReviews": "834K"
+  },
+  "hearthstone": {
+   "storeRating": 4.1,
+   "storeDownloads": "50M+",
+   "storeReviews": "2.03M"
+  },
+  "teamfight-tactics": {
+   "storeRating": 4.1,
+   "storeDownloads": "10M+",
+   "storeReviews": "766K"
+  },
+  "legends-of-runeterra": {
+   "storeRating": 4.4,
+   "storeDownloads": "10M+",
+   "storeReviews": "659K"
+  },
+  "mario-kart-tour": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "2.18M"
+  },
+  "yu-gi-oh-master-duel": {
+   "storeRating": 4.3,
+   "storeDownloads": "10M+",
+   "storeReviews": "262K"
+  },
+  "sky-children-of-the-light": {
+   "storeRating": 4.5,
+   "storeDownloads": "10M+",
+   "storeReviews": "1.18M"
+  },
+  "archero": {
+   "storeRating": 4.3,
+   "storeDownloads": "50M+",
+   "storeReviews": "1.74M"
+  },
+  "survivor-io": {
+   "storeRating": 4.5,
+   "storeDownloads": "50M+",
+   "storeReviews": "1.12M"
+  },
+  "war-robots": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "5.2M"
+  },
+  "world-of-tanks-blitz": {
+   "storeRating": 4.1,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.52M"
+  },
+  "modern-combat-5": {
+   "storeRating": 4.6,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.28M"
+  },
+  "csr-racing-2": {
+   "storeRating": 4.7,
+   "storeDownloads": "50M+",
+   "storeReviews": "5.34M"
+  },
+  "need-for-speed-no-limits": {
+   "storeRating": 4.4,
+   "storeDownloads": "100M+",
+   "storeReviews": "5.24M"
+  },
+  "head-ball-2": {
+   "storeRating": 4.5,
+   "storeDownloads": "100M+",
+   "storeReviews": "2.61M"
+  },
+  "farlight-84": {
+   "storeRating": 3.4,
+   "storeDownloads": "10M+",
+   "storeReviews": "538K"
+  },
+  "blood-strike": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.13M"
+  },
+  "arena-breakout": {
+   "storeRating": 4.3,
+   "storeDownloads": "50M+",
+   "storeReviews": "986K"
+  },
+  "delta-force": {
+   "storeRating": 4.3,
+   "storeDownloads": "10M+",
+   "storeReviews": "321K"
+  },
+  "solo-leveling-arise": {
+   "storeRating": 3.8,
+   "storeDownloads": "10M+",
+   "storeReviews": "722K"
+  },
+  "afk-journey": {
+   "storeRating": 4.5,
+   "storeDownloads": "5M+",
+   "storeReviews": "302K"
+  },
+  "reverse-1999": {
+   "storeRating": 4.2,
+   "storeDownloads": "1M+",
+   "storeReviews": "86.2K"
+  },
+  "geometry-dash": {
+   "storeRating": 4.8,
+   "storeDownloads": "10M+",
+   "storeReviews": "1.09M"
+  },
+  "terraria-android": {
+   "storeRating": 4.5,
+   "storeDownloads": "5M+",
+   "storeReviews": "411K"
+  },
+  "dead-cells": {
+   "storeRating": 4.8,
+   "storeDownloads": "1M+",
+   "storeReviews": "138K"
+  },
+  "slay-the-spire": {
+   "storeRating": 4.3,
+   "storeDownloads": "1M+",
+   "storeReviews": "30.4K"
+  },
+  "monument-valley": {
+   "storeRating": 4.9,
+   "storeDownloads": "5M+",
+   "storeReviews": "270K"
+  },
+  "papers-please": {
+   "storeRating": 4.6,
+   "storeDownloads": "100K+",
+   "storeReviews": "5.79K"
+  },
+  "facebook-messenger": {
+   "storeRating": 4.7,
+   "storeDownloads": "5B+",
+   "storeReviews": "115M"
+  },
+  "whatsapp-business": {
+   "storeRating": 4.6,
+   "storeDownloads": "1B+",
+   "storeReviews": "26.4M"
+  },
+  "viber-android": {
+   "storeRating": 4.1,
+   "storeDownloads": "1B+",
+   "storeReviews": "16.6M"
+  },
+  "imo": {
+   "storeRating": 4.4,
+   "storeDownloads": "1B+",
+   "storeReviews": "9.11M"
+  },
+  "google-meet": {
+   "storeRating": 4.4,
+   "storeDownloads": "10B+",
+   "storeReviews": "12M"
+  },
+  "microsoft-teams-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "500M+",
+   "storeReviews": "8.9M"
+  },
+  "slack-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "50M+",
+   "storeReviews": "230K"
+  },
+  "facebook-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "10B+",
+   "storeReviews": "189M"
+  },
+  "x-twitter": {
+   "storeRating": 4.8,
+   "storeDownloads": "1B+",
+   "storeReviews": "25.2M"
+  },
+  "linkedin-android": {
+   "storeRating": 3.8,
+   "storeDownloads": "1B+",
+   "storeReviews": "3.55M"
+  },
+  "pinterest-android": {
+   "storeRating": 4.2,
+   "storeDownloads": "1B+",
+   "storeReviews": "11.8M"
+  },
+  "threads-android": {
+   "storeRating": 4.0,
+   "storeDownloads": "500M+",
+   "storeReviews": "2.69M"
+  },
+  "facebook-lite": {
+   "storeRating": 4.5,
+   "storeDownloads": "1B+",
+   "storeReviews": "40M"
+  },
+  "youtube-android": {
+   "storeRating": 3.8,
+   "storeDownloads": "10B+",
+   "storeReviews": "173M"
+  },
+  "youtube-music": {
+   "storeRating": 4.4,
+   "storeDownloads": "5B+",
+   "storeReviews": "7.95M"
+  },
+  "mx-player": {
+   "storeRating": 4.2,
+   "storeDownloads": "1B+",
+   "storeReviews": "14.4M"
+  },
+  "kodi-android": {
+   "storeRating": 3.6,
+   "storeDownloads": "50M+",
+   "storeReviews": "342K"
+  },
+  "snapseed": {
+   "storeRating": 4.7,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.89M"
+  },
+  "lightroom-mobile": {
+   "storeRating": 4.5,
+   "storeDownloads": "100M+",
+   "storeReviews": "3.72M"
+  },
+  "picsart-android": {
+   "storeRating": 3.9,
+   "storeDownloads": "1B+",
+   "storeReviews": "12.1M"
+  },
+  "inshot-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "500M+",
+   "storeReviews": "24.9M"
+  },
+  "vsco-android": {
+   "storeRating": 3.7,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.32M"
+  },
+  "kinemaster-android": {
+   "storeRating": 4.5,
+   "storeDownloads": "500M+",
+   "storeReviews": "6.12M"
+  },
+  "google-photos": {
+   "storeRating": 4.4,
+   "storeDownloads": "10B+",
+   "storeReviews": "54.3M"
+  },
+  "google-maps": {
+   "storeRating": 3.4,
+   "storeDownloads": "10B+",
+   "storeReviews": "19.6M"
+  },
+  "waze-android": {
+   "storeRating": 4.4,
+   "storeDownloads": "500M+",
+   "storeReviews": "8.92M"
+  },
+  "google-earth-android": {
+   "storeRating": 3.7,
+   "storeDownloads": "500M+",
+   "storeReviews": "2.94M"
+  },
+  "skyscanner-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.55M"
+  },
+  "notion-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "10M+",
+   "storeReviews": "414K"
+  },
+  "todoist-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "50M+",
+   "storeReviews": "309K"
+  },
+  "google-keep": {
+   "storeRating": 4.7,
+   "storeDownloads": "1B+",
+   "storeReviews": "2.7M"
+  },
+  "microsoft-to-do": {
+   "storeRating": 4.6,
+   "storeDownloads": "10M+",
+   "storeReviews": "487K"
+  },
+  "google-drive-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "10B+",
+   "storeReviews": "10.9M"
+  },
+  "onedrive-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "5B+",
+   "storeReviews": "7.46M"
+  },
+  "dropbox-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "1B+",
+   "storeReviews": "2.33M"
+  },
+  "microsoft-office-android": {
+   "storeRating": 4.4,
+   "storeDownloads": "1B+",
+   "storeReviews": "9.33M"
+  },
+  "adobe-acrobat-android": {
+   "storeRating": 4.5,
+   "storeDownloads": "500M+",
+   "storeReviews": "8.12M"
+  },
+  "ticktick-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "10M+",
+   "storeReviews": "168K"
+  },
+  "truecaller-android": {
+   "storeRating": 4.4,
+   "storeDownloads": "1B+",
+   "storeReviews": "30.3M"
+  },
+  "airdroid-android": {
+   "storeRating": 3.8,
+   "storeDownloads": "50M+",
+   "storeReviews": "628K"
+  },
+  "camscanner-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "500M+",
+   "storeReviews": "5.08M"
+  },
+  "files-by-google": {
+   "storeRating": 4.5,
+   "storeDownloads": "5B+",
+   "storeReviews": "9.16M"
+  },
+  "google-translate-android": {
+   "storeRating": 4.2,
+   "storeDownloads": "1B+",
+   "storeReviews": "9.01M"
+  },
+  "google-authenticator": {
+   "storeRating": 3.9,
+   "storeDownloads": "100M+",
+   "storeReviews": "698K"
+  },
+  "microsoft-authenticator": {
+   "storeRating": 4.6,
+   "storeDownloads": "100M+",
+   "storeReviews": "2.88M"
+  },
+  "shazam-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "500M+",
+   "storeReviews": "12.4M"
+  },
+  "google-lens": {
+   "storeRating": 4.7,
+   "storeDownloads": "1B+",
+   "storeReviews": "2.87M"
+  },
+  "brave-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.12M"
+  },
+  "opera-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "500M+",
+   "storeReviews": "5.56M"
+  },
+  "duckduckgo-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "50M+",
+   "storeReviews": "2.48M"
+  },
+  "edge-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.66M"
+  },
+  "samsung-internet": {
+   "storeRating": 3.5,
+   "storeDownloads": "1B+",
+   "storeReviews": "5.93M"
+  },
+  "vivaldi-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "5M+",
+   "storeReviews": "139K"
+  },
+  "snapchat-android": {
+   "storeRating": 4.1,
+   "storeDownloads": "1B+",
+   "storeReviews": "40M"
+  },
+  "tumblr-android": {
+   "storeRating": 3.9,
+   "storeDownloads": "100M+",
+   "storeReviews": "3.74M"
+  },
+  "netflix-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "1B+",
+   "storeReviews": "17.3M"
+  },
+  "twitch-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "5.78M"
+  },
+  "soundcloud-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "100M+",
+   "storeReviews": "7.7M"
+  },
+  "prime-video-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "500M+",
+   "storeReviews": "5.93M"
+  },
+  "disney-plus-android": {
+   "storeRating": 4.4,
+   "storeDownloads": "500M+",
+   "storeReviews": "5.21M"
+  },
+  "crunchyroll-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.56M"
+  },
+  "uber-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "1B+",
+   "storeReviews": "20.8M"
+  },
+  "careem-android": {
+   "storeRating": 4.1,
+   "storeDownloads": "50M+",
+   "storeReviews": "1.39M"
+  },
+  "indrive-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "100M+",
+   "storeReviews": "17M"
+  },
+  "bykea-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "10M+",
+   "storeReviews": "166K"
+  },
+  "booking-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "500M+",
+   "storeReviews": "6.64M"
+  },
+  "airbnb-android": {
+   "storeRating": 4.5,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.99M"
+  },
+  "easypaisa": {
+   "storeRating": 4.5,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.67M"
+  },
+  "jazzcash": {
+   "storeRating": 4.6,
+   "storeDownloads": "100M+",
+   "storeReviews": "2.8M"
+  },
+  "sadapay": {
+   "storeRating": 4.3,
+   "storeDownloads": "5M+",
+   "storeReviews": "173K"
+  },
+  "nayapay": {
+   "storeRating": 4.7,
+   "storeDownloads": "5M+",
+   "storeReviews": "193K"
+  },
+  "hbl-mobile": {
+   "storeRating": 3.6,
+   "storeDownloads": "10M+",
+   "storeReviews": "365K"
+  },
+  "meezan-mobile": {
+   "storeRating": 4.3,
+   "storeDownloads": "10M+",
+   "storeReviews": "585K"
+  },
+  "binance-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.92M"
+  },
+  "paypal-android": {
+   "storeRating": 4.2,
+   "storeDownloads": "500M+",
+   "storeReviews": "3.76M"
+  },
+  "wise-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "50M+",
+   "storeReviews": "2.18M"
+  },
+  "coinbase-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "50M+",
+   "storeReviews": "930K"
+  },
+  "daraz-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "4.12M"
+  },
+  "aliexpress-android": {
+   "storeRating": 4.2,
+   "storeDownloads": "500M+",
+   "storeReviews": "16.3M"
+  },
+  "amazon-shopping": {
+   "storeRating": 4.4,
+   "storeDownloads": "1B+",
+   "storeReviews": "4.82M"
+  },
+  "ebay-android": {
+   "storeRating": 4.5,
+   "storeDownloads": "100M+",
+   "storeReviews": "5.03M"
+  },
+  "temu-android": {
+   "storeRating": 4.5,
+   "storeDownloads": "1B+",
+   "storeReviews": "13.5M"
+  },
+  "shein-android": {
+   "storeRating": 4.8,
+   "storeDownloads": "1B+",
+   "storeReviews": "14M"
+  },
+  "olx-pakistan": {
+   "storeRating": 4.4,
+   "storeDownloads": "10M+",
+   "storeReviews": "459K"
+  },
+  "pakwheels-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "5M+",
+   "storeReviews": "43.3K"
+  },
+  "google-fit": {
+   "storeRating": 3.4,
+   "storeDownloads": "100M+",
+   "storeReviews": "689K"
+  },
+  "samsung-health": {
+   "storeRating": 3.1,
+   "storeDownloads": "1B+",
+   "storeReviews": "1.59M"
+  },
+  "myfitnesspal-android": {
+   "storeRating": 4.4,
+   "storeDownloads": "100M+",
+   "storeReviews": "2.92M"
+  },
+  "strava-android": {
+   "storeRating": 4.6,
+   "storeDownloads": "100M+",
+   "storeReviews": "1.24M"
+  },
+  "calm-android": {
+   "storeRating": 4.5,
+   "storeDownloads": "50M+",
+   "storeReviews": "618K"
+  },
+  "headspace-android": {
+   "storeRating": 4.2,
+   "storeDownloads": "10M+",
+   "storeReviews": "340K"
+  },
+  "flo-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "100M+",
+   "storeReviews": "5.24M"
+  },
+  "khan-academy-android": {
+   "storeRating": 4.2,
+   "storeDownloads": "10M+",
+   "storeReviews": "174K"
+  },
+  "coursera-android": {
+   "storeRating": 4.2,
+   "storeDownloads": "10M+",
+   "storeReviews": "309K"
+  },
+  "udemy-android": {
+   "storeRating": 4.4,
+   "storeDownloads": "10M+",
+   "storeReviews": "515K"
+  },
+  "quizlet-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "50M+",
+   "storeReviews": "930K"
+  },
+  "photomath-android": {
+   "storeRating": 4.3,
+   "storeDownloads": "100M+",
+   "storeReviews": "3.1M"
+  },
+  "edx-android": {
+   "storeRating": 4.7,
+   "storeDownloads": "10M+",
+   "storeReviews": "113K"
+  },
+  "memrise-android": {
+   "storeRating": 4.4,
+   "storeDownloads": "50M+",
+   "storeReviews": "1.57M"
+  },
+  "google-classroom": {
+   "storeRating": 2.8,
+   "storeDownloads": "100M+",
+   "storeReviews": "2.1M"
+  }
+ }
+}

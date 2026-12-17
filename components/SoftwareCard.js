@@ -1,6 +1,7 @@
 import Link from "next/link";
 import AppTile from "./AppTile";
 import DownloadButton, { DownloadArrow } from "./DownloadButton";
+import { WishlistButton } from "./Wishlist";
 import { isAndroidGame, isPcGame } from "../lib/game-categories";
 
 export { DownloadArrow };
@@ -137,17 +138,78 @@ export function entryButtonProps(entry, surface = "card") {
   };
 }
 
+// Rich card facts (owner-approved, 2026-12-17): real public store
+// figures where they exist (Google Play rating/downloads, checked
+// 2026-12-17 and stored on the catalog entry), otherwise approved
+// visitor-review rating and genuine /get gateway download clicks,
+// size from the catalog — each shown ONLY when real data exists for
+// that title, never estimated. Shared by card and detail hero.
+export function formatDownloads(n) {
+  if (n >= 1000000) return `${(n / 1000000).toFixed(1).replace(/\.0$/, "")}M`;
+  if (n >= 1000) return `${(n / 1000).toFixed(1).replace(/\.0$/, "")}K`;
+  return String(n);
+}
+
+export function EntryStats({ entry, className = "card-stats" }) {
+  const bits = [];
+  if (entry.storeRating)
+    bits.push(
+      <span key="rating" className="stat-rating" title="Rating on Google Play">
+        <span aria-hidden="true">★</span> {Number(entry.storeRating).toFixed(1)}
+        {entry.storeReviews ? (
+          <span className="stat-dim"> ({entry.storeReviews})</span>
+        ) : null}
+      </span>
+    );
+  else if (entry.ratingCount > 0)
+    bits.push(
+      <span key="rating" className="stat-rating" title="SoftBazaar visitor rating">
+        <span aria-hidden="true">★</span> {entry.rating.toFixed(1)}
+        <span className="stat-dim"> ({entry.ratingCount})</span>
+      </span>
+    );
+  if (entry.storeDownloads)
+    bits.push(
+      <span key="downloads" title="Downloads on Google Play">
+        {entry.storeDownloads} downloads
+      </span>
+    );
+  else if (entry.downloads > 0)
+    bits.push(
+      <span key="downloads">
+        {formatDownloads(entry.downloads)}{" "}
+        {entry.downloads === 1 ? "download" : "downloads"}
+      </span>
+    );
+  if (entry.fileSize) bits.push(<span key="size">{entry.fileSize}</span>);
+  if (!bits.length) return null;
+  return (
+    <span className={className}>
+      {bits.map((b, i) => (
+        <span key={i} className="stat-bit">
+          {i > 0 ? <span className="stat-dot" aria-hidden="true">·</span> : null}
+          {b}
+        </span>
+      ))}
+    </span>
+  );
+}
+
 export default function SoftwareCard({ entry, addedLabel = null }) {
+  const sub = [entry.categoryLabel, entry.developer].filter(Boolean).join(" · ");
   return (
     <article className="card">
+      <WishlistButton slug={entry.slug} name={entry.name} />
       <Link className="card-top" href={`/software/${entry.slug}`}>
         <AppTile entry={entry} />
         <span className="card-text">
           <span className="card-name">{entry.name}</span>
+          {sub ? <span className="card-sub">{sub}</span> : null}
           <span className="card-tag">{entry.tagline}</span>
         </span>
       </Link>
       <div className="card-bottom">
+        <EntryStats entry={entry} />
         <div className="card-meta-row">
           <LicenseBadge license={entry.license} />
           {entry.isNew ? <NewBadge /> : null}

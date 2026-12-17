@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { WishlistLink } from "./Wishlist";
 
 // Store header: brand and section links. It is NOT sticky — it scrolls
 // away with the page; only the category chip rail (rendered separately
@@ -29,6 +30,7 @@ export default function Header({ siteName }) {
           <Link href="/#top-shelves">Top shelves</Link>
           <Link href="/about">About</Link>
         </nav>
+        <WishlistLink />
       </div>
     </header>
   );

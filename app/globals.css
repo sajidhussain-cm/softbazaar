@@ -850,3 +850,69 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
 .deals-strip .ds-title { font-weight: 600; }
 .deals-strip .ds-ends { color: var(--ink-soft); font-size: 14px; }
 .deals-strip .ds-more { color: var(--ink-faint); font-size: 14px; }
+
+/* ── Wishlist + rich card facts (2026-12-17) ───────────────────────
+   Heart on every card, count in the header, /wishlist shelf; card
+   sub-line (category · developer) and a stats line that only ever
+   shows real data (approved-review rating, gateway downloads,
+   catalogued size). */
+.card { position: relative; }
+.card-sub {
+  display: block; color: var(--ink-faint); font-size: 12.5px;
+  font-weight: 600; letter-spacing: .01em; margin-top: 3px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.card-stats, .detail-stats {
+  display: flex; flex-wrap: wrap; gap: 4px 7px; align-items: center;
+  font-size: 13px; font-weight: 600; color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.detail-stats { margin-top: 10px; font-size: 14.5px; }
+.stat-bit { display: inline-flex; gap: 7px; align-items: center; }
+.stat-dot { color: var(--ink-faint); }
+.stat-rating { color: var(--ink); }
+.stat-rating > span:first-child { color: #e8a100; }
+.stat-dim { color: var(--ink-faint); font-weight: 500; }
+.wish-btn {
+  position: absolute; top: 12px; right: 12px; z-index: 2;
+  width: 34px; height: 34px; border-radius: 999px;
+  display: grid; place-items: center; cursor: pointer;
+  border: 1px solid var(--line); background: rgba(255,255,255,.92);
+  color: var(--ink-faint);
+  transition: color 140ms var(--ease), border-color 140ms var(--ease), transform 140ms var(--ease);
+}
+.wish-btn:hover { color: var(--tang-deep); border-color: var(--line-dark); transform: scale(1.06); }
+.wish-btn.saved { color: var(--tang); border-color: var(--tang-wash); background: var(--tang-wash); }
+.wish-btn-detail {
+  position: static; width: 100%; height: auto; margin-top: 10px;
+  display: flex; gap: 8px; padding: 11px 16px; border-radius: 999px;
+  font: inherit; font-weight: 600; font-size: 14.5px; color: var(--ink-soft);
+}
+.wish-btn-detail.saved { color: var(--tang-deep); }
+.wish-link {
+  margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 7px;
+  text-decoration: none; font-weight: 600; font-size: 15px; color: var(--ink-soft);
+  border: 1px solid var(--line); background: rgba(255,255,255,.85);
+  padding: 7px 14px; border-radius: 999px;
+}
+.header-links + .wish-link { margin-left: 0; }
+.wish-link:hover { color: var(--ink); border-color: var(--line-dark); }
+.wish-link svg { color: var(--tang); }
+.wish-count {
+  background: var(--tang); color: #fff; font-size: 12px; font-weight: 700;
+  min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px;
+  display: inline-grid; place-items: center; font-variant-numeric: tabular-nums;
+}
+.wish-note { color: var(--ink-soft); margin: 0 0 16px; }
+.wish-empty {
+  border: 1px dashed var(--line-dark); border-radius: var(--radius);
+  padding: 34px 26px; color: var(--ink-soft); background: rgba(255,255,255,.7);
+}
+.wish-empty strong { color: var(--ink); }
+.wish-empty a { color: var(--tang-deep); font-weight: 600; }
+@media (max-width: 640px) {
+  .wish-link-label { display: none; }
+  .wish-link { padding: 7px 11px; }
+}
+
+.card-top { padding-right: 38px; }

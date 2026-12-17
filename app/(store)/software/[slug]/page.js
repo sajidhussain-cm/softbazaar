@@ -2,7 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
-import SoftwareCard, { LicenseBadge, NewBadge, TypeBadge, isPaidLicense, entryButtonProps } from "../../../../components/SoftwareCard";
+import SoftwareCard, { EntryStats, LicenseBadge, NewBadge, TypeBadge, isPaidLicense, entryButtonProps } from "../../../../components/SoftwareCard";
+import { WishlistButton } from "../../../../components/Wishlist";
 import DownloadButton from "../../../../components/DownloadButton";
 import SupportNote from "../../../../components/SupportNote";
 import ReviewSection from "../../../../components/ReviewSection";
@@ -182,7 +183,10 @@ export default async function SoftwarePage({ params }) {
               <span className="badge" key={p}>{p}</span>
             ))}
           </div>
-          <p className="detail-dev">By {entry.developer}</p>
+          <p className="detail-dev">
+            {[entry.categoryLabel, `By ${entry.developer}`].filter(Boolean).join(" · ")}
+          </p>
+          <EntryStats entry={entry} className="detail-stats" />
         </div>
       </div>
 
@@ -203,6 +207,7 @@ export default async function SoftwarePage({ params }) {
         </div>
         <aside className="dl-card" aria-label={`Download ${entry.name}`}>
           <DownloadButton {...entryButtonProps(entry, "detail")} big />
+          <WishlistButton slug={entry.slug} name={entry.name} variant="detail" />
           <SupportNote />
           {isPaidLicense(entry.license) ? (
             <p className="paid-note">
@@ -239,6 +244,37 @@ export default async function SoftwarePage({ params }) {
               <div>
                 <dt>Windows</dt>
                 <dd>{entry.windowsVersions}</dd>
+              </div>
+            ) : null}
+            {entry.storeRating ? (
+              <div>
+                <dt>Google Play rating</dt>
+                <dd>
+                  ★ {Number(entry.storeRating).toFixed(1)}
+                  {entry.storeReviews ? ` · ${entry.storeReviews} reviews` : ""}
+                  <span className="price-note"> — checked Dec 2026</span>
+                </dd>
+              </div>
+            ) : null}
+            {entry.storeDownloads ? (
+              <div>
+                <dt>Google Play downloads</dt>
+                <dd>{entry.storeDownloads}</dd>
+              </div>
+            ) : null}
+            {entry.ratingCount > 0 ? (
+              <div>
+                <dt>Visitor rating</dt>
+                <dd>
+                  ★ {entry.rating.toFixed(1)} from {entry.ratingCount}{" "}
+                  approved {entry.ratingCount === 1 ? "review" : "reviews"}
+                </dd>
+              </div>
+            ) : null}
+            {entry.downloads > 0 ? (
+              <div>
+                <dt>Downloads via SoftBazaar</dt>
+                <dd>{entry.downloads.toLocaleString("en-US")}</dd>
               </div>
             ) : null}
             <div>

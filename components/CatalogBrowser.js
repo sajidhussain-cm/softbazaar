@@ -15,10 +15,84 @@ const LICENCES = [
 ];
 const PLATFORMS = ["Windows", "macOS", "Linux", "Android", "Chrome", "Firefox"];
 const SORTS = [
-  { value: "az", label: "A – Z" },
+  { value: "az", label: "Name A – Z" },
+  { value: "popular", label: "Most Popular" },
+  { value: "rated", label: "Highest Rated" },
+  { value: "size", label: "Smallest Size" },
   { value: "newest", label: "Newest first" },
   { value: "free", label: "Free first" },
 ];
+
+// "119 MB" / "1.4 GB" / "800 KB" → megabytes for the size sort.
+// Titles without a recorded size sort last, never as zero.
+export function sizeInMb(fileSize) {
+  const m = String(fileSize || "").match(/([\d.]+)\s*(KB|MB|GB)/i);
+  if (!m) return null;
+  const n = parseFloat(m[1]);
+  const unit = m[2].toUpperCase();
+  return unit === "GB" ? n * 1024 : unit === "KB" ? n / 1024 : n;
+}
+
+// Real store downloads ("1B+", "500M+") as a sortable number; titles
+// without a store figure fall back to genuine gateway clicks.
+export function downloadsValue(entry) {
+  const m = String(entry.storeDownloads || "").match(/([\d.]+)\s*([KMB])?/i);
+  if (m) {
+    const mult = { K: 1e3, M: 1e6, B: 1e9 }[(m[2] || "").toUpperCase()] || 1;
+    return parseFloat(m[1]) * mult;
+  }
+  return entry.downloads || 0;
+}
+
+export function ratingValue(entry) {
+  return entry.storeRating || entry.rating || 0;
+}
+
+export function sortEntries(entries, sort) {
+  const out = [...entries];
+  const byName = (a, b) => a.name.localeCompare(b.name);
+  if (sort === "az") out.sort(byName);
+  else if (sort === "popular")
+    // Genuine /get download clicks first; Featured flag breaks the
+    // long tail of titles nobody has downloaded through us yet.
+    out.sort(
+      (a, b) =>
+        downloadsValue(b) - downloadsValue(a) ||
+        Number(Boolean(b.featured)) - Number(Boolean(a.featured)) ||
+        byName(a, b)
+    );
+  else if (sort === "rated")
+    // Approved-review average; unrated titles go last, most-reviewed
+    // wins a tie.
+    out.sort(
+      (a, b) =>
+        ratingValue(b) - ratingValue(a) ||
+        (b.ratingCount || 0) - (a.ratingCount || 0) ||
+        byName(a, b)
+    );
+  else if (sort === "size")
+    out.sort((a, b) => {
+      const sa = sizeInMb(a.fileSize);
+      const sb = sizeInMb(b.fileSize);
+      if (sa === null && sb === null) return byName(a, b);
+      if (sa === null) return 1;
+      if (sb === null) return -1;
+      return sa - sb || byName(a, b);
+    });
+  else if (sort === "free")
+    out.sort(
+      (a, b) =>
+        Number(isPaidLicense(a.license)) - Number(isPaidLicense(b.license)) ||
+        byName(a, b)
+    );
+  else if (sort === "newest")
+    out.sort(
+      (a, b) =>
+        String(b.added || "").localeCompare(String(a.added || "")) ||
+        (b._idx || 0) - (a._idx || 0)
+    );
+  return out;
+}
 
 export default function CatalogBrowser({
   entries,
@@ -41,21 +115,7 @@ export default function CatalogBrowser({
         return false;
       return true;
     });
-    out = [...out];
-    if (sort === "az") out.sort((a, b) => a.name.localeCompare(b.name));
-    else if (sort === "free")
-      out.sort(
-        (a, b) =>
-          Number(isPaidLicense(a.license)) - Number(isPaidLicense(b.license)) ||
-          a.name.localeCompare(b.name)
-      );
-    else if (sort === "newest")
-      out.sort(
-        (a, b) =>
-          String(b.added || "").localeCompare(String(a.added || "")) ||
-          b._idx - a._idx
-      );
-    return out;
+    return sortEntries(out, sort);
   }, [entries, sort, licence, platform, category, categories]);
 
   const visible = filtered.slice(0, shown);

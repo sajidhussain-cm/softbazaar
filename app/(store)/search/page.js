@@ -1,4 +1,4 @@
-import SoftwareCard from "../../../components/SoftwareCard";
+import SearchResults from "../../../components/SearchResults";
 import SearchBox from "../../../components/SearchBox";
 import { getActiveSoftware, searchSoftware } from "../../../lib/software";
 import { categoryBySlug } from "../../../lib/categories";
@@ -10,25 +10,6 @@ export const metadata = {
   alternates: { canonical: "/search" },
   robots: { index: false, follow: true },
 };
-
-function ResultGroup({ title, entries }) {
-  if (!entries.length) return null;
-  return (
-    <section className="shelf" style={{ paddingTop: 26 }}>
-      <div className="search-group-head">
-        <h2>{title}</h2>
-        <span className="count">
-          {entries.length} {entries.length === 1 ? "title" : "titles"}
-        </span>
-      </div>
-      <div className="grid">
-        {entries.map((e) => (
-          <SoftwareCard key={e.slug} entry={e} />
-        ))}
-      </div>
-    </section>
-  );
-}
 
 // Search stays global — one box for the whole store — but the results
 // are grouped by platform (platform split, 2026-12-04): PC software
@@ -70,21 +51,7 @@ export default async function SearchPage({ searchParams }) {
         <SearchBox defaultValue={q} autoFocus={!q} />
       </div>
       {q && results.length ? (
-        grouped ? (
-          <>
-            {groups.map((g) => (
-              <ResultGroup key={g.title} title={g.title} entries={g.entries} />
-            ))}
-          </>
-        ) : (
-          <section className="shelf" style={{ paddingTop: 26 }}>
-            <div className="grid">
-              {results.map((e) => (
-                <SoftwareCard key={e.slug} entry={e} />
-              ))}
-            </div>
-          </section>
-        )
+        <SearchResults groups={groups} grouped={grouped} />
       ) : null}
     </div>
   );
