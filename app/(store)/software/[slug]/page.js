@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppTile from "../../../../components/AppTile";
 import AdSlot from "../../../../components/AdSlot";
-import SoftwareCard, { EntryStats, LicenseBadge, NewBadge, TypeBadge, isPaidLicense, entryButtonProps } from "../../../../components/SoftwareCard";
+import SoftwareCard, { EntryStats, LicenseBadge, NewBadge, TypeBadge, isPaidLicense, entryButtonProps, GATEWAY_DOWNLOADS_DISPLAY_MIN } from "../../../../components/SoftwareCard";
 import { WishlistButton } from "../../../../components/Wishlist";
 import DownloadButton from "../../../../components/DownloadButton";
 import SupportNote from "../../../../components/SupportNote";
@@ -311,7 +311,7 @@ export default async function SoftwarePage({ params }) {
                 </dd>
               </div>
             ) : null}
-            {entry.downloads > 0 ? (
+            {entry.downloads >= GATEWAY_DOWNLOADS_DISPLAY_MIN ? (
               <div>
                 <dt>Downloads via SoftBazaar</dt>
                 <dd>{entry.downloads.toLocaleString("en-US")}</dd>

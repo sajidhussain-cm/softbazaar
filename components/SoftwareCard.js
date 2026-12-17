@@ -144,6 +144,45 @@ export function entryButtonProps(entry, surface = "card") {
 // visitor-review rating and genuine /get gateway download clicks,
 // size from the catalog — each shown ONLY when real data exists for
 // that title, never estimated. Shared by card and detail hero.
+// Balance rule (owner, 2026-12-17): raw download-count numbers do
+// NOT render on cards or the detail hero at all. Huge real totals
+// ("183.6M+ downloads") look fake on a new site, and tiny SoftBazaar
+// gateway counts ("1 download") make titles look unpopular. Instead
+// cards show a popularity label tier computed from the same real
+// figures (external totals / Play downloads / gateway clicks):
+//   Very Popular  >= 100M real downloads/users
+//   Popular       >= 10M
+//   Rising        >= 100K external, or >= 1,000 gateway downloads
+// Below that, no popularity element (rating/size still show).
+// Exact attributed figures remain only in the detail page's specs
+// section (e.g. "Google Play downloads: 1B+ — checked Dec 2026").
+// Internal/admin counts and Most Popular sort keep real numbers.
+export const GATEWAY_DOWNLOADS_DISPLAY_MIN = 1000;
+
+function parseCount(value) {
+  if (value == null) return 0;
+  if (typeof value === "number") return value;
+  const m = String(value).replace(/,/g, "").match(/([\d.]+)\s*([KMB])?/i);
+  if (!m) return 0;
+  const mult = { K: 1e3, M: 1e6, B: 1e9 }[(m[2] || "").toUpperCase()] || 1;
+  return parseFloat(m[1]) * mult;
+}
+
+export function popularityTier(entry) {
+  const pub = entry.publicStats || null;
+  const external = Math.max(
+    pub?.downloadsCount || 0,
+    parseCount(pub?.downloads),
+    parseCount(pub?.popularity),
+    parseCount(entry.storeDownloads)
+  );
+  if (external >= 100_000_000) return "Very Popular";
+  if (external >= 10_000_000) return "Popular";
+  if (external >= 100_000) return "Rising";
+  if ((entry.downloads || 0) >= GATEWAY_DOWNLOADS_DISPLAY_MIN) return "Rising";
+  return null;
+}
+
 export function formatDownloads(n) {
   if (n >= 1000000) return `${(n / 1000000).toFixed(1).replace(/\.0$/, "")}M`;
   if (n >= 1000) return `${(n / 1000).toFixed(1).replace(/\.0$/, "")}K`;
@@ -183,29 +222,11 @@ export function EntryStats({ entry, className = "card-stats" }) {
         <span className="stat-dim"> ({entry.ratingCount})</span>
       </span>
     );
-  if (pub?.downloads)
+  const tier = popularityTier(entry);
+  if (tier)
     bits.push(
-      <span key="downloads" title={pub.downloadsSource || pub.source}>
-        {pub.downloads} {pub.downloadsLabel || "downloads"}
-      </span>
-    );
-  else if (pub?.popularity)
-    bits.push(
-      <span key="downloads" title={pub.popularitySource || pub.source}>
-        {pub.popularity}
-      </span>
-    );
-  else if (entry.storeDownloads)
-    bits.push(
-      <span key="downloads" title="Downloads on Google Play">
-        {entry.storeDownloads} downloads
-      </span>
-    );
-  else if (entry.downloads > 0)
-    bits.push(
-      <span key="downloads">
-        {formatDownloads(entry.downloads)}{" "}
-        {entry.downloads === 1 ? "download" : "downloads"}
+      <span key="popularity" className="stat-popularity" title="Popularity based on real public download figures">
+        {tier}
       </span>
     );
   if (entry.fileSize) bits.push(<span key="size">{entry.fileSize}</span>);
