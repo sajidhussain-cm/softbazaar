@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { allowHit, clientKey, RATE_LIMIT_MESSAGE } from "../../../lib/rate-limit";
 import { addReview } from "../../../lib/store";
 import { cleanText, isHoneypotFilled } from "../../../lib/validate";
 import { getSoftwareBySlug } from "../../../lib/software";
@@ -8,6 +9,8 @@ import { getSoftwareBySlug } from "../../../lib/software";
 // it in /admin/reviews — nothing a visitor types is ever published
 // unmoderated, and no review is ever seeded by the site itself.
 export async function POST(request) {
+  if (!allowHit("review", clientKey(request), 5, 60 * 60 * 1000))
+    return NextResponse.json({ error: RATE_LIMIT_MESSAGE }, { status: 429 });
   const body = await request.json().catch(() => null);
   if (!body) return NextResponse.json({ error: "Bad request." }, { status: 400 });
   if (isHoneypotFilled(body)) return NextResponse.json({ ok: true });

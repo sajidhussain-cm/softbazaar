@@ -98,10 +98,10 @@
  "aegis-android": {
   "detail": "https://f-droid.org/repo/com.beemdevelopment.aegis/en-US/icon_C951ZFTL5UuK5VK6KaIOnVy5NNb0Wqe8asl4v1fSXLI=.png",
   "file": "/icons/aegis-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "aimp": {
   "detail": "https://aimp.ru/v2/theme/images/tile180.png",
@@ -122,10 +122,10 @@
  "antennapod-android": {
   "detail": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/icon_w44b41PyuNt3pI7Gh8zYHJrWgu__3HT7YSWZtttfenk=.png",
   "file": "/icons/antennapod-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "anydesk": {
   "detail": "Simple Icons AnyDesk glyph in brand colour #EF443B",
@@ -242,18 +242,18 @@
  "bitwarden": {
   "detail": "https://bitwarden.com/icons/icon-512x512.png",
   "file": "/icons/bitwarden.png",
-  "height": 512,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "bitwarden-android": {
   "detail": "https://play-lh.googleusercontent.com/ezsPZ5JtRMkMd6DtbUOZghm4m-EbYcZSzXAIxJMumYOaDP9sI8o-DN8-tZpds0HJUXb-ur7F-oB9rFH78Jy2lA",
   "file": "/icons/bitwarden-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "bitwarden-extension": {
   "detail": "https://lh3.googleusercontent.com/J_l8abQyJgx7POjRoDfGaFYWFnYQNpRSy4kH5IlbwSdM-l_gZf2rJlk2NLSQTY8g-U2vrclpb0EZApHyOe6sjzbKcUc=s128-rj-sc0x00ffffff",
@@ -322,26 +322,26 @@
  "canva-android": {
   "detail": "https://play-lh.googleusercontent.com/52fzAlhKzDyZV8ttyQ_DHB-jOeLZAZEdKlgXnWL__YNMZuvsoRCshJX5mr_ArFZjK7rte4hqEJ4ucjtuKJK5",
   "file": "/icons/canva-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "capcut-android": {
   "detail": "https://play-lh.googleusercontent.com/M78HyakHaxKrjoeqYx41E9DXfVYYtx67nvc7Ks4G4zFQeaAJdGCi8gzzGSrHIwlrmnJS6zD9S4fAXqdEwfuHQAQ",
   "file": "/icons/capcut-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "capcut-desktop": {
   "detail": "swap-pass: com.lemon.lvoverseas",
   "file": "/icons/capcut-desktop.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "ccleaner-free": {
   "detail": "https://s1.pir.fm/pf/favicons--AwgCBwYOBQc/apple-touch-icon.png",
@@ -354,18 +354,18 @@
  "chatgpt-android": {
   "detail": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
   "file": "/icons/chatgpt-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "chromium": {
   "detail": "apple-touch-icon.png",
   "file": "/icons/chromium.png",
-  "height": 288,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 288
+  "width": 256
  },
  "clamwin": {
   "detail": "fix-pass: https://clamwin.com/templates/ClamWin/images/clamwin_logo.png",
@@ -442,10 +442,10 @@
  "davx5-android": {
   "detail": "https://f-droid.org/repo/at.bitfire.davdroid/en-US/icon_NexNou7vmaD45rbdc8kjLj0Rv7FW128Mde9OQpHFXPE=.png",
   "file": "/icons/davx5-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "dbeaver-community": {
   "detail": "dbeaver",
@@ -482,10 +482,10 @@
  "discord-android": {
   "detail": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP",
   "file": "/icons/discord-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "dropbox": {
   "detail": "dropbox",
@@ -498,10 +498,10 @@
  "duolingo-android": {
   "detail": "https://play-lh.googleusercontent.com/pqFmHbv3xch90DSVOb5yPXiTSzhRUNeKwayFQog3ljIBfvDGyUBAJv7wX1ympc5mE__G6Mult5pd4siYXsp4Bg",
   "file": "/icons/duolingo-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "duplicati": {
   "detail": "https://framerusercontent.com/images/ZWHeS4PyfwvuYnww8N0zPxxyqs.png",
@@ -538,10 +538,10 @@
  "element-android": {
   "detail": "https://f-droid.org/repo/im.vector.app/en-US/icon_3Lck8RKnv8uMRsiOs3GqWqo65YjijRzVA8EchS_gDoo=.png",
   "file": "/icons/element-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "em-client": {
   "detail": "apple-touch-icon.png",
@@ -602,10 +602,10 @@
  "feeder-android": {
   "detail": "https://f-droid.org/repo/com.nononsenseapps.feeder.play/en-US/icon_Ab31f6rFiG70NRqjyOH87znJd2y38yiEg2Tz_lY791w=.png",
   "file": "/icons/feeder-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "ferdium": {
   "detail": "apple-touch-icon.png",
@@ -634,10 +634,10 @@
  "firefox-android": {
   "detail": "https://play.google.com/store/apps/details?id=org.mozilla.firefox",
   "file": "/icons/firefox-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "fl-studio": {
   "detail": "image-line.com apple-touch-icon, 180px \u2014 the genuine FL Studio fruit icon",
@@ -666,10 +666,10 @@
  "focuswriter": {
   "detail": "https://raw.githubusercontent.com/gottcode/focuswriter/HEAD/resources/images/icons/hicolor/512x512/apps/focuswriter.png",
   "file": "/icons/focuswriter.png",
-  "height": 512,
+  "height": 256,
   "source": "swap3",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "foobar2000": {
   "detail": "foobar2000",
@@ -794,26 +794,26 @@
  "instagram-android": {
   "detail": "https://play-lh.googleusercontent.com/yHi59jmO_lVamcyJ1i3rM1_E8bAiAspShnGjjURq05ipQQSUksO3QVEsXTegRSqul038-4YNA7O644XAcx251Q",
   "file": "/icons/instagram-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "intellij-idea-community": {
   "detail": "https://www.jetbrains.com/icon-512.png?r=1234",
   "file": "/icons/intellij-idea-community.png",
-  "height": 512,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "internet-download-manager": {
   "detail": "Official product box render from internetdownloadmanager.com (/images/idm_box_min.png), 283x285 \u2014 the vendor publishes no clean icon asset >=96px",
   "file": "/icons/internet-download-manager.png",
-  "height": 285,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 283
+  "width": 254
  },
  "irfanview": {
   "detail": "swap-pass: https://www.irfanview.com/images/logo.png; whitespace-trimmed and upscaled 2x for tile use",
@@ -826,10 +826,10 @@
  "ispring-free-cam": {
   "detail": "https://cdn2.ispringsolutions.com/ispring_content/content/images/favicon/icons/android-icon-512x512.png",
   "file": "/icons/ispring-free-cam.png",
-  "height": 512,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "itunes": {
   "detail": "itunes",
@@ -850,10 +850,10 @@
  "k9-mail-android": {
   "detail": "https://f-droid.org/repo/com.fsck.k9/en-US/icon_-2bZW0ZnkKqPVher2SxQK8hXGGSjgaBHoa8x6vW0v8w=.png",
   "file": "/icons/k9-mail-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "kdenlive": {
   "detail": "apple-touch-icon.png",
@@ -874,10 +874,10 @@
  "keepassdx-android": {
   "detail": "https://f-droid.org/repo/com.kunzisoft.keepass.libre/en-US/icon_eLwXEQD9l2URrUS3t8esDXnsKGBaH02E-ddEYhV_i7Q=.png",
   "file": "/icons/keepassdx-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "keepassxc": {
   "detail": "https://keepassxc.org/assets/img/apple-touch-icon-precomposed.png",
@@ -890,10 +890,10 @@
  "kmplayer": {
   "detail": "swap-pass: com.kmplayer",
   "file": "/icons/kmplayer.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "kodi": {
   "detail": "kodi",
@@ -946,10 +946,10 @@
  "localsend-android": {
   "detail": "https://f-droid.org/repo/org.localsend.localsend_app/en-US/icon_dWMGq3-j8OMRJVh9FIZdNi18jl9qo_z2pjjXR-l_oaI=.png",
   "file": "/icons/localsend-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "logseq": {
   "detail": "https://asset.logseq.com/static/img/logo.png",
@@ -978,10 +978,10 @@
  "mailspring": {
   "detail": "swap-pass: Foundry376/Mailspring/app/static/images/mailspring.png",
   "file": "/icons/mailspring.png",
-  "height": 512,
+  "height": 256,
   "source": "github-raw",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "malwarebytes-free": {
   "detail": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/10/app.png?w=192",
@@ -1002,10 +1002,10 @@
  "material-files-android": {
   "detail": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/icon_BFY8kIAZkrB0kKwXt1uVDgghMociormUlcOIedEh2mA=.png",
   "file": "/icons/material-files-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "mcafee-total-protection": {
   "detail": "Simple Icons McAfee shield glyph in brand colour #C01818",
@@ -1290,10 +1290,10 @@
  "onlyoffice": {
   "detail": "https://static-site.onlyoffice.com/public/images/favicons/favicon325.png",
   "file": "/icons/onlyoffice.png",
-  "height": 325,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 325
+  "width": 256
  },
  "openshot-video-editor": {
   "detail": "fix-pass: OpenShot",
@@ -1314,18 +1314,18 @@
  "organic-maps-android": {
   "detail": "https://f-droid.org/repo/app.organicmaps/en-US/icon_dE7f4P95-uKZwu7cI89Q0xSi_-gvU4DD-XnLoDG9RLg=.png",
   "file": "/icons/organic-maps-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "osmand-android": {
   "detail": "https://f-droid.org/repo/net.osmand.plus/en-US/icon_R5cswkpVpZLwTsPD855ukLX_czuOczFwZLn7pCxaB-k=.png",
   "file": "/icons/osmand-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "paint-net": {
   "detail": "https://paint.net/apple-touch-icon.png",
@@ -1418,18 +1418,18 @@
  "plex": {
   "detail": "https://watch.plex.tv/icons/icon-512x512.png",
   "file": "/icons/plex.png",
-  "height": 512,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "postman": {
   "detail": "https://www.postman.com/_mk-www-next/icons/android-chrome-512x512.png",
   "file": "/icons/postman.png",
-  "height": 512,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "ppsspp": {
   "detail": "https://www.ppsspp.org/favicon.svg",
@@ -1458,10 +1458,10 @@
  "proton-vpn-android": {
   "detail": "https://f-droid.org/repo/ch.protonvpn.android/en-US/icon_xAphlcwMgx7oE7sxB15sxUFIO8geUokWkG01K1fubas=.png",
   "file": "/icons/proton-vpn-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "putty": {
   "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
@@ -1514,18 +1514,18 @@
  "reddit-android": {
   "detail": "https://play-lh.googleusercontent.com/8FVS0kvM60JwqZWRNzBIlwrZZxJa8vpli8IWaaTo8QXRe1PHmCNJ8UpWoXkGPV3jKEaTY2OVAeYoisOnGJXY",
   "file": "/icons/reddit-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "resilio-sync": {
   "detail": "https://www.resilio.com/android-chrome-512x512.png",
   "file": "/icons/resilio-sync.png",
-  "height": 512,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "retroarch": {
   "detail": "retroarch",
@@ -1594,10 +1594,10 @@
  "signal-android": {
   "detail": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms",
   "file": "/icons/signal-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "signal-desktop": {
   "detail": "swap-pass: jsdelivr:signal colored #3A76F0",
@@ -1650,10 +1650,10 @@
  "spotify-android": {
   "detail": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA",
   "file": "/icons/spotify-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "standard-notes": {
   "detail": "https://standardnotes.com/apple-touch-icon.png",
@@ -1714,10 +1714,10 @@
  "telegram-android": {
   "detail": "https://play-lh.googleusercontent.com/PyZ3akMGXPV0tKKirKNwfO--PSQW3FHR6rD_H9mAaukZ8LiHyYFuBLeU8UZ2ok6r5SP79-3prkfybWKh98AZAD0",
   "file": "/icons/telegram-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "telegram-desktop": {
   "detail": "https://desktop.telegram.org/img/website_icon.svg?4",
@@ -1746,10 +1746,10 @@
  "tiktok-android": {
   "detail": "apple-touch-icon.png",
   "file": "/icons/tiktok-android.png",
-  "height": 400,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 400
+  "width": 256
  },
  "tor-browser": {
   "detail": "torbrowser",
@@ -1762,10 +1762,10 @@
  "transmission": {
   "detail": "https://transmissionbt.com/assets/images/icons/1024.png",
   "file": "/icons/transmission.png",
-  "height": 1024,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 1024
+  "width": 256
  },
  "treesize-free": {
   "detail": "jam-software.com TreeSize.png \u2014 genuine product icon at 80px (below 96 standard; documented exception, displays at 64-76px)",
@@ -1786,18 +1786,18 @@
  "ublock-origin-extension": {
   "detail": "https://ssl.gstatic.com/chrome/webstore/images/chrome_web_store_v2_1200x630.png",
   "file": "/icons/ublock-origin-extension.png",
-  "height": 630,
+  "height": 134,
   "source": "chrome-web-store",
   "verified": true,
-  "width": 1200
+  "width": 256
  },
  "ventoy": {
   "detail": "swap2: ventoy/Ventoy/ICON/logo_512.png",
   "file": "/icons/ventoy.png",
-  "height": 512,
+  "height": 256,
   "source": "github-tree",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "veracrypt": {
   "detail": "fix-pass: veracrypt",
@@ -1850,10 +1850,10 @@
  "vlc-android": {
   "detail": "https://f-droid.org/repo/org.videolan.vlc/en-US/icon_yAfSvPRJukZzMMfUzvbYqwaD1XmHXNtiPBtuPVHW-6s=.png",
   "file": "/icons/vlc-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "vlc-media-player": {
   "detail": "https://images.videolan.org/images/favicon-192.png",
@@ -1890,26 +1890,26 @@
  "whatsapp-android": {
   "detail": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA",
   "file": "/icons/whatsapp-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "wikipedia-android": {
   "detail": "https://f-droid.org/repo/org.wikipedia/en-US/icon_Z9wprwa6ZGVuIVGDvXIrqKTMPNP-9xliVcQ9RN9eOvs=.png",
   "file": "/icons/wikipedia-android.png",
-  "height": 512,
+  "height": 256,
   "source": "fdroid",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "winamp": {
   "detail": "https://framerusercontent.com/images/M9xDW4qATiFnAooyuUYNyq4KV2Q.png",
   "file": "/icons/winamp.png",
-  "height": 778,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 470
+  "width": 155
  },
  "windirstat": {
   "detail": "fix-pass: windirstat",
@@ -2010,90 +2010,90 @@
  "among-us": {
   "detail": "Icon from the official Google Play listing (com.innersloth.spacemafia).",
   "file": "/icons/among-us.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "among-us-android": {
   "detail": "Icon from the official Google Play listing (com.innersloth.spacemafia).",
   "file": "/icons/among-us-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "apex-legends": {
   "detail": "Official Steam store header capsule art (app 1172470).",
   "file": "/icons/apex-legends.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "asphalt-legends": {
   "detail": "Icon from the official Google Play listing (com.gameloft.android.ANMP.GloftA9HM).",
   "file": "/icons/asphalt-legends.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "baldurs-gate-3": {
   "detail": "Official Steam store header capsule art (app 1086940).",
   "file": "/icons/baldurs-gate-3.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "brawl-stars": {
   "detail": "Icon from the official Google Play listing (com.supercell.brawlstars).",
   "file": "/icons/brawl-stars.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "call-of-duty-mobile": {
   "detail": "Icon from the official Google Play listing (com.activision.callofduty.shooter).",
   "file": "/icons/call-of-duty-mobile.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "call-of-duty-warzone": {
   "detail": "Official Steam store header capsule art (app 1938090).",
   "file": "/icons/call-of-duty-warzone.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "candy-crush-saga": {
   "detail": "Icon from the official Google Play listing (com.king.candycrushsaga).",
   "file": "/icons/candy-crush-saga.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "clash-of-clans": {
   "detail": "Icon from the official Google Play listing (com.supercell.clashofclans).",
   "file": "/icons/clash-of-clans.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "clash-royale": {
   "detail": "Icon from the official Google Play listing (com.supercell.clashroyale).",
   "file": "/icons/clash-royale.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "counter-strike-2": {
   "detail": "Brand SVG from Simple Icons (counterstrike).",
@@ -2106,18 +2106,18 @@
  "cyberpunk-2077": {
   "detail": "Official Steam store header capsule art (app 1091500).",
   "file": "/icons/cyberpunk-2077.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "destiny-2": {
   "detail": "Official Steam store header capsule art (app 1085660).",
   "file": "/icons/destiny-2.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "dota-2": {
   "detail": "Brand SVG from Simple Icons (dota2).",
@@ -2130,26 +2130,26 @@
  "ea-sports-fc-mobile": {
   "detail": "Icon from the official Google Play listing (com.ea.gp.fifamobile).",
   "file": "/icons/ea-sports-fc-mobile.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "efootball": {
   "detail": "Icon from the official Google Play listing (jp.konami.pesam).",
   "file": "/icons/efootball.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "elden-ring": {
   "detail": "Official Steam store header capsule art (app 1245620).",
   "file": "/icons/elden-ring.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "fall-guys": {
   "detail": "Touch icon from the game's official site (https://www.fallguys.com).",
@@ -2170,42 +2170,42 @@
  "free-fire-max": {
   "detail": "Icon from the official Google Play listing (com.dts.freefiremax).",
   "file": "/icons/free-fire-max.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "genshin-impact": {
   "detail": "Icon from the official Google Play listing (com.miHoYo.GenshinImpact).",
   "file": "/icons/genshin-impact.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "genshin-impact-android": {
   "detail": "Icon from the official Google Play listing (com.miHoYo.GenshinImpact).",
   "file": "/icons/genshin-impact-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "grand-theft-auto-v": {
   "detail": "Official Steam store header capsule art (app 271590).",
   "file": "/icons/grand-theft-auto-v.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "gta-san-andreas": {
   "detail": "Icon from the official Google Play listing (com.rockstargames.gtasa).",
   "file": "/icons/gta-san-andreas.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "league-of-legends": {
   "detail": "Brand SVG from Simple Icons (leagueoflegends).",
@@ -2218,10 +2218,10 @@
  "lost-ark": {
   "detail": "Official Steam store header capsule art (app 1599340).",
   "file": "/icons/lost-ark.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "microsoft-word": {
   "detail": "https://res.cdn.office.net/files/fabric-cdn-prod_20251117.001/assets/brand-icons/product/svg/word_16x1.svg",
@@ -2234,34 +2234,34 @@
  "minecraft": {
   "detail": "Icon from the official Google Play listing (com.mojang.minecraftpe).",
   "file": "/icons/minecraft.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "minecraft-android": {
   "detail": "Icon from the official Google Play listing (com.mojang.minecraftpe).",
   "file": "/icons/minecraft-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "overwatch-2": {
   "detail": "Official Steam store header capsule art (app 2357570).",
   "file": "/icons/overwatch-2.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "path-of-exile": {
   "detail": "Official Steam store header capsule art (app 238960).",
   "file": "/icons/path-of-exile.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "pubg-battlegrounds": {
   "detail": "Brand SVG from Simple Icons (pubg).",
@@ -2274,90 +2274,90 @@
  "pubg-mobile": {
   "detail": "Icon from the official Google Play listing (com.tencent.ig).",
   "file": "/icons/pubg-mobile.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "red-dead-redemption-2": {
   "detail": "Official Steam store header capsule art (app 1174180).",
   "file": "/icons/red-dead-redemption-2.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "roblox": {
   "detail": "Icon from the official Google Play listing (com.roblox.client).",
   "file": "/icons/roblox.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "roblox-android": {
   "detail": "Icon from the official Google Play listing (com.roblox.client).",
   "file": "/icons/roblox-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "stardew-valley": {
   "detail": "Icon from the official Google Play listing (com.chucklefish.stardewvalley).",
   "file": "/icons/stardew-valley.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "stardew-valley-android": {
   "detail": "Icon from the official Google Play listing (com.chucklefish.stardewvalley).",
   "file": "/icons/stardew-valley-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "stumble-guys": {
   "detail": "Icon from the official Google Play listing (com.kitkagames.fallbuddies).",
   "file": "/icons/stumble-guys.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "subway-surfers": {
   "detail": "Icon from the official Google Play listing (com.kiloo.subwaysurf).",
   "file": "/icons/subway-surfers.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "team-fortress-2": {
   "detail": "Official Steam store header capsule art (app 440).",
   "file": "/icons/team-fortress-2.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "terraria": {
   "detail": "Official Steam store header capsule art (app 105600).",
   "file": "/icons/terraria.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "the-sims-4": {
   "detail": "Official Steam store header capsule art (app 1222670).",
   "file": "/icons/the-sims-4.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "valorant": {
   "detail": "Brand SVG from Simple Icons (valorant).",
@@ -2370,354 +2370,354 @@
  "war-thunder": {
   "detail": "Official Steam store header capsule art (app 236390).",
   "file": "/icons/war-thunder.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "warframe": {
   "detail": "Official Steam store header capsule art (app 230410).",
   "file": "/icons/warframe.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "ea-sports-fc-26": {
   "detail": "Official Steam store capsule art (app 3405690).",
   "file": "/icons/ea-sports-fc-26.png",
-  "height": 353,
+  "height": 147,
   "source": "steam-capsule",
   "verified": true,
-  "width": 616
+  "width": 256
  },
  "pokemon-go": {
   "detail": "Icon from the official Google Play listing (com.nianticlabs.pokemongo).",
   "file": "/icons/pokemon-go.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "rocket-league": {
   "detail": "Official Rocket League header art served from the Steam CDN (app 252950); the game itself is listed via the Epic Games Store.",
   "file": "/icons/rocket-league.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "gardenscapes": {
   "detail": "Icon from the official Google Play listing (com.playrix.gardenscapes).",
   "file": "/icons/gardenscapes.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "coin-master": {
   "detail": "Icon from the official Google Play listing (com.moonactive.coinmaster).",
   "file": "/icons/coin-master.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "whiteout-survival": {
   "detail": "Icon from the official Google Play listing (com.gof.global).",
   "file": "/icons/whiteout-survival.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "last-war-survival": {
   "detail": "Icon from the official Google Play listing (com.fun.lastwar.gp).",
   "file": "/icons/last-war-survival.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "evony-the-kings-return": {
   "detail": "Icon from the official Google Play listing (com.topgamesinc.evony).",
   "file": "/icons/evony-the-kings-return.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "mario-kart-tour": {
   "detail": "Icon from the official Google Play listing (com.nintendo.zaka).",
   "file": "/icons/mario-kart-tour.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "need-for-speed-no-limits": {
   "detail": "Icon from the official Google Play listing (com.ea.game.nfs14_row).",
   "file": "/icons/need-for-speed-no-limits.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "dream-league-soccer": {
   "detail": "Icon from the official Google Play listing (com.firsttouchgames.dls7).",
   "file": "/icons/dream-league-soccer.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "terraria-android": {
   "detail": "Icon from the official Google Play listing (com.and.games505.TerrariaPaid).",
   "file": "/icons/terraria-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "dead-cells": {
   "detail": "Icon from the official Google Play listing (com.playdigious.deadcells.mobile).",
   "file": "/icons/dead-cells.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "slay-the-spire": {
   "detail": "Icon from the official Google Play listing (com.humble.SlayTheSpire).",
   "file": "/icons/slay-the-spire.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "monument-valley": {
   "detail": "Icon from the official Google Play listing (com.ustwo.monumentvalley).",
   "file": "/icons/monument-valley.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "papers-please": {
   "detail": "Icon from the official Google Play listing (com.llc3909.papersplease).",
   "file": "/icons/papers-please.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "geometry-dash": {
   "detail": "Icon from the official Google Play listing (com.robtopx.geometryjump).",
   "file": "/icons/geometry-dash.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "halo-infinite": {
   "detail": "Official Steam store header capsule art (app 1240440).",
   "file": "/icons/halo-infinite.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "brawlhalla": {
   "detail": "Official Steam store header capsule art (app 291550).",
   "file": "/icons/brawlhalla.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "paladins": {
   "detail": "Official Steam store header capsule art (app 444090).",
   "file": "/icons/paladins.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "smite": {
   "detail": "Official Steam store header capsule art (app 386360).",
   "file": "/icons/smite.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "albion-online": {
   "detail": "Official Steam store header capsule art (app 761890).",
   "file": "/icons/albion-online.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "guild-wars-2": {
   "detail": "Official Steam store header capsule art (app 1284210).",
   "file": "/icons/guild-wars-2.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "eve-online": {
   "detail": "Official Steam store header capsule art (app 8500).",
   "file": "/icons/eve-online.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "runescape": {
   "detail": "Official Steam store header capsule art (app 1343400).",
   "file": "/icons/runescape.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "the-first-descendant": {
   "detail": "Official Steam store header capsule art (app 2074920).",
   "file": "/icons/the-first-descendant.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "once-human": {
   "detail": "Official Steam store header capsule art (app 2139460).",
   "file": "/icons/once-human.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "warface": {
   "detail": "Official Steam store header capsule art (app 291480).",
   "file": "/icons/warface.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "splitgate": {
   "detail": "Official Steam store header capsule art (app 677620).",
   "file": "/icons/splitgate.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "efootball-pc": {
   "detail": "Official Steam store header capsule art (app 1665460).",
   "file": "/icons/efootball-pc.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "final-fantasy-xiv-online": {
   "detail": "Official Steam store header capsule art (app 39210).",
   "file": "/icons/final-fantasy-xiv-online.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "unturned": {
   "detail": "Official Steam store header capsule art (app 304930).",
   "file": "/icons/unturned.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "maplestory": {
   "detail": "Official Steam store header capsule art (app 216150).",
   "file": "/icons/maplestory.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "black-desert": {
   "detail": "Official Steam store header capsule art (app 582660).",
   "file": "/icons/black-desert.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "the-witcher-3-wild-hunt": {
   "detail": "Official Steam store header capsule art (app 292030).",
   "file": "/icons/the-witcher-3-wild-hunt.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "skyrim-special-edition": {
   "detail": "Official Steam store header capsule art (app 489830).",
   "file": "/icons/skyrim-special-edition.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "grand-theft-auto-iv-complete-edition": {
   "detail": "Official Steam store header capsule art (app 12210).",
   "file": "/icons/grand-theft-auto-iv-complete-edition.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "hogwarts-legacy": {
   "detail": "Official Steam store header capsule art (app 990080).",
   "file": "/icons/hogwarts-legacy.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "god-of-war": {
   "detail": "Official Steam store header capsule art (app 1593500).",
   "file": "/icons/god-of-war.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "marvels-spider-man-remastered": {
   "detail": "Official Steam store header capsule art (app 1817070).",
   "file": "/icons/marvels-spider-man-remastered.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "horizon-zero-dawn-complete-edition": {
   "detail": "Official Steam store header capsule art (app 1151640).",
   "file": "/icons/horizon-zero-dawn-complete-edition.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "forza-horizon-5": {
   "detail": "Official Steam store header capsule art (app 1551360).",
   "file": "/icons/forza-horizon-5.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "microsoft-excel": {
   "detail": "https://res.cdn.office.net/files/fabric-cdn-prod_20251117.001/assets/brand-icons/product/svg/excel_16x1.svg",
@@ -2730,482 +2730,482 @@
  "microsoft-flight-simulator": {
   "detail": "Official Steam store header capsule art (app 1250410).",
   "file": "/icons/microsoft-flight-simulator.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "sid-meiers-civilization-vi": {
   "detail": "Official Steam store header capsule art (app 289070).",
   "file": "/icons/sid-meiers-civilization-vi.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "cities-skylines": {
   "detail": "Official Steam store header capsule art (app 255710).",
   "file": "/icons/cities-skylines.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "starfield": {
   "detail": "Official Steam store header capsule art (app 1716740).",
   "file": "/icons/starfield.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "diablo-iv": {
   "detail": "Official Steam store header capsule art (app 2344520).",
   "file": "/icons/diablo-iv.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "helldivers-2": {
   "detail": "Official Steam store header capsule art (app 553850).",
   "file": "/icons/helldivers-2.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "palworld": {
   "detail": "Official Steam store header capsule art (app 1623730).",
   "file": "/icons/palworld.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "lethal-company": {
   "detail": "Official Steam store header capsule art (app 1966720).",
   "file": "/icons/lethal-company.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "valheim": {
   "detail": "Official Steam store header capsule art (app 892970).",
   "file": "/icons/valheim.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "rust": {
   "detail": "Official Steam store header capsule art (app 252490).",
   "file": "/icons/rust.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "phasmophobia": {
   "detail": "Official Steam store header capsule art (app 739630).",
   "file": "/icons/phasmophobia.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "dead-by-daylight": {
   "detail": "Official Steam store header capsule art (app 381210).",
   "file": "/icons/dead-by-daylight.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "resident-evil-4": {
   "detail": "Official Steam store header capsule art (app 2050650).",
   "file": "/icons/resident-evil-4.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "hollow-knight": {
   "detail": "Official Steam store header capsule art (app 367520).",
   "file": "/icons/hollow-knight.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "hades": {
   "detail": "Official Steam store header capsule art (app 1145360).",
   "file": "/icons/hades.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "cuphead": {
   "detail": "Official Steam store header capsule art (app 268910).",
   "file": "/icons/cuphead.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "undertale": {
   "detail": "Official Steam store header capsule art (app 391540).",
   "file": "/icons/undertale.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "vampire-survivors": {
   "detail": "Official Steam store header capsule art (app 1794680).",
   "file": "/icons/vampire-survivors.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "balatro": {
   "detail": "Official Steam store header capsule art (app 2379780).",
   "file": "/icons/balatro.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "need-for-speed-heat": {
   "detail": "Official Steam store header capsule art (app 1222680).",
   "file": "/icons/need-for-speed-heat.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "the-crew-motorfest": {
   "detail": "Official Steam store header capsule art (app 2698940).",
   "file": "/icons/the-crew-motorfest.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "assetto-corsa": {
   "detail": "Official Steam store header capsule art (app 244210).",
   "file": "/icons/assetto-corsa.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "nba-2k26": {
   "detail": "Official Steam store header capsule art (app 3472040).",
   "file": "/icons/nba-2k26.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "wwe-2k25": {
   "detail": "Official Steam store header capsule art (app 2878960).",
   "file": "/icons/wwe-2k25.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "f1-25": {
   "detail": "Official Steam store header capsule art (app 3059520).",
   "file": "/icons/f1-25.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "ark-survival-evolved": {
   "detail": "Official Steam store header capsule art (app 346110).",
   "file": "/icons/ark-survival-evolved.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "dayz": {
   "detail": "Official Steam store header capsule art (app 221100).",
   "file": "/icons/dayz.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "sons-of-the-forest": {
   "detail": "Official Steam store header capsule art (app 1326470).",
   "file": "/icons/sons-of-the-forest.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "it-takes-two": {
   "detail": "Official Steam store header capsule art (app 1426210).",
   "file": "/icons/it-takes-two.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "portal-2": {
   "detail": "Official Steam store header capsule art (app 620).",
   "file": "/icons/portal-2.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "left-4-dead-2": {
   "detail": "Official Steam store header capsule art (app 550).",
   "file": "/icons/left-4-dead-2.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "garrys-mod": {
   "detail": "Official Steam store header capsule art (app 4000).",
   "file": "/icons/garrys-mod.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "euro-truck-simulator-2": {
   "detail": "Official Steam store header capsule art (app 227300).",
   "file": "/icons/euro-truck-simulator-2.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "football-manager-2024": {
   "detail": "Official Steam store header capsule art (app 2252570).",
   "file": "/icons/football-manager-2024.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "crusader-kings-iii": {
   "detail": "Official Steam store header capsule art (app 1158310).",
   "file": "/icons/crusader-kings-iii.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "hearts-of-iron-iv": {
   "detail": "Official Steam store header capsule art (app 394360).",
   "file": "/icons/hearts-of-iron-iv.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "total-war-warhammer-iii": {
   "detail": "Official Steam store header capsule art (app 1142710).",
   "file": "/icons/total-war-warhammer-iii.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "age-of-empires-iv-anniversary-edition": {
   "detail": "Official Steam store header capsule art (app 1466860).",
   "file": "/icons/age-of-empires-iv-anniversary-edition.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "deep-rock-galactic": {
   "detail": "Official Steam store header capsule art (app 548430).",
   "file": "/icons/deep-rock-galactic.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "satisfactory": {
   "detail": "Official Steam store header capsule art (app 526870).",
   "file": "/icons/satisfactory.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "factorio": {
   "detail": "Official Steam store header capsule art (app 427520).",
   "file": "/icons/factorio.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "rimworld": {
   "detail": "Official Steam store header capsule art (app 294100).",
   "file": "/icons/rimworld.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "project-zomboid": {
   "detail": "Official Steam store header capsule art (app 108600).",
   "file": "/icons/project-zomboid.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "the-forest": {
   "detail": "Official Steam store header capsule art (app 242760).",
   "file": "/icons/the-forest.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "subnautica": {
   "detail": "Official Steam store header capsule art (app 264710).",
   "file": "/icons/subnautica.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "persona-5-royal": {
   "detail": "Official Steam store header capsule art (app 1687950).",
   "file": "/icons/persona-5-royal.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "tekken-8": {
   "detail": "Official Steam store header capsule art (app 1778820).",
   "file": "/icons/tekken-8.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "street-fighter-6": {
   "detail": "Official Steam store header capsule art (app 1364780).",
   "file": "/icons/street-fighter-6.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "mortal-kombat-1": {
   "detail": "Official Steam store header capsule art (app 1971870).",
   "file": "/icons/mortal-kombat-1.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "sekiro-shadows-die-twice": {
   "detail": "Official Steam store header capsule art (app 814380).",
   "file": "/icons/sekiro-shadows-die-twice.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "dark-souls-iii": {
   "detail": "Official Steam store header capsule art (app 374320).",
   "file": "/icons/dark-souls-iii.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "lies-of-p": {
   "detail": "Official Steam store header capsule art (app 1627720).",
   "file": "/icons/lies-of-p.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "ghost-of-tsushima-directors-cut": {
   "detail": "Official Steam store header capsule art (app 2215430).",
   "file": "/icons/ghost-of-tsushima-directors-cut.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "the-last-of-us-part-i": {
   "detail": "Official Steam store header capsule art (app 1888930).",
   "file": "/icons/the-last-of-us-part-i.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "days-gone": {
   "detail": "Official Steam store header capsule art (app 1259420).",
   "file": "/icons/days-gone.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "detroit-become-human": {
   "detail": "Official Steam store header capsule art (app 1222140).",
   "file": "/icons/detroit-become-human.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "dying-light-2-stay-human": {
   "detail": "Official Steam store header capsule art (app 534380).",
   "file": "/icons/dying-light-2-stay-human.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "far-cry-6": {
   "detail": "Official Steam store header capsule art (app 2369390).",
   "file": "/icons/far-cry-6.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "assassins-creed-valhalla": {
   "detail": "Official Steam store header capsule art (app 2208920).",
   "file": "/icons/assassins-creed-valhalla.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "battlefield-2042": {
   "detail": "Official Steam store header capsule art (app 1517290).",
   "file": "/icons/battlefield-2042.png",
-  "height": 215,
+  "height": 120,
   "source": "steam-capsule",
   "verified": true,
-  "width": 460
+  "width": 256
  },
  "escape-from-tarkov": {
   "detail": "Favicon of the official site (www.escapefromtarkov.com) at 128px.",
@@ -3218,386 +3218,386 @@
  "mobile-legends-bang-bang": {
   "detail": "Icon from the official Google Play listing (com.mobile.legends).",
   "file": "/icons/mobile-legends-bang-bang.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "honor-of-kings": {
   "detail": "Icon from the official Google Play listing (com.levelinfinite.sgameGlobal).",
   "file": "/icons/honor-of-kings.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "league-of-legends-wild-rift": {
   "detail": "Icon from the official Google Play listing (com.riotgames.league.wildrift).",
   "file": "/icons/league-of-legends-wild-rift.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "diablo-immortal": {
   "detail": "Icon from the official Google Play listing (com.blizzard.diablo.immortal).",
   "file": "/icons/diablo-immortal.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "8-ball-pool": {
   "detail": "Icon from the official Google Play listing (com.miniclip.eightballpool).",
   "file": "/icons/8-ball-pool.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "ludo-king": {
   "detail": "Icon from the official Google Play listing (com.ludo.king).",
   "file": "/icons/ludo-king.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "carrom-pool": {
   "detail": "Icon from the official Google Play listing (com.miniclip.carrom).",
   "file": "/icons/carrom-pool.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "temple-run-2": {
   "detail": "Icon from the official Google Play listing (com.imangi.templerun2).",
   "file": "/icons/temple-run-2.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "hill-climb-racing-2": {
   "detail": "Icon from the official Google Play listing (com.fingersoft.hcr2).",
   "file": "/icons/hill-climb-racing-2.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "shadow-fight-3": {
   "detail": "Icon from the official Google Play listing (com.nekki.shadowfight3).",
   "file": "/icons/shadow-fight-3.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "standoff-2": {
   "detail": "Icon from the official Google Play listing (com.axlebolt.standoff2).",
   "file": "/icons/standoff-2.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "honkai-star-rail": {
   "detail": "Icon from the official Google Play listing (com.HoYoverse.hkrpgoversea).",
   "file": "/icons/honkai-star-rail.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "zenless-zone-zero": {
   "detail": "Icon from the official Google Play listing (com.HoYoverse.Nap).",
   "file": "/icons/zenless-zone-zero.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "wuthering-waves": {
   "detail": "Icon from the official Google Play listing (com.kurogame.wutheringwaves.global).",
   "file": "/icons/wuthering-waves.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "marvel-snap": {
   "detail": "Icon from the official Google Play listing (com.nvsgames.snap).",
   "file": "/icons/marvel-snap.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "pokemon-unite": {
   "detail": "Icon from the official Google Play listing (jp.pokemon.pokemonunite).",
   "file": "/icons/pokemon-unite.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "altos-odyssey": {
   "detail": "Icon from the official Google Play listing (com.noodlecake.altosodyssey).",
   "file": "/icons/altos-odyssey.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "jetpack-joyride": {
   "detail": "Icon from the official Google Play listing (com.halfbrick.jetpackjoyride).",
   "file": "/icons/jetpack-joyride.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "world-cricket-championship-3": {
   "detail": "Icon from the official Google Play listing (com.nextwave.wcc3).",
   "file": "/icons/world-cricket-championship-3.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "real-cricket-24": {
   "detail": "Icon from the official Google Play listing (com.nautilus.realcricket).",
   "file": "/icons/real-cricket-24.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "mini-militia": {
   "detail": "Icon from the official Google Play listing (com.appsomniacs.da2).",
   "file": "/icons/mini-militia.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "critical-ops": {
   "detail": "Icon from the official Google Play listing (com.criticalforceentertainment.criticalops).",
   "file": "/icons/critical-ops.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "tower-of-fantasy": {
   "detail": "Icon from the official Google Play listing (com.levelinfinite.hotta.gp).",
   "file": "/icons/tower-of-fantasy.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "hay-day": {
   "detail": "Icon from the official Google Play listing (com.supercell.hayday).",
   "file": "/icons/hay-day.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "boom-beach": {
   "detail": "Icon from the official Google Play listing (com.supercell.boombeach).",
   "file": "/icons/boom-beach.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "township": {
   "detail": "Icon from the official Google Play listing (com.playrix.township).",
   "file": "/icons/township.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "royal-match": {
   "detail": "Icon from the official Google Play listing (com.dreamgames.royalmatch).",
   "file": "/icons/royal-match.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "rise-of-kingdoms": {
   "detail": "Icon from the official Google Play listing (com.lilithgame.roc.gp).",
   "file": "/icons/rise-of-kingdoms.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "state-of-survival": {
   "detail": "Icon from the official Google Play listing (com.kingsgroup.sos).",
   "file": "/icons/state-of-survival.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "hearthstone": {
   "detail": "Icon from the official Google Play listing (com.blizzard.wtcg.hearthstone).",
   "file": "/icons/hearthstone.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "teamfight-tactics": {
   "detail": "Icon from the official Google Play listing (com.riotgames.league.teamfighttactics).",
   "file": "/icons/teamfight-tactics.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "legends-of-runeterra": {
   "detail": "Icon from the official Google Play listing (com.riotgames.legendsofruneterra).",
   "file": "/icons/legends-of-runeterra.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "yu-gi-oh-master-duel": {
   "detail": "Icon from the official Google Play listing (jp.konami.masterduel).",
   "file": "/icons/yu-gi-oh-master-duel.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "sky-children-of-the-light": {
   "detail": "Icon from the official Google Play listing (com.tgc.sky.android).",
   "file": "/icons/sky-children-of-the-light.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "archero": {
   "detail": "Icon from the official Google Play listing (com.habby.archero).",
   "file": "/icons/archero.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "survivor-io": {
   "detail": "Icon from the official Google Play listing (com.dxx.firenow).",
   "file": "/icons/survivor-io.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "war-robots": {
   "detail": "Icon from the official Google Play listing (com.pixonic.wwr).",
   "file": "/icons/war-robots.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "world-of-tanks-blitz": {
   "detail": "Icon from the official Google Play listing (net.wargaming.wot.blitz).",
   "file": "/icons/world-of-tanks-blitz.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "modern-combat-5": {
   "detail": "Icon from the official Google Play listing (com.gameloft.android.ANMP.GloftM5HM).",
   "file": "/icons/modern-combat-5.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "csr-racing-2": {
   "detail": "Icon from the official Google Play listing (com.naturalmotion.customstreetracer2).",
   "file": "/icons/csr-racing-2.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "head-ball-2": {
   "detail": "Icon from the official Google Play listing (com.masomo.headball2).",
   "file": "/icons/head-ball-2.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "farlight-84": {
   "detail": "Icon from the official Google Play listing (com.miraclegames.farlight84).",
   "file": "/icons/farlight-84.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "blood-strike": {
   "detail": "Icon from the official Google Play listing (com.netease.newspike).",
   "file": "/icons/blood-strike.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "arena-breakout": {
   "detail": "Icon from the official Google Play listing (com.proximabeta.mf.uamo).",
   "file": "/icons/arena-breakout.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "delta-force": {
   "detail": "Icon from the official Google Play listing (com.proxima.dfm).",
   "file": "/icons/delta-force.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "solo-leveling-arise": {
   "detail": "Icon from the official Google Play listing (com.netmarble.sololv).",
   "file": "/icons/solo-leveling-arise.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "afk-journey": {
   "detail": "Icon from the official Google Play listing (com.farlightgames.igame.gp).",
   "file": "/icons/afk-journey.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "reverse-1999": {
   "detail": "Icon from the official Google Play listing (com.bluepoch.m.en.reverse1999).",
   "file": "/icons/reverse-1999.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "1password": {
   "detail": "https://1password.com/favicon/icon-v2.svg",
@@ -4274,10 +4274,10 @@
  "picpick": {
   "detail": "https://picpick.app/icons/icon-512x512.png?v=32ef3f284ce5058bd11263e9796a5606",
   "file": "/icons/picpick.png",
-  "height": 512,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "pinnacle-studio": {
   "detail": "try_vendor; try_simple; try_wikimedia; try_github; try_google_favicon",
@@ -4330,10 +4330,10 @@
  "rekordbox": {
   "detail": "https://cdn.rekordbox.com/home-2022/v10/img/2022/common/meta/apple-touch-icon.png",
   "file": "/icons/rekordbox.png",
-  "height": 630,
+  "height": 256,
   "source": "vendor",
   "verified": true,
-  "width": 630
+  "width": 256
  },
  "rstudio": {
   "detail": "posit.co",
@@ -4698,786 +4698,786 @@
  "facebook-messenger": {
   "detail": "Icon from the official Google Play listing (com.facebook.orca).",
   "file": "/icons/facebook-messenger.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "whatsapp-business": {
   "detail": "Icon from the official Google Play listing (com.whatsapp.w4b).",
   "file": "/icons/whatsapp-business.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "viber-android": {
   "detail": "Icon from the official Google Play listing (com.viber.voip).",
   "file": "/icons/viber-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "imo": {
   "detail": "Icon from the official Google Play listing (com.imo.android.imoim).",
   "file": "/icons/imo.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-meet": {
   "detail": "Icon from the official Google Play listing (com.google.android.apps.tachyon).",
   "file": "/icons/google-meet.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "microsoft-teams-android": {
   "detail": "Icon from the official Google Play listing (com.microsoft.teams).",
   "file": "/icons/microsoft-teams-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "slack-android": {
   "detail": "Icon from the official Google Play listing (com.Slack).",
   "file": "/icons/slack-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "facebook-android": {
   "detail": "Icon from the official Google Play listing (com.facebook.katana).",
   "file": "/icons/facebook-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "x-twitter": {
   "detail": "Icon from the official Google Play listing (com.twitter.android).",
   "file": "/icons/x-twitter.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "linkedin-android": {
   "detail": "Icon from the official Google Play listing (com.linkedin.android).",
   "file": "/icons/linkedin-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "pinterest-android": {
   "detail": "Icon from the official Google Play listing (com.pinterest).",
   "file": "/icons/pinterest-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "threads-android": {
   "detail": "Icon from the official Google Play listing (com.instagram.barcelona).",
   "file": "/icons/threads-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "facebook-lite": {
   "detail": "Icon from the official Google Play listing (com.facebook.lite).",
   "file": "/icons/facebook-lite.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "youtube-android": {
   "detail": "Icon from the official Google Play listing (com.google.android.youtube).",
   "file": "/icons/youtube-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "youtube-music": {
   "detail": "Icon from the official Google Play listing (com.google.android.apps.youtube.music).",
   "file": "/icons/youtube-music.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "mx-player": {
   "detail": "Icon from the official Google Play listing (com.mxtech.videoplayer.ad).",
   "file": "/icons/mx-player.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "kodi-android": {
   "detail": "Icon from the official Google Play listing (org.xbmc.kodi).",
   "file": "/icons/kodi-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "snapseed": {
   "detail": "Icon from the official Google Play listing (com.niksoftware.snapseed).",
   "file": "/icons/snapseed.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "lightroom-mobile": {
   "detail": "Icon from the official Google Play listing (com.adobe.lrmobile).",
   "file": "/icons/lightroom-mobile.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "picsart-android": {
   "detail": "Icon from the official Google Play listing (com.picsart.studio).",
   "file": "/icons/picsart-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "inshot-android": {
   "detail": "Icon from the official Google Play listing (com.camerasideas.instashot).",
   "file": "/icons/inshot-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "vsco-android": {
   "detail": "Icon from the official Google Play listing (com.vsco.cam).",
   "file": "/icons/vsco-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "kinemaster-android": {
   "detail": "Icon from the official Google Play listing (com.nexstreaming.app.kinemasterfree).",
   "file": "/icons/kinemaster-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-photos": {
   "detail": "Icon from the official Google Play listing (com.google.android.apps.photos).",
   "file": "/icons/google-photos.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-maps": {
   "detail": "Icon from the official Google Play listing (com.google.android.apps.maps).",
   "file": "/icons/google-maps.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "waze-android": {
   "detail": "Icon from the official Google Play listing (com.waze).",
   "file": "/icons/waze-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-earth-android": {
   "detail": "Icon from the official Google Play listing (com.google.earth).",
   "file": "/icons/google-earth-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "skyscanner-android": {
   "detail": "Icon from the official Google Play listing (net.skyscanner.android.main).",
   "file": "/icons/skyscanner-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "notion-android": {
   "detail": "Icon from the official Google Play listing (notion.id).",
   "file": "/icons/notion-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "todoist-android": {
   "detail": "Icon from the official Google Play listing (com.todoist).",
   "file": "/icons/todoist-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-keep": {
   "detail": "Icon from the official Google Play listing (com.google.android.keep).",
   "file": "/icons/google-keep.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "microsoft-to-do": {
   "detail": "Icon from the official Google Play listing (com.microsoft.todos).",
   "file": "/icons/microsoft-to-do.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-drive-android": {
   "detail": "Icon from the official Google Play listing (com.google.android.apps.docs).",
   "file": "/icons/google-drive-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "onedrive-android": {
   "detail": "Icon from the official Google Play listing (com.microsoft.skydrive).",
   "file": "/icons/onedrive-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "dropbox-android": {
   "detail": "Icon from the official Google Play listing (com.dropbox.android).",
   "file": "/icons/dropbox-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "microsoft-office-android": {
   "detail": "Icon from the official Google Play listing (com.microsoft.office.officehubrow).",
   "file": "/icons/microsoft-office-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "adobe-acrobat-android": {
   "detail": "Icon from the official Google Play listing (com.adobe.reader).",
   "file": "/icons/adobe-acrobat-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "ticktick-android": {
   "detail": "Icon from the official Google Play listing (com.ticktick.task).",
   "file": "/icons/ticktick-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "truecaller-android": {
   "detail": "Icon from the official Google Play listing (com.truecaller).",
   "file": "/icons/truecaller-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "airdroid-android": {
   "detail": "Icon from the official Google Play listing (com.sand.airdroid).",
   "file": "/icons/airdroid-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "camscanner-android": {
   "detail": "Icon from the official Google Play listing (com.intsig.camscanner).",
   "file": "/icons/camscanner-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "files-by-google": {
   "detail": "Icon from the official Google Play listing (com.google.android.apps.nbu.files).",
   "file": "/icons/files-by-google.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-authenticator": {
   "detail": "Icon from the official Google Play listing (com.google.android.apps.authenticator2).",
   "file": "/icons/google-authenticator.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "microsoft-authenticator": {
   "detail": "Icon from the official Google Play listing (com.azure.authenticator).",
   "file": "/icons/microsoft-authenticator.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "shazam-android": {
   "detail": "Icon from the official Google Play listing (com.shazam.android).",
   "file": "/icons/shazam-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-lens": {
   "detail": "Icon from the official Google Play listing (com.google.ar.lens).",
   "file": "/icons/google-lens.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "brave-android": {
   "detail": "Icon from the official Google Play listing (com.brave.browser).",
   "file": "/icons/brave-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "opera-android": {
   "detail": "Icon from the official Google Play listing (com.opera.browser).",
   "file": "/icons/opera-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "duckduckgo-android": {
   "detail": "Icon from the official Google Play listing (com.duckduckgo.mobile.android).",
   "file": "/icons/duckduckgo-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "edge-android": {
   "detail": "Icon from the official Google Play listing (com.microsoft.emmx).",
   "file": "/icons/edge-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "samsung-internet": {
   "detail": "Icon from the official Google Play listing (com.sec.android.app.sbrowser).",
   "file": "/icons/samsung-internet.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "vivaldi-android": {
   "detail": "Icon from the official Google Play listing (com.vivaldi.browser).",
   "file": "/icons/vivaldi-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "tumblr-android": {
   "detail": "Icon from the official Google Play listing (com.tumblr).",
   "file": "/icons/tumblr-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "netflix-android": {
   "detail": "Icon from the official Google Play listing (com.netflix.mediaclient).",
   "file": "/icons/netflix-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "twitch-android": {
   "detail": "Icon from the official Google Play listing (tv.twitch.android.app).",
   "file": "/icons/twitch-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "soundcloud-android": {
   "detail": "Icon from the official Google Play listing (com.soundcloud.android).",
   "file": "/icons/soundcloud-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "prime-video-android": {
   "detail": "Icon from the official Google Play listing (com.amazon.avod.thirdpartyclient).",
   "file": "/icons/prime-video-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "disney-plus-android": {
   "detail": "Icon from the official Google Play listing (com.disney.disneyplus).",
   "file": "/icons/disney-plus-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "crunchyroll-android": {
   "detail": "Icon from the official Google Play listing (com.crunchyroll.crunchyroid).",
   "file": "/icons/crunchyroll-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "uber-android": {
   "detail": "Icon from the official Google Play listing (com.ubercab).",
   "file": "/icons/uber-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "careem-android": {
   "detail": "Icon from the official Google Play listing (com.careem.acma).",
   "file": "/icons/careem-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "indrive-android": {
   "detail": "Icon from the official Google Play listing (sinet.startup.inDriver).",
   "file": "/icons/indrive-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "bykea-android": {
   "detail": "Icon from the official Google Play listing (com.bykea.pk).",
   "file": "/icons/bykea-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "booking-android": {
   "detail": "Icon from the official Google Play listing (com.booking).",
   "file": "/icons/booking-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "airbnb-android": {
   "detail": "Icon from the official Google Play listing (com.airbnb.android).",
   "file": "/icons/airbnb-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "easypaisa": {
   "detail": "Icon from the official Google Play listing (pk.com.telenor.phoenix).",
   "file": "/icons/easypaisa.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "jazzcash": {
   "detail": "Icon from the official Google Play listing (com.techlogix.mobilinkcustomer).",
   "file": "/icons/jazzcash.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "sadapay": {
   "detail": "Icon from the official Google Play listing (com.sadapay.app).",
   "file": "/icons/sadapay.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "nayapay": {
   "detail": "Icon from the official Google Play listing (com.nayapay.app).",
   "file": "/icons/nayapay.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "hbl-mobile": {
   "detail": "Icon from the official Google Play listing (com.hbl.android.hblmobilebanking).",
   "file": "/icons/hbl-mobile.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "meezan-mobile": {
   "detail": "Icon from the official Google Play listing (invo8.meezan.mb).",
   "file": "/icons/meezan-mobile.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "binance-android": {
   "detail": "Icon from the official Google Play listing (com.binance.dev).",
   "file": "/icons/binance-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "paypal-android": {
   "detail": "Icon from the official Google Play listing (com.paypal.android.p2pmobile).",
   "file": "/icons/paypal-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "wise-android": {
   "detail": "Icon from the official Google Play listing (com.transferwise.android).",
   "file": "/icons/wise-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "coinbase-android": {
   "detail": "Icon from the official Google Play listing (com.coinbase.android).",
   "file": "/icons/coinbase-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "daraz-android": {
   "detail": "Icon from the official Google Play listing (com.daraz.android).",
   "file": "/icons/daraz-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "aliexpress-android": {
   "detail": "Icon from the official Google Play listing (com.alibaba.aliexpresshd).",
   "file": "/icons/aliexpress-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "amazon-shopping": {
   "detail": "Icon from the official Google Play listing (com.amazon.mShop.android.shopping).",
   "file": "/icons/amazon-shopping.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "ebay-android": {
   "detail": "Icon from the official Google Play listing (com.ebay.mobile).",
   "file": "/icons/ebay-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "temu-android": {
   "detail": "Icon from the official Google Play listing (com.einnovation.temu).",
   "file": "/icons/temu-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "shein-android": {
   "detail": "Icon from the official Google Play listing (com.zzkko).",
   "file": "/icons/shein-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "olx-pakistan": {
   "detail": "Icon from the official Google Play listing (com.olx.pk).",
   "file": "/icons/olx-pakistan.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "pakwheels-android": {
   "detail": "Icon from the official Google Play listing (com.pakwheels).",
   "file": "/icons/pakwheels-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-fit": {
   "detail": "Icon from the official Google Play listing (com.google.android.apps.fitness).",
   "file": "/icons/google-fit.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "samsung-health": {
   "detail": "Icon from the official Google Play listing (com.sec.android.app.shealth).",
   "file": "/icons/samsung-health.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "myfitnesspal-android": {
   "detail": "Icon from the official Google Play listing (com.myfitnesspal.android).",
   "file": "/icons/myfitnesspal-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "strava-android": {
   "detail": "Icon from the official Google Play listing (com.strava).",
   "file": "/icons/strava-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "calm-android": {
   "detail": "Icon from the official Google Play listing (com.calm.android).",
   "file": "/icons/calm-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "headspace-android": {
   "detail": "Icon from the official Google Play listing (com.getsomeheadspace.android).",
   "file": "/icons/headspace-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "flo-android": {
   "detail": "Icon from the official Google Play listing (org.iggymedia.periodtracker).",
   "file": "/icons/flo-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "khan-academy-android": {
   "detail": "Icon from the official Google Play listing (org.khanacademy.android).",
   "file": "/icons/khan-academy-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "coursera-android": {
   "detail": "Icon from the official Google Play listing (org.coursera.android).",
   "file": "/icons/coursera-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "udemy-android": {
   "detail": "Icon from the official Google Play listing (com.udemy.android).",
   "file": "/icons/udemy-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "quizlet-android": {
   "detail": "Icon from the official Google Play listing (com.quizlet.quizletandroid).",
   "file": "/icons/quizlet-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "photomath-android": {
   "detail": "Icon from the official Google Play listing (com.microblink.photomath).",
   "file": "/icons/photomath-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "edx-android": {
   "detail": "Icon from the official Google Play listing (org.edx.mobile).",
   "file": "/icons/edx-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "memrise-android": {
   "detail": "Icon from the official Google Play listing (com.memrise.android.memrisecompanion).",
   "file": "/icons/memrise-android.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-classroom": {
   "detail": "Icon from the official Google Play listing (com.google.android.apps.classroom).",
   "file": "/icons/google-classroom.png",
-  "height": 512,
+  "height": 256,
   "source": "google-play",
   "verified": true,
-  "width": 512
+  "width": 256
  },
  "google-translate-android": {
   "file": null,

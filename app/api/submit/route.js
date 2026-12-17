@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { allowHit, clientKey, RATE_LIMIT_MESSAGE } from "../../../lib/rate-limit";
 import { addSubmission } from "../../../lib/store";
 import { cleanText, isEmail, isHoneypotFilled } from "../../../lib/validate";
 import { getSoftwareBySlug } from "../../../lib/software";
@@ -10,6 +11,8 @@ import { getSoftwareBySlug } from "../../../lib/software";
 const TYPES = new Set(["request", "report", "review"]);
 
 export async function POST(request) {
+  if (!allowHit("submit", clientKey(request), 5, 60 * 60 * 1000))
+    return NextResponse.json({ error: RATE_LIMIT_MESSAGE }, { status: 429 });
   const body = await request.json().catch(() => null);
   if (!body) return NextResponse.json({ error: "Bad request." }, { status: 400 });
   if (isHoneypotFilled(body)) return NextResponse.json({ ok: true });
