@@ -26,6 +26,11 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; background: #ffffff; }
+/* Safety net (owner bug report, 2026-12-17): nothing may ever push
+   the page sideways on a phone. `clip` where supported so the sticky
+   category rail keeps working; `hidden` is the older-browser net.
+   The real culprits are fixed at source below — this only guards. */
+html, body { overflow-x: hidden; overflow-x: clip; }
 body {
   margin: 0;
   /* Sky Gradient Wash (owner pick, 2026-12-02): light sky at the very
@@ -352,7 +357,13 @@ main [id] { scroll-margin-top: 84px; }
 .card:hover { box-shadow: var(--shadow-lift); transform: translateY(-2px); border-color: var(--line-dark); }
 .card:active { transform: translateY(0); }
 .card-top { display: flex; gap: 14px; align-items: flex-start; text-decoration: none; }
-.card-text { min-width: 0; }
+/* max-width is load-bearing (2026-12-17 overflow bug): on mobile
+   .card-top is a column with align-items:flex-start, so .card-text
+   shrink-to-fit took the full nowrap width of .card-sub
+   ("Programming & Development · Apache Software Foundation" ≈330px)
+   and pushed the whole page sideways. Capping it at the card width
+   lets the sub-line's ellipsis do its job instead. */
+.card-text { min-width: 0; max-width: 100%; }
 .card-name {
   display: block; font-family: var(--font-display); font-weight: 700; font-size: 17px;
   letter-spacing: -0.01em; line-height: 1.25; overflow-wrap: break-word;
@@ -940,31 +951,58 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
 
 .card-top { padding-right: 38px; }
 
-/* ── Compact mobile grid (owner order, 2026-12-17) ──────────────────
-   Phones get a true two-column shelf everywhere .grid is used
-   (homepage, /all, categories, search, wishlist, related): the old
-   minmax(160px) rule collapsed to ONE full-width card on 360px
-   phones. Cards shrink with it — smaller icon, tighter padding and
-   type — Play Store style, while rating/downloads/size stay legible.
-   Desktop is untouched. */
+/* ── Compact mobile grid (owner orders, 2026-12-17) ─────────────────
+   Round 1 gave phones a true two-column shelf (the old minmax(160px)
+   rule collapsed to ONE full-width card on 360px phones). Round 2,
+   same day, owner asked smaller still: THREE columns everywhere
+   .grid is used (homepage, /all, categories, search, wishlist,
+   related) with Play Store-compact cards — 36px icon, 13px name
+   clamped to two lines, 11px stats — so far more titles are visible
+   per screen while rating/downloads stay legible. The tagline hides
+   on phones (it lives on the detail page); category chips shrink so
+   more of them show at once. Desktop is untouched. */
 @media (max-width: 640px) {
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .card { padding: 12px; gap: 9px; border-radius: 16px; }
-  .card-top { gap: 8px; padding-right: 30px; }
-  .card .tile { width: 44px; height: 44px; font-size: 16px; border-radius: 12px; }
-  .card-name { font-size: 15px; line-height: 1.22; }
-  .card-sub { font-size: 11px; margin-top: 2px; }
-  .card-tag { font-size: 12.5px; line-height: 1.4; margin-top: 3px; }
-  .card-bottom { gap: 8px; }
-  .card-stats { font-size: 12px; gap: 3px 6px; }
-  .card-meta-row { gap: 6px; }
-  .badge { font-size: 10px; padding: 3px 7px; }
-  .card-price { font-size: 12px; }
-  .card-bottom .dl-btn { padding: 8px 10px; font-size: 13px; }
-  .wish-btn { top: 8px; right: 8px; width: 30px; height: 30px; }
-  .pick { width: 172px; padding: 13px; gap: 9px; }
-  .pick-name { font-size: 15px; }
-  .pick-tag { font-size: 12.5px; }
-  .pick .tile.md { width: 46px; height: 46px; font-size: 17px; }
+  .wrap { padding: 0 12px; }
+  .grid, .skel-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .skel-card { height: 150px; }
+  .card { padding: 9px; gap: 7px; border-radius: 14px; }
+  .card-top { gap: 6px; padding-right: 20px; }
+  .card .tile { width: 36px; height: 36px; font-size: 13px; border-radius: 10px; }
+  .card-name {
+    font-size: 13px; line-height: 1.22;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .card-sub { font-size: 10px; margin-top: 2px; }
+  .card-tag { display: none; }
+  .card-bottom { gap: 6px; }
+  .card-stats { font-size: 11px; gap: 2px 5px; }
+  .card-meta-row { gap: 5px; }
+  /* Long badges ("Paid · Free Trial", "Chrome · Firefox") are wider
+     than a 3-column card at 320px — let them wrap inside the card
+     instead of spilling past its edge. */
+  .badge { font-size: 9px; padding: 2px 6px; white-space: normal; line-height: 1.25; max-width: 100%; }
+  /* Shelf heads: the "See all …" link wraps under the title on the
+     narrowest phones instead of running off the right edge. */
+  .shelf-head { flex-wrap: wrap; }
+  .shelf-head a { white-space: normal; font-size: 13px; }
+  .badge-new { font-size: 9px; padding: 2px 6px; }
+  .card-price { font-size: 11px; }
+  .card-added { font-size: 9.5px; }
+  .card-bottom .dl-btn { padding: 7px 6px; font-size: 12px; }
+  .wish-btn { top: 6px; right: 6px; width: 26px; height: 26px; }
+  .wish-btn svg { width: 14px; height: 14px; }
+  .pick { width: 150px; padding: 12px; gap: 8px; }
+  .pick-name { font-size: 14px; }
+  .pick-tag { font-size: 12px; }
+  .pick .tile.md { width: 42px; height: 42px; font-size: 15px; }
   .shelf-head { margin-bottom: 12px; }
+  /* Category chips: compact so more categories are visible at once;
+     the row still scrolls sideways inside itself, never the page. */
+  .chip-row {
+    gap: 6px; padding-top: 8px; padding-bottom: 8px;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+  }
+  .chip { font-size: 12px; padding: 5px 11px; }
+  .chip-arrow { width: 26px; height: 26px; font-size: 15px; }
 }
