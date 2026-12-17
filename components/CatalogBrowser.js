@@ -36,6 +36,7 @@ export function sizeInMb(fileSize) {
 // Real store downloads ("1B+", "500M+") as a sortable number; titles
 // without a store figure fall back to genuine gateway clicks.
 export function downloadsValue(entry) {
+  if (entry.publicStats?.downloadsCount) return entry.publicStats.downloadsCount;
   const m = String(entry.storeDownloads || "").match(/([\d.]+)\s*([KMB])?/i);
   if (m) {
     const mult = { K: 1e3, M: 1e6, B: 1e9 }[(m[2] || "").toUpperCase()] || 1;
@@ -45,6 +46,8 @@ export function downloadsValue(entry) {
 }
 
 export function ratingValue(entry) {
+  if (entry.publicStats?.rating) return entry.publicStats.rating;
+  if (entry.publicStats?.ratingPct) return entry.publicStats.ratingPct / 20;
   return entry.storeRating || entry.rating || 0;
 }
 

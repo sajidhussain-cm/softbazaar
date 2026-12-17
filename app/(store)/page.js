@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LicenseBadge, NewBadge, entryButtonProps } from "../../components/SoftwareCard";
+import { EntryStats, LicenseBadge, NewBadge, entryButtonProps } from "../../components/SoftwareCard";
 import DownloadButton from "../../components/DownloadButton";
 import SearchBox from "../../components/SearchBox";
 import AppTile from "../../components/AppTile";
@@ -9,6 +9,7 @@ import PlatformSwitch from "../../components/PlatformSwitch";
 import TypeSwitch from "../../components/TypeSwitch";
 import TrendingTape from "../../components/TrendingTape";
 import HeroVideo from "../../components/HeroVideo";
+import HeroSub from "../../components/HeroSub";
 import AdSlot from "../../components/AdSlot";
 import ContactBand from "../../components/ContactBand";
 import NewsletterForm from "../../components/NewsletterForm";
@@ -53,6 +54,7 @@ function PickCard({ entry }) {
           <span className="pick-tag">{entry.tagline}</span>
         </span>
       </Link>
+      <EntryStats entry={entry} />
       <div className="pick-bottom">
         <LicenseBadge license={entry.license} />
         {entry.isNew ? <NewBadge /> : null}
@@ -245,13 +247,13 @@ export default async function HomePage() {
             Software for your PC.<br />
             <span className="tang">Straight from the developer.</span>
           </h1>
-          <p className="hero-sub">
+          <HeroSub>
             The best free software — open source, freeware and official free
             versions — shelved next to the big paid names, every title
             clearly labelled. Every download comes directly from the
             developer&apos;s own servers. No bundles, no repacked
             installers, no tricks.
-          </p>
+          </HeroSub>
           <div className="hero-search">
             <SearchBox />
           </div>

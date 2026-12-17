@@ -1,0 +1,2222 @@
+{
+ "source": "Real public figures only, checked 2026-12-17: Steam store review summaries (games), Microsoft Store ratings, Chrome Web Store / Firefox Add-ons ratings, GitHub release download counts, SourceForge all-time download totals, and publisher/company-reported sales or user figures (labelled per title). Nothing estimated by SoftBazaar; titles without a reliable public figure carry no stats.",
+ "checked": "2026-12-17",
+ "stats": {
+  "1password": {
+   "rating": 4.3,
+   "reviews": "24",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nzws5x28p0j"
+  },
+  "7-zip": {
+   "downloads": "430.5M+",
+   "downloadsCount": 430502718,
+   "downloadsSource": "SourceForge (all-time)",
+   "source": "SourceForge",
+   "sourceUrl": "https://sourceforge.net/projects/sevenzip/"
+  },
+  "adblock-plus-extension": {
+   "rating": 3.9,
+   "reviews": "188.3K",
+   "source": "Chrome Web Store"
+  },
+  "adguard-extension": {
+   "rating": 4.5,
+   "reviews": "69.3K",
+   "source": "Chrome Web Store"
+  },
+  "adobe-acrobat-reader": {
+   "rating": 3.3,
+   "reviews": "5K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdp273c0xhqh2"
+  },
+  "adobe-lightroom": {
+   "rating": 3.8,
+   "reviews": "918",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdp264x2dk8nb"
+  },
+  "adobe-photoshop": {
+   "rating": 4.5,
+   "reviews": "3K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfd4t9n395qn6"
+  },
+  "age-of-empires-iv-anniversary-edition": {
+   "ratingPct": 86,
+   "reviews": "29.5K",
+   "reviewsCount": 29507,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1466860/"
+  },
+  "aida64-extreme": {
+   "rating": 4.1,
+   "reviews": "199",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nblggh2wnwh"
+  },
+  "aimp": {
+   "rating": 4.6,
+   "reviews": "174",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pclllh15smt"
+  },
+  "albion-online": {
+   "ratingPct": 74,
+   "reviews": "28K",
+   "reviewsCount": 28019,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/761890/"
+  },
+  "among-us": {
+   "ratingPct": 92,
+   "reviews": "384.4K",
+   "reviewsCount": 384430,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/945360/",
+   "popularity": "500M players (2020)",
+   "popularitySource": "Innersloth"
+  },
+  "angry-ip-scanner": {
+   "downloads": "35.1M+",
+   "downloadsCount": 35123765,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/angryip/ipscan"
+  },
+  "anki": {
+   "downloads": "42.1M+",
+   "downloadsCount": 42115214,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/ankitects/anki"
+  },
+  "anytype": {
+   "downloads": "88.6K+",
+   "downloadsCount": 88619,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/anyproto/anytype-ts"
+  },
+  "apache-openoffice": {
+   "rating": 4.4,
+   "reviews": "454",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp89j5462cmgjd"
+  },
+  "apex-legends": {
+   "ratingPct": 76,
+   "reviews": "455.6K",
+   "reviewsCount": 455555,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1172470/"
+  },
+  "arc-browser": {
+   "rating": 4.1,
+   "reviews": "39",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfmdw72vhttx9"
+  },
+  "ark-survival-evolved": {
+   "ratingPct": 80,
+   "reviews": "257.4K",
+   "reviewsCount": 257375,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/346110/"
+  },
+  "assassins-creed-valhalla": {
+   "ratingPct": 68,
+   "reviews": "15.8K",
+   "reviewsCount": 15775,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2208920/"
+  },
+  "assetto-corsa": {
+   "ratingPct": 93,
+   "reviews": "61.7K",
+   "reviewsCount": 61692,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/244210/"
+  },
+  "audacity": {
+   "rating": 4.3,
+   "reviews": "541",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8k0j757hhrdw",
+   "downloads": "112.3M+",
+   "downloadsCount": 112256660,
+   "downloadsSource": "GitHub releases"
+  },
+  "avast-free-antivirus": {
+   "rating": 4,
+   "reviews": "1K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdnzjfncr1b07"
+  },
+  "avg-antivirus-free": {
+   "rating": 4,
+   "reviews": "453",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8bx2dwv7tf50"
+  },
+  "balatro": {
+   "ratingPct": 98,
+   "reviews": "106.5K",
+   "reviewsCount": 106510,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2379780/"
+  },
+  "baldurs-gate-3": {
+   "ratingPct": 96,
+   "reviews": "456.6K",
+   "reviewsCount": 456631,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1086940/",
+   "downloads": "20M+",
+   "downloadsCount": 20000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "Larian Studios (2025)"
+  },
+  "balena-etcher": {
+   "downloads": "73.8M+",
+   "downloadsCount": 73803935,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/balena-io/etcher"
+  },
+  "bandicam": {
+   "rating": 4.5,
+   "reviews": "6",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpffzbx52w36xk"
+  },
+  "battle-net": {
+   "rating": 3.7,
+   "reviews": "256",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdm5vsmtkqlbj"
+  },
+  "battlefield-2042": {
+   "ratingPct": 46,
+   "reviews": "106.6K",
+   "reviewsCount": 106638,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1517290/"
+  },
+  "beekeeper-studio": {
+   "downloads": "18.4M+",
+   "downloadsCount": 18388220,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/beekeeper-studio/beekeeper-studio"
+  },
+  "biglybt": {
+   "downloads": "321.3K+",
+   "downloadsCount": 321305,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/BiglySoftware/BiglyBT"
+  },
+  "bitdefender-total-security": {
+   "rating": 4.1,
+   "reviews": "43",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9k931fwbp5v5"
+  },
+  "bitwarden": {
+   "rating": 4.6,
+   "reviews": "443",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pjsdv0vpk04",
+   "downloads": "7.9M+",
+   "downloadsCount": 7857707,
+   "downloadsSource": "GitHub releases"
+  },
+  "bitwarden-extension": {
+   "rating": 2.7,
+   "reviews": "8.3K",
+   "source": "Chrome Web Store"
+  },
+  "black-desert": {
+   "ratingPct": 72,
+   "reviews": "36.2K",
+   "reviewsCount": 36166,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/582660/"
+  },
+  "bleachbit": {
+   "downloads": "58.2K+",
+   "downloadsCount": 58176,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/bleachbit/bleachbit"
+  },
+  "blender": {
+   "rating": 4.6,
+   "reviews": "4K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pp3c07gtvrh"
+  },
+  "brave-browser": {
+   "rating": 4.7,
+   "reviews": "2K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8c9qzms2pc1t"
+  },
+  "brawlhalla": {
+   "ratingPct": 77,
+   "reviews": "181.6K",
+   "reviewsCount": 181551,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/291550/"
+  },
+  "bruno": {
+   "downloads": "81.2M+",
+   "downloadsCount": 81216402,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/usebruno/bruno"
+  },
+  "calibre": {
+   "downloads": "265.7K+",
+   "downloadsCount": 265719,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/kovidgoyal/calibre"
+  },
+  "call-of-duty-warzone": {
+   "ratingPct": 57,
+   "reviews": "246.6K",
+   "reviewsCount": 246581,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1938090/"
+  },
+  "camtasia": {
+   "rating": 4,
+   "reviews": "7",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdpb7w2khg15s"
+  },
+  "canva": {
+   "rating": 4.8,
+   "reviews": "54K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8k17rnmm8mtn"
+  },
+  "capcut-desktop": {
+   "rating": 4.8,
+   "reviews": "96K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9kn75rrb9nhs"
+  },
+  "capture-one": {
+   "rating": 3.9,
+   "reviews": "35",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdc1mtsbzz97k"
+  },
+  "ccleaner-free": {
+   "rating": 3.5,
+   "reviews": "530",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfcwp0sqwxm3v"
+  },
+  "cemu": {
+   "downloads": "12M+",
+   "downloadsCount": 12003837,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/cemu-project/Cemu"
+  },
+  "cities-skylines": {
+   "ratingPct": 92,
+   "reviews": "101.2K",
+   "reviewsCount": 101215,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/255710/"
+  },
+  "clamwin": {
+   "downloads": "51.6M+",
+   "downloadsCount": 51599574,
+   "downloadsSource": "SourceForge (all-time)",
+   "source": "SourceForge",
+   "sourceUrl": "https://sourceforge.net/projects/clamwin/"
+  },
+  "clickup": {
+   "rating": 4.2,
+   "reviews": "42",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfmmjnl4wbkmp"
+  },
+  "clipchamp": {
+   "rating": 4.7,
+   "reviews": "28K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9p1j8s7ccwwt"
+  },
+  "code-blocks": {
+   "downloads": "64.2M+",
+   "downloadsCount": 64220560,
+   "downloadsSource": "SourceForge (all-time)",
+   "source": "SourceForge",
+   "sourceUrl": "https://sourceforge.net/projects/codeblocks/"
+  },
+  "cookie-autodelete-extension": {
+   "rating": 4.5,
+   "reviews": "1.5K",
+   "source": "Firefox Add-ons",
+   "users": "156.7K daily users"
+  },
+  "counter-strike-2": {
+   "ratingPct": 85,
+   "reviews": "2.7M",
+   "reviewsCount": 2660557,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/730/"
+  },
+  "crusader-kings-iii": {
+   "ratingPct": 86,
+   "reviews": "53.1K",
+   "reviewsCount": 53133,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1158310/"
+  },
+  "crystaldiskinfo": {
+   "rating": 4.7,
+   "reviews": "102",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8k4rgx25g3gm"
+  },
+  "cuphead": {
+   "ratingPct": 96,
+   "reviews": "67K",
+   "reviewsCount": 67021,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/268910/"
+  },
+  "cyberduck": {
+   "rating": 3.8,
+   "reviews": "47",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nblggh43htb"
+  },
+  "cyberpunk-2077": {
+   "ratingPct": 89,
+   "reviews": "409K",
+   "reviewsCount": 408993,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1091500/",
+   "downloads": "40M+",
+   "downloadsCount": 40000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "CD PROJEKT RED (2026)"
+  },
+  "dark-reader-extension": {
+   "rating": 4.3,
+   "reviews": "13.3K",
+   "source": "Chrome Web Store"
+  },
+  "dark-souls-iii": {
+   "ratingPct": 94,
+   "reviews": "108.5K",
+   "reviewsCount": 108483,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/374320/"
+  },
+  "darktable": {
+   "downloads": "9.4M+",
+   "downloadsCount": 9411772,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/darktable-org/darktable"
+  },
+  "days-gone": {
+   "ratingPct": 91,
+   "reviews": "37.8K",
+   "reviewsCount": 37816,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1259420/"
+  },
+  "dayz": {
+   "ratingPct": 74,
+   "reviews": "180.2K",
+   "reviewsCount": 180246,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/221100/"
+  },
+  "dead-by-daylight": {
+   "ratingPct": 79,
+   "reviews": "266.8K",
+   "reviewsCount": 266770,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/381210/"
+  },
+  "deep-rock-galactic": {
+   "ratingPct": 97,
+   "reviews": "173.1K",
+   "reviewsCount": 173067,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/548430/"
+  },
+  "desmume": {
+   "downloads": "6.1M+",
+   "downloadsCount": 6117265,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/TASEmulators/desmume"
+  },
+  "destiny-2": {
+   "ratingPct": 79,
+   "reviews": "392.3K",
+   "reviewsCount": 392255,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1085660/"
+  },
+  "detroit-become-human": {
+   "ratingPct": 95,
+   "reviews": "61.6K",
+   "reviewsCount": 61649,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1222140/"
+  },
+  "diablo-iv": {
+   "ratingPct": 73,
+   "reviews": "22.8K",
+   "reviewsCount": 22782,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2344520/"
+  },
+  "discord": {
+   "rating": 4.4,
+   "reviews": "18K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdc2rh70k22mn",
+   "popularity": "200M+ monthly users",
+   "popularitySource": "Discord (2025)"
+  },
+  "docker-desktop": {
+   "rating": 4.1,
+   "reviews": "94",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8cbj40xlbwkx"
+  },
+  "dota-2": {
+   "ratingPct": 87,
+   "reviews": "850.1K",
+   "reviewsCount": 850068,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/570/"
+  },
+  "dropbox": {
+   "rating": 3.3,
+   "reviews": "101",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nk4t08dhq80"
+  },
+  "duckstation": {
+   "downloads": "3.4M+",
+   "downloadsCount": 3407523,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/stenzek/duckstation"
+  },
+  "duplicati": {
+   "downloads": "487.7K+",
+   "downloadsCount": 487691,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/duplicati/duplicati"
+  },
+  "dying-light-2-stay-human": {
+   "ratingPct": 77,
+   "reviews": "70.1K",
+   "reviewsCount": 70058,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/534380/"
+  },
+  "ea-sports-fc-26": {
+   "ratingPct": 52,
+   "reviews": "31.4K",
+   "reviewsCount": 31353,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/3405690/"
+  },
+  "efootball-pc": {
+   "ratingPct": 50,
+   "reviews": "31.7K",
+   "reviewsCount": 31740,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1665460/"
+  },
+  "elden-ring": {
+   "ratingPct": 94,
+   "reviews": "440.9K",
+   "reviewsCount": 440895,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1245620/",
+   "downloads": "30M+",
+   "downloadsCount": 30000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "Bandai Namco (2025)"
+  },
+  "element": {
+   "downloads": "2.8K+",
+   "downloadsCount": 2780,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/element-hq/element-desktop"
+  },
+  "em-client": {
+   "rating": 3.8,
+   "reviews": "61",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nm8s4pvf0n2"
+  },
+  "epic-games-launcher": {
+   "rating": 4.4,
+   "reviews": "23K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp99vr1bpsbqj2"
+  },
+  "euro-truck-simulator-2": {
+   "ratingPct": 97,
+   "reviews": "149K",
+   "reviewsCount": 149045,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/227300/"
+  },
+  "eve-online": {
+   "ratingPct": 72,
+   "reviews": "23.7K",
+   "reviewsCount": 23703,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/8500/"
+  },
+  "evernote": {
+   "rating": 3.8,
+   "reviews": "6K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9wzdncrfj3mb"
+  },
+  "evernote-web-clipper-extension": {
+   "rating": 4.5,
+   "reviews": "129K",
+   "source": "Chrome Web Store"
+  },
+  "expressvpn": {
+   "rating": 4.2,
+   "reviews": "241",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9m14xf781p6r"
+  },
+  "f1-25": {
+   "ratingPct": 87,
+   "reviews": "11.2K",
+   "reviewsCount": 11183,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/3059520/"
+  },
+  "facebook-container-extension": {
+   "rating": 4.5,
+   "reviews": "4.1K",
+   "source": "Firefox Add-ons",
+   "users": "736.7K daily users"
+  },
+  "factorio": {
+   "ratingPct": 98,
+   "reviews": "119.6K",
+   "reviewsCount": 119589,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/427520/"
+  },
+  "fall-guys": {
+   "popularity": "50M+ players",
+   "popularitySource": "Mediatonic (2022)",
+   "source": "Mediatonic (2022)"
+  },
+  "far-cry-6": {
+   "ratingPct": 67,
+   "reviews": "14.4K",
+   "reviewsCount": 14370,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2369390/"
+  },
+  "ferdium": {
+   "downloads": "110M+",
+   "downloadsCount": 109957840,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/ferdium/ferdium-app"
+  },
+  "figma": {
+   "popularity": "13M+ monthly users",
+   "popularitySource": "Figma filing (2025)",
+   "source": "Figma filing (2025)"
+  },
+  "filezilla-client": {
+   "downloads": "635.6M+",
+   "downloadsCount": 635605487,
+   "downloadsSource": "SourceForge (all-time)",
+   "source": "SourceForge",
+   "sourceUrl": "https://sourceforge.net/projects/filezilla/"
+  },
+  "final-fantasy-xiv-online": {
+   "ratingPct": 86,
+   "reviews": "61.9K",
+   "reviewsCount": 61926,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/39210/"
+  },
+  "flameshot": {
+   "downloads": "3.7M+",
+   "downloadsCount": 3710599,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/flameshot-org/flameshot"
+  },
+  "floorp": {
+   "downloads": "3.5M+",
+   "downloadsCount": 3463254,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/Floorp-Projects/Floorp"
+  },
+  "foobar2000": {
+   "rating": 4.3,
+   "reviews": "27",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pb51gm7m33j"
+  },
+  "football-manager-2024": {
+   "ratingPct": 92,
+   "reviews": "11.7K",
+   "reviewsCount": 11732,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2252570/"
+  },
+  "fortnite": {
+   "rating": 4.3,
+   "reviews": "23K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/bt5p2x999vh2",
+   "popularity": "650M+ registered players",
+   "popularitySource": "Epic Games"
+  },
+  "forza-horizon-5": {
+   "ratingPct": 88,
+   "reviews": "93.1K",
+   "reviewsCount": 93139,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1551360/"
+  },
+  "foxit-pdf-reader": {
+   "rating": 4.4,
+   "reviews": "192",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfcg5nrkxqpkt"
+  },
+  "free-download-manager": {
+   "rating": 4.6,
+   "reviews": "140",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdlmkftxtdhsd"
+  },
+  "garrys-mod": {
+   "ratingPct": 97,
+   "reviews": "545.7K",
+   "reviewsCount": 545674,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/4000/"
+  },
+  "genshin-impact": {
+   "popularity": "60M+ monthly players",
+   "popularitySource": "HoYoverse (reported)",
+   "source": "HoYoverse (reported)"
+  },
+  "ghost-of-tsushima-directors-cut": {
+   "ratingPct": 94,
+   "reviews": "40.8K",
+   "reviewsCount": 40772,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2215430/"
+  },
+  "ghostery-extension": {
+   "rating": 4.8,
+   "reviews": "19.8K",
+   "source": "Chrome Web Store"
+  },
+  "gimp": {
+   "rating": 4.6,
+   "reviews": "193",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pnsjclxdz0v"
+  },
+  "git": {
+   "downloads": "183.6M+",
+   "downloadsCount": 183629016,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/git-for-windows/git"
+  },
+  "god-of-war": {
+   "ratingPct": 96,
+   "reviews": "61.8K",
+   "reviewsCount": 61845,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1593500/"
+  },
+  "gog-galaxy": {
+   "rating": 4.3,
+   "reviews": "38",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpffxw40w60kcf"
+  },
+  "google-chrome": {
+   "popularity": "3B+ users",
+   "popularitySource": "Industry estimate (StatCounter share)",
+   "source": "Industry estimate (StatCounter share)"
+  },
+  "grammarly-extension": {
+   "rating": 3.8,
+   "reviews": "43.2K",
+   "source": "Chrome Web Store"
+  },
+  "grand-theft-auto-iv-complete-edition": {
+   "ratingPct": 81,
+   "reviews": "77.9K",
+   "reviewsCount": 77943,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/12210/"
+  },
+  "grand-theft-auto-v": {
+   "ratingPct": 84,
+   "reviews": "588.8K",
+   "reviewsCount": 588757,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/271590/",
+   "downloads": "230M+",
+   "downloadsCount": 230000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "Take-Two (Jun 2026)"
+  },
+  "greenshot": {
+   "downloads": "58.2M+",
+   "downloadsCount": 58214276,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/greenshot/greenshot"
+  },
+  "guild-wars-2": {
+   "ratingPct": 88,
+   "reviews": "19.6K",
+   "reviewsCount": 19607,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1284210/"
+  },
+  "hades": {
+   "ratingPct": 98,
+   "reviews": "143.8K",
+   "reviewsCount": 143838,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1145360/"
+  },
+  "halo-infinite": {
+   "ratingPct": 68,
+   "reviews": "139.5K",
+   "reviewsCount": 139487,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1240440/"
+  },
+  "handbrake": {
+   "downloads": "62.8M+",
+   "downloadsCount": 62833049,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/HandBrake/HandBrake"
+  },
+  "hearts-of-iron-iv": {
+   "ratingPct": 90,
+   "reviews": "126.2K",
+   "reviewsCount": 126172,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/394360/"
+  },
+  "heidisql": {
+   "downloads": "2.3M+",
+   "downloadsCount": 2294455,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/HeidiSQL/HeidiSQL"
+  },
+  "helldivers-2": {
+   "ratingPct": 78,
+   "reviews": "649.6K",
+   "reviewsCount": 649597,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/553850/",
+   "downloads": "12M+",
+   "downloadsCount": 12000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "Sony (May 2024)"
+  },
+  "heroic-games-launcher": {
+   "downloads": "20.4M+",
+   "downloadsCount": 20366283,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher"
+  },
+  "hogwarts-legacy": {
+   "ratingPct": 91,
+   "reviews": "145.9K",
+   "reviewsCount": 145938,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/990080/",
+   "downloads": "40M+",
+   "downloadsCount": 40000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "Warner Bros. Games (2025)"
+  },
+  "hollow-knight": {
+   "ratingPct": 97,
+   "reviews": "188.3K",
+   "reviewsCount": 188281,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/367520/"
+  },
+  "honey-extension": {
+   "rating": 2.2,
+   "reviews": "179.6K",
+   "source": "Chrome Web Store"
+  },
+  "horizon-zero-dawn-complete-edition": {
+   "ratingPct": 89,
+   "reviews": "51.9K",
+   "reviewsCount": 51886,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1151640/"
+  },
+  "hwinfo": {
+   "rating": 4.5,
+   "reviews": "22",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9cs6fhq00b8j"
+  },
+  "icecream-screen-recorder": {
+   "rating": 3,
+   "reviews": "9",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pkbnmv6h71k"
+  },
+  "inkscape": {
+   "rating": 4.2,
+   "reviews": "699",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pd9bhglfc7h"
+  },
+  "insomnia": {
+   "downloads": "50.5M+",
+   "downloadsCount": 50482628,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/Kong/insomnia"
+  },
+  "irfanview": {
+   "rating": 4.7,
+   "reviews": "153",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nl0r0jnnzm0"
+  },
+  "it-takes-two": {
+   "ratingPct": 95,
+   "reviews": "49.1K",
+   "reviewsCount": 49084,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1426210/"
+  },
+  "itunes": {
+   "rating": 3.1,
+   "reviews": "30K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pb2mz1zmb1s"
+  },
+  "joplin": {
+   "downloads": "10M+",
+   "downloadsCount": 9986342,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/laurent22/joplin"
+  },
+  "keepass": {
+   "downloads": "197.2M+",
+   "downloadsCount": 197170874,
+   "downloadsSource": "SourceForge (all-time)",
+   "source": "SourceForge",
+   "sourceUrl": "https://sourceforge.net/projects/keepass/"
+  },
+  "keepassxc": {
+   "rating": 4.8,
+   "reviews": "105",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8k2l36vp0qmb",
+   "downloads": "23.1M+",
+   "downloadsCount": 23060795,
+   "downloadsSource": "GitHub releases"
+  },
+  "kodi": {
+   "rating": 4.4,
+   "reviews": "2K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nblggh4t892"
+  },
+  "krita": {
+   "rating": 4,
+   "reviews": "289",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9n6x57zgrw96"
+  },
+  "languagetool-extension": {
+   "rating": 3.3,
+   "reviews": "12.6K",
+   "source": "Chrome Web Store"
+  },
+  "lastpass-extension": {
+   "rating": 1.7,
+   "reviews": "28.5K",
+   "source": "Chrome Web Store",
+   "users": ", daily users"
+  },
+  "league-of-legends": {
+   "popularity": "150M+ monthly players",
+   "popularitySource": "Riot Games (2024)",
+   "source": "Riot Games (2024)"
+  },
+  "left-4-dead-2": {
+   "ratingPct": 97,
+   "reviews": "236K",
+   "reviewsCount": 236018,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/550/"
+  },
+  "lethal-company": {
+   "ratingPct": 97,
+   "reviews": "277.1K",
+   "reviewsCount": 277147,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1966720/"
+  },
+  "libreoffice": {
+   "rating": 4,
+   "reviews": "49",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pb80dcfp83w"
+  },
+  "librewolf": {
+   "rating": 4.7,
+   "reviews": "100",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nvn9sz8kfd7"
+  },
+  "lies-of-p": {
+   "ratingPct": 93,
+   "reviews": "29K",
+   "reviewsCount": 28958,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1627720/"
+  },
+  "lmms": {
+   "downloads": "15M+",
+   "downloadsCount": 15046175,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/LMMS/lmms"
+  },
+  "logseq": {
+   "downloads": "100.1M+",
+   "downloadsCount": 100110888,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/logseq/logseq"
+  },
+  "losslesscut": {
+   "rating": 4.1,
+   "reviews": "27",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9p30lsr4705l",
+   "downloads": "7.4M+",
+   "downloadsCount": 7367496,
+   "downloadsSource": "GitHub releases"
+  },
+  "lost-ark": {
+   "ratingPct": 67,
+   "reviews": "105K",
+   "reviewsCount": 104975,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1599340/"
+  },
+  "mailbird": {
+   "rating": 4.5,
+   "reviews": "118",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9khkvp3jkr39"
+  },
+  "malwarebytes-free": {
+   "rating": 4.5,
+   "reviews": "36",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8c8z6hxbx7b9"
+  },
+  "mame": {
+   "downloads": "11.7M+",
+   "downloadsCount": 11709048,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/mamedev/mame"
+  },
+  "maplestory": {
+   "ratingPct": 58,
+   "reviews": "14.5K",
+   "reviewsCount": 14523,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/216150/"
+  },
+  "marvels-spider-man-remastered": {
+   "ratingPct": 96,
+   "reviews": "58.8K",
+   "reviewsCount": 58839,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1817070/"
+  },
+  "microsoft-365": {
+   "popularity": "450M+ paid seats",
+   "popularitySource": "Microsoft (Jan 2026)",
+   "source": "Microsoft (Jan 2026)"
+  },
+  "microsoft-edge": {
+   "rating": 2.7,
+   "reviews": "6K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfftq037jwmhs"
+  },
+  "microsoft-flight-simulator": {
+   "ratingPct": 78,
+   "reviews": "44.7K",
+   "reviewsCount": 44676,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1250410/"
+  },
+  "microsoft-onenote": {
+   "rating": 3.2,
+   "reviews": "1K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpffzhvgqwwlhb"
+  },
+  "microsoft-powertoys": {
+   "rating": 4.4,
+   "reviews": "3K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp89dcgq3k6vld",
+   "downloads": "149.3M+",
+   "downloadsCount": 149306643,
+   "downloadsSource": "GitHub releases"
+  },
+  "microsoft-teams": {
+   "rating": 3.3,
+   "reviews": "2K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8bt8dw290mpq"
+  },
+  "minecraft": {
+   "rating": 4.4,
+   "reviews": "949K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nxp44l49shj",
+   "downloads": "300M+",
+   "downloadsCount": 300000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "Mojang (2023)"
+  },
+  "miro": {
+   "rating": 3.9,
+   "reviews": "93",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9n236hqqtvnh"
+  },
+  "mixxx": {
+   "rating": 4.9,
+   "reviews": "23",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8lcghcd8z2bl"
+  },
+  "momentum-extension": {
+   "rating": 4.2,
+   "reviews": "13.7K",
+   "source": "Chrome Web Store"
+  },
+  "mortal-kombat-1": {
+   "ratingPct": 73,
+   "reviews": "17.8K",
+   "reviewsCount": 17832,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1971870/"
+  },
+  "motrix": {
+   "downloads": "23.7M+",
+   "downloadsCount": 23701888,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/agalwood/Motrix"
+  },
+  "movavi-video-editor": {
+   "rating": 3.4,
+   "reviews": "169",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9cbrt0jcqddp"
+  },
+  "mozilla-firefox": {
+   "rating": 4.3,
+   "reviews": "6K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nzvdkpmr9rd"
+  },
+  "mozilla-thunderbird": {
+   "rating": 4.1,
+   "reviews": "8",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9mx7tgvgqfcl"
+  },
+  "mpc-be": {
+   "downloads": "2.1M+",
+   "downloadsCount": 2068327,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/Aleksoid1978/MPC-BE"
+  },
+  "mpc-hc": {
+   "downloads": "13.1M+",
+   "downloadsCount": 13063441,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/clsid2/mpc-hc"
+  },
+  "mpv": {
+   "downloads": "343.4K+",
+   "downloadsCount": 343449,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/shinchiro/mpv-winbuild-cmake"
+  },
+  "mumble": {
+   "downloads": "5.3M+",
+   "downloadsCount": 5262958,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/mumble-voip/mumble"
+  },
+  "musescore": {
+   "rating": 4.4,
+   "reviews": "126",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp89bn2qwzxg3t",
+   "downloads": "18.1M+",
+   "downloadsCount": 18052057,
+   "downloadsSource": "GitHub releases"
+  },
+  "musicbee": {
+   "rating": 4.4,
+   "reviews": "682",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9p4clt2rj1rs"
+  },
+  "mypaint": {
+   "downloads": "1.8M+",
+   "downloadsCount": 1828909,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/mypaint/mypaint"
+  },
+  "nba-2k26": {
+   "ratingPct": 72,
+   "reviews": "14.2K",
+   "reviewsCount": 14195,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/3472040/"
+  },
+  "need-for-speed-heat": {
+   "ratingPct": 85,
+   "reviews": "54K",
+   "reviewsCount": 53954,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1222680/"
+  },
+  "nicotine-plus": {
+   "downloads": "592K+",
+   "downloadsCount": 592023,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/nicotine-plus/nicotine-plus"
+  },
+  "norton-360": {
+   "rating": 3.7,
+   "reviews": "598",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfnzkwn35kd6z"
+  },
+  "noscript-extension": {
+   "rating": 4.4,
+   "reviews": "2.5K",
+   "source": "Firefox Add-ons",
+   "users": "241.6K daily users"
+  },
+  "notepad-plus-plus": {
+   "downloads": "378M+",
+   "downloadsCount": 378048304,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus"
+  },
+  "notion": {
+   "rating": 4.2,
+   "reviews": "242",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdbvss44r0l9h"
+  },
+  "nvidia-app": {
+   "rating": 4.5,
+   "reviews": "162",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8clzl93f5z4p"
+  },
+  "obs-studio": {
+   "rating": 4.7,
+   "reviews": "3K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpffh613w8v6lv",
+   "downloads": "14.8M+",
+   "downloadsCount": 14794781,
+   "downloadsSource": "GitHub releases"
+  },
+  "obsidian": {
+   "downloads": "103M+",
+   "downloadsCount": 102963289,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/obsidianmd/obsidian-releases"
+  },
+  "okular": {
+   "rating": 4.6,
+   "reviews": "250",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9n41msq1wnm8"
+  },
+  "once-human": {
+   "ratingPct": 81,
+   "reviews": "96.8K",
+   "reviewsCount": 96829,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2139460/"
+  },
+  "onetab-extension": {
+   "rating": 3.8,
+   "reviews": "14.6K",
+   "source": "Chrome Web Store"
+  },
+  "onlyoffice": {
+   "rating": 4.7,
+   "reviews": "51",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdlh3xbzxqv23",
+   "downloads": "18.6M+",
+   "downloadsCount": 18577486,
+   "downloadsSource": "GitHub releases"
+  },
+  "openshot-video-editor": {
+   "rating": 3.5,
+   "reviews": "8",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9p6r2pmh4c04",
+   "downloads": "37.5M+",
+   "downloadsCount": 37462080,
+   "downloadsSource": "GitHub releases"
+  },
+  "opera": {
+   "rating": 4.4,
+   "reviews": "1K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8cf6s8g2d5t6"
+  },
+  "overwatch-2": {
+   "ratingPct": 41,
+   "reviews": "177.9K",
+   "reviewsCount": 177892,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2357570/"
+  },
+  "paint-net": {
+   "rating": 4.6,
+   "reviews": "871",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nbhcs1lx4r0"
+  },
+  "paintshop-pro": {
+   "rating": 2.4,
+   "reviews": "445",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9n6g6f7l1b43"
+  },
+  "paladins": {
+   "ratingPct": 82,
+   "reviews": "127.6K",
+   "reviewsCount": 127571,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/444090/"
+  },
+  "palworld": {
+   "ratingPct": 95,
+   "reviews": "191.9K",
+   "reviewsCount": 191857,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1623730/",
+   "downloads": "15M+",
+   "downloadsCount": 15000000,
+   "downloadsLabel": "Steam copies sold",
+   "downloadsSource": "Pocketpair (Feb 2024)"
+  },
+  "path-of-exile": {
+   "ratingPct": 88,
+   "reviews": "144.2K",
+   "reviewsCount": 144177,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/238960/"
+  },
+  "pcsx2": {
+   "downloads": "1.4M+",
+   "downloadsCount": 1363635,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/PCSX2/pcsx2"
+  },
+  "pdf-xchange-editor": {
+   "rating": 4.5,
+   "reviews": "72",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdf9vl4d5xr9w"
+  },
+  "pdf24-creator": {
+   "rating": 4.4,
+   "reviews": "131",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfd51h3vqzfm0"
+  },
+  "pdfsam-basic": {
+   "downloads": "25.4M+",
+   "downloadsCount": 25385818,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/torakiki/pdfsam"
+  },
+  "peazip": {
+   "downloads": "16.8M+",
+   "downloadsCount": 16813710,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/peazip/PeaZip"
+  },
+  "persona-5-royal": {
+   "ratingPct": 96,
+   "reviews": "37.4K",
+   "reviewsCount": 37397,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1687950/"
+  },
+  "phasmophobia": {
+   "ratingPct": 94,
+   "reviews": "362.1K",
+   "reviewsCount": 362150,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/739630/"
+  },
+  "pidgin": {
+   "downloads": "79.5M+",
+   "downloadsCount": 79499473,
+   "downloadsSource": "SourceForge (all-time)",
+   "source": "SourceForge",
+   "sourceUrl": "https://sourceforge.net/projects/pidgin/"
+  },
+  "pinnacle-studio": {
+   "rating": 2.4,
+   "reviews": "5",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp99f9pjmzz2v8"
+  },
+  "pinta": {
+   "downloads": "1.9M+",
+   "downloadsCount": 1866950,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/PintaProject/Pinta"
+  },
+  "playnite": {
+   "downloads": "4.8M+",
+   "downloadsCount": 4838642,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/JosefNemec/Playnite"
+  },
+  "plex": {
+   "rating": 4.2,
+   "reviews": "457",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9cdqw6ml4nqn"
+  },
+  "portal-2": {
+   "ratingPct": 98,
+   "reviews": "175.6K",
+   "reviewsCount": 175577,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/620/"
+  },
+  "ppsspp": {
+   "downloads": "697.5K+",
+   "downloadsCount": 697537,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/hrydgard/ppsspp"
+  },
+  "privacy-badger-extension": {
+   "rating": 4.8,
+   "reviews": "2.1K",
+   "source": "Chrome Web Store"
+  },
+  "project-zomboid": {
+   "ratingPct": 93,
+   "reviews": "165.5K",
+   "reviewsCount": 165549,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/108600/"
+  },
+  "pubg-battlegrounds": {
+   "ratingPct": 66,
+   "reviews": "446.7K",
+   "reviewsCount": 446720,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/578080/",
+   "downloads": "41M+",
+   "downloadsCount": 41000000,
+   "downloadsLabel": "PC copies sold",
+   "downloadsSource": "PUBG Studios"
+  },
+  "putty": {
+   "rating": 4.6,
+   "reviews": "144",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfnzksklbp7rj"
+  },
+  "qbittorrent": {
+   "downloads": "104.7M+",
+   "downloadsCount": 104695269,
+   "downloadsSource": "SourceForge (all-time)",
+   "source": "SourceForge",
+   "sourceUrl": "https://sourceforge.net/projects/qbittorrent/"
+  },
+  "qmplay2": {
+   "downloads": "761K+",
+   "downloadsCount": 761024,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/zaps166/QMPlay2"
+  },
+  "rambox": {
+   "downloads": "14.8M+",
+   "downloadsCount": 14776497,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/ramboxapp/community-edition"
+  },
+  "rclone": {
+   "downloads": "12.4M+",
+   "downloadsCount": 12394160,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/rclone/rclone"
+  },
+  "recuva": {
+   "rating": 3.6,
+   "reviews": "55",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8lgt18lss4qs"
+  },
+  "red-dead-redemption-2": {
+   "ratingPct": 92,
+   "reviews": "331.8K",
+   "reviewsCount": 331830,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1174180/",
+   "downloads": "85M+",
+   "downloadsCount": 85000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "Take-Two (2026)"
+  },
+  "resident-evil-4": {
+   "ratingPct": 96,
+   "reviews": "75.5K",
+   "reviewsCount": 75494,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2050650/"
+  },
+  "retroarch": {
+   "downloads": "49.7K+",
+   "downloadsCount": 49742,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/libretro/RetroArch"
+  },
+  "revo-uninstaller-free": {
+   "rating": 4.9,
+   "reviews": "29",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpffvd4cmxn8vn"
+  },
+  "rimworld": {
+   "ratingPct": 97,
+   "reviews": "121.4K",
+   "reviewsCount": 121398,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/294100/"
+  },
+  "roblox": {
+   "rating": 4.3,
+   "reviews": "24K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pmf91n3lz3m",
+   "popularity": "127M daily players (2025 avg)",
+   "popularitySource": "Roblox 2025 annual report"
+  },
+  "rocket-league": {
+   "popularity": "90M+ players",
+   "popularitySource": "Psyonix (reported)",
+   "source": "Psyonix (reported)"
+  },
+  "rufus": {
+   "rating": 4.7,
+   "reviews": "584",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9pc3h3v7q9ch",
+   "downloads": "278.9M+",
+   "downloadsCount": 278878627,
+   "downloadsSource": "GitHub releases"
+  },
+  "runescape": {
+   "ratingPct": 81,
+   "reviews": "22.3K",
+   "reviewsCount": 22290,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1343400/"
+  },
+  "rust": {
+   "ratingPct": 86,
+   "reviews": "537K",
+   "reviewsCount": 537041,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/252490/"
+  },
+  "sandboxie-plus": {
+   "downloads": "9.1M+",
+   "downloadsCount": 9145513,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/sandboxie-plus/Sandboxie"
+  },
+  "satisfactory": {
+   "ratingPct": 97,
+   "reviews": "140.6K",
+   "reviewsCount": 140575,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/526870/"
+  },
+  "scribus": {
+   "downloads": "18M+",
+   "downloadsCount": 18032144,
+   "downloadsSource": "SourceForge (all-time)",
+   "source": "SourceForge",
+   "sourceUrl": "https://sourceforge.net/projects/scribus/"
+  },
+  "scrivener": {
+   "rating": 3.8,
+   "reviews": "53",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8m0ngdb6hr07"
+  },
+  "sekiro-shadows-die-twice": {
+   "ratingPct": 93,
+   "reviews": "90.2K",
+   "reviewsCount": 90206,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/814380/"
+  },
+  "session": {
+   "downloads": "10.2M+",
+   "downloadsCount": 10164368,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/session-foundation/session-desktop"
+  },
+  "session-buddy-extension": {
+   "rating": 3.3,
+   "reviews": "25.2K",
+   "source": "Chrome Web Store"
+  },
+  "sharex": {
+   "rating": 4.4,
+   "reviews": "536",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nblggh4z1sp",
+   "downloads": "35.6M+",
+   "downloadsCount": 35562293,
+   "downloadsSource": "GitHub releases"
+  },
+  "shotcut": {
+   "rating": 3.6,
+   "reviews": "125",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9plnffl3p6lr",
+   "downloads": "7.8M+",
+   "downloadsCount": 7833854,
+   "downloadsSource": "GitHub releases"
+  },
+  "sid-meiers-civilization-vi": {
+   "ratingPct": 85,
+   "reviews": "108.5K",
+   "reviewsCount": 108522,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/289070/"
+  },
+  "signal-desktop": {
+   "rating": 4.8,
+   "reviews": "68",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/search?query=Signal"
+  },
+  "simplenote": {
+   "rating": 4.3,
+   "reviews": "128",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nxqq40ldw3x"
+  },
+  "skyrim-special-edition": {
+   "ratingPct": 94,
+   "reviews": "134.7K",
+   "reviewsCount": 134652,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/489830/",
+   "downloads": "60M+",
+   "downloadsCount": 60000000,
+   "downloadsLabel": "copies sold (Skyrim, all editions)",
+   "downloadsSource": "Bethesda (2023)"
+  },
+  "slack": {
+   "rating": 4.2,
+   "reviews": "1K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9wzdncrdk3wp"
+  },
+  "smite": {
+   "ratingPct": 76,
+   "reviews": "68K",
+   "reviewsCount": 67970,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/386360/"
+  },
+  "smplayer": {
+   "rating": 4.7,
+   "reviews": "50",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9n80q5m0qxw6"
+  },
+  "snagit": {
+   "rating": 4.2,
+   "reviews": "23",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdnsf6txn2r6z"
+  },
+  "sons-of-the-forest": {
+   "ratingPct": 88,
+   "reviews": "120.1K",
+   "reviewsCount": 120115,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1326470/"
+  },
+  "speccy": {
+   "rating": 4,
+   "reviews": "54",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfft31d40mgfq"
+  },
+  "splitgate": {
+   "ratingPct": 91,
+   "reviews": "87.1K",
+   "reviewsCount": 87080,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/677620/"
+  },
+  "sponsorblock-extension": {
+   "rating": 4.5,
+   "reviews": "3.6K",
+   "source": "Chrome Web Store"
+  },
+  "spotify": {
+   "rating": 4.2,
+   "reviews": "35K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9ncbcszsjrsb",
+   "popularity": "700M+ monthly users",
+   "popularitySource": "Spotify (2025)"
+  },
+  "standard-notes": {
+   "downloads": "12.1M+",
+   "downloadsCount": 12085050,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/standardnotes/app"
+  },
+  "stardew-valley": {
+   "ratingPct": 98,
+   "reviews": "399.4K",
+   "reviewsCount": 399364,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/413150/",
+   "downloads": "50M",
+   "downloadsCount": 50000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "ConcernedApe (Feb 2026)"
+  },
+  "starfield": {
+   "ratingPct": 57,
+   "reviews": "86.4K",
+   "reviewsCount": 86435,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1716740/"
+  },
+  "steam": {
+   "popularity": "130M+ monthly users",
+   "popularitySource": "Valve (2024)",
+   "source": "Valve (2024)"
+  },
+  "stirling-pdf": {
+   "downloads": "3M+",
+   "downloadsCount": 3043316,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/Stirling-Tools/Stirling-PDF"
+  },
+  "street-fighter-6": {
+   "ratingPct": 83,
+   "reviews": "21.5K",
+   "reviewsCount": 21453,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1364780/"
+  },
+  "stylus-extension": {
+   "rating": 4.5,
+   "reviews": "1.3K",
+   "source": "Chrome Web Store"
+  },
+  "subnautica": {
+   "ratingPct": 96,
+   "reviews": "190.9K",
+   "reviewsCount": 190880,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/264710/"
+  },
+  "surfshark": {
+   "rating": 3.9,
+   "reviews": "321",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9kn848dqpdk9"
+  },
+  "syncthing": {
+   "downloads": "26.9M+",
+   "downloadsCount": 26866528,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/syncthing/syncthing"
+  },
+  "tampermonkey-extension": {
+   "rating": 4.8,
+   "reviews": "73.2K",
+   "source": "Chrome Web Store"
+  },
+  "team-fortress-2": {
+   "ratingPct": 90,
+   "reviews": "748.4K",
+   "reviewsCount": 748388,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/440/"
+  },
+  "teamspeak": {
+   "rating": 3.9,
+   "reviews": "56",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdcj80kgnrvss"
+  },
+  "teamviewer": {
+   "rating": 3.5,
+   "reviews": "364",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdm17hk323c4x"
+  },
+  "tekken-8": {
+   "ratingPct": 59,
+   "reviews": "28.1K",
+   "reviewsCount": 28137,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1778820/"
+  },
+  "telegram-desktop": {
+   "rating": 4.5,
+   "reviews": "14K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nztwsqntd0s",
+   "popularity": "1B+ monthly users",
+   "popularitySource": "Telegram (Mar 2025)"
+  },
+  "terraria": {
+   "ratingPct": 97,
+   "reviews": "607.5K",
+   "reviewsCount": 607516,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/105600/",
+   "downloads": "70M",
+   "downloadsCount": 70000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "Re-Logic (May 2026)"
+  },
+  "the-crew-motorfest": {
+   "ratingPct": 78,
+   "reviews": "11.1K",
+   "reviewsCount": 11079,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2698940/"
+  },
+  "the-first-descendant": {
+   "ratingPct": 63,
+   "reviews": "51.5K",
+   "reviewsCount": 51470,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2074920/"
+  },
+  "the-forest": {
+   "ratingPct": 95,
+   "reviews": "178.8K",
+   "reviewsCount": 178806,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/242760/"
+  },
+  "the-last-of-us-part-i": {
+   "ratingPct": 85,
+   "reviews": "30.5K",
+   "reviewsCount": 30503,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1888930/"
+  },
+  "the-sims-4": {
+   "ratingPct": 86,
+   "reviews": "108.9K",
+   "reviewsCount": 108863,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1222670/"
+  },
+  "the-witcher-3-wild-hunt": {
+   "ratingPct": 96,
+   "reviews": "254.5K",
+   "reviewsCount": 254548,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/292030/",
+   "downloads": "65M+",
+   "downloadsCount": 65000000,
+   "downloadsLabel": "copies sold",
+   "downloadsSource": "CD PROJEKT RED (2026)"
+  },
+  "total-war-warhammer-iii": {
+   "ratingPct": 72,
+   "reviews": "59K",
+   "reviewsCount": 58972,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1142710/"
+  },
+  "transmission": {
+   "downloads": "12.7M+",
+   "downloadsCount": 12663509,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/transmission/transmission"
+  },
+  "treesize-free": {
+   "rating": 4.7,
+   "reviews": "158",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9m26rsclnt88"
+  },
+  "trend-micro-maximum-security": {
+   "rating": 4.2,
+   "reviews": "36",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpddzt40fn9rht"
+  },
+  "ubisoft-connect": {
+   "rating": 2.4,
+   "reviews": "3K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdp2qw12dfsfk"
+  },
+  "undertale": {
+   "ratingPct": 96,
+   "reviews": "154.8K",
+   "reviewsCount": 154795,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/391540/"
+  },
+  "unturned": {
+   "ratingPct": 90,
+   "reviews": "221.5K",
+   "reviewsCount": 221487,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/304930/"
+  },
+  "valheim": {
+   "ratingPct": 94,
+   "reviews": "277.4K",
+   "reviewsCount": 277356,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/892970/"
+  },
+  "valorant": {
+   "popularity": "28M+ monthly players",
+   "popularitySource": "Riot Games (reported)",
+   "source": "Riot Games (reported)"
+  },
+  "vampire-survivors": {
+   "ratingPct": 98,
+   "reviews": "129.4K",
+   "reviewsCount": 129412,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/1794680/"
+  },
+  "vegas-pro": {
+   "rating": 4.9,
+   "reviews": "21",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfmmbd29xgd5b"
+  },
+  "ventoy": {
+   "downloads": "17.5M+",
+   "downloadsCount": 17547757,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/ventoy/Ventoy"
+  },
+  "veracrypt": {
+   "downloads": "2.7M+",
+   "downloadsCount": 2735082,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/veracrypt/VeraCrypt"
+  },
+  "viber-desktop": {
+   "rating": 4.1,
+   "reviews": "421",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfm5p5kdwf0jp"
+  },
+  "vidcutter": {
+   "downloads": "696.9K+",
+   "downloadsCount": 696880,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/ozmartian/vidcutter"
+  },
+  "video-speed-controller-extension": {
+   "rating": 4.1,
+   "reviews": "4.5K",
+   "source": "Chrome Web Store"
+  },
+  "virtualdj": {
+   "rating": 4.7,
+   "reviews": "669",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdc1lx9vnw7z7"
+  },
+  "visual-studio-code": {
+   "rating": 3.2,
+   "reviews": "10K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp9khm4bk9fz7q"
+  },
+  "visual-studio-community": {
+   "rating": 3.4,
+   "reviews": "470",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdcfjdklzjlp8"
+  },
+  "vivaldi": {
+   "rating": 3.8,
+   "reviews": "188",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp99gvqdx7jpr4"
+  },
+  "vlc-media-player": {
+   "rating": 4.7,
+   "reviews": "4K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpdm1zw6815mqm"
+  },
+  "vscodium": {
+   "downloads": "58.4M+",
+   "downloadsCount": 58394257,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/VSCodium/vscodium"
+  },
+  "war-thunder": {
+   "ratingPct": 72,
+   "reviews": "335.4K",
+   "reviewsCount": 335440,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/236390/"
+  },
+  "warface": {
+   "ratingPct": 61,
+   "reviews": "29.2K",
+   "reviewsCount": 29231,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/291480/"
+  },
+  "warframe": {
+   "ratingPct": 91,
+   "reviews": "306.5K",
+   "reviewsCount": 306490,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/230410/"
+  },
+  "webtorrent-desktop": {
+   "downloads": "18.1M+",
+   "downloadsCount": 18109118,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/webtorrent/webtorrent-desktop"
+  },
+  "windirstat": {
+   "rating": 4.9,
+   "reviews": "38",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9ph1gl95p3wf",
+   "downloads": "17.9M+",
+   "downloadsCount": 17877243,
+   "downloadsSource": "GitHub releases"
+  },
+  "windscribe": {
+   "rating": 4.9,
+   "reviews": "8",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfcngm8sgzzxm"
+  },
+  "winmerge": {
+   "downloads": "17.2M+",
+   "downloadsCount": 17155188,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/WinMerge/winmerge"
+  },
+  "winrar": {
+   "popularity": "500M+ users",
+   "popularitySource": "RARLAB",
+   "source": "RARLAB"
+  },
+  "winscp": {
+   "rating": 4.9,
+   "reviews": "98",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9p0pq8b65n8x"
+  },
+  "wondershare-filmora": {
+   "rating": 4.4,
+   "reviews": "3K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp8jnpkgtv6nrl"
+  },
+  "wondershare-pdfelement": {
+   "rating": 3.8,
+   "reviews": "100",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xpfp0g0v147h6d"
+  },
+  "wps-office": {
+   "rating": 4.2,
+   "reviews": "6K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9nsgm705mqwc"
+  },
+  "wwe-2k25": {
+   "ratingPct": 71,
+   "reviews": "2.8K",
+   "reviewsCount": 2815,
+   "source": "Steam",
+   "sourceUrl": "https://store.steampowered.com/app/2878960/"
+  },
+  "xampp": {
+   "downloads": "189.8M+",
+   "downloadsCount": 189763473,
+   "downloadsSource": "SourceForge (all-time)",
+   "source": "SourceForge",
+   "sourceUrl": "https://sourceforge.net/projects/xampp/"
+  },
+  "xbox-app": {
+   "rating": 4.3,
+   "reviews": "774K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9mv0b5hzvk9z"
+  },
+  "xodo": {
+   "rating": 4.1,
+   "reviews": "3K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9wzdncrdjxp4"
+  },
+  "xtreme-download-manager": {
+   "rating": 4.4,
+   "reviews": "158",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/9n5jjzw4qzbr",
+   "downloads": "5.6M+",
+   "downloadsCount": 5645373,
+   "downloadsSource": "GitHub releases"
+  },
+  "zen-browser": {
+   "downloads": "26.2M+",
+   "downloadsCount": 26233436,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/zen-browser/desktop"
+  },
+  "zettlr": {
+   "downloads": "3.2M+",
+   "downloadsCount": 3184016,
+   "downloadsSource": "GitHub releases",
+   "source": "GitHub",
+   "sourceUrl": "https://github.com/Zettlr/Zettlr"
+  },
+  "zoom": {
+   "rating": 4,
+   "reviews": "4K",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp99j3kp4xz4vv"
+  },
+  "zoom-player": {
+   "rating": 4.5,
+   "reviews": "24",
+   "source": "Microsoft Store",
+   "sourceUrl": "https://apps.microsoft.com/detail/xp88x30wj519gr"
+  }
+ }
+}

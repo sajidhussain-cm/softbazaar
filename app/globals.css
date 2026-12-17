@@ -150,6 +150,29 @@ img { max-width: 100%; }
 }
 .hero h1 .tang { color: var(--tang); }
 .hero-sub { font-size: 17.5px; line-height: 1.55; color: var(--ink-soft); max-width: 640px; margin: 0 auto 28px; }
+/* Mobile hero collapse (owner order, 2026-12-17): the homepage hero
+   paragraph shows two lines plus a Read more toggle on small
+   screens so the search bar and Software/Games switch sit higher.
+   Desktop keeps the full paragraph and never sees the toggle. */
+.hero-sub-toggle { display: none; }
+@media (max-width: 640px) {
+  .hero-sub-wrap { margin: 0 auto 20px; max-width: 640px; }
+  .hero-sub-wrap .hero-sub {
+    margin: 0 auto 6px; font-size: 15.5px;
+    display: -webkit-box; -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+  }
+  .hero-sub-wrap .hero-sub.hero-sub-open {
+    display: block; -webkit-line-clamp: unset; line-clamp: unset; overflow: visible;
+  }
+  .hero-sub-toggle {
+    display: inline-block; background: none; border: none; cursor: pointer;
+    font: inherit; font-size: 14px; font-weight: 700;
+    color: var(--tang-deep); padding: 4px 8px; text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .hero-sub-toggle:focus-visible { outline: 3px solid var(--tang); outline-offset: 2px; }
+}
 .hero-search { margin-bottom: 24px; text-align: left; }
 .hero-search .search-box { padding: 5px 5px 5px 19px; }
 .hero-search .search-box button { padding: 11px 24px; font-size: 15px; }
@@ -916,3 +939,32 @@ body:has(> main .promise) > .site-footer { margin-top: 0; }
 }
 
 .card-top { padding-right: 38px; }
+
+/* ── Compact mobile grid (owner order, 2026-12-17) ──────────────────
+   Phones get a true two-column shelf everywhere .grid is used
+   (homepage, /all, categories, search, wishlist, related): the old
+   minmax(160px) rule collapsed to ONE full-width card on 360px
+   phones. Cards shrink with it — smaller icon, tighter padding and
+   type — Play Store style, while rating/downloads/size stay legible.
+   Desktop is untouched. */
+@media (max-width: 640px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .card { padding: 12px; gap: 9px; border-radius: 16px; }
+  .card-top { gap: 8px; padding-right: 30px; }
+  .card .tile { width: 44px; height: 44px; font-size: 16px; border-radius: 12px; }
+  .card-name { font-size: 15px; line-height: 1.22; }
+  .card-sub { font-size: 11px; margin-top: 2px; }
+  .card-tag { font-size: 12.5px; line-height: 1.4; margin-top: 3px; }
+  .card-bottom { gap: 8px; }
+  .card-stats { font-size: 12px; gap: 3px 6px; }
+  .card-meta-row { gap: 6px; }
+  .badge { font-size: 10px; padding: 3px 7px; }
+  .card-price { font-size: 12px; }
+  .card-bottom .dl-btn { padding: 8px 10px; font-size: 13px; }
+  .wish-btn { top: 8px; right: 8px; width: 30px; height: 30px; }
+  .pick { width: 172px; padding: 13px; gap: 9px; }
+  .pick-name { font-size: 15px; }
+  .pick-tag { font-size: 12.5px; }
+  .pick .tile.md { width: 46px; height: 46px; font-size: 17px; }
+  .shelf-head { margin-bottom: 12px; }
+}

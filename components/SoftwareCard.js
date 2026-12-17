@@ -152,7 +152,22 @@ export function formatDownloads(n) {
 
 export function EntryStats({ entry, className = "card-stats" }) {
   const bits = [];
-  if (entry.storeRating)
+  const pub = entry.publicStats || null;
+  if (pub?.rating)
+    bits.push(
+      <span key="rating" className="stat-rating" title={`Rating on ${pub.source}`}>
+        <span aria-hidden="true">★</span> {Number(pub.rating).toFixed(1)}
+        {pub.reviews ? <span className="stat-dim"> ({pub.reviews})</span> : null}
+      </span>
+    );
+  else if (pub?.ratingPct)
+    bits.push(
+      <span key="rating" className="stat-rating" title={`Positive reviews on ${pub.source}`}>
+        <span aria-hidden="true">★</span> {pub.ratingPct}% positive
+        {pub.reviews ? <span className="stat-dim"> ({pub.reviews})</span> : null}
+      </span>
+    );
+  else if (entry.storeRating)
     bits.push(
       <span key="rating" className="stat-rating" title="Rating on Google Play">
         <span aria-hidden="true">★</span> {Number(entry.storeRating).toFixed(1)}
@@ -168,7 +183,19 @@ export function EntryStats({ entry, className = "card-stats" }) {
         <span className="stat-dim"> ({entry.ratingCount})</span>
       </span>
     );
-  if (entry.storeDownloads)
+  if (pub?.downloads)
+    bits.push(
+      <span key="downloads" title={pub.downloadsSource || pub.source}>
+        {pub.downloads} {pub.downloadsLabel || "downloads"}
+      </span>
+    );
+  else if (pub?.popularity)
+    bits.push(
+      <span key="downloads" title={pub.popularitySource || pub.source}>
+        {pub.popularity}
+      </span>
+    );
+  else if (entry.storeDownloads)
     bits.push(
       <span key="downloads" title="Downloads on Google Play">
         {entry.storeDownloads} downloads

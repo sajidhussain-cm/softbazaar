@@ -262,6 +262,46 @@ export default async function SoftwarePage({ params }) {
                 <dd>{entry.storeDownloads}</dd>
               </div>
             ) : null}
+            {entry.publicStats?.rating || entry.publicStats?.ratingPct ? (
+              <div>
+                <dt>{entry.publicStats.source} rating</dt>
+                <dd>
+                  {entry.publicStats.rating
+                    ? `★ ${Number(entry.publicStats.rating).toFixed(1)}`
+                    : `${entry.publicStats.ratingPct}% positive`}
+                  {entry.publicStats.reviews
+                    ? ` · ${entry.publicStats.reviews} reviews`
+                    : ""}
+                  <span className="price-note"> — checked Dec 2026</span>
+                </dd>
+              </div>
+            ) : null}
+            {entry.publicStats?.downloads ? (
+              <div>
+                <dt>
+                  {entry.publicStats.downloadsLabel
+                    ? entry.publicStats.downloadsLabel.replace(/^./, (c) => c.toUpperCase())
+                    : "Downloads"}
+                </dt>
+                <dd>
+                  {entry.publicStats.downloads}
+                  <span className="price-note">
+                    {" "}— {entry.publicStats.downloadsSource || entry.publicStats.source}
+                  </span>
+                </dd>
+              </div>
+            ) : null}
+            {entry.publicStats?.popularity ? (
+              <div>
+                <dt>Popularity</dt>
+                <dd>
+                  {entry.publicStats.popularity}
+                  <span className="price-note">
+                    {" "}— {entry.publicStats.popularitySource || entry.publicStats.source}
+                  </span>
+                </dd>
+              </div>
+            ) : null}
             {entry.ratingCount > 0 ? (
               <div>
                 <dt>Visitor rating</dt>
