@@ -24,6 +24,9 @@ export async function generateMetadata() {
   const s = await getSettings();
   return {
     metadataBase: new URL(SITE_URL),
+    verification: {
+      google: "wjDg6l0_hOEXMZTgUWXMk5WvbMuEhHuuexEKktB4h-M",
+    },
     manifest: "/manifest.webmanifest",
     appleWebApp: {
       capable: true,
