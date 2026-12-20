@@ -1,0 +1,24 @@
+# SoftBazaar
+
+> SoftBazaar is a software store for Windows, Mac, Linux and Android: the best free software and apps — open source, freeware and official free versions — alongside the big paid names, plus browser extensions, every title clearly labelled, and every download comes directly from the developer's own servers. No bundles, no installers, no tricks.
+
+SoftBazaar never hosts, repackages or bundles files, and never offers cracked, patched or "unlocked" versions of paid software. Every download or listing button points to the developer's own servers or the title's official store page (for example Google Play, Steam or Epic), so visitors always get the latest official version. Free titles are open source, freeware, or the official free version; paid titles are labelled Paid in plain sight, with a free trial noted only where the maker offers one.
+
+## Main sections
+
+- [PC software](https://softbazaar.vercel.app/): the PC software storefront, shelved by category.
+- [All software](https://softbazaar.vercel.app/all): the full catalogue in one place, filterable by licence, platform and category.
+- [Android apps](https://softbazaar.vercel.app/android): Android apps from their official listings, including open-source picks from F-Droid.
+- [PC games](https://softbazaar.vercel.app/games): famous PC games, each linked to its official store page. SoftBazaar never hosts game files.
+- [Android games](https://softbazaar.vercel.app/android/games): Android games linked to their official Google Play listings. SoftBazaar never hosts APKs.
+- [Browser extensions](https://softbazaar.vercel.app/category/browser-extensions): extensions from their official store pages.
+- [Free deals](https://softbazaar.vercel.app/deals): paid games that are free to keep right now on the official stores, with end dates.
+- [Free games](https://softbazaar.vercel.app/free-games): the official giveaway hubs — Epic, Steam and GOG.
+- [Guides](https://softbazaar.vercel.app/guides): honest shortlists of the best free software for a job.
+- [Comparisons](https://softbazaar.vercel.app/compare): head-to-head comparisons between real titles on the shelves.
+
+## About
+
+- [About SoftBazaar](https://softbazaar.vercel.app/about): what SoftBazaar is, what earns a place on its shelves, and how downloads work.
+- [Contact](https://softbazaar.vercel.app/contact): suggest a title, report a broken link, or ask a question.
+- [Sitemap](https://softbazaar.vercel.app/sitemap.xml): every indexable page on the site.

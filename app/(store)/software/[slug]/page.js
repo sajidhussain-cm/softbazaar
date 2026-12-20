@@ -105,8 +105,12 @@ export default async function SoftwarePage({ params }) {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: entry.name,
+    description: entry.description,
+    url: pageUrl,
     applicationCategory: game ? "Game" : cat ? cat.name : undefined,
     operatingSystem: entry.platforms.join(", "),
+    author: { "@type": "Organization", name: entry.developer },
+    ...(entry.version ? { softwareVersion: entry.version } : {}),
     ...(reviews.length
       ? {
           aggregateRating: {
@@ -117,12 +121,52 @@ export default async function SoftwarePage({ params }) {
         }
       : {}),
   };
+  // Breadcrumb structured data mirroring the visible crumb trail above
+  // the title (SEO/GEO pass, 2026-12-20) — same shelves, same order.
+  const crumbTrail = game
+    ? [
+        { name: pcGame ? "PC games" : "Android games", path: pcGame ? "/games" : "/android/games" },
+        ...(gameCat
+          ? [{ name: gameCat.name, path: pcGame ? `/games/category/${gameCat.slug}` : `/android/games/category/${gameCat.slug}` }]
+          : []),
+      ]
+    : android
+      ? [
+          { name: "Android apps", path: "/android" },
+          ...(androidCat ? [{ name: androidCat.name, path: `/android/category/${androidCat.slug}` }] : []),
+        ]
+      : [
+          { name: "Home", path: "/" },
+          ...(cat ? [{ name: cat.name, path: `/category/${cat.slug}` }] : []),
+        ];
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      ...crumbTrail.map((c, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: c.name,
+        item: `${SITE_URL}${c.path === "/" ? "" : c.path}`,
+      })),
+      {
+        "@type": "ListItem",
+        position: crumbTrail.length + 1,
+        name: entry.name,
+        item: pageUrl,
+      },
+    ],
+  };
 
   return (
     <div className="wrap">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
       />
       <p className="crumb">
         {game ? (

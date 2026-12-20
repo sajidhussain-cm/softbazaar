@@ -55,10 +55,50 @@ export async function generateMetadata() {
 // Root shell only: fonts + base styles. The storefront chrome lives in
 // app/(store)/layout.js and the admin console in app/admin/layout.js, so
 // neither inherits the other's furniture.
-export default function RootLayout({ children }) {
+export default async function RootLayout({ children }) {
+  const s = await getSettings();
+  // Site-wide structured data (SEO/GEO pass, 2026-12-20): who runs the
+  // store and what the site is, so search engines and AI answers can
+  // attribute the catalogue correctly. Facts only — the same name,
+  // description and contact the pages themselves show.
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
+        name: s.siteName,
+        url: SITE_URL,
+        logo: `${SITE_URL}/brand-mark.png`,
+        description: s.description,
+        email: s.contactEmail,
+        founder: { "@type": "Person", name: "Sajid Hussain" },
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        name: s.siteName,
+        url: SITE_URL,
+        description: s.description,
+        publisher: { "@id": `${SITE_URL}/#organization` },
+        potentialAction: {
+          "@type": "SearchAction",
+          target: {
+            "@type": "EntryPoint",
+            urlTemplate: `${SITE_URL}/search?q={search_term_string}`,
+          },
+          "query-input": "required name=search_term_string",
+        },
+      },
+    ],
+  };
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         {children}
         <SwRegister />
       </body>
