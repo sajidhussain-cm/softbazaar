@@ -12,11 +12,11 @@ Verifies the 2026-12-04 catalog expansion + /deals order:
 - /get/ 302s to the official vendor for 2 new PC software titles and
   2 new Android apps.
 - 0px overflow at 1280 + 390 on home, /deals, /all, /android.
-Refresh 2026-12-20: the Epic giveaway "1000xRESIST" expired
-20 Dec 21:00 PKT and was removed — /deals must NOT show it.
-Live offers: Epic Holiday Sale mystery card Graveyard Keeper
-(until 21 Dec 21:00 PKT) and the GOG Winter Sale giveaway
-Circle Empires (until 21 Dec 19:00 PKT).
+Refresh 2026-12-21: Graveyard Keeper (Epic, expired 21 Dec
+21:00 PKT) and Circle Empires (GOG, expired 21 Dec 19:00 PKT,
+no replacement giveaway) were removed — /deals must NOT show
+either. Live offer: Epic Holiday Sale mystery card Demonic
+Mahjong (until 22 Dec 21:00 PKT).
 Run with the Vibe Builder venv python."""
 import json
 import os
@@ -61,26 +61,25 @@ with sync_playwright() as pw:
     resp = page.goto(BASE + "/deals", wait_until="networkidle")
     check("/deals returns 200", resp.status == 200, str(resp.status))
     body = page.content()
-    check("/deals shows the Epic deal (Graveyard Keeper)",
-          "Graveyard Keeper" in body and "Epic Games Store" in body)
-    check("/deals shows the GOG deal (Circle Empires)",
-          "Circle Empires" in body and "GOG" in body)
-    check("/deals does NOT show the expired Epic deals (1000xRESIST / PlateUp! / My Time at Sandrock / Skull and Bones)",
-          "1000xRESIST" not in body and "PlateUp!" not in body and "My Time at Sandrock" not in body and "Skull and Bones" not in body
+    check("/deals shows the Epic deal (Demonic Mahjong)",
+          "Demonic Mahjong" in body and "Epic Games Store" in body)
+    check("/deals does NOT show the expired deals (Graveyard Keeper / Circle Empires / 1000xRESIST / PlateUp!)",
+          "Graveyard Keeper" not in body and "Circle Empires" not in body
+          and "1000xRESIST" not in body and "PlateUp!" not in body and "My Time at Sandrock" not in body and "Skull and Bones" not in body
           and "Strange Antiquities" not in body and "Overclocked" not in body)
     check("/deals shows struck normal prices and Free now",
-          "$19.99" in body and "$8.99" in body and "Free now" in body
-          and "$39.99" not in body)
+          "$16.99" in body and "Free now" in body
+          and "$19.99" not in body and "$8.99" not in body and "$39.99" not in body)
     check("/deals shows the live end dates only",
-          "21 December 2026" in body and "9:00 pm Pakistan time" in body
-          and "7:00 pm Pakistan time" in body
-          and "20 December 2026, 9:00 pm" not in body
-          and "Offers verified live on 20 December 2026" in body)
+          "22 December 2026" in body and "9:00 pm Pakistan time" in body
+          and "21 December 2026, 9:00 pm" not in body
+          and "7:00 pm Pakistan time" not in body
+          and "Offers verified live on 21 December 2026" in body)
     check("/deals carries the honesty line",
           "expired deals are removed" in body and "checked and updated regularly" in body)
-    check("/deals cards link to the official stores (Epic + GOG)",
+    check("/deals cards link to the official store (Epic; no GOG card, giveaway ended with no replacement)",
           page.locator("a[href^='https://store.epicgames.com']").count() >= 1 and
-          page.locator("a[href^='https://www.gog.com']").count() >= 1)
+          page.locator("a[href^='https://www.gog.com']").count() == 0)
 
     # ── Nav + homepage strip ────────────────────────────────────────
     check("header nav links Free Deals",
@@ -88,9 +87,9 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     check("homepage carries the deals strip",
           page.locator(".deals-strip").count() == 1 and
-          "Graveyard Keeper" in page.locator(".deals-strip").inner_text() and
-          "21 December 2026" in page.locator(".deals-strip").inner_text() and
-          "1000xRESIST" not in page.locator(".deals-strip").inner_text())
+          "Demonic Mahjong" in page.locator(".deals-strip").inner_text() and
+          "22 December 2026" in page.locator(".deals-strip").inner_text() and
+          "Graveyard Keeper" not in page.locator(".deals-strip").inner_text())
 
     # ── Quadrant counts from the shipped catalog ────────────────────
     check("PC software quadrant is full (>= 340 titles)", len(PC_SOFTWARE) >= 340,

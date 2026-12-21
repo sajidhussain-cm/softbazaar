@@ -62,7 +62,7 @@ export default function DealsPage() {
         <p>
           Epic&apos;s Holiday Sale mystery games are running now, one
           a day: the next slot is another mystery game, unlocking on
-          Monday 21 December at 9:00 pm Pakistan time and free for
+          Tuesday 22 December at 9:00 pm Pakistan time and free for
           just 24 hours, worth a look on the day. The standing free shelves
           never close:{" "}
           <Link href="/free-games">the free-games hubs page</Link>{" "}
