@@ -3,6 +3,7 @@ import { Archivo, Inter } from "next/font/google";
 import "./globals.css";
 import { getSettings } from "../lib/settings";
 import { SITE_URL } from "../lib/site";
+import { jsonLdScript } from "../lib/json-ld";
 import SwRegister from "../components/SwRegister";
 
 const display = Archivo({
@@ -100,7 +101,7 @@ export default async function RootLayout({ children }) {
       <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }}
         />
         {children}
         <SwRegister />

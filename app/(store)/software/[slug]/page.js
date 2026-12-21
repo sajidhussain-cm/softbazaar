@@ -24,6 +24,7 @@ import { getApprovedReviews } from "../../../../lib/store";
 import { rivalsFor } from "../../../../lib/rivals";
 import { SITE_URL, socialMeta } from "../../../../lib/site";
 import { DEALS } from "../../../../lib/deals";
+import { jsonLdScript } from "../../../../lib/json-ld";
 
 export async function generateMetadata({ params }) {
   const entry = await getSoftwareBySlug(params.slug);
@@ -162,11 +163,11 @@ export default async function SoftwarePage({ params }) {
     <div className="wrap">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(breadcrumbLd) }}
       />
       <p className="crumb">
         {game ? (
