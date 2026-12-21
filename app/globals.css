@@ -37,7 +37,7 @@ body {
      top melting into pure white by ~900px, then white for the rest of
      the page however long it runs — the gradient's final stop simply
      extends, so long pages never band or repeat. */
-  background: linear-gradient(180deg, #dceeff 0, #edf5fd 380px, #ffffff 900px);
+  background: linear-gradient(180deg, #e8f3fd 0, #f3f8fd 380px, #ffffff 900px);
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 15.5px;
@@ -138,7 +138,7 @@ img { max-width: 100%; }
 
 /* ── Hero ─────────────────────────────────────── */
 .hero { position: relative; }
-.hero-inner { text-align: center; padding-top: 56px; }
+.hero-inner { text-align: center; padding-top: 64px; }
 .hero-eyebrow {
   font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
   color: var(--tang-deep); margin: 0 0 16px;
@@ -154,7 +154,7 @@ img { max-width: 100%; }
   max-width: 860px;
 }
 .hero h1 .tang { color: var(--tang); }
-.hero-sub { font-size: 17.5px; line-height: 1.55; color: var(--ink-soft); max-width: 640px; margin: 0 auto 28px; }
+.hero-sub { font-size: 17.5px; line-height: 1.6; color: var(--ink-soft); max-width: 600px; margin: 0 auto 30px; }
 /* Mobile hero collapse (owner order, 2026-12-17): the homepage hero
    paragraph shows two lines plus a Read more toggle on small
    screens so the search bar and Software/Games switch sit higher.
@@ -178,7 +178,9 @@ img { max-width: 100%; }
   }
   .hero-sub-toggle:focus-visible { outline: 3px solid var(--tang); outline-offset: 2px; }
 }
-.hero-search { margin-bottom: 24px; text-align: left; }
+.hero-search { margin: 0 auto 18px; text-align: left; max-width: 720px; }
+.hero-trust { list-style: none; display: flex; justify-content: center; gap: 10px 28px; flex-wrap: wrap; margin: 0 auto 22px; padding: 0; font-size: 13.5px; font-weight: 600; color: var(--ink-soft); }
+.hero-trust li::before { content: "\2713"; color: var(--tang-deep); font-weight: 800; margin-right: 7px; }
 .hero-search .search-box { padding: 5px 5px 5px 19px; }
 .hero-search .search-box button { padding: 11px 24px; font-size: 15px; }
 .hero-search .search-box input { font-size: 15.5px; }
@@ -334,7 +336,7 @@ img { max-width: 100%; }
 .tile.lg { width: 120px; height: 120px; font-size: 44px; }
 
 /* ── Shelves & cards ──────────────────────────── */
-.shelf { padding: 38px 0 4px; }
+.shelf { padding: 46px 0 6px; }
 /* Anchor targets land below the sticky chip rail, never under it
    (retest #21: the offset is the rail's measured height, ~59px, plus
    breathing room, and it now covers every anchored element in main,
@@ -396,9 +398,9 @@ main [id] { scroll-margin-top: 84px; }
    badge keeps the base .badge ground and shape; no fill, no border. */
 .badge.freetext { color: var(--good); }
 .badge.paid { background: var(--ink); color: #fff; }
-.badge.game { background: rgba(124, 58, 237, .13); color: #6d28d9; }
+.badge.game { background: var(--paper-deep); color: var(--ink-soft); }
 .badge.trial { background: var(--card); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
-.badge.plat { background: #dceeff; color: #0b4f86; }
+.badge.plat { background: var(--paper-deep); color: var(--ink-soft); }
 /* The NEW pill (owner-approved preview, 2026-12-04): a compact
    tangerine pill for titles in the newly-added set, with a slow
    shine sweep across it. Transform-only animation; stilled under

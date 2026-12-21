@@ -242,17 +242,15 @@ export default async function HomePage() {
         <HeroVideo />
         <div className="wrap hero-inner">
           <PlatformSwitch active="pc" />
-          <p className="hero-eyebrow">The software store for PC</p>
+          <p className="hero-eyebrow">{all.length} titles · Official developer links only</p>
           <h1>
             Software for your PC.<br />
             <span className="tang">Straight from the developer.</span>
           </h1>
           <HeroSub>
-            The best free software — open source, freeware and official free
-            versions — shelved next to the big paid names, every title
-            clearly labelled. Every download comes directly from the
-            developer&apos;s own servers. No bundles, no repacked
-            installers, no tricks.
+            For PC users who want clean downloads: free and paid software,
+            clearly labelled, with every file coming from the
+            developer&apos;s own servers — no bundles, no repacked installers.
           </HeroSub>
           <div className="hero-search">
             <SearchBox />
@@ -260,6 +258,11 @@ export default async function HomePage() {
           {/* The type switch sits directly under the search bar, in the
               spot the counts line used to occupy (owner, 2026-12-04:
               the counts line goes, the switch moves down here). */}
+          <ul className="hero-trust">
+            <li>{all.length} titles in the directory</li>
+            <li>Official links only — nothing hosted here</li>
+            <li>Free and paid, labelled in plain sight</li>
+          </ul>
           <div><TypeSwitch active="software" softwareHref="/" gamesHref="/games" /></div>
         </div>
 
