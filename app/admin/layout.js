@@ -2,7 +2,7 @@ import { headers } from "next/headers";
 import Link from "next/link";
 import "./admin.css";
 import LogoutButton from "../../components/admin/LogoutButton";
-import { isDefaultPasswordInUse } from "../../lib/admin-auth";
+import { isAdminPasswordConfigured } from "../../lib/admin-auth";
 import { getSettings } from "../../lib/settings";
 
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
@@ -41,11 +41,10 @@ export default async function AdminLayout({ children }) {
         </div>
       </aside>
       <div className="admin-main">
-        {isDefaultPasswordInUse() ? (
+        {!isAdminPasswordConfigured() ? (
           <div className="warn">
-            The panel is using the default password (<code>softbazaar-admin</code>).
-            Set the <code>ADMIN_PASSWORD</code> environment variable in the
-            hosting dashboard to your own before sharing this site publicly.
+            Admin login is disabled because <code>ADMIN_PASSWORD</code> is not
+            set. Set it in the hosting dashboard and redeploy to sign in.
           </div>
         ) : null}
         {children}
