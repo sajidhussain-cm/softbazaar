@@ -18,8 +18,8 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const cat = androidGameCategoryBySlug(params.slug);
   if (!cat) return {};
-  const title = `${cat.name} — Android games`;
-  const description = `Get ${cat.name.toLowerCase()} games for Android from their official Google Play listings — free and paid titles, honestly labelled. ${cat.blurb}`;
+  const title = `${cat.name}: Android games`;
+  const description = `Get ${cat.name.toLowerCase()} games for Android from their official Google Play listings, free and paid titles, honestly labelled. ${cat.blurb}`;
   return {
     title,
     description,
@@ -49,7 +49,7 @@ export default async function AndroidGameCategoryPage({ params }) {
           <CatalogBrowser entries={entries} pageSize={60} />
         ) : (
           <p className="empty">
-            <strong>No games on this shelf yet.</strong> We are stocking it —
+            <strong>No games on this shelf yet.</strong> We are stocking it,
             every game has to earn its place with an official Google Play
             listing before it appears on {SITE_NAME}.
           </p>
@@ -58,8 +58,8 @@ export default async function AndroidGameCategoryPage({ params }) {
       <OnwardBand
         cards={[
           { href: "/free-games", kicker: "Free to keep", title: "Free games", blurb: "Where the genuinely free games live: Epic's weekly giveaway, Steam's free-to-play shelves and GOG's free corner." },
-          { href: "/deals", kicker: "Ending soon", title: "Free deals", blurb: "Paid games that are free to keep right now — each with its normal price and the moment the offer ends." },
-          { href: "/android", kicker: "Not just games", title: "Android apps", blurb: "The apps your phone deserves — famous names and open-source picks, each from its official listing." },
+          { href: "/deals", kicker: "Ending soon", title: "Free deals", blurb: "Paid games that are free to keep right now, each with its normal price and the moment the offer ends." },
+          { href: "/android", kicker: "Not just games", title: "Android apps", blurb: "The apps your phone deserves, famous names and open-source picks, each from its official listing." },
           { href: "/android/games", kicker: "Everything", title: "All Android games", blurb: "Every genre shelf in the Android games storefront, from battle royale to racing." },
         ]}
       />

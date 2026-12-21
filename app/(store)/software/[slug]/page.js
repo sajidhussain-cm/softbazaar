@@ -36,14 +36,14 @@ export async function generateMetadata({ params }) {
     entry.category === "android-apps" || entry.category === "browser-extensions";
   const title =
     paid && !game
-      ? `${entry.name} — official download`
+      ? `${entry.name}: official download`
       : storeApp || game
-        ? `${entry.name} — official listing`
-        : `${entry.name} — free download`;
+        ? `${entry.name}: official listing`
+        : `${entry.name}: free download`;
   const description = game
-    ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store page — SoftBazaar never hosts game files.`
+    ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store page, SoftBazaar never hosts game files.`
     : paid
-      ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page — paid software${trial ? ", free trial available" : ""}.`
+      ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page, paid software${trial ? ", free trial available" : ""}.`
       : storeApp
         ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
         : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`;
@@ -258,9 +258,9 @@ export default async function SoftwarePage({ params }) {
             <p className="paid-note">
               <strong>{`${entry.name} is ${game ? "a paid game" : "paid software"}.`}</strong>{" "}
               {entry.license === "Paid · Free Trial"
-                ? `${entry.developer} offers a free trial — this button takes you to ${entry.developer}'s official page, where the trial and the paid plans live.`
+                ? `${entry.developer} offers a free trial, this button takes you to ${entry.developer}'s official page, where the trial and the paid plans live.`
                 : game
-                  ? "This button takes you to the game's official store page, where the purchase happens — SoftBazaar never sells or hosts games itself."
+                  ? "This button takes you to the game's official store page, where the purchase happens, SoftBazaar never sells or hosts games itself."
                   : `This button takes you to ${entry.developer}'s official page, where the paid plans live.`}
             </p>
           ) : null}
@@ -297,7 +297,7 @@ export default async function SoftwarePage({ params }) {
                 <dd>
                   ★ {Number(entry.storeRating).toFixed(1)}
                   {entry.storeReviews ? ` · ${entry.storeReviews} reviews` : ""}
-                  <span className="price-note"> — checked Dec 2026</span>
+                  <span className="price-note">, checked Dec 2026</span>
                 </dd>
               </div>
             ) : null}
@@ -317,7 +317,7 @@ export default async function SoftwarePage({ params }) {
                   {entry.publicStats.reviews
                     ? ` · ${entry.publicStats.reviews} reviews`
                     : ""}
-                  <span className="price-note"> — checked Dec 2026</span>
+                  <span className="price-note">, checked Dec 2026</span>
                 </dd>
               </div>
             ) : null}
@@ -331,7 +331,7 @@ export default async function SoftwarePage({ params }) {
                 <dd>
                   {entry.publicStats.downloads}
                   <span className="price-note">
-                    {" "}— {entry.publicStats.downloadsSource || entry.publicStats.source}
+                    {" "}, {entry.publicStats.downloadsSource || entry.publicStats.source}
                   </span>
                 </dd>
               </div>
@@ -342,7 +342,7 @@ export default async function SoftwarePage({ params }) {
                 <dd>
                   {entry.publicStats.popularity}
                   <span className="price-note">
-                    {" "}— {entry.publicStats.popularitySource || entry.publicStats.source}
+                    {" "}, {entry.publicStats.popularitySource || entry.publicStats.source}
                   </span>
                 </dd>
               </div>
@@ -411,7 +411,7 @@ export default async function SoftwarePage({ params }) {
                     {entry.price}
                     <span className="price-note">
                       {" "}
-                      — checked Dec 2026 on{" "}
+                     , checked Dec 2026 on{" "}
                       {entry.priceUrl ? (
                         <a href={entry.priceUrl} target="_blank" rel="noopener">
                           {game ? "the official store page" : "the developer’s pricing page"}
@@ -426,7 +426,7 @@ export default async function SoftwarePage({ params }) {
                 ) : entry.license === "Paid" ? (
                   "Paid"
                 ) : entry.license === "Paid · Free Trial" ? (
-                  "Paid — free trial available"
+                  "Paid, free trial available"
                 ) : (
                   "Free"
                 )}
@@ -481,14 +481,14 @@ export default async function SoftwarePage({ params }) {
       ) : null}
 
       {/* The deals door (polish round, 2026-12-04): the same strip the
-          homepage carries, closing the detail page too — a reader who
+          homepage carries, closing the detail page too, a reader who
           came for one title leaves with the week's free-to-keep offers
           in view. Renders only while a verified deal is live. */}
       {DEALS.length ? (
         <Link className="deals-strip" href="/deals" style={{ marginTop: 36 }}>
           <span className="ds-kicker">Free deals</span>
           <span className="ds-title">
-            {DEALS[0].title} — normally {DEALS[0].normalPrice}, free now
+            {DEALS[0].title}, normally {DEALS[0].normalPrice}, free now
           </span>
           <span className="ds-ends">{DEALS[0].endsLabel}</span>
           {DEALS.length > 1 ? (

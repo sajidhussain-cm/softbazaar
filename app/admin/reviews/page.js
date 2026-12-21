@@ -9,7 +9,7 @@ export default async function AdminReviewsPage() {
       <h1>Reviews</h1>
       <p className="admin-sub">
         Visitor reviews of individual titles. Only approved reviews appear
-        on the store, with their star average — rejected ones stay hidden.
+        on the store, with their star average, rejected ones stay hidden.
       </p>
       <ReviewsQueue names={names} />
     </>

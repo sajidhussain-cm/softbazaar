@@ -43,8 +43,8 @@ export default async function SearchPage({ searchParams }) {
           {q
             ? results.length
               ? `${results.length} ${results.length === 1 ? "title matches" : "titles match"} your search.`
-              : "Nothing on the shelves matches that — try a shorter word, or browse the categories above."
-            : "Type a name or a job — “Firefox”, “photo editor”, “password”."}
+              : "Nothing on the shelves matches that, try a shorter word, or browse the categories above."
+            : "Type a name or a job, “Firefox”, “photo editor”, “password”."}
         </p>
       </div>
       <div style={{ maxWidth: 560, paddingTop: 18 }}>

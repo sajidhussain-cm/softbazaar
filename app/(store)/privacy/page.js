@@ -26,17 +26,29 @@ export default async function PrivacyPage() {
         <ul>
           <li><strong>Basic server logs</strong> (pages visited, browser type, approximate region) kept by our hosting provider for security and reliability, and deleted in the ordinary course of operations.</li>
           <li><strong>Emails you send us.</strong> If you write to us, we keep your message and address so we can reply. We never sell or share them.</li>
+          <li><strong>Newsletter signups.</strong> If you join the weekly letter, we store the email address you give us so the letter can be sent to you. It is never sold or shared.</li>
+          <li><strong>Forms and reviews.</strong> If you suggest a title, report a problem or review a title, we store what you type in that form. Reviews appear on the site only after the owner approves them.</li>
+          <li><strong>Download click counts.</strong> When a Download button is used, we count one click against that title. The count is a plain total per title, with no name or account attached to it.</li>
         </ul>
+        <p>
+          Your wishlist is kept only in your own browser on your device. It
+          is not sent to {settings.siteName} and there is no account behind it.
+        </p>
         <h2>Downloads</h2>
         <p>
           When you click a Download button you are taken to the software
           developer&apos;s own website or file servers. From that point, the
-          developer&apos;s privacy policy applies to your download —{" "}
-          {settings.siteName} does not see, store or handle the file.
+          developer&apos;s privacy policy applies to your download.{" "}
+          {settings.siteName} does not see, store or handle the file. Every
+          download link on this site points to the developer&apos;s or the
+          official store&apos;s own page. We do not host files, and we do not
+          link to pirated copies, cracks or file-sharing mirrors.
         </p>
         <h2>Cookies and advertising</h2>
         <p>
-          The store itself sets no tracking cookies. No advertising is
+          The store itself sets no tracking cookies for visitors. The only
+          cookie the site sets is a sign-in cookie for the owner&apos;s own
+          admin panel. No advertising is
           currently enabled on {settings.siteName}. If advertising is enabled
           in the future, this policy will be updated first, and advertising
           partners may use cookies to serve and measure ads as described at

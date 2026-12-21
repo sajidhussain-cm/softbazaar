@@ -44,9 +44,9 @@ export default function TrendingTape({ entries, siteName, label }) {
         <div className="tape-label">
           <span className="wall-title">
             <i className="dot" aria-hidden="true" />
-            Trending on {siteName}
+            Featured on {siteName}
           </span>
-          <span className="wall-note">Updated weekly</span>
+          <span className="wall-note">Picked by hand</span>
         </div>
       </div>
       <section className="tape-strip" aria-label={label}>

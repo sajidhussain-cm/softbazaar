@@ -201,7 +201,7 @@ export default function CatalogBrowser({
       ) : (
         <p className="empty">
           <strong>No titles match those filters.</strong> Loosen a filter
-          above — or browse the full shelves from the categories at the top.
+          above, or browse the full shelves from the categories at the top.
         </p>
       )}
       {filtered.length > shown ? (

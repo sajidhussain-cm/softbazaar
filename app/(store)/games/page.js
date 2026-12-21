@@ -11,11 +11,11 @@ import { getActiveSoftware } from "../../../lib/software";
 import { getSettings } from "../../../lib/settings";
 
 export const metadata = {
-  title: "PC games — the famous titles, from their official stores",
+  title: "PC games: the famous titles, from their official stores",
   description:
-    "The PC games everyone is looking for — Fortnite, GTA V, Minecraft, VALORANT, Counter-Strike 2 and more — each linked to its official store page on Steam, Epic, Riot or the publisher's own site. SoftBazaar never hosts game files.",
+    "The PC games everyone is looking for, Fortnite, GTA V, Minecraft, VALORANT, Counter-Strike 2 and more, each linked to its official store page on Steam, Epic, Riot or the publisher's own site. SoftBazaar never hosts game files.",
   alternates: { canonical: "/games" },
-  ...socialMeta("PC games — the famous titles, from their official stores | SoftBazaar", "The PC games everyone is looking for — Fortnite, GTA V, Minecraft, VALORANT, Counter-Strike 2 and more — each linked to its official store page on Steam, Epic, Riot or the publisher's own site. SoftBazaar never hosts game files.", "/games"),
+  ...socialMeta("PC games: the famous titles, from their official stores | SoftBazaar", "The PC games everyone is looking for, Fortnite, GTA V, Minecraft, VALORANT, Counter-Strike 2 and more, each linked to its official store page on Steam, Epic, Riot or the publisher's own site. SoftBazaar never hosts game files.", "/games"),
 };
 
 function Shelf({ title, entries, href, total }) {
@@ -59,11 +59,11 @@ export default async function PcGamesPage() {
           </h1>
           <p className="hero-sub">
             Fortnite, GTA V, Minecraft, VALORANT and the rest of the famous
-            names — every one linked to its official store page on Steam,
+            names, every one linked to its official store page on Steam,
             Epic, Riot or the publisher&apos;s own site. {settings.siteName}{" "}
             never hosts game files, so the download you get is the real,
             safe, up-to-date game. One honest warning: beware fake
-            &ldquo;GTA VI download&rdquo; sites — the PC version has not been
+            &ldquo;GTA VI download&rdquo; sites, the PC version has not been
             released; those files are malware.
           </p>
           <div className="hero-search">
@@ -99,7 +99,7 @@ export default async function PcGamesPage() {
           <Link className="guide-card" href="/android/games">
             <span className="guide-kicker">On your phone</span>
             <h2>Android games</h2>
-            <p>PUBG Mobile, Free Fire MAX, Roblox and more — official Google Play listings only.</p>
+            <p>PUBG Mobile, Free Fire MAX, Roblox and more, official Google Play listings only.</p>
           </Link>
           <Link className="guide-card" href="/free-games">
             <span className="guide-kicker">This week</span>

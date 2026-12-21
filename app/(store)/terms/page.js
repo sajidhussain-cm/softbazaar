@@ -35,11 +35,25 @@ export default async function TermsPage() {
           listing and re-check them regularly, but we cannot guarantee that
           third-party sites or files will never change.
         </p>
+        <h2>Official links only, no piracy</h2>
+        <p>
+          Every download and store link on {settings.siteName} points to the
+          software developer&apos;s own website or to an official store
+          listing, such as Google Play, Steam, Epic or the publisher&apos;s
+          own store. {settings.siteName} does not host software files and
+          does not offer, link to or help anyone find pirated copies, cracks,
+          key generators, licence bypasses or repacked installers. Paid
+          software stays paid: where a title costs money, the listing says so
+          and the purchase happens with the developer or the official store,
+          never here. If you find a link on this site that does not lead to
+          an official source, please report it through the contact page and
+          it will be checked and removed if it is wrong.
+        </p>
         <h2>Trademarks</h2>
         <p>
           All software names, product names and trademarks mentioned on this
           site belong to their respective owners. Their use here is purely
-          descriptive — to identify the software — and does not imply any
+          descriptive, to identify the software, and does not imply any
           affiliation with, or endorsement by, the trademark owners.
         </p>
         <h2>Accuracy and liability</h2>

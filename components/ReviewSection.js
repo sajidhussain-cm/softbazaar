@@ -43,7 +43,7 @@ export default function ReviewSection({ slug, softwareName, reviews, average }) 
         body: JSON.stringify({ slug, rating, name, comment, website }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || "Something went wrong — try again.");
+      if (!res.ok) throw new Error(data.error || "Something went wrong, try again.");
       setState("done");
     } catch (err) {
       setError(err.message);
@@ -93,7 +93,7 @@ export default function ReviewSection({ slug, softwareName, reviews, average }) 
 
       {state === "done" ? (
         <div className="review-done" role="status">
-          <h3>Thank you — your review is with the owner.</h3>
+          <h3>Thank you, your review is with the owner.</h3>
           <p>
             Reviews are checked by hand before they appear, so yours will
             show here once it has been approved. Nothing is published

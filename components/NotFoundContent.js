@@ -16,10 +16,10 @@ export default async function NotFoundContent() {
   }
   return (
     <div className="wrap notfound">
-      <p className="guide-kicker">404 — wrong shelf</p>
+      <p className="guide-kicker">404, wrong shelf</p>
       <h1>This shelf is empty.</h1>
       <p className="notfound-sub">
-        The page you asked for is not on SoftBazaar — the address may be
+        The page you asked for is not on SoftBazaar, the address may be
         mistyped, or the page has moved. The software is all still here:
         search for it, or start from a shelf below.
       </p>
@@ -28,7 +28,7 @@ export default async function NotFoundContent() {
           <circle cx="11" cy="11" r="7" />
           <path d="m20 20-3.8-3.8" />
         </svg>
-        <input type="search" name="q" placeholder="Search software — try “video editor” or “antivirus”" aria-label="Search software" />
+        <input type="search" name="q" placeholder="Search software, try “video editor” or “antivirus”" aria-label="Search software" />
         <button type="submit">Search</button>
       </form>
       {trending.length ? (

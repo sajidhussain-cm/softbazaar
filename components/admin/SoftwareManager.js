@@ -120,7 +120,7 @@ export default function SoftwareManager() {
 
       {editing !== null ? (
         <form className="panel-card" onSubmit={submitForm}>
-          <h2>{editing === "new" ? "Add software" : `Edit — ${form.name}`}</h2>
+          <h2>{editing === "new" ? "Add software" : `Edit, ${form.name}`}</h2>
           <div className="form-grid">
             <div className="field"><label>Name</label><input type="text" value={form.name} onChange={set("name")} required /></div>
             <div className="field"><label>Slug (URL)</label><input type="text" value={form.slug} onChange={set("slug")} required placeholder="e.g. vlc-media-player" /></div>
@@ -146,7 +146,7 @@ export default function SoftwareManager() {
             {form.category === "android-apps" ? (
               <div className="field"><label>Android shelf</label>
                 <select value={form.androidCategory || ""} onChange={set("androidCategory")}>
-                  <option value="">— choose a shelf —</option>
+                  <option value="">, choose a shelf</option>
                   {ANDROID_CATEGORIES.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
                 </select>
               </div>
@@ -154,14 +154,14 @@ export default function SoftwareManager() {
             {form.category === "pc-games" || form.category === "android-games" ? (
               <div className="field"><label>Game genre</label>
                 <select value={form.gameCategory || ""} onChange={set("gameCategory")}>
-                  <option value="">— choose a genre —</option>
+                  <option value="">, choose a genre</option>
                   {(form.category === "pc-games" ? PC_GAME_CATEGORIES : ANDROID_GAME_CATEGORIES).map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
                 </select>
               </div>
             ) : null}
             <div className="field full"><label>Official download URL</label><input type="url" value={form.downloadUrl} onChange={set("downloadUrl")} required />
-              <span className="hint">Must be the developer&apos;s own download link — nothing else is allowed on the shelves.</span></div>
-            <div className="field full"><label>Affiliate URL (optional — leave empty)</label><input type="url" value={form.affiliateUrl || ""} onChange={set("affiliateUrl")} placeholder="Only when a partner program exists" />
+              <span className="hint">Must be the developer&apos;s own download link, nothing else is allowed on the shelves.</span></div>
+            <div className="field full"><label>Affiliate URL (optional, leave empty)</label><input type="url" value={form.affiliateUrl || ""} onChange={set("affiliateUrl")} placeholder="Only when a partner program exists" />
               <span className="hint">When set, the download gateway sends visitors here instead of the official URL. Empty = the official URL is used, as always.</span></div>
           </div>
           <div className="row-actions" style={{ marginBottom: 14 }}>

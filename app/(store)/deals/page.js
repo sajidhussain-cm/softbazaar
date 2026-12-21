@@ -3,11 +3,11 @@ import { socialMeta } from "../../../lib/site";
 import { DEALS, dealsCheckedLabel } from "../../../lib/deals";
 
 export const metadata = {
-  title: "Free deals — paid games free to keep, right now",
+  title: "Free deals: paid games free to keep, right now",
   description:
-    "The paid games that are free to keep right now on the official stores — Epic's weekly giveaway, with its normal price and the exact moment the offer ends. Verified live; expired deals are removed.",
+    "The paid games that are free to keep right now on the official stores, Epic's weekly giveaway, with its normal price and the exact moment the offer ends. Verified live; expired deals are removed.",
   alternates: { canonical: "/deals" },
-  ...socialMeta("Free deals — paid games free to keep, right now | SoftBazaar", "The paid games that are free to keep right now on the official stores — Epic's weekly giveaway, with its normal price and the exact moment the offer ends. Verified live; expired deals are removed.", "/deals"),
+  ...socialMeta("Free deals: paid games free to keep, right now | SoftBazaar", "The paid games that are free to keep right now on the official stores, Epic's weekly giveaway, with its normal price and the exact moment the offer ends. Verified live; expired deals are removed.", "/deals"),
 };
 
 // ── Free deals (catalog expansion, 2026-12-04) ───────────────────────
@@ -24,11 +24,11 @@ export default function DealsPage() {
         <Link href="/">Home</Link> › Free deals
       </p>
       <div className="page-head">
-        <h1>Free deals — paid games, free to keep, right now</h1>
+        <h1>Free deals, paid games, free to keep, right now</h1>
         <p>
           These are real offers on the official stores, checked by hand:
           games that normally cost money, free to claim before the clock
-          runs out — and yours to keep afterwards. {dealsCheckedLabel}.
+          runs out, and yours to keep afterwards. {dealsCheckedLabel}.
           Deals change frequently and are checked and updated regularly;
           expired deals are removed from this page.
         </p>
@@ -43,7 +43,7 @@ export default function DealsPage() {
             target="_blank"
             rel="noopener"
           >
-            <span className="guide-kicker">{d.store} — free to keep</span>
+            <span className="guide-kicker">{d.store}, free to keep</span>
             <h2>{d.title}</h2>
             <p>{d.blurb}</p>
             <p className="deal-price">
@@ -63,7 +63,7 @@ export default function DealsPage() {
           Epic&apos;s Holiday Sale mystery games are running now, one
           a day: the next slot is another mystery game, unlocking on
           Monday 21 December at 9:00 pm Pakistan time and free for
-          just 24 hours — worth a look on the day. The standing free shelves
+          just 24 hours, worth a look on the day. The standing free shelves
           never close:{" "}
           <Link href="/free-games">the free-games hubs page</Link>{" "}
           explains how Epic, Steam and GOG give games away all year.
@@ -72,7 +72,7 @@ export default function DealsPage() {
         <p>
           Each deal is claimed on the store itself, with a free store
           account: add the game to your library at a price of zero
-          before the end date shown, and it is yours permanently — no
+          before the end date shown, and it is yours permanently, no
           subscription, no card, no catch beyond the deadline. SoftBazaar
           never hosts the games and never takes a cut of a free claim;
           this page exists so you hear about the offer while it is
@@ -82,7 +82,7 @@ export default function DealsPage() {
         <p>
           End times are the stores&apos; own published times, converted
           to Pakistan time. Stores can end or change an offer without
-          notice, so the store page is the final word — if the price
+          notice, so the store page is the final word, if the price
           there is not zero, the deal is over, whatever any list says.
           And the rule for the whole store applies here too: a paid game
           offered as a free download anywhere except its official store

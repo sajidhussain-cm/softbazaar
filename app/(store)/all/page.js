@@ -18,11 +18,11 @@ import {
 import { getActiveSoftware } from "../../../lib/software";
 
 export const metadata = {
-  title: "All software — the full catalogue",
+  title: "All software: the full catalogue",
   description:
-    "Every title on SoftBazaar in one place — free and paid, honestly labelled. Sort by most popular, highest rated, name or smallest size; filter by licence, platform and category. Every download comes directly from the developer.",
+    "Every title on SoftBazaar in one place, free and paid, honestly labelled. Sort by most popular, highest rated, name or smallest size; filter by licence, platform and category. Every download comes directly from the developer.",
   alternates: { canonical: "/all" },
-  ...socialMeta("All software — the full catalogue | SoftBazaar", "Every title on SoftBazaar in one place — free and paid, honestly labelled. Sort by most popular, highest rated, name or smallest size; filter by licence, platform and category. Every download comes directly from the developer.", "/all"),
+  ...socialMeta("All software: the full catalogue | SoftBazaar", "Every title on SoftBazaar in one place, free and paid, honestly labelled. Sort by most popular, highest rated, name or smallest size; filter by licence, platform and category. Every download comes directly from the developer.", "/all"),
 };
 
 // The full catalogue on one page (retest #6), split by platform
@@ -68,7 +68,7 @@ export default async function AllSoftwarePage({ searchParams }) {
         <div className="page-head">
           <h1>All Android games</h1>
           <p>
-            The whole phone games shelf on one page — genre by genre,
+            The whole phone games shelf on one page, genre by genre,
             every one linked to its official Google Play listing. Looking
             for PC games? They have a shelf of their own, one switch away.
           </p>
@@ -91,7 +91,7 @@ export default async function AllSoftwarePage({ searchParams }) {
         <div className="page-head">
           <h1>All Android apps</h1>
           <p>
-            The whole phone shelf on one page — every app linked to its
+            The whole phone shelf on one page, every app linked to its
             official listing. Looking for PC software? It has a store of
             its own, one switch away.
           </p>
@@ -111,7 +111,7 @@ export default async function AllSoftwarePage({ searchParams }) {
         <div className="page-head">
           <h1>All PC games</h1>
           <p>
-            The whole games shelf on one page — genre by genre,
+            The whole games shelf on one page, genre by genre,
             free-to-play and paid side by side and labelled in plain
             sight. Every game links to its official store page; nothing
             is hosted here.
@@ -134,7 +134,7 @@ export default async function AllSoftwarePage({ searchParams }) {
       <div className="page-head">
         <h1>All software</h1>
         <p>
-          The whole PC store on one shelf — free and paid side by side
+          The whole PC store on one shelf, free and paid side by side
           and labelled in plain sight. Every download comes directly
           from the developer. Android apps live in their own store, one
           switch away.

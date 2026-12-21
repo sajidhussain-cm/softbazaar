@@ -21,7 +21,7 @@ export default function SettingsForm({ initial }) {
       setS(data.settings);
       setNotice({ ok: true, text: "Settings saved. The store now uses them." });
     } else {
-      setNotice({ ok: false, text: "Save failed — check you are still signed in." });
+      setNotice({ ok: false, text: "Save failed, check you are still signed in." });
     }
   }
 
@@ -53,7 +53,7 @@ export default function SettingsForm({ initial }) {
           placeholder="ca-pub-…"
         />
         <p className="hint">
-          Leave empty to keep advertising fully off — the ad positions on
+          Leave empty to keep advertising fully off, the ad positions on
           the store render nothing at all. Paste your publisher ID
           (ca-pub-…) and standard responsive ads start filling them.
         </p>
@@ -78,7 +78,7 @@ export default function SettingsForm({ initial }) {
           type="text"
           value={s.announcement?.text || ""}
           onChange={(e) => setS((v) => ({ ...v, announcement: { ...v.announcement, text: e.target.value } }))}
-          placeholder="e.g. 25 new titles added this week — all official downloads."
+          placeholder="e.g. 25 new titles added this week, all official downloads."
         />
       </div>
       <button className="btn" type="submit" disabled={busy}>

@@ -18,8 +18,8 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const cat = androidCategoryBySlug(params.slug);
   if (!cat) return {};
-  const title = `${cat.name} — Android apps`;
-  const description = `Get ${cat.name.toLowerCase()} apps for Android from their official listings — free and open-source titles, honestly labelled. ${cat.blurb}`;
+  const title = `${cat.name}: Android apps`;
+  const description = `Get ${cat.name.toLowerCase()} apps for Android from their official listings, free and open-source titles, honestly labelled. ${cat.blurb}`;
   return {
     title,
     description,
@@ -49,7 +49,7 @@ export default async function AndroidCategoryPage({ params }) {
           <CatalogBrowser entries={entries} pageSize={60} />
         ) : (
           <p className="empty">
-            <strong>No apps on this shelf yet.</strong> We are stocking it —
+            <strong>No apps on this shelf yet.</strong> We are stocking it,
             every app has to earn its place with an official listing from
             its maker before it appears on {SITE_NAME}.
           </p>
@@ -58,8 +58,8 @@ export default async function AndroidCategoryPage({ params }) {
       <OnwardBand
         cards={[
           { href: "/android/games", kicker: "Play", title: "Android games", blurb: "PUBG Mobile, Free Fire MAX and the rest of the famous titles, from their official Google Play listings." },
-          { href: "/all?platform=android", kicker: "Everything", title: "All Android apps", blurb: "The whole Android catalogue on one page — famous names and open-source picks, honestly labelled." },
-          { href: "/deals", kicker: "Free to keep", title: "Free deals", blurb: "Paid games that are free to keep right now on the official stores — checked daily, gone when they end." },
+          { href: "/all?platform=android", kicker: "Everything", title: "All Android apps", blurb: "The whole Android catalogue on one page, famous names and open-source picks, honestly labelled." },
+          { href: "/deals", kicker: "Free to keep", title: "Free deals", blurb: "Paid games that are free to keep right now on the official stores, verified before listing, gone when they end." },
           { href: "/", kicker: "For your PC", title: "PC software", blurb: "The same store, for the bigger screen: the best free software and the big paid names for Windows, Mac and Linux." },
         ]}
       />

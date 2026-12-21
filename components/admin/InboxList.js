@@ -56,7 +56,7 @@ export default function InboxList() {
                 <br />
                 <span className="small">{s.email}</span>
               </td>
-              <td>{s.software || "—"}</td>
+              <td>{s.software || "-"}</td>
               <td style={{ maxWidth: 380, whiteSpace: "pre-wrap" }}>{s.message}</td>
               <td>
                 <button type="button" className="btn danger" onClick={() => remove(s.id)}>

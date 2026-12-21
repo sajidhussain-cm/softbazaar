@@ -6,7 +6,7 @@ import { useState } from "react";
 // Both carry the title's own page URL — never the raw download URL.
 export default function ShareRow({ name, url }) {
   const [copied, setCopied] = useState(false);
-  const text = encodeURIComponent(`${name} — download it from the developer, via SoftBazaar: ${url}`);
+  const text = encodeURIComponent(`${name}, download it from the developer, via SoftBazaar: ${url}`);
   return (
     <div className="share-row">
       <span className="share-label">Share {name}:</span>

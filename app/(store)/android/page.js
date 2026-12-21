@@ -13,11 +13,11 @@ import { getActiveSoftware, getTrendingAndroid } from "../../../lib/software";
 import { getSettings } from "../../../lib/settings";
 
 export const metadata = {
-  title: "Android apps — the phone storefront",
+  title: "Android apps: the phone storefront",
   description:
     "Android apps on SoftBazaar, in their own storefront: famous names from Google Play and open-source picks from F-Droid, every one linked to its official listing. Nothing is hosted or mirrored here.",
   alternates: { canonical: "/android" },
-  ...socialMeta("Android apps — the phone storefront | SoftBazaar", "Android apps on SoftBazaar, in their own storefront: famous names from Google Play and open-source picks from F-Droid, every one linked to its official listing. Nothing is hosted or mirrored here.", "/android"),
+  ...socialMeta("Android apps: the phone storefront | SoftBazaar", "Android apps on SoftBazaar, in their own storefront: famous names from Google Play and open-source picks from F-Droid, every one linked to its official listing. Nothing is hosted or mirrored here.", "/android"),
 };
 
 function Shelf({ title, entries, href, total }) {
@@ -68,7 +68,7 @@ export default async function AndroidPage() {
             <span className="tang">Straight from the source.</span>
           </h1>
           <p className="hero-sub">
-            The apps your phone deserves — famous names from Google Play
+            The apps your phone deserves, famous names from Google Play
             and open-source picks from F-Droid, every one linked to its
             official listing and honestly labelled. {settings.siteName}{" "}
             never hosts or mirrors app files; the listing you land on is
@@ -86,7 +86,7 @@ export default async function AndroidPage() {
           <TrendingTape
             entries={trending}
             siteName={settings.siteName}
-            label="Trending Android apps"
+            label="Featured Android apps"
           />
         ) : null}
       </section>

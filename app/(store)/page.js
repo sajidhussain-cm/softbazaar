@@ -79,7 +79,7 @@ function PromiseBand({ siteName }) {
             <p>
               {siteName} never hosts, repackages or bundles files. Every
               Download button brings you the developer&apos;s own file,
-              straight from their servers and untouched — exactly as
+              straight from their servers and untouched, exactly as
               safe as downloading from the developer&apos;s own website.
             </p>
           </div>
@@ -87,7 +87,7 @@ function PromiseBand({ siteName }) {
             <h3>Always the latest safe version</h3>
             <p>
               Because the file comes from the source, it is always the
-              current release — no stale copies, no bundled extras riding
+              current release, no stale copies, no bundled extras riding
               along.
             </p>
           </div>
@@ -122,7 +122,7 @@ function NewlyAdded({ entries }) {
     <section className="shelf wrap">
       <div className="shelf-head">
         <h2>Newly added</h2>
-        <span className="count">Fresh on the shelves — free &amp; paid</span>
+        <span className="count">Fresh on the shelves, free &amp; paid</span>
       </div>
       <div className="grid">
         {entries.map((e) => (
@@ -149,7 +149,7 @@ function ExploreBand() {
           <span className="guide-kicker">Play</span>
           <h2>PC games</h2>
           <p>
-            Fortnite, GTA V, Minecraft and the rest of the famous names —
+            Fortnite, GTA V, Minecraft and the rest of the famous names,
             in their own storefront, each linked to its official store.
           </p>
         </Link>
@@ -157,7 +157,7 @@ function ExploreBand() {
           <span className="guide-kicker">For your phone</span>
           <h2>Android apps</h2>
           <p>
-            The apps your phone deserves live in their own storefront —
+            The apps your phone deserves live in their own storefront,
             famous names and open-source picks, each from its official
             listing.
           </p>
@@ -167,7 +167,7 @@ function ExploreBand() {
           <h2>Browser extensions</h2>
           <p>
             Blockers, password vaults and little superpowers for Chrome
-            and Firefox — each from its official store page.
+            and Firefox, each from its official store page.
           </p>
         </Link>
         <Link className="guide-card" href="/free-games">
@@ -194,7 +194,7 @@ function NewsletterStrip() {
           <h2>The weekly shelf letter</h2>
           <p>
             One short email a week: the best new titles shelved here, and
-            nothing else. No spam, no selling your address — leave any
+            nothing else. No spam, no selling your address, leave any
             time with one click in the letter itself.
           </p>
         </div>
@@ -250,7 +250,7 @@ export default async function HomePage() {
           <HeroSub>
             For PC users who want clean downloads: free and paid software,
             clearly labelled, with every file coming from the
-            developer&apos;s own servers — no bundles, no repacked installers.
+            developer&apos;s own servers, no bundles, no repacked installers.
           </HeroSub>
           <div className="hero-search">
             <SearchBox />
@@ -260,7 +260,7 @@ export default async function HomePage() {
               the counts line goes, the switch moves down here). */}
           <ul className="hero-trust">
             <li>{all.length} titles in the directory</li>
-            <li>Official links only — nothing hosted here</li>
+            <li>Official links only, nothing hosted here</li>
             <li>Free and paid, labelled in plain sight</li>
           </ul>
           <div><TypeSwitch active="software" softwareHref="/" gamesHref="/games" /></div>
@@ -270,7 +270,7 @@ export default async function HomePage() {
           <TrendingTape
             entries={trending}
             siteName={settings.siteName}
-            label="Trending software"
+            label="Featured software"
           />
         ) : null}
       </section>
@@ -287,7 +287,7 @@ export default async function HomePage() {
           <Link className="deals-strip" href="/deals">
             <span className="ds-kicker">Free deals</span>
             <span className="ds-title">
-              {DEALS[0].title} — normally {DEALS[0].normalPrice}, free now
+              {DEALS[0].title}, normally {DEALS[0].normalPrice}, free now
             </span>
             <span className="ds-ends">{DEALS[0].endsLabel}</span>
             {DEALS.length > 1 ? (

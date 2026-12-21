@@ -8,14 +8,14 @@ export default function Footer({ settings }) {
       {/* The footer letter band (polish round, 2026-12-04): the signup
           used to live only on the homepage strip and the contact page.
           It now closes every page, on the same /api/subscribe backend
-          and the same admin Subscribers list — one list, one system. */}
+          and the same admin Subscribers list, one list, one system. */}
       <div className="wrap footer-nl">
         <div className="nl-inner footer-nl-inner">
           <div>
             <h2>The weekly shelf letter</h2>
             <p>
               One short email a week: the best new titles shelved here,
-              and nothing else. No spam, no selling your address — leave
+              and nothing else. No spam, no selling your address, leave
               any time with one click in the letter itself.
             </p>
           </div>
@@ -63,7 +63,7 @@ export default function Footer({ settings }) {
         <span>
           © {new Date().getFullYear()} {settings.siteName}. All software names and
           trademarks belong to their respective owners. {settings.siteName} does
-          not host any files — downloads are served by the developers themselves.
+          not host any files, downloads are served by the developers themselves.
         </span>
         <span>
           <Link href="/about">About</Link> · <Link href="/contact">Contact</Link> ·{" "}

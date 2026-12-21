@@ -6,11 +6,11 @@ import { COMPARISONS, comparisonSlug } from "../../../lib/comparisons";
 import { getActiveSoftware } from "../../../lib/software";
 
 export const metadata = {
-  title: "Comparisons — head-to-head, from the shelves",
+  title: "Comparisons: head-to-head, from the shelves",
   description:
-    "Honest head-to-head comparisons between real titles on SoftBazaar — the facts side by side, and a plain verdict on who should pick which.",
+    "Honest head-to-head comparisons between real titles on SoftBazaar, the facts side by side, and a plain verdict on who should pick which.",
   alternates: { canonical: "/compare" },
-  ...socialMeta("Comparisons — head-to-head, from the shelves | SoftBazaar", "Honest head-to-head comparisons between real titles on SoftBazaar — the facts side by side, and a plain verdict on who should pick which.", "/compare"),
+  ...socialMeta("Comparisons: head-to-head, from the shelves | SoftBazaar", "Honest head-to-head comparisons between real titles on SoftBazaar, the facts side by side, and a plain verdict on who should pick which.", "/compare"),
 };
 
 export default async function CompareIndex({ searchParams }) {
@@ -44,7 +44,7 @@ export default async function CompareIndex({ searchParams }) {
         <h1>Comparisons</h1>
         <p>
           Pick any two titles on the shelves and see their facts side by
-          side — or start from a written head-to-head below, where a
+          side, or start from a written head-to-head below, where a
           verdict names who each one suits.
         </p>
       </div>

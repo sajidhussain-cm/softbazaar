@@ -15,7 +15,7 @@ export async function generateMetadata({ params }) {
   const a = await getSoftwareBySlug(c.a);
   const b = await getSoftwareBySlug(c.b);
   if (!a || !b) return {};
-  const title = `${a.name} vs ${b.name} — which should you download?`;
+  const title = `${a.name} vs ${b.name}: which should you download?`;
   return {
     title,
     description: c.intro,
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }) {
 function priceLabel(entry) {
   if (entry.price) return entry.price;
   if (entry.license === "Paid") return "Paid";
-  if (entry.license === "Paid · Free Trial") return "Paid — free trial available";
+  if (entry.license === "Paid · Free Trial") return "Paid, free trial available";
   return "Free";
 }
 

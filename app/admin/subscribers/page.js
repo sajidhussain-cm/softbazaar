@@ -5,7 +5,7 @@ export default function AdminSubscribersPage() {
     <>
       <h1>Subscribers</h1>
       <p className="admin-sub">
-        The newsletter list. The site collects addresses only — sending
+        The newsletter list. The site collects addresses only, sending
         happens from whichever mail service you connect later.
       </p>
       <SubscribersList />

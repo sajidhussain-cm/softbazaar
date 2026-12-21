@@ -9,7 +9,7 @@ import { useState } from "react";
 // pre-set to "report" for that title.
 const PURPOSES = [
   { value: "request", label: "Request a software", hint: "Tell us what is missing from the shelves and we will look for its official download." },
-  { value: "report", label: "Report a problem", hint: "A broken link, a wrong detail, an outdated version — tell us and we will fix it." },
+  { value: "report", label: "Report a problem", hint: "A broken link, a wrong detail, an outdated version, tell us and we will fix it." },
   { value: "review", label: "Leave a review", hint: "How was your experience with the store, or with a title you downloaded here?" },
 ];
 
@@ -24,7 +24,7 @@ export default function ContactBand({
   const [email, setEmail] = useState("");
   const [software, setSoftware] = useState(defaultSoftware);
   const [message, setMessage] = useState("");
-  const [website, setWebsite] = useState(""); // honeypot — humans leave it empty
+  const [website, setWebsite] = useState(""); // honeypot, humans leave it empty
   const [state, setState] = useState("idle"); // idle | sending | done | error
   const [error, setError] = useState("");
 
@@ -41,7 +41,7 @@ export default function ContactBand({
         body: JSON.stringify({ type, name, email, software, message, website }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || "Something went wrong — try again.");
+      if (!res.ok) throw new Error(data.error || "Something went wrong, try again.");
       setState("done");
     } catch (err) {
       setError(err.message);
@@ -57,12 +57,12 @@ export default function ContactBand({
           <p>
             This store is shelved by hand. If a title is missing, a link is
             broken or a detail is wrong, one message here is how it gets
-            fixed — every note lands in the owner&apos;s inbox.
+            fixed, every note lands in the owner&apos;s inbox.
           </p>
         </div>
         {state === "done" ? (
           <div className="contact-done" role="status">
-            <h3>Thank you — message received.</h3>
+            <h3>Thank you, message received.</h3>
             <p>
               It is in the owner&apos;s inbox now. If a reply is needed, it
               will come to the email address you left.

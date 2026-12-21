@@ -4,7 +4,7 @@ import { getActiveSoftware } from "../../../lib/software";
 export const metadata = {
   title: "Your wishlist",
   description:
-    "Titles you saved on SoftBazaar, kept in your browser — no account needed.",
+    "Titles you saved on SoftBazaar, kept in your browser, no account needed.",
   alternates: { canonical: "/wishlist" },
   robots: { index: false, follow: true },
 };

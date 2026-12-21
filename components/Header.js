@@ -31,7 +31,10 @@ export default function Header({ siteName }) {
           <Link href="/about">About</Link>
         </nav>
         <details className="mobile-menu">
-          <summary aria-label="Open menu">☰ Menu</summary>
+          <summary aria-label="Open menu">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>
+            Menu
+          </summary>
           <nav className="mobile-menu-panel" aria-label="Site">
             <Link href="/all">All software</Link>
             <Link href="/android">Android apps</Link>

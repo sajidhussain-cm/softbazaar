@@ -16,7 +16,7 @@ export default function WishlistGrid({ entries }) {
       <div className="wish-empty">
         <p>
           <strong>Nothing saved yet.</strong> Tap the heart on any title
-          and it will wait for you here — no account needed, it stays in
+          and it will wait for you here, no account needed, it stays in
           your browser.
         </p>
         <p>
@@ -30,7 +30,7 @@ export default function WishlistGrid({ entries }) {
   return (
     <>
       <p className="wish-note" role="status">
-        {saved.length} saved {saved.length === 1 ? "title" : "titles"} —
+        {saved.length} saved {saved.length === 1 ? "title" : "titles"},
         tap a heart again to remove it.
       </p>
       <div className="grid">

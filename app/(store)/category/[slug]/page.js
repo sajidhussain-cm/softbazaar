@@ -29,12 +29,12 @@ export async function generateMetadata({ params }) {
   // its own — an add-on is not a "PC download" either.
   const lead = {
     "browser-extensions":
-      "Add browser extensions from their official store pages — free add-ons, honestly labelled.",
+      "Add browser extensions from their official store pages, free add-ons, honestly labelled.",
   }[cat.slug];
-  const title = `${cat.name} — downloads`;
+  const title = `${cat.name}: downloads`;
   const description = lead
     ? `${lead} ${cat.blurb}`
-    : `Download ${cat.name.toLowerCase()} software for your PC — free and paid titles, honestly labelled. ${cat.blurb} Every download comes directly from the developer.`;
+    : `Download ${cat.name.toLowerCase()} software for your PC, free and paid titles, honestly labelled. ${cat.blurb} Every download comes directly from the developer.`;
   return {
     title,
     description,
@@ -71,7 +71,7 @@ export default async function CategoryPage({ params }) {
           <CatalogBrowser entries={entries} pageSize={60} />
         ) : (
           <p className="empty">
-            <strong>No titles on this shelf yet.</strong> We are stocking it —
+            <strong>No titles on this shelf yet.</strong> We are stocking it,
             every title has to earn its place with an official download from
             its developer before it appears on {SITE_NAME}.
           </p>
@@ -79,9 +79,9 @@ export default async function CategoryPage({ params }) {
       </section>
       <OnwardBand
         cards={[
-          { href: "/deals", kicker: "Free to keep", title: "Free deals", blurb: "Paid games that are free to keep right now on the official stores — checked daily, gone when they end." },
-          { href: "/compare", kicker: "Head to head", title: "Comparisons", blurb: "The famous rivals side by side — the facts, and a plain verdict on which one to pick." },
-          { href: "/all", kicker: "Everything", title: "All software", blurb: "The whole PC catalogue on one page — free and paid, honestly labelled, straight from the developers." },
+          { href: "/deals", kicker: "Free to keep", title: "Free deals", blurb: "Paid games that are free to keep right now on the official stores, verified before listing, gone when they end." },
+          { href: "/compare", kicker: "Head to head", title: "Comparisons", blurb: "The famous rivals side by side, the facts, and a plain verdict on which one to pick." },
+          { href: "/all", kicker: "Everything", title: "All software", blurb: "The whole PC catalogue on one page, free and paid, honestly labelled, straight from the developers." },
           { href: "/games", kicker: "Play", title: "PC games", blurb: "Fortnite, GTA V, Minecraft and the rest of the famous names, each linked to its official store." },
         ]}
       />

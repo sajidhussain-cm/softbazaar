@@ -51,7 +51,7 @@ export default function SubscribersList() {
         </table>
       ) : (
         <p className="admin-sub" style={{ margin: 0 }}>
-          No subscribers yet — signups from the storefront strip will land here.
+          No subscribers yet, signups from the storefront strip will land here.
         </p>
       )}
     </div>

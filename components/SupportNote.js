@@ -12,7 +12,7 @@ export default function SupportNote() {
       Going through SoftBazaar&rsquo;s links helps keep this store free.
       For some partners we may earn a small commission at no extra cost
       to you, and some partners offer visitors a discount through links
-      like these — either way, the price you pay is never higher for
+      like these, either way, the price you pay is never higher for
       coming from here.
     </p>
   );

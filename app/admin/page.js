@@ -74,7 +74,7 @@ export default async function AdminDashboard() {
             </tbody>
           </table>
           <p className="admin-sub">
-            Counted at SoftBazaar&apos;s own download gateway — free titles
+            Counted at SoftBazaar&apos;s own download gateway, free titles
             only; paid titles link straight to the maker, so they are not
             counted here.
           </p>

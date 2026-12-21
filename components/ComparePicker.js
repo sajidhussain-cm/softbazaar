@@ -37,7 +37,7 @@ export default function ComparePicker({ entries, initialA = "", initialB = "" })
       : e.license === "Paid"
         ? "Paid"
         : e.license === "Paid · Free Trial"
-          ? "Paid — free trial available"
+          ? "Paid, free trial available"
           : "Free";
 
   const rows = ready
@@ -46,7 +46,7 @@ export default function ComparePicker({ entries, initialA = "", initialB = "" })
         ["Licence", a.license, b.license],
         ["Platforms", a.platforms.join(", "), b.platforms.join(", ")],
         ["Download size", a.fileSize || "Not published by the developer", b.fileSize || "Not published by the developer"],
-        ["Version", a.version || "—", b.version || "—"],
+        ["Version", a.version || "Not listed", b.version || "Not listed"],
         ["Developer", a.developer, b.developer],
         ["In one line", a.tagline, b.tagline],
       ]

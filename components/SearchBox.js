@@ -125,7 +125,7 @@ export default function SearchBox({ autoFocus = false, defaultValue = "" }) {
           ref={inputRef}
           type="search"
           name="q"
-          placeholder="Search software — try “video editor” or “antivirus”"
+          placeholder="Search software, try “video editor” or “antivirus”"
           aria-label="Search software"
           autoComplete="off"
           role="combobox"

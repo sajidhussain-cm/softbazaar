@@ -23,7 +23,7 @@ export default function NewsletterForm({ source = "strip" }) {
         body: JSON.stringify({ email, website }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || "Something went wrong — try again.");
+      if (!res.ok) throw new Error(data.error || "Something went wrong, try again.");
       setState(data.alreadySubscribed ? "dupe" : "done");
     } catch (err) {
       setError(err.message);
@@ -35,8 +35,8 @@ export default function NewsletterForm({ source = "strip" }) {
     return (
       <p className="nl-done" role="status">
         {state === "done"
-          ? "You are on the list — the next letter will find you."
-          : "That address is already on the list — you are covered."}
+          ? "You are on the list, the next letter will find you."
+          : "That address is already on the list, you are covered."}
       </p>
     );
   }

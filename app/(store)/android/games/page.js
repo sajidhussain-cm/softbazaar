@@ -11,11 +11,11 @@ import { getActiveSoftware } from "../../../../lib/software";
 import { getSettings } from "../../../../lib/settings";
 
 export const metadata = {
-  title: "Android games — the famous titles, from Google Play",
+  title: "Android games: the famous titles, from Google Play",
   description:
-    "The Android games everyone is looking for — PUBG Mobile, Free Fire MAX, Roblox, Call of Duty: Mobile and more — each linked to its official Google Play listing. SoftBazaar never hosts APKs or game files.",
+    "The Android games everyone is looking for, PUBG Mobile, Free Fire MAX, Roblox, Call of Duty: Mobile and more, each linked to its official Google Play listing. SoftBazaar never hosts APKs or game files.",
   alternates: { canonical: "/android/games" },
-  ...socialMeta("Android games — the famous titles, from Google Play | SoftBazaar", "The Android games everyone is looking for — PUBG Mobile, Free Fire MAX, Roblox, Call of Duty: Mobile and more — each linked to its official Google Play listing. SoftBazaar never hosts APKs or game files.", "/android/games"),
+  ...socialMeta("Android games: the famous titles, from Google Play | SoftBazaar", "The Android games everyone is looking for, PUBG Mobile, Free Fire MAX, Roblox, Call of Duty: Mobile and more, each linked to its official Google Play listing. SoftBazaar never hosts APKs or game files.", "/android/games"),
 };
 
 function Shelf({ title, entries, href, total }) {
@@ -58,7 +58,7 @@ export default async function AndroidGamesPage() {
           </h1>
           <p className="hero-sub">
             PUBG Mobile, Free Fire MAX, Roblox, Minecraft and the rest of
-            the famous names — every one linked to its official Google
+            the famous names, every one linked to its official Google
             Play listing. {settings.siteName} never hosts APK files: the
             &ldquo;free APK&rdquo; sites are one of the biggest malware
             traps on Android, and the Play listing is always the real,
@@ -97,7 +97,7 @@ export default async function AndroidGamesPage() {
           <Link className="guide-card" href="/games">
             <span className="guide-kicker">On the big screen</span>
             <h2>PC games</h2>
-            <p>Fortnite, GTA V, VALORANT and more — from Steam, Epic and the publishers&apos; own stores.</p>
+            <p>Fortnite, GTA V, VALORANT and more, from Steam, Epic and the publishers&apos; own stores.</p>
           </Link>
           <Link className="guide-card" href="/free-games">
             <span className="guide-kicker">This week</span>

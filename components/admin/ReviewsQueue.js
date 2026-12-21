@@ -29,7 +29,7 @@ export default function ReviewsQueue({ names }) {
       <div className="panel-card">
         <p className="admin-sub" style={{ margin: 0 }}>
           No reviews yet. Visitor reviews wait here for approval before
-          they appear on a title&apos;s page — nothing is published
+          they appear on a title&apos;s page, nothing is published
           unmoderated.
         </p>
       </div>

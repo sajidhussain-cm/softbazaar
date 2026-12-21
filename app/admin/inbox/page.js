@@ -5,7 +5,7 @@ export default function AdminInboxPage() {
     <>
       <h1>Inbox</h1>
       <p className="admin-sub">
-        Everything visitors send from the storefront form — software
+        Everything visitors send from the storefront form, software
         requests, problem reports and general reviews. Reply from your own
         mailbox; the address they left is in the From column.
       </p>
