@@ -98,9 +98,9 @@ export default async function AdminDashboard() {
         </table>
       </div>
       <p className="admin-sub">
-        Add, edit or hide titles under <Link href="/admin/software">Software</Link>;
+        Add, edit or hide titles under <Link href="/sb-desk-7f3k9x2/software">Software</Link>;
         brand text and the contact email live under{" "}
-        <Link href="/admin/settings">Site settings</Link>.{" "}
+        <Link href="/sb-desk-7f3k9x2/settings">Site settings</Link>.{" "}
         {catalog.length - active.length > 0
           ? `${catalog.length - active.length} title(s) are currently hidden.`
           : ""}

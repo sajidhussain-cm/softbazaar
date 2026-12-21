@@ -39,7 +39,7 @@ export default function HeroVideo() {
         muted
         loop
         playsInline
-        preload="auto"
+        preload="metadata"
         tabIndex={-1}
       />
       {/* eslint-disable-next-line @next/next/no-img-element */}

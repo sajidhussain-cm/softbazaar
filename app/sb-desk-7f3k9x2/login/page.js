@@ -2,6 +2,7 @@
 import { useState } from "react";
 
 export default function AdminLoginPage() {
+  const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
@@ -13,13 +14,13 @@ export default function AdminLoginPage() {
     const res = await fetch("/api/admin/login", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ password }),
+      body: JSON.stringify({ email, password }),
     });
     if (res.ok) {
-      const next = new URLSearchParams(window.location.search).get("next") || "/admin";
-      window.location.href = next.startsWith("/admin") ? next : "/admin";
+      const next = new URLSearchParams(window.location.search).get("next") || "/sb-desk-7f3k9x2";
+      window.location.href = next.startsWith("/sb-desk-7f3k9x2") ? next : "/sb-desk-7f3k9x2";
     } else {
-      setError("That password did not match. Try again.");
+      setError("Email or password did not match. Try again.");
       setBusy(false);
     }
   }
@@ -32,13 +33,24 @@ export default function AdminLoginPage() {
         <p>Sign in to manage the shelves and the site settings.</p>
         {error ? <div className="notice err">{error}</div> : null}
         <div className="field">
+          <label htmlFor="em">Email</label>
+          <input
+            id="em"
+            type="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            autoFocus
+            autoComplete="username"
+            required
+          />
+        </div>
+        <div className="field">
           <label htmlFor="pw">Password</label>
           <input
             id="pw"
             type="password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            autoFocus
             autoComplete="current-password"
             required
           />

@@ -9,7 +9,7 @@ export async function middleware(request) {
 
   // Storefront requests only need the path stamped (the store layout reads
   // it to light up the active category chip) — no auth work.
-  if (!pathname.startsWith("/admin")) {
+  if (!pathname.startsWith("/sb-desk-7f3k9x2")) {
     const requestHeaders = new Headers(request.headers);
     requestHeaders.set("x-pathname", pathname);
     return NextResponse.next({ request: { headers: requestHeaders } });
@@ -22,10 +22,10 @@ export async function middleware(request) {
   requestHeaders.set("x-pathname", pathname);
   const pass = () => NextResponse.next({ request: { headers: requestHeaders } });
 
-  if (pathname === "/admin/login") {
+  if (pathname === "/sb-desk-7f3k9x2/login") {
     if (authed) {
       const url = request.nextUrl.clone();
-      url.pathname = "/admin";
+      url.pathname = "/sb-desk-7f3k9x2";
       url.search = "";
       return NextResponse.redirect(url);
     }
@@ -34,7 +34,7 @@ export async function middleware(request) {
 
   if (!authed) {
     const url = request.nextUrl.clone();
-    url.pathname = "/admin/login";
+    url.pathname = "/sb-desk-7f3k9x2/login";
     url.search = "";
     url.searchParams.set("next", pathname);
     return NextResponse.redirect(url);
@@ -44,5 +44,5 @@ export async function middleware(request) {
 }
 
 export const config = {
-  matcher: ["/admin/:path*", "/", "/category/:path*", "/software/:path*", "/search", "/about", "/contact", "/privacy", "/terms", "/guides/:path*", "/compare/:path*", "/report"],
+  matcher: ["/sb-desk-7f3k9x2/:path*", "/", "/category/:path*", "/software/:path*", "/search", "/about", "/contact", "/privacy", "/terms", "/guides/:path*", "/compare/:path*", "/report"],
 };

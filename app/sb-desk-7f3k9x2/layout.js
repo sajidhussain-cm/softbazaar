@@ -10,16 +10,16 @@ export const metadata = { title: "Admin", robots: { index: false, follow: false 
 // Console shell: ink left rail, white content. The login page renders bare.
 export default async function AdminLayout({ children }) {
   const pathname = headers().get("x-pathname") || "";
-  if (pathname === "/admin/login") return children;
+  if (pathname === "/sb-desk-7f3k9x2/login") return children;
 
   const settings = await getSettings();
   const nav = [
-    { href: "/admin", label: "Dashboard", on: pathname === "/admin" },
-    { href: "/admin/software", label: "Software", on: pathname.startsWith("/admin/software") },
-    { href: "/admin/inbox", label: "Inbox", on: pathname.startsWith("/admin/inbox") },
-    { href: "/admin/reviews", label: "Reviews", on: pathname.startsWith("/admin/reviews") },
-    { href: "/admin/subscribers", label: "Subscribers", on: pathname.startsWith("/admin/subscribers") },
-    { href: "/admin/settings", label: "Site settings", on: pathname.startsWith("/admin/settings") },
+    { href: "/sb-desk-7f3k9x2", label: "Dashboard", on: pathname === "/sb-desk-7f3k9x2" },
+    { href: "/sb-desk-7f3k9x2/software", label: "Software", on: pathname.startsWith("/sb-desk-7f3k9x2/software") },
+    { href: "/sb-desk-7f3k9x2/inbox", label: "Inbox", on: pathname.startsWith("/sb-desk-7f3k9x2/inbox") },
+    { href: "/sb-desk-7f3k9x2/reviews", label: "Reviews", on: pathname.startsWith("/sb-desk-7f3k9x2/reviews") },
+    { href: "/sb-desk-7f3k9x2/subscribers", label: "Subscribers", on: pathname.startsWith("/sb-desk-7f3k9x2/subscribers") },
+    { href: "/sb-desk-7f3k9x2/settings", label: "Site settings", on: pathname.startsWith("/sb-desk-7f3k9x2/settings") },
   ];
   return (
     <div className="admin-shell">
