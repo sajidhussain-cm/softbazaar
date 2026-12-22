@@ -12,11 +12,11 @@ Verifies the 2026-12-04 catalog expansion + /deals order:
 - /get/ 302s to the official vendor for 2 new PC software titles and
   2 new Android apps.
 - 0px overflow at 1280 + 390 on home, /deals, /all, /android.
-Refresh 2026-12-21: Graveyard Keeper (Epic, expired 21 Dec
-21:00 PKT) and Circle Empires (GOG, expired 21 Dec 19:00 PKT,
-no replacement giveaway) were removed — /deals must NOT show
-either. Live offer: Epic Holiday Sale mystery card Demonic
-Mahjong (until 22 Dec 21:00 PKT).
+Refresh 2026-12-22: Demonic Mahjong (Epic, expired 22 Dec
+21:00 PKT) was removed — /deals must NOT show it; GOG's
+homepage again had no replacement giveaway. Live offer: Epic
+Holiday Sale mystery card Dungeon Clawler (until 23 Dec
+21:00 PKT).
 Run with the Vibe Builder venv python."""
 import json
 import os
@@ -61,20 +61,20 @@ with sync_playwright() as pw:
     resp = page.goto(BASE + "/deals", wait_until="networkidle")
     check("/deals returns 200", resp.status == 200, str(resp.status))
     body = page.content()
-    check("/deals shows the Epic deal (Demonic Mahjong)",
-          "Demonic Mahjong" in body and "Epic Games Store" in body)
-    check("/deals does NOT show the expired deals (Graveyard Keeper / Circle Empires / 1000xRESIST / PlateUp!)",
-          "Graveyard Keeper" not in body and "Circle Empires" not in body
+    check("/deals shows the Epic deal (Dungeon Clawler)",
+          "Dungeon Clawler" in body and "Epic Games Store" in body)
+    check("/deals does NOT show the expired deals (Demonic Mahjong / Graveyard Keeper / Circle Empires / 1000xRESIST / PlateUp!)",
+          "Demonic Mahjong" not in body and "Graveyard Keeper" not in body and "Circle Empires" not in body
           and "1000xRESIST" not in body and "PlateUp!" not in body and "My Time at Sandrock" not in body and "Skull and Bones" not in body
           and "Strange Antiquities" not in body and "Overclocked" not in body)
     check("/deals shows struck normal prices and Free now",
-          "$16.99" in body and "Free now" in body
-          and "$19.99" not in body and "$8.99" not in body and "$39.99" not in body)
+          "$14.99" in body and "Free now" in body
+          and "$16.99" not in body and "$19.99" not in body and "$8.99" not in body and "$39.99" not in body)
     check("/deals shows the live end dates only",
-          "22 December 2026" in body and "9:00 pm Pakistan time" in body
-          and "21 December 2026, 9:00 pm" not in body
+          "23 December 2026" in body and "9:00 pm Pakistan time" in body
+          and "22 December 2026, 9:00 pm" not in body
           and "7:00 pm Pakistan time" not in body
-          and "Offers verified live on 21 December 2026" in body)
+          and "Offers verified live on 22 December 2026" in body)
     check("/deals carries the honesty line",
           "expired deals are removed" in body and "checked and updated regularly" in body)
     check("/deals cards link to the official store (Epic; no GOG card, giveaway ended with no replacement)",
@@ -87,9 +87,9 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     check("homepage carries the deals strip",
           page.locator(".deals-strip").count() == 1 and
-          "Demonic Mahjong" in page.locator(".deals-strip").inner_text() and
-          "22 December 2026" in page.locator(".deals-strip").inner_text() and
-          "Graveyard Keeper" not in page.locator(".deals-strip").inner_text())
+          "Dungeon Clawler" in page.locator(".deals-strip").inner_text() and
+          "23 December 2026" in page.locator(".deals-strip").inner_text() and
+          "Demonic Mahjong" not in page.locator(".deals-strip").inner_text())
 
     # ── Quadrant counts from the shipped catalog ────────────────────
     check("PC software quadrant is full (>= 340 titles)", len(PC_SOFTWARE) >= 340,
