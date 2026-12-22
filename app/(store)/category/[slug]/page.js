@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { jsonLdScript } from "../../../../lib/json-ld";
 import OnwardBand from "../../../../components/OnwardBand";
 import { notFound, redirect } from "next/navigation";
 import CatalogBrowser from "../../../../components/CatalogBrowser";
 import { CATEGORIES, categoryBySlug } from "../../../../lib/categories";
 import { getByCategory } from "../../../../lib/software";
-import { SITE_NAME, socialMeta } from "../../../../lib/site";
+import { SITE_NAME, SITE_URL, socialMeta } from "../../../../lib/site";
 
 export function generateStaticParams() {
   // android-apps is data-only in CATEGORIES (it keys the catalog
@@ -56,8 +57,26 @@ export default async function CategoryPage({ params }) {
     _idx: i,
   }));
 
+
+  // Breadcrumb structured data mirroring the visible crumb trail above
+  // the title (Advanced SEO + GEO pass, 2026-12-22).
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [["Home","/"],["All software","/all"],[cat.name,`/category/${cat.slug}`]].map(([name, path], i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name,
+      item: `${SITE_URL}${path === "/" ? "" : path}`,
+    })),
+  };
+
   return (
     <div className="wrap">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(breadcrumbLd) }}
+      />
       <p className="crumb" style={{ paddingTop: 22 }}>
         <Link href="/">Home</Link> › <Link href="/all">All software</Link> ›{" "}
         {cat.name}

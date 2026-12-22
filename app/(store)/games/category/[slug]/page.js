@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { jsonLdScript } from "../../../../../lib/json-ld";
 import OnwardBand from "../../../../../components/OnwardBand";
 import { socialMeta } from "../../../../../lib/site";
 import { notFound } from "next/navigation";
@@ -9,7 +10,7 @@ import {
   pcGameCategoryBySlug,
 } from "../../../../../lib/game-categories";
 import { getActiveSoftware } from "../../../../../lib/software";
-import { SITE_NAME } from "../../../../../lib/site";
+import { SITE_NAME, SITE_URL } from "../../../../../lib/site";
 
 export function generateStaticParams() {
   return PC_GAME_CATEGORIES.map((c) => ({ slug: c.slug }));
@@ -35,8 +36,26 @@ export default async function PcGameCategoryPage({ params }) {
     .filter((s) => isPcGame(s) && s.gameCategory === cat.slug)
     .map((e, i) => ({ ...e, _idx: i }));
 
+
+  // Breadcrumb structured data mirroring the visible crumb trail above
+  // the title (Advanced SEO + GEO pass, 2026-12-22).
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [["PC games","/games"],[cat.name,`/games/category/${cat.slug}`]].map(([name, path], i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name,
+      item: `${SITE_URL}${path === "/" ? "" : path}`,
+    })),
+  };
+
   return (
     <div className="wrap">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(breadcrumbLd) }}
+      />
       <p className="crumb" style={{ paddingTop: 22 }}>
         <Link href="/games">PC games</Link> › {cat.name}
       </p>
