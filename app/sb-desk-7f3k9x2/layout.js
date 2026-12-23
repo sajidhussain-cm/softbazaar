@@ -7,6 +7,11 @@ import { getSettings } from "../../lib/settings";
 
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
 
+// Admin is never cached: the root layout revalidates storefront pages every
+// 5 minutes for speed, and this opts the console back into a fresh render
+// on every request.
+export const dynamic = "force-dynamic";
+
 // Console shell: ink left rail, white content. The login page renders bare.
 export default async function AdminLayout({ children }) {
   const pathname = headers().get("x-pathname") || "";

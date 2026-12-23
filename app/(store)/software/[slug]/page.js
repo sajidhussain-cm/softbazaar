@@ -26,6 +26,14 @@ import { SITE_URL, socialMeta } from "../../../../lib/site";
 import { DEALS } from "../../../../lib/deals";
 import { jsonLdScript } from "../../../../lib/json-ld";
 
+// On-demand ISR (speed fix, 2026-12-23): no pages are prebuilt, but each
+// product page is cached after its first visit and refreshed every
+// 5 minutes via the root layout revalidate, instead of a fresh server
+// render for every visitor.
+export function generateStaticParams() {
+  return [];
+}
+
 export async function generateMetadata({ params }) {
   const entry = await getSoftwareBySlug(params.slug);
   if (!entry) return {};

@@ -8,6 +8,12 @@ import { GUIDES, guideBySlug } from "../../../../lib/guides";
 import { COMPARISONS, comparisonSlug } from "../../../../lib/comparisons";
 import { getActiveSoftware } from "../../../../lib/software";
 
+// Prebuilt + 5-minute revalidate (speed fix, 2026-12-23), like the rest
+// of the storefront.
+export function generateStaticParams() {
+  return GUIDES.map((g) => ({ slug: g.slug }));
+}
+
 export function readingMinutes(text) {
   const words = String(text || "").split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(words / 200));

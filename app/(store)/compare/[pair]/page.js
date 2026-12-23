@@ -9,6 +9,12 @@ import { GUIDES } from "../../../../lib/guides";
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
 import { Byline, readingMinutes } from "../../guides/[slug]/page";
 
+// Prebuilt + 5-minute revalidate (speed fix, 2026-12-23), like the rest
+// of the storefront.
+export function generateStaticParams() {
+  return COMPARISONS.map((c) => ({ pair: comparisonSlug(c) }));
+}
+
 export async function generateMetadata({ params }) {
   const c = comparisonBySlug(params.pair);
   if (!c) return {};

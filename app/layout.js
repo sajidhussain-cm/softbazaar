@@ -1,4 +1,10 @@
-export const dynamic = "force-dynamic";
+// Storefront pages are cached at the edge and refreshed every 5 minutes
+// (speed fix, 2026-12-23): before this, a root force-dynamic made every
+// visitor wait for a fresh server render (cold load 5-6s). Admin settings
+// or announcement changes appear within about 5 minutes. The admin console
+// opts back into force-dynamic in its own layout, and admin APIs read
+// cookies, so admin stays fresh and private.
+export const revalidate = 300;
 import { Archivo, Inter } from "next/font/google";
 import "./globals.css";
 import { getSettings } from "../lib/settings";
