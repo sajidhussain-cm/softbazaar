@@ -22,7 +22,7 @@ import {
 import { getActiveSoftware, getSoftwareBySlug } from "../../../../lib/software";
 import { getApprovedReviews } from "../../../../lib/store";
 import { rivalsFor } from "../../../../lib/rivals";
-import { SITE_URL, socialMeta } from "../../../../lib/site";
+import { SITE_URL, socialMeta, trimDescription } from "../../../../lib/site";
 import { DEALS } from "../../../../lib/deals";
 import { jsonLdScript } from "../../../../lib/json-ld";
 
@@ -48,13 +48,15 @@ export async function generateMetadata({ params }) {
       : storeApp || game
         ? `${entry.name}: official listing`
         : `${entry.name}: free download`;
-  const description = game
-    ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store page, SoftBazaar never hosts game files.`
-    : paid
-      ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page, paid software${trial ? ", free trial available" : ""}.`
-      : storeApp
-        ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
-        : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`;
+  const description = trimDescription(
+    game
+      ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store page, SoftBazaar never hosts game files.`
+      : paid
+        ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from ${entry.developer}'s official page, paid software${trial ? ", free trial available" : ""}.`
+        : storeApp
+          ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store listing.`
+          : `${entry.tagline} ${entry.description.split(". ")[0]}. Download ${entry.name} free, directly from ${entry.developer}.`
+  );
   return {
     title,
     description,

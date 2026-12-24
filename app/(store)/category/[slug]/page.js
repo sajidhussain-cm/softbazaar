@@ -5,7 +5,7 @@ import { notFound, redirect } from "next/navigation";
 import CatalogBrowser from "../../../../components/CatalogBrowser";
 import { CATEGORIES, categoryBySlug } from "../../../../lib/categories";
 import { getByCategory } from "../../../../lib/software";
-import { SITE_NAME, SITE_URL, socialMeta } from "../../../../lib/site";
+import { SITE_NAME, SITE_URL, socialMeta, trimDescription } from "../../../../lib/site";
 
 export function generateStaticParams() {
   // android-apps is data-only in CATEGORIES (it keys the catalog
@@ -33,9 +33,11 @@ export async function generateMetadata({ params }) {
       "Add browser extensions from their official store pages, free add-ons, honestly labelled.",
   }[cat.slug];
   const title = `${cat.name}: downloads`;
-  const description = lead
-    ? `${lead} ${cat.blurb}`
-    : `Download ${cat.name.toLowerCase()} software for your PC, free and paid titles, honestly labelled. ${cat.blurb} Every download comes directly from the developer.`;
+  const description = trimDescription(
+    lead
+      ? `${lead} ${cat.blurb}`
+      : `Download ${cat.name.toLowerCase()} software for your PC, free and paid titles, honestly labelled. ${cat.blurb} Every download comes directly from the developer.`
+  );
   return {
     title,
     description,
