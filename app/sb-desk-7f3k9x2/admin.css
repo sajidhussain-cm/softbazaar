@@ -101,3 +101,17 @@ table.admin-table tr:last-child td { border-bottom: 0; }
   .stat-grid, .form-grid { grid-template-columns: 1fr; }
   .admin-main { padding: 22px 18px 40px; }
 }
+
+/* Professional neutral admin 2026-12-24 */
+.admin-shell,.login-wrap{--paper:#ffffff;--paper-deep:#f5f5f4;--line:#e7e5e4;--line-dark:#d6d3d1}
+.admin-rail{background:#ffffff;color:#171717;border-right:1px solid #e7e5e4}
+.admin-rail .rail-brand .brand-name{color:#171717}
+.admin-rail nav a{color:#525252;border-radius:8px}
+.admin-rail nav a:hover{color:#171717;background:#f5f5f4}
+.admin-rail nav a.on{color:#fff;background:#171717;border-left-color:#171717}
+.admin-rail .rail-foot{border-top-color:#e7e5e4}
+.admin-rail .rail-foot a,.admin-rail .rail-foot button{color:#525252}
+.admin-rail .rail-foot a:hover,.admin-rail .rail-foot button:hover{color:#171717}
+.stat-card,.panel-card,.login-card{border-radius:10px;box-shadow:none}
+.btn{border-radius:8px;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.login-wrap{background:#ffffff}
