@@ -42,12 +42,23 @@ export async function generateMetadata({ params }) {
   const game = isGameEntry(entry);
   const storeApp =
     entry.category === "android-apps" || entry.category === "browser-extensions";
+  // Platform in the title: the same name exists as PC, Android and
+  // extension entries (Minecraft, Roblox, Bitwarden...), and identical
+  // titles made those pages look like duplicates to search engines.
+  const platformLabel =
+    entry.category === "android-apps" || entry.category === "android-games"
+      ? " for Android"
+      : entry.category === "browser-extensions"
+        ? " browser extension"
+        : entry.category === "pc-games"
+          ? " for PC"
+          : "";
   const title =
     paid && !game
-      ? `${entry.name}: official download`
+      ? `${entry.name}${platformLabel}: official download`
       : storeApp || game
-        ? `${entry.name}: official listing`
-        : `${entry.name}: free download`;
+        ? `${entry.name}${platformLabel}: official listing`
+        : `${entry.name}${platformLabel}: free download`;
   const description = trimDescription(
     game
       ? `${entry.tagline} ${entry.description.split(". ")[0]}. Get ${entry.name} from its official store page, SoftBazaar never hosts game files.`
