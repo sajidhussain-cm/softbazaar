@@ -12,11 +12,10 @@ Verifies the 2026-12-04 catalog expansion + /deals order:
 - /get/ 302s to the official vendor for 2 new PC software titles and
   2 new Android apps.
 - 0px overflow at 1280 + 390 on home, /deals, /all, /android.
-Refresh 2026-12-24: Fortune Seller (Epic, expired 24 Dec
-21:00 PKT) was removed — /deals must NOT show it; GOG's
-homepage again had no replacement giveaway. Live offer: Epic
-Holiday Sale mystery card Sea of Stars: Sunset Edition (until
-25 Dec 21:00 PKT).
+Refresh 2026-12-25: Sea of Stars: Sunset Edition (Epic, expired
+25 Dec 21:00 PKT) was removed — /deals must NOT show it. Live
+offers: Epic Holiday Sale mystery card DEATHLOOP (until 26 Dec
+21:00 PKT) and GOG giveaway Memoria (until 28 Dec 19:00 PKT).
 Run with the Vibe Builder venv python."""
 import json
 import os
@@ -61,25 +60,25 @@ with sync_playwright() as pw:
     resp = page.goto(BASE + "/deals", wait_until="networkidle")
     check("/deals returns 200", resp.status == 200, str(resp.status))
     body = page.content()
-    check("/deals shows the Epic deal (Sea of Stars: Sunset Edition)",
-          "Sea of Stars: Sunset Edition" in body and "Epic Games Store" in body)
+    check("/deals shows the Epic deal (DEATHLOOP) and the GOG deal (Memoria)",
+          "DEATHLOOP" in body and "Epic Games Store" in body and "Memoria" in body and "GOG" in body)
     check("/deals does NOT show the expired deals (Dungeon Clawler / Demonic Mahjong / Graveyard Keeper / Circle Empires / 1000xRESIST / PlateUp!)",
-          "Fortune Seller" not in body and "Dungeon Clawler" not in body and "Demonic Mahjong" not in body and "Graveyard Keeper" not in body and "Circle Empires" not in body
+          "Sea of Stars" not in body and "Fortune Seller" not in body and "Dungeon Clawler" not in body and "Demonic Mahjong" not in body and "Graveyard Keeper" not in body and "Circle Empires" not in body
           and "1000xRESIST" not in body and "PlateUp!" not in body and "My Time at Sandrock" not in body and "Skull and Bones" not in body
           and "Strange Antiquities" not in body and "Overclocked" not in body)
     check("/deals shows struck normal prices and Free now",
-          "€31.39" in body and "$6.99" not in body and "Free now" in body
-          and "$14.99" not in body and "$16.99" not in body and "$19.99" not in body and "$8.99" not in body and "$39.99" not in body)
+          "€59.99" in body and "$19.99" in body and "€31.39" not in body and "Free now" in body
+          and "$6.99" not in body and "$14.99" not in body and "$16.99" not in body and "$8.99" not in body and "$39.99" not in body)
     check("/deals shows the live end dates only",
-          "25 December 2026" in body and "9:00 pm Pakistan time" in body
-          and "24 December 2026, 9:00 pm" not in body
-          and "7:00 pm Pakistan time" not in body
-          and "Offers verified live on 24 December 2026" in body)
+          "26 December 2026" in body and "9:00 pm Pakistan time" in body
+          and "28 December 2026" in body and "7:00 pm Pakistan time" in body
+          and "25 December 2026, 9:00 pm" not in body
+          and "Offers verified live on 25 December 2026" in body)
     check("/deals carries the honesty line",
           "expired deals are removed" in body and "checked and updated regularly" in body)
-    check("/deals cards link to the official store (Epic; no GOG card, giveaway ended with no replacement)",
+    check("/deals cards link to the official stores (Epic + GOG)",
           page.locator("a[href^='https://store.epicgames.com']").count() >= 1 and
-          page.locator("a[href^='https://www.gog.com']").count() == 0)
+          page.locator("a[href^='https://www.gog.com']").count() >= 1)
 
     # ── Nav + homepage strip ────────────────────────────────────────
     check("header nav links Free Deals",
@@ -87,9 +86,9 @@ with sync_playwright() as pw:
     page.goto(BASE + "/", wait_until="networkidle")
     check("homepage carries the deals strip",
           page.locator(".deals-strip").count() == 1 and
-          "Sea of Stars: Sunset Edition" in page.locator(".deals-strip").inner_text() and
-          "25 December 2026" in page.locator(".deals-strip").inner_text() and
-          "Fortune Seller" not in page.locator(".deals-strip").inner_text())
+          "DEATHLOOP" in page.locator(".deals-strip").inner_text() and
+          "26 December 2026" in page.locator(".deals-strip").inner_text() and
+          "Sea of Stars" not in page.locator(".deals-strip").inner_text())
 
     # ── Quadrant counts from the shipped catalog ────────────────────
     check("PC software quadrant is full (>= 340 titles)", len(PC_SOFTWARE) >= 340,
