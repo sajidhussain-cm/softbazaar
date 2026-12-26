@@ -20,9 +20,9 @@ import { getActiveSoftware } from "../../../lib/software";
 export const metadata = {
   title: "All software: the full catalogue",
   description:
-    "Every title on SoftBazaar in one place, free and paid, honestly labelled. Sort by most popular, highest rated, name or smallest size; filter by licence, platform and category. Every download comes directly from the developer.",
+    "Every SoftBazaar title in one place, free and paid, honestly labelled. Filter by licence, platform and category. Downloads come straight from the developer.",
   alternates: { canonical: "/all" },
-  ...socialMeta("All software: the full catalogue | SoftBazaar", "Every title on SoftBazaar in one place, free and paid, honestly labelled. Sort by most popular, highest rated, name or smallest size; filter by licence, platform and category. Every download comes directly from the developer.", "/all"),
+  ...socialMeta("All software: the full catalogue | SoftBazaar", "Every SoftBazaar title in one place, free and paid, honestly labelled. Filter by licence, platform and category. Downloads come straight from the developer.", "/all"),
 };
 
 // The full catalogue on one page (retest #6), split by platform
