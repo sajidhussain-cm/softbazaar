@@ -60,10 +60,10 @@ export default function DealsPage() {
       <div className="prose" style={{ maxWidth: 760, marginTop: 30 }}>
         <h2>Coming next</h2>
         <p>
-          Epic&apos;s Holiday Sale mystery games are running now, one
-          a day: the next slot is another mystery game, unlocking on
-          Thursday 31 December at 9:00 pm Pakistan time, worth a look
-          on the day. The standing free shelves
+          Epic&apos;s Holiday Sale mystery games have reached their
+          final reveal: PAYDAY 3 above is free for a full week, until
+          Thursday 7 January at 9:00 pm Pakistan time, when Epic
+          returns to its weekly free game. The standing free shelves
           never close:{" "}
           <Link href="/free-games">the free-games hubs page</Link>{" "}
           explains how Epic, Steam and GOG give games away all year.
